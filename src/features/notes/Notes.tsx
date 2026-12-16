@@ -1,3 +1,4 @@
+import { CheckBox } from "../../components/Controls.tsx";
 /** Notas: tarefas de um dia do jogo (da fazenda), com jogador responsável opcional. */
 import { useState } from "react";
 import { addNote, deleteNote, toggleNote } from "../../db/actions.ts";
@@ -27,14 +28,7 @@ function NoteRow({ note, player, showDate }: { note: Note; player?: Player; show
         onClick={() => void toggleNote(note.id)}
         className="flex min-h-12 min-w-0 flex-1 items-center gap-3 py-1.5 text-left"
       >
-        <span
-          aria-hidden
-          className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border-2 font-bold ${
-            note.done ? "border-leaf bg-leaf text-cream" : "border-soil/30 bg-cream"
-          }`}
-        >
-          {note.done && "✓"}
-        </span>
+        <CheckBox on={note.done} />
         <span className="min-w-0">
           <span className={`block break-words ${note.done ? "text-soil-light line-through" : "text-bark"}`}>{note.text}</span>
           <span className="flex flex-wrap gap-x-2 text-xs text-soil-light">

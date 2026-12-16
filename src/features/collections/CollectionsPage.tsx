@@ -1,3 +1,4 @@
+import { CheckBox } from "../../components/Controls.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
@@ -106,12 +107,7 @@ function EntryRow({ entry, kind, done }: { entry: CollectionEntry; kind: Collect
         onClick={() => void toggleCollected(farm.id, activePlayer?.id ?? null, kind, entry.key)}
         className="flex min-h-12 w-full items-center gap-3 px-4 py-2 text-left active:bg-cream"
       >
-        <span
-          aria-hidden
-          className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border-2 font-bold ${done ? "border-leaf bg-leaf text-cream" : "border-soil/30 bg-cream"}`}
-        >
-          {done && "✓"}
-        </span>
+        <CheckBox on={done} />
         {!locked && <GameIcon src={entry.image} size={28} className={done ? "opacity-50" : ""} />}
         <span className={`min-w-0 ${done ? "text-soil-light" : "text-bark"}`} title={entry.nameEn}>
           {locked ? "🔒 De uma área ainda não liberada" : itemName(entry)}

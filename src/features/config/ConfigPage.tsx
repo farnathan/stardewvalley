@@ -1,3 +1,4 @@
+import { SwitchKnob } from "../../components/Controls.tsx";
 import { useState } from "react";
 import { Card } from "../../components/Card.tsx";
 import { BackupCard } from "./BackupCard.tsx";
@@ -126,7 +127,7 @@ export function ConfigPage() {
                     <span className="block font-semibold text-bark">{a.label}</span>
                     <span className="block text-xs text-soil-light">{a.hint}</span>
                   </span>
-                  <Toggle on={on} />
+                  <SwitchKnob on={on} />
                 </button>
               </li>
             );
@@ -149,7 +150,7 @@ export function ConfigPage() {
               guardados no aparelho para funcionar sem internet.
             </span>
           </span>
-          <Toggle on={settings.showImages !== false} />
+          <SwitchKnob on={settings.showImages !== false} />
         </button>
       </Card>
 
@@ -167,7 +168,7 @@ export function ConfigPage() {
               Esconde o que é de áreas não liberadas e de anos à frente (por exemplo, o Kent só chega no Ano 2).
             </span>
           </span>
-          <Toggle on={settings.spoilerFree} />
+          <SwitchKnob on={settings.spoilerFree} />
         </button>
       </Card>
 
@@ -300,10 +301,3 @@ function BlurInput({ value, onCommit, id, ariaLabel }: { value: string; onCommit
   );
 }
 
-function Toggle({ on }: { on: boolean }) {
-  return (
-    <span className={`relative h-7 w-12 shrink-0 rounded-full transition ${on ? "bg-leaf" : "bg-soil/25"}`} aria-hidden>
-      <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-all ${on ? "left-6" : "left-1"}`} />
-    </span>
-  );
-}
