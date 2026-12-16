@@ -1,0 +1,90 @@
+[
+  {
+    "id": "shipped",
+    "nameEn": "Produce & Forage Shipped",
+    "namePt": "Produtos e Coleta enviados",
+    "total": 154,
+    "weight": 15,
+    "partial": true
+  },
+  {
+    "id": "obelisks",
+    "nameEn": "Obelisks on Farm",
+    "namePt": "Obeliscos na Fazenda",
+    "total": 4,
+    "weight": 4,
+    "partial": true
+  },
+  {
+    "id": "goldClock",
+    "nameEn": "Golden Clock on Farm",
+    "namePt": "Relógio dourado na Fazenda",
+    "total": 1,
+    "weight": 10,
+    "partial": true
+  },
+  {
+    "id": "monsterSlayer",
+    "nameEn": "Monster Slayer Hero",
+    "namePt": "Herói Matador de Monstros",
+    "total": 12,
+    "weight": 10,
+    "partial": false
+  },
+  {
+    "id": "friends",
+    "nameEn": "Great Friends",
+    "namePt": "Grandes Amigos",
+    "total": 34,
+    "weight": 11,
+    "partial": true
+  },
+  {
+    "id": "farmerLevel",
+    "nameEn": "Farmer Level",
+    "namePt": "Nível de Fazendeiro",
+    "total": 25,
+    "weight": 5,
+    "partial": true
+  },
+  {
+    "id": "stardrops",
+    "nameEn": "Found All Stardrops",
+    "namePt": "Todas as Frutas-estrela encontradas",
+    "total": 7,
+    "weight": 10,
+    "partial": false
+  },
+  {
+    "id": "cooking",
+    "nameEn": "Cooking Recipes Made",
+    "namePt": "Receitas de Culinária",
+    "total": 81,
+    "weight": 10,
+    "partial": true
+  },
+  {
+    "id": "crafting",
+    "nameEn": "Crafting Recipes Made",
+    "namePt": "Receitas de Criação",
+    "total": 149,
+    "weight": 10,
+    "partial": true
+  },
+  {
+    "id": "fish",
+    "nameEn": "Fish Caught",
+    "namePt": "Pescado",
+    "total": 72,
+    "weight": 10,
+    "partial": true
+  },
+  {
+    "id": "walnuts",
+    "nameEn": "Golden Walnuts found",
+    "namePt": "Nozes Douradas encontradas",
+    "total": 130,
+    "weight": 5,
+    "partial": true
+  }
+]

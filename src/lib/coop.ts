@@ -21,6 +21,10 @@ export const SCOPES = {
   fish: "player",
   shipped: "player",
   recipes: "player",
+  /** Obeliscos, Relógio Dourado e Nozes Douradas (contadores da fazenda). */
+  farmStats: "farm",
+  /** Níveis de habilidade, Frutas-estrela e Herói Matador de Monstros. */
+  playerStats: "player",
 } as const satisfies Record<string, Scope>;
 
 export type Tracked = keyof typeof SCOPES;

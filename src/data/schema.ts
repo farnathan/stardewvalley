@@ -186,6 +186,36 @@ export const Recipe = z.object({
   unlocks: z.array(RecipeUnlock),
 });
 
+/**
+ * Item de uma coleção. key = itemId quando o item tem ID conhecido; senão "name:<slug>"
+ * (ex.: máquinas de criação, que não têm ID na wiki).
+ */
+export const CollectionEntry = z.object({
+  key: z.string().min(1),
+  itemId: ItemId.nullable(),
+  nameEn: z.string().min(1),
+  namePt: z.string().min(1).nullable(),
+});
+
+export const Collections = z.object({
+  shipped: z.array(CollectionEntry).min(1),
+  fish: z.array(CollectionEntry).min(1),
+  museum: z.object({ artifacts: z.array(CollectionEntry).min(1), minerals: z.array(CollectionEntry).min(1) }),
+  cooking: z.array(CollectionEntry).min(1),
+  crafting: z.array(CollectionEntry).min(1),
+});
+
+export const PerfectionCategory = z.object({
+  id: z.enum(["shipped", "obelisks", "goldClock", "monsterSlayer", "friends", "farmerLevel", "stardrops", "cooking", "crafting", "fish", "walnuts"]),
+  nameEn: z.string(),
+  namePt: z.string().nullable(),
+  total: z.number().int().positive(),
+  /** Peso no total da Perfeição (%). */
+  weight: z.number().int().positive(),
+  /** Conta crédito parcial (false = só vale quando completo). */
+  partial: z.boolean(),
+});
+
 /** Título de página da wiki em inglês -> título em português (locais, lojas, fontes). */
 export const PageNames = z.record(z.string(), z.string());
 
@@ -208,6 +238,8 @@ export const GameData = {
   fish: z.array(Fish),
   recipes: z.array(Recipe),
   pageNames: PageNames,
+  collections: Collections,
+  perfection: z.array(PerfectionCategory).length(11).refine((l) => l.reduce((a, c) => a + c.weight, 0) === 100, "pesos não somam 100%"),
   meta: Meta,
 };
 
@@ -230,3 +262,6 @@ export type FishLocation = z.infer<typeof FishLocation>;
 export type Recipe = z.infer<typeof Recipe>;
 export type RecipeUnlock = z.infer<typeof RecipeUnlock>;
 export type ItemCategory = Item["category"];
+export type CollectionEntry = z.infer<typeof CollectionEntry>;
+export type Collections = z.infer<typeof Collections>;
+export type PerfectionCategory = z.infer<typeof PerfectionCategory>;

@@ -5,6 +5,7 @@
  * e o curl vem instalado no macOS, Linux e Windows 10+.
  */
 import { execFile } from "node:child_process";
+import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { promisify } from "node:util";
@@ -24,7 +25,9 @@ const refresh = process.argv.includes("--refresh");
 
 export async function api(wiki: Wiki, params: Record<string, string>): Promise<any> {
   const query = new URLSearchParams({ format: "json", formatversion: "2", ...params });
-  const key = `${wiki}_${query.toString().replace(/[^a-zA-Z0-9]+/g, "_")}`.slice(0, 200);
+  // nome legível + hash da consulta inteira (cortar o nome fazia consultas longas dividirem o mesmo arquivo)
+  const readable = query.toString().replace(/[^a-zA-Z0-9]+/g, "_").slice(0, 80);
+  const key = `${wiki}_${readable}_${createHash("sha1").update(query.toString()).digest("hex").slice(0, 16)}`;
   const file = join(CACHE_DIR, `${key}.json`);
   if (!refresh) {
     try {

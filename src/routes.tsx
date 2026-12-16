@@ -1,8 +1,9 @@
-import { createBrowserRouter } from "react-router-dom";
+import { createBrowserRouter, Link } from "react-router-dom";
 import { Layout } from "./components/Layout.tsx";
-import { PlaceholderPage } from "./components/PlaceholderPage.tsx";
 import { BundlesPage } from "./features/bundles/BundlesPage.tsx";
 import { CalendarPage } from "./features/calendar/CalendarPage.tsx";
+import { CollectionsPage } from "./features/collections/CollectionsPage.tsx";
+import { PerfectionPage } from "./features/perfection/PerfectionPage.tsx";
 import { ConfigPage } from "./features/config/ConfigPage.tsx";
 import { CropsPage } from "./features/crops/CropsPage.tsx";
 import { FishPage } from "./features/fish/FishPage.tsx";
@@ -25,10 +26,20 @@ export const router = createBrowserRouter(
         { path: "/buscar", element: <SearchPage /> },
         { path: "/cultivos", element: <CropsPage /> },
         { path: "/peixes", element: <FishPage /> },
-        { path: "/colecoes", element: <PlaceholderPage title="Coleções" phase={4} /> },
-        { path: "/perfeicao", element: <PlaceholderPage title="Perfeição" phase={4} /> },
+        { path: "/colecoes", element: <CollectionsPage /> },
+        { path: "/perfeicao", element: <PerfectionPage /> },
         { path: "/config", element: <ConfigPage /> },
-        { path: "*", element: <PlaceholderPage title="Página não encontrada" phase={0} /> },
+        {
+          path: "*",
+          element: (
+            <section className="space-y-3">
+              <h1 className="text-2xl font-bold text-leaf-dark">Página não encontrada</h1>
+              <Link to="/" className="font-semibold text-leaf underline">
+                Voltar para Hoje
+              </Link>
+            </section>
+          ),
+        },
       ],
     },
   ],

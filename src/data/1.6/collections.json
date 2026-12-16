@@ -1,0 +1,3322 @@
+{
+  "shipped": [
+    {
+      "key": "(O)16",
+      "itemId": "(O)16",
+      "nameEn": "Wild Horseradish",
+      "namePt": "Raiz-forte"
+    },
+    {
+      "key": "(O)18",
+      "itemId": "(O)18",
+      "nameEn": "Daffodil",
+      "namePt": "Narciso"
+    },
+    {
+      "key": "(O)20",
+      "itemId": "(O)20",
+      "nameEn": "Leek",
+      "namePt": "Alho-poró"
+    },
+    {
+      "key": "(O)22",
+      "itemId": "(O)22",
+      "nameEn": "Dandelion",
+      "namePt": "Dente-de-leão"
+    },
+    {
+      "key": "(O)24",
+      "itemId": "(O)24",
+      "nameEn": "Parsnip",
+      "namePt": "Chirívia"
+    },
+    {
+      "key": "(O)78",
+      "itemId": "(O)78",
+      "nameEn": "Cave Carrot",
+      "namePt": "Cenoura subterrânea"
+    },
+    {
+      "key": "(O)88",
+      "itemId": "(O)88",
+      "nameEn": "Coconut",
+      "namePt": "Coco"
+    },
+    {
+      "key": "(O)90",
+      "itemId": "(O)90",
+      "nameEn": "Cactus Fruit",
+      "namePt": "Fruto do cacto"
+    },
+    {
+      "key": "(O)91",
+      "itemId": "(O)91",
+      "nameEn": "Banana",
+      "namePt": "Banana"
+    },
+    {
+      "key": "(O)92",
+      "itemId": "(O)92",
+      "nameEn": "Sap",
+      "namePt": "Seiva"
+    },
+    {
+      "key": "(O)388",
+      "itemId": "(O)388",
+      "nameEn": "Wood",
+      "namePt": "Madeira"
+    },
+    {
+      "key": "(O)390",
+      "itemId": "(O)390",
+      "nameEn": "Stone",
+      "namePt": "Pedra"
+    },
+    {
+      "key": "(O)392",
+      "itemId": "(O)392",
+      "nameEn": "Nautilus Shell",
+      "namePt": "Concha de náutilo"
+    },
+    {
+      "key": "(O)393",
+      "itemId": "(O)393",
+      "nameEn": "Coral",
+      "namePt": "Coral"
+    },
+    {
+      "key": "(O)394",
+      "itemId": "(O)394",
+      "nameEn": "Rainbow Shell",
+      "namePt": "Concha arco-íris"
+    },
+    {
+      "key": "(O)396",
+      "itemId": "(O)396",
+      "nameEn": "Spice Berry",
+      "namePt": "Café de jardim"
+    },
+    {
+      "key": "(O)397",
+      "itemId": "(O)397",
+      "nameEn": "Sea Urchin",
+      "namePt": "Ouriço-do-mar"
+    },
+    {
+      "key": "(O)398",
+      "itemId": "(O)398",
+      "nameEn": "Grape",
+      "namePt": "Uva"
+    },
+    {
+      "key": "(O)399",
+      "itemId": "(O)399",
+      "nameEn": "Spring Onion",
+      "namePt": "Cebolinha"
+    },
+    {
+      "key": "(O)400",
+      "itemId": "(O)400",
+      "nameEn": "Strawberry",
+      "namePt": "Morango"
+    },
+    {
+      "key": "(O)851",
+      "itemId": "(O)851",
+      "nameEn": "Magma Cap",
+      "namePt": "Cogumelo de Magma"
+    },
+    {
+      "key": "(O)881",
+      "itemId": "(O)881",
+      "nameEn": "Bone Fragment",
+      "namePt": "Fragmento de Osso"
+    },
+    {
+      "key": "(O)909",
+      "itemId": "(O)909",
+      "nameEn": "Radioactive Ore",
+      "namePt": "Minério Radioativo"
+    },
+    {
+      "key": "(O)910",
+      "itemId": "(O)910",
+      "nameEn": "Radioactive Bar",
+      "namePt": "Barra Radioativa"
+    },
+    {
+      "key": "(O)Moss",
+      "itemId": "(O)Moss",
+      "nameEn": "Moss",
+      "namePt": "Musgo"
+    },
+    {
+      "key": "name:mystic-syrup",
+      "itemId": null,
+      "nameEn": "Mystic Syrup",
+      "namePt": "Xarope Místico"
+    },
+    {
+      "key": "(O)Raisins",
+      "itemId": "(O)Raisins",
+      "nameEn": "Raisins",
+      "namePt": "Passas"
+    },
+    {
+      "key": "(O)184",
+      "itemId": "(O)184",
+      "nameEn": "Milk",
+      "namePt": "Leite"
+    },
+    {
+      "key": "(O)186",
+      "itemId": "(O)186",
+      "nameEn": "Large Milk",
+      "namePt": "Leite grande"
+    },
+    {
+      "key": "(O)188",
+      "itemId": "(O)188",
+      "nameEn": "Green Bean",
+      "namePt": "Vagem"
+    },
+    {
+      "key": "(O)190",
+      "itemId": "(O)190",
+      "nameEn": "Cauliflower",
+      "namePt": "Couve-flor"
+    },
+    {
+      "key": "(O)192",
+      "itemId": "(O)192",
+      "nameEn": "Potato",
+      "namePt": "Batata"
+    },
+    {
+      "key": "(O)248",
+      "itemId": "(O)248",
+      "nameEn": "Garlic",
+      "namePt": "Alho"
+    },
+    {
+      "key": "(O)402",
+      "itemId": "(O)402",
+      "nameEn": "Sweet Pea",
+      "namePt": "Ervilha-de-cheiro"
+    },
+    {
+      "key": "(O)404",
+      "itemId": "(O)404",
+      "nameEn": "Common Mushroom",
+      "namePt": "Cogumelo comum"
+    },
+    {
+      "key": "(O)406",
+      "itemId": "(O)406",
+      "nameEn": "Wild Plum",
+      "namePt": "Ameixa selvagem"
+    },
+    {
+      "key": "(O)408",
+      "itemId": "(O)408",
+      "nameEn": "Hazelnut",
+      "namePt": "Avelã"
+    },
+    {
+      "key": "(O)410",
+      "itemId": "(O)410",
+      "nameEn": "Blackberry",
+      "namePt": "Amora"
+    },
+    {
+      "key": "(O)412",
+      "itemId": "(O)412",
+      "nameEn": "Winter Root",
+      "namePt": "Raiz de inverno"
+    },
+    {
+      "key": "(O)414",
+      "itemId": "(O)414",
+      "nameEn": "Crystal Fruit",
+      "namePt": "Fruta de cristal"
+    },
+    {
+      "key": "(O)416",
+      "itemId": "(O)416",
+      "nameEn": "Snow Yam",
+      "namePt": "Inhame de neve"
+    },
+    {
+      "key": "(O)417",
+      "itemId": "(O)417",
+      "nameEn": "Sweet Gem Berry",
+      "namePt": "Cereja de Joia Doce"
+    },
+    {
+      "key": "(O)418",
+      "itemId": "(O)418",
+      "nameEn": "Crocus",
+      "namePt": "Flor de açafrão"
+    },
+    {
+      "key": "(O)Carrot",
+      "itemId": "(O)Carrot",
+      "nameEn": "Carrot",
+      "namePt": "Cenoura"
+    },
+    {
+      "key": "(O)SummerSquash",
+      "itemId": "(O)SummerSquash",
+      "nameEn": "Summer Squash",
+      "namePt": "Abobrinha de Verão"
+    },
+    {
+      "key": "(O)Broccoli",
+      "itemId": "(O)Broccoli",
+      "nameEn": "Broccoli",
+      "namePt": "Brócolis"
+    },
+    {
+      "key": "(O)Powdermelon",
+      "itemId": "(O)Powdermelon",
+      "nameEn": "Powdermelon",
+      "namePt": "Melão-Poeiro"
+    },
+    {
+      "key": "(O)250",
+      "itemId": "(O)250",
+      "nameEn": "Kale",
+      "namePt": "Couve"
+    },
+    {
+      "key": "(O)252",
+      "itemId": "(O)252",
+      "nameEn": "Rhubarb",
+      "namePt": "Ruibarbo"
+    },
+    {
+      "key": "(O)254",
+      "itemId": "(O)254",
+      "nameEn": "Melon",
+      "namePt": "Melão"
+    },
+    {
+      "key": "(O)256",
+      "itemId": "(O)256",
+      "nameEn": "Tomato",
+      "namePt": "Tomate"
+    },
+    {
+      "key": "(O)257",
+      "itemId": "(O)257",
+      "nameEn": "Morel",
+      "namePt": "Morel"
+    },
+    {
+      "key": "(O)258",
+      "itemId": "(O)258",
+      "nameEn": "Blueberry",
+      "namePt": "Mirtilo"
+    },
+    {
+      "key": "(O)259",
+      "itemId": "(O)259",
+      "nameEn": "Fiddlehead Fern",
+      "namePt": "Broto de samambaia"
+    },
+    {
+      "key": "(O)260",
+      "itemId": "(O)260",
+      "nameEn": "Hot Pepper",
+      "namePt": "Pimenta Picante"
+    },
+    {
+      "key": "(O)262",
+      "itemId": "(O)262",
+      "nameEn": "Wheat",
+      "namePt": "Trigo"
+    },
+    {
+      "key": "(O)264",
+      "itemId": "(O)264",
+      "nameEn": "Radish",
+      "namePt": "Rabanete"
+    },
+    {
+      "key": "(O)420",
+      "itemId": "(O)420",
+      "nameEn": "Red Mushroom",
+      "namePt": "Cogumelo vermelho"
+    },
+    {
+      "key": "(O)421",
+      "itemId": "(O)421",
+      "nameEn": "Sunflower",
+      "namePt": "Girassol"
+    },
+    {
+      "key": "(O)422",
+      "itemId": "(O)422",
+      "nameEn": "Purple Mushroom",
+      "namePt": "Cogumelo roxo"
+    },
+    {
+      "key": "(O)424",
+      "itemId": "(O)424",
+      "nameEn": "Cheese",
+      "namePt": "Queijo"
+    },
+    {
+      "key": "(O)426",
+      "itemId": "(O)426",
+      "nameEn": "Goat Cheese",
+      "namePt": "Queijo de cabra"
+    },
+    {
+      "key": "(O)428",
+      "itemId": "(O)428",
+      "nameEn": "Cloth",
+      "namePt": "Tecido"
+    },
+    {
+      "key": "(O)430",
+      "itemId": "(O)430",
+      "nameEn": "Truffle",
+      "namePt": "Trufa"
+    },
+    {
+      "key": "(O)432",
+      "itemId": "(O)432",
+      "nameEn": "Truffle Oil",
+      "namePt": "Óleo de trufas"
+    },
+    {
+      "key": "(O)433",
+      "itemId": "(O)433",
+      "nameEn": "Coffee Bean",
+      "namePt": "Grão de café"
+    },
+    {
+      "key": "(O)436",
+      "itemId": "(O)436",
+      "nameEn": "Goat Milk",
+      "namePt": "Leite de cabra"
+    },
+    {
+      "key": "(O)266",
+      "itemId": "(O)266",
+      "nameEn": "Red Cabbage",
+      "namePt": "Repolho roxo"
+    },
+    {
+      "key": "(O)268",
+      "itemId": "(O)268",
+      "nameEn": "Starfruit",
+      "namePt": "Carambola"
+    },
+    {
+      "key": "(O)270",
+      "itemId": "(O)270",
+      "nameEn": "Corn",
+      "namePt": "Milho"
+    },
+    {
+      "key": "(O)271",
+      "itemId": "(O)271",
+      "nameEn": "Unmilled Rice",
+      "namePt": "Arroz não moído"
+    },
+    {
+      "key": "(O)272",
+      "itemId": "(O)272",
+      "nameEn": "Eggplant",
+      "namePt": "Berinjela"
+    },
+    {
+      "key": "(O)274",
+      "itemId": "(O)274",
+      "nameEn": "Artichoke",
+      "namePt": "Alcachofra"
+    },
+    {
+      "key": "(O)276",
+      "itemId": "(O)276",
+      "nameEn": "Pumpkin",
+      "namePt": "Abóbora"
+    },
+    {
+      "key": "(O)278",
+      "itemId": "(O)278",
+      "nameEn": "Bok Choy",
+      "namePt": "Acelga Chinesa"
+    },
+    {
+      "key": "(O)280",
+      "itemId": "(O)280",
+      "nameEn": "Yam",
+      "namePt": "Inhame"
+    },
+    {
+      "key": "(O)281",
+      "itemId": "(O)281",
+      "nameEn": "Chanterelle",
+      "namePt": "Cantarelo"
+    },
+    {
+      "key": "(O)438",
+      "itemId": "(O)438",
+      "nameEn": "Large Goat Milk",
+      "namePt": "Leite grande de cabra"
+    },
+    {
+      "key": "(O)440",
+      "itemId": "(O)440",
+      "nameEn": "Wool",
+      "namePt": "Lã"
+    },
+    {
+      "key": "(O)442",
+      "itemId": "(O)442",
+      "nameEn": "Duck Egg",
+      "namePt": "Ovo de pata"
+    },
+    {
+      "key": "(O)444",
+      "itemId": "(O)444",
+      "nameEn": "Duck Feather",
+      "namePt": "Pena de pato"
+    },
+    {
+      "key": "(O)445",
+      "itemId": "(O)445",
+      "nameEn": "Caviar",
+      "namePt": "Caviar"
+    },
+    {
+      "key": "(O)446",
+      "itemId": "(O)446",
+      "nameEn": "Rabbit's Foot",
+      "namePt": "Pé de coelho"
+    },
+    {
+      "key": "(O)454",
+      "itemId": "(O)454",
+      "nameEn": "Ancient Fruit",
+      "namePt": "Fruta antiga"
+    },
+    {
+      "key": "(O)459",
+      "itemId": "(O)459",
+      "nameEn": "Mead",
+      "namePt": "Hidromel"
+    },
+    {
+      "key": "(O)591",
+      "itemId": "(O)591",
+      "nameEn": "Tulip",
+      "namePt": "Tulipa"
+    },
+    {
+      "key": "(O)282",
+      "itemId": "(O)282",
+      "nameEn": "Cranberries",
+      "namePt": "Oxicoco"
+    },
+    {
+      "key": "(O)283",
+      "itemId": "(O)283",
+      "nameEn": "Holly",
+      "namePt": "Azevinho"
+    },
+    {
+      "key": "(O)284",
+      "itemId": "(O)284",
+      "nameEn": "Beet",
+      "namePt": "Beterraba"
+    },
+    {
+      "key": "(O)289",
+      "itemId": "(O)289",
+      "nameEn": "Ostrich Egg",
+      "namePt": "Ovo de Avestruz"
+    },
+    {
+      "key": "(O)296",
+      "itemId": "(O)296",
+      "nameEn": "Salmonberry",
+      "namePt": "Amora-silvestre"
+    },
+    {
+      "key": "(O)300",
+      "itemId": "(O)300",
+      "nameEn": "Amaranth",
+      "namePt": "Amaranto"
+    },
+    {
+      "key": "(O)303",
+      "itemId": "(O)303",
+      "nameEn": "Pale Ale",
+      "namePt": "Pale Ale"
+    },
+    {
+      "key": "(O)304",
+      "itemId": "(O)304",
+      "nameEn": "Hops",
+      "namePt": "Lúpulo"
+    },
+    {
+      "key": "(O)305",
+      "itemId": "(O)305",
+      "nameEn": "Void Egg",
+      "namePt": "Ovo nulo"
+    },
+    {
+      "key": "(O)306",
+      "itemId": "(O)306",
+      "nameEn": "Mayonnaise",
+      "namePt": "Maionese"
+    },
+    {
+      "key": "(O)593",
+      "itemId": "(O)593",
+      "nameEn": "Summer Spangle",
+      "namePt": "Flor-Miçanga"
+    },
+    {
+      "key": "(O)595",
+      "itemId": "(O)595",
+      "nameEn": "Fairy Rose",
+      "namePt": "Rosa-de-fada"
+    },
+    {
+      "key": "(O)597",
+      "itemId": "(O)597",
+      "nameEn": "Blue Jazz",
+      "namePt": "Jasmim-Azul"
+    },
+    {
+      "key": "(O)613",
+      "itemId": "(O)613",
+      "nameEn": "Apple",
+      "namePt": "Maçã"
+    },
+    {
+      "key": "(O)614",
+      "itemId": "(O)614",
+      "nameEn": "Green Tea",
+      "namePt": "Chá Verde"
+    },
+    {
+      "key": "(O)634",
+      "itemId": "(O)634",
+      "nameEn": "Apricot",
+      "namePt": "Damasco"
+    },
+    {
+      "key": "(O)635",
+      "itemId": "(O)635",
+      "nameEn": "Orange",
+      "namePt": "Laranja"
+    },
+    {
+      "key": "(O)636",
+      "itemId": "(O)636",
+      "nameEn": "Peach",
+      "namePt": "Pêssego"
+    },
+    {
+      "key": "(O)637",
+      "itemId": "(O)637",
+      "nameEn": "Pomegranate",
+      "namePt": "Romã"
+    },
+    {
+      "key": "(O)638",
+      "itemId": "(O)638",
+      "nameEn": "Cherry",
+      "namePt": "Cereja"
+    },
+    {
+      "key": "(O)307",
+      "itemId": "(O)307",
+      "nameEn": "Duck Mayonnaise",
+      "namePt": "Maionese de Ovo de Pata"
+    },
+    {
+      "key": "(O)308",
+      "itemId": "(O)308",
+      "nameEn": "Void Mayonnaise",
+      "namePt": "Maionese nula"
+    },
+    {
+      "key": "(O)330",
+      "itemId": "(O)330",
+      "nameEn": "Clay",
+      "namePt": "Argila"
+    },
+    {
+      "key": "(O)334",
+      "itemId": "(O)334",
+      "nameEn": "Copper Bar",
+      "namePt": "Barra de cobre"
+    },
+    {
+      "key": "(O)335",
+      "itemId": "(O)335",
+      "nameEn": "Iron Bar",
+      "namePt": "Barra de ferro"
+    },
+    {
+      "key": "(O)336",
+      "itemId": "(O)336",
+      "nameEn": "Gold Bar",
+      "namePt": "Barra de ouro"
+    },
+    {
+      "key": "(O)337",
+      "itemId": "(O)337",
+      "nameEn": "Iridium Bar",
+      "namePt": "Barra de irídio"
+    },
+    {
+      "key": "(O)338",
+      "itemId": "(O)338",
+      "nameEn": "Refined Quartz",
+      "namePt": "Quartzo refinado"
+    },
+    {
+      "key": "(O)684",
+      "itemId": "(O)684",
+      "nameEn": "Bug Meat",
+      "namePt": "Carne de inseto"
+    },
+    {
+      "key": "(O)709",
+      "itemId": "(O)709",
+      "nameEn": "Hardwood",
+      "namePt": "Madeira de lei"
+    },
+    {
+      "key": "(O)724",
+      "itemId": "(O)724",
+      "nameEn": "Maple Syrup",
+      "namePt": "Xarope de ácer"
+    },
+    {
+      "key": "(O)725",
+      "itemId": "(O)725",
+      "nameEn": "Oak Resin",
+      "namePt": "Resina de carvalho"
+    },
+    {
+      "key": "(O)726",
+      "itemId": "(O)726",
+      "nameEn": "Pine Tar",
+      "namePt": "Alcatrão de pinho"
+    },
+    {
+      "key": "(O)766",
+      "itemId": "(O)766",
+      "nameEn": "Slime",
+      "namePt": "Gosma"
+    },
+    {
+      "key": "(O)767",
+      "itemId": "(O)767",
+      "nameEn": "Bat Wing",
+      "namePt": "Asa de morcego"
+    },
+    {
+      "key": "(O)768",
+      "itemId": "(O)768",
+      "nameEn": "Solar Essence",
+      "namePt": "Essência solar"
+    },
+    {
+      "key": "(O)769",
+      "itemId": "(O)769",
+      "nameEn": "Void Essence",
+      "namePt": "Essência nula"
+    },
+    {
+      "key": "(O)771",
+      "itemId": "(O)771",
+      "nameEn": "Fiber",
+      "namePt": "Fibra"
+    },
+    {
+      "key": "(O)346",
+      "itemId": "(O)346",
+      "nameEn": "Beer",
+      "namePt": "Cerveja"
+    },
+    {
+      "key": "(O)376",
+      "itemId": "(O)376",
+      "nameEn": "Poppy",
+      "namePt": "Papoula"
+    },
+    {
+      "key": "(O)378",
+      "itemId": "(O)378",
+      "nameEn": "Copper Ore",
+      "namePt": "Minério de cobre"
+    },
+    {
+      "key": "(O)380",
+      "itemId": "(O)380",
+      "nameEn": "Iron Ore",
+      "namePt": "Minério de ferro"
+    },
+    {
+      "key": "(O)382",
+      "itemId": "(O)382",
+      "nameEn": "Coal",
+      "namePt": "Carvão"
+    },
+    {
+      "key": "(O)384",
+      "itemId": "(O)384",
+      "nameEn": "Gold Ore",
+      "namePt": "Minério de ouro"
+    },
+    {
+      "key": "(O)386",
+      "itemId": "(O)386",
+      "nameEn": "Iridium Ore",
+      "namePt": "Minério de irídio"
+    },
+    {
+      "key": "(O)787",
+      "itemId": "(O)787",
+      "nameEn": "Battery Pack",
+      "namePt": "Conjunto de pilhas"
+    },
+    {
+      "key": "(O)807",
+      "itemId": "(O)807",
+      "nameEn": "Dinosaur Mayonnaise",
+      "namePt": "Maionese de Dinossauro"
+    },
+    {
+      "key": "(O)814",
+      "itemId": "(O)814",
+      "nameEn": "Squid Ink",
+      "namePt": "Tinta de Lula"
+    },
+    {
+      "key": "(O)815",
+      "itemId": "(O)815",
+      "nameEn": "Tea Leaves",
+      "namePt": "Folhas de Chá"
+    },
+    {
+      "key": "(O)829",
+      "itemId": "(O)829",
+      "nameEn": "Ginger",
+      "namePt": "Gengibre"
+    },
+    {
+      "key": "(O)830",
+      "itemId": "(O)830",
+      "nameEn": "Taro Root",
+      "namePt": "Inhame-coco"
+    },
+    {
+      "key": "(O)832",
+      "itemId": "(O)832",
+      "nameEn": "Pineapple",
+      "namePt": "Abacaxi"
+    },
+    {
+      "key": "(O)834",
+      "itemId": "(O)834",
+      "nameEn": "Mango",
+      "namePt": "Manga"
+    },
+    {
+      "key": "(O)848",
+      "itemId": "(O)848",
+      "nameEn": "Cinder Shard",
+      "namePt": "Fragmento de Brasa"
+    },
+    {
+      "key": "(O)174",
+      "itemId": "(O)174",
+      "nameEn": "Large Egg",
+      "namePt": "Ovo Grande"
+    },
+    {
+      "key": "(O)176",
+      "itemId": "(O)176",
+      "nameEn": "Egg",
+      "namePt": "Ovo"
+    },
+    {
+      "key": "(O)180",
+      "itemId": "(O)180",
+      "nameEn": "Brown Egg",
+      "namePt": "Ovo"
+    },
+    {
+      "key": "(O)182",
+      "itemId": "(O)182",
+      "nameEn": "Large Brown Egg",
+      "namePt": "Ovo Grande"
+    },
+    {
+      "key": "(O)340",
+      "itemId": "(O)340",
+      "nameEn": "Honey",
+      "namePt": "Mel"
+    },
+    {
+      "key": "(O)342",
+      "itemId": "(O)342",
+      "nameEn": "Pickles",
+      "namePt": "Geléias e Picles"
+    },
+    {
+      "key": "(O)344",
+      "itemId": "(O)344",
+      "nameEn": "Jelly",
+      "namePt": null
+    },
+    {
+      "key": "(O)348",
+      "itemId": "(O)348",
+      "nameEn": "Wine",
+      "namePt": "Vinho"
+    },
+    {
+      "key": "(O)350",
+      "itemId": "(O)350",
+      "nameEn": "Juice",
+      "namePt": "Suco"
+    },
+    {
+      "key": "(O)447",
+      "itemId": "(O)447",
+      "nameEn": "Aged Roe",
+      "namePt": "Ovas Maturadas"
+    },
+    {
+      "key": "(O)812",
+      "itemId": "(O)812",
+      "nameEn": "Roe",
+      "namePt": "Ovas"
+    },
+    {
+      "key": "name:smoked-fish",
+      "itemId": null,
+      "nameEn": "Smoked Fish",
+      "namePt": "Peixe Defumado"
+    },
+    {
+      "key": "name:dried-fruit",
+      "itemId": null,
+      "nameEn": "Dried Fruit",
+      "namePt": "Fruta Seca"
+    },
+    {
+      "key": "name:dried-mushrooms",
+      "itemId": null,
+      "nameEn": "Dried Mushrooms",
+      "namePt": "Cogumelos Desidratados"
+    }
+  ],
+  "fish": [
+    {
+      "key": "(O)128",
+      "itemId": "(O)128",
+      "nameEn": "Pufferfish",
+      "namePt": "Baiacu"
+    },
+    {
+      "key": "(O)129",
+      "itemId": "(O)129",
+      "nameEn": "Anchovy",
+      "namePt": "Anchova"
+    },
+    {
+      "key": "(O)130",
+      "itemId": "(O)130",
+      "nameEn": "Tuna",
+      "namePt": "Atum"
+    },
+    {
+      "key": "(O)131",
+      "itemId": "(O)131",
+      "nameEn": "Sardine",
+      "namePt": "Sardinha"
+    },
+    {
+      "key": "(O)132",
+      "itemId": "(O)132",
+      "nameEn": "Bream",
+      "namePt": "Brema"
+    },
+    {
+      "key": "(O)136",
+      "itemId": "(O)136",
+      "nameEn": "Largemouth Bass",
+      "namePt": "Achigã"
+    },
+    {
+      "key": "(O)137",
+      "itemId": "(O)137",
+      "nameEn": "Smallmouth Bass",
+      "namePt": "Achigã-pequeno"
+    },
+    {
+      "key": "(O)138",
+      "itemId": "(O)138",
+      "nameEn": "Rainbow Trout",
+      "namePt": "Truta arco-íris"
+    },
+    {
+      "key": "(O)139",
+      "itemId": "(O)139",
+      "nameEn": "Salmon",
+      "namePt": "Salmão"
+    },
+    {
+      "key": "(O)140",
+      "itemId": "(O)140",
+      "nameEn": "Walleye",
+      "namePt": "Picão-verde"
+    },
+    {
+      "key": "name:sea-jelly",
+      "itemId": null,
+      "nameEn": "Sea Jelly",
+      "namePt": "Geléia do Mar"
+    },
+    {
+      "key": "(O)Goby",
+      "itemId": "(O)Goby",
+      "nameEn": "Goby",
+      "namePt": "Gobi"
+    },
+    {
+      "key": "(O)141",
+      "itemId": "(O)141",
+      "nameEn": "Perch",
+      "namePt": "Perca"
+    },
+    {
+      "key": "(O)142",
+      "itemId": "(O)142",
+      "nameEn": "Carp",
+      "namePt": "Carpa"
+    },
+    {
+      "key": "(O)143",
+      "itemId": "(O)143",
+      "nameEn": "Catfish",
+      "namePt": "Bagre"
+    },
+    {
+      "key": "(O)144",
+      "itemId": "(O)144",
+      "nameEn": "Pike",
+      "namePt": "Lúcio"
+    },
+    {
+      "key": "(O)145",
+      "itemId": "(O)145",
+      "nameEn": "Sunfish",
+      "namePt": "Peixe-sol"
+    },
+    {
+      "key": "(O)146",
+      "itemId": "(O)146",
+      "nameEn": "Red Mullet",
+      "namePt": "Salmonete"
+    },
+    {
+      "key": "(O)147",
+      "itemId": "(O)147",
+      "nameEn": "Herring",
+      "namePt": "Arenque"
+    },
+    {
+      "key": "(O)148",
+      "itemId": "(O)148",
+      "nameEn": "Eel",
+      "namePt": "Enguia"
+    },
+    {
+      "key": "(O)149",
+      "itemId": "(O)149",
+      "nameEn": "Octopus",
+      "namePt": "Polvo"
+    },
+    {
+      "key": "(O)150",
+      "itemId": "(O)150",
+      "nameEn": "Red Snapper",
+      "namePt": "Cioba"
+    },
+    {
+      "key": "(O)151",
+      "itemId": "(O)151",
+      "nameEn": "Squid",
+      "namePt": "Lula"
+    },
+    {
+      "key": "(O)152",
+      "itemId": "(O)152",
+      "nameEn": "Seaweed",
+      "namePt": "Algas marinhas"
+    },
+    {
+      "key": "(O)153",
+      "itemId": "(O)153",
+      "nameEn": "Green Algae",
+      "namePt": "Algas Verdes"
+    },
+    {
+      "key": "(O)154",
+      "itemId": "(O)154",
+      "nameEn": "Sea Cucumber",
+      "namePt": "Pepino-do-mar"
+    },
+    {
+      "key": "(O)155",
+      "itemId": "(O)155",
+      "nameEn": "Super Cucumber",
+      "namePt": "Superpepino"
+    },
+    {
+      "key": "(O)156",
+      "itemId": "(O)156",
+      "nameEn": "Ghostfish",
+      "namePt": "Peixe-fantasma"
+    },
+    {
+      "key": "(O)157",
+      "itemId": "(O)157",
+      "nameEn": "White Algae",
+      "namePt": "Algas brancas"
+    },
+    {
+      "key": "(O)158",
+      "itemId": "(O)158",
+      "nameEn": "Stonefish",
+      "namePt": "Peixe-pedra"
+    },
+    {
+      "key": "(O)159",
+      "itemId": "(O)159",
+      "nameEn": "Crimsonfish",
+      "namePt": "Peixe-carmim"
+    },
+    {
+      "key": "(O)160",
+      "itemId": "(O)160",
+      "nameEn": "Angler",
+      "namePt": "Tamboril"
+    },
+    {
+      "key": "(O)161",
+      "itemId": "(O)161",
+      "nameEn": "Ice Pip",
+      "namePt": "Chione"
+    },
+    {
+      "key": "(O)162",
+      "itemId": "(O)162",
+      "nameEn": "Lava Eel",
+      "namePt": "Enguia de lava"
+    },
+    {
+      "key": "(O)163",
+      "itemId": "(O)163",
+      "nameEn": "Legend",
+      "namePt": "Lenda"
+    },
+    {
+      "key": "(O)164",
+      "itemId": "(O)164",
+      "nameEn": "Sandfish",
+      "namePt": "Areinha"
+    },
+    {
+      "key": "(O)165",
+      "itemId": "(O)165",
+      "nameEn": "Scorpion Carp",
+      "namePt": "Carpa escorpiônica"
+    },
+    {
+      "key": "(O)267",
+      "itemId": "(O)267",
+      "nameEn": "Flounder",
+      "namePt": "Linguado"
+    },
+    {
+      "key": "(O)269",
+      "itemId": "(O)269",
+      "nameEn": "Midnight Carp",
+      "namePt": "Carpa da meia-noite"
+    },
+    {
+      "key": "(O)372",
+      "itemId": "(O)372",
+      "nameEn": "Clam",
+      "namePt": "Concha"
+    },
+    {
+      "key": "(O)682",
+      "itemId": "(O)682",
+      "nameEn": "Mutant Carp",
+      "namePt": "Carpa mutante"
+    },
+    {
+      "key": "(O)698",
+      "itemId": "(O)698",
+      "nameEn": "Sturgeon",
+      "namePt": "Esturjão"
+    },
+    {
+      "key": "(O)699",
+      "itemId": "(O)699",
+      "nameEn": "Tiger Trout",
+      "namePt": "Salmão híbrido"
+    },
+    {
+      "key": "(O)700",
+      "itemId": "(O)700",
+      "nameEn": "Bullhead",
+      "namePt": "Peixe-gato-cabeçudo"
+    },
+    {
+      "key": "(O)701",
+      "itemId": "(O)701",
+      "nameEn": "Tilapia",
+      "namePt": "Tilápia"
+    },
+    {
+      "key": "(O)702",
+      "itemId": "(O)702",
+      "nameEn": "Chub",
+      "namePt": "Esquálio"
+    },
+    {
+      "key": "(O)704",
+      "itemId": "(O)704",
+      "nameEn": "Dorado",
+      "namePt": "Dourado"
+    },
+    {
+      "key": "(O)705",
+      "itemId": "(O)705",
+      "nameEn": "Albacore",
+      "namePt": "Albacora"
+    },
+    {
+      "key": "(O)706",
+      "itemId": "(O)706",
+      "nameEn": "Shad",
+      "namePt": "Alocine"
+    },
+    {
+      "key": "(O)707",
+      "itemId": "(O)707",
+      "nameEn": "Lingcod",
+      "namePt": "Ófis"
+    },
+    {
+      "key": "(O)708",
+      "itemId": "(O)708",
+      "nameEn": "Halibut",
+      "namePt": "Halibute"
+    },
+    {
+      "key": "(O)715",
+      "itemId": "(O)715",
+      "nameEn": "Lobster",
+      "namePt": "Lagosta"
+    },
+    {
+      "key": "(O)716",
+      "itemId": "(O)716",
+      "nameEn": "Crayfish",
+      "namePt": "Lagostim"
+    },
+    {
+      "key": "(O)717",
+      "itemId": "(O)717",
+      "nameEn": "Crab",
+      "namePt": "Caranguejo"
+    },
+    {
+      "key": "(O)718",
+      "itemId": "(O)718",
+      "nameEn": "Cockle",
+      "namePt": "Berbigão"
+    },
+    {
+      "key": "(O)719",
+      "itemId": "(O)719",
+      "nameEn": "Mussel",
+      "namePt": "Mexilhão"
+    },
+    {
+      "key": "(O)720",
+      "itemId": "(O)720",
+      "nameEn": "Shrimp",
+      "namePt": "Camarão"
+    },
+    {
+      "key": "(O)721",
+      "itemId": "(O)721",
+      "nameEn": "Snail",
+      "namePt": "Lesma"
+    },
+    {
+      "key": "(O)722",
+      "itemId": "(O)722",
+      "nameEn": "Periwinkle",
+      "namePt": "Caramujo"
+    },
+    {
+      "key": "(O)723",
+      "itemId": "(O)723",
+      "nameEn": "Oyster",
+      "namePt": "Ostra"
+    },
+    {
+      "key": "(O)734",
+      "itemId": "(O)734",
+      "nameEn": "Woodskip",
+      "namePt": "Madeirão"
+    },
+    {
+      "key": "(O)775",
+      "itemId": "(O)775",
+      "nameEn": "Glacierfish",
+      "namePt": "Peixe-gelo"
+    },
+    {
+      "key": "(O)795",
+      "itemId": "(O)795",
+      "nameEn": "Void Salmon",
+      "namePt": "Salmão nulo"
+    },
+    {
+      "key": "(O)796",
+      "itemId": "(O)796",
+      "nameEn": "Slimejack",
+      "namePt": "Salmão mutante"
+    },
+    {
+      "key": "(O)798",
+      "itemId": "(O)798",
+      "nameEn": "Midnight Squid",
+      "namePt": "Lula da Meia-noite"
+    },
+    {
+      "key": "(O)799",
+      "itemId": "(O)799",
+      "nameEn": "Spook Fish",
+      "namePt": "Peixe Assustador"
+    },
+    {
+      "key": "(O)800",
+      "itemId": "(O)800",
+      "nameEn": "Blobfish",
+      "namePt": "Peixe-bolha"
+    },
+    {
+      "key": "(O)836",
+      "itemId": "(O)836",
+      "nameEn": "Stingray",
+      "namePt": "Arraia"
+    },
+    {
+      "key": "(O)837",
+      "itemId": "(O)837",
+      "nameEn": "Lionfish",
+      "namePt": "Peixe-Leão"
+    },
+    {
+      "key": "(O)838",
+      "itemId": "(O)838",
+      "nameEn": "Blue Discus",
+      "namePt": "Acará-disco Azul"
+    },
+    {
+      "key": "name:river-jelly",
+      "itemId": null,
+      "nameEn": "River Jelly",
+      "namePt": "Geléia do Rio"
+    },
+    {
+      "key": "name:cave-jelly",
+      "itemId": null,
+      "nameEn": "Cave Jelly",
+      "namePt": "Geléia da Caverna"
+    }
+  ],
+  "museum": {
+    "artifacts": [
+      {
+        "key": "(O)96",
+        "itemId": "(O)96",
+        "nameEn": "Dwarf Scroll I",
+        "namePt": "Pergaminho dos anões"
+      },
+      {
+        "key": "(O)97",
+        "itemId": "(O)97",
+        "nameEn": "Dwarf Scroll II",
+        "namePt": "Pergaminho dos anões II"
+      },
+      {
+        "key": "(O)98",
+        "itemId": "(O)98",
+        "nameEn": "Dwarf Scroll III",
+        "namePt": "Pergaminho dos anões III"
+      },
+      {
+        "key": "(O)99",
+        "itemId": "(O)99",
+        "nameEn": "Dwarf Scroll IV",
+        "namePt": "Pergaminho dos anões IV"
+      },
+      {
+        "key": "(O)100",
+        "itemId": "(O)100",
+        "nameEn": "Chipped Amphora",
+        "namePt": "Ânfora quebrada"
+      },
+      {
+        "key": "(O)101",
+        "itemId": "(O)101",
+        "nameEn": "Arrowhead",
+        "namePt": "Ponta de flecha"
+      },
+      {
+        "key": "(O)103",
+        "itemId": "(O)103",
+        "nameEn": "Ancient Doll",
+        "namePt": "Boneco antigo"
+      },
+      {
+        "key": "(O)104",
+        "itemId": "(O)104",
+        "nameEn": "Elvish Jewelry",
+        "namePt": "Joias Élficas"
+      },
+      {
+        "key": "(O)105",
+        "itemId": "(O)105",
+        "nameEn": "Chewing Stick",
+        "namePt": "Palito para Mascar"
+      },
+      {
+        "key": "(O)106",
+        "itemId": "(O)106",
+        "nameEn": "Ornamental Fan",
+        "namePt": "Leque ornamental"
+      },
+      {
+        "key": "(O)107",
+        "itemId": "(O)107",
+        "nameEn": "Dinosaur Egg",
+        "namePt": "Ovo de Dinossauro"
+      },
+      {
+        "key": "(O)108",
+        "itemId": "(O)108",
+        "nameEn": "Rare Disc",
+        "namePt": "Disco raro"
+      },
+      {
+        "key": "(O)109",
+        "itemId": "(O)109",
+        "nameEn": "Ancient Sword",
+        "namePt": "Espada antiga"
+      },
+      {
+        "key": "(O)110",
+        "itemId": "(O)110",
+        "nameEn": "Rusty Spoon",
+        "namePt": "Colher enferrujada"
+      },
+      {
+        "key": "(O)111",
+        "itemId": "(O)111",
+        "nameEn": "Rusty Spur",
+        "namePt": "Esporão enferrujado"
+      },
+      {
+        "key": "(O)112",
+        "itemId": "(O)112",
+        "nameEn": "Rusty Cog",
+        "namePt": "Engrenagem velha"
+      },
+      {
+        "key": "(O)113",
+        "itemId": "(O)113",
+        "nameEn": "Chicken Statue",
+        "namePt": "Estátua de galinha"
+      },
+      {
+        "key": "(O)114",
+        "itemId": "(O)114",
+        "nameEn": "Ancient Seed",
+        "namePt": "Semente antiga"
+      },
+      {
+        "key": "(O)115",
+        "itemId": "(O)115",
+        "nameEn": "Prehistoric Tool",
+        "namePt": "Ferramenta pré-histórica"
+      },
+      {
+        "key": "(O)116",
+        "itemId": "(O)116",
+        "nameEn": "Dried Starfish",
+        "namePt": "Estrela-do-mar ressecada"
+      },
+      {
+        "key": "(O)117",
+        "itemId": "(O)117",
+        "nameEn": "Anchor",
+        "namePt": "Âncora"
+      },
+      {
+        "key": "(O)118",
+        "itemId": "(O)118",
+        "nameEn": "Glass Shards",
+        "namePt": "Cacos de vidro"
+      },
+      {
+        "key": "(O)119",
+        "itemId": "(O)119",
+        "nameEn": "Bone Flute",
+        "namePt": "Flauta de ossos"
+      },
+      {
+        "key": "(O)120",
+        "itemId": "(O)120",
+        "nameEn": "Prehistoric Handaxe",
+        "namePt": "Biface pré-histórico"
+      },
+      {
+        "key": "(O)121",
+        "itemId": "(O)121",
+        "nameEn": "Dwarvish Helm",
+        "namePt": "Elmo anão"
+      },
+      {
+        "key": "(O)122",
+        "itemId": "(O)122",
+        "nameEn": "Dwarf Gadget",
+        "namePt": "Dispositivo de anão"
+      },
+      {
+        "key": "(O)123",
+        "itemId": "(O)123",
+        "nameEn": "Ancient Drum",
+        "namePt": "Tambor antigo"
+      },
+      {
+        "key": "(O)124",
+        "itemId": "(O)124",
+        "nameEn": "Golden Mask",
+        "namePt": "Máscara dourada"
+      },
+      {
+        "key": "(O)125",
+        "itemId": "(O)125",
+        "nameEn": "Golden Relic",
+        "namePt": "Relíquia dourada"
+      },
+      {
+        "key": "(O)126",
+        "itemId": "(O)126",
+        "nameEn": "Strange Doll (green)",
+        "namePt": "Boneco estranho (verde)"
+      },
+      {
+        "key": "(O)127",
+        "itemId": "(O)127",
+        "nameEn": "Strange Doll (yellow)",
+        "namePt": "Boneco estranho (amarelo)"
+      },
+      {
+        "key": "(O)579",
+        "itemId": "(O)579",
+        "nameEn": "Prehistoric Scapula",
+        "namePt": "Escápula pré-histórica"
+      },
+      {
+        "key": "(O)580",
+        "itemId": "(O)580",
+        "nameEn": "Prehistoric Tibia",
+        "namePt": "Tíbia pré-histórica"
+      },
+      {
+        "key": "(O)581",
+        "itemId": "(O)581",
+        "nameEn": "Prehistoric Skull",
+        "namePt": "Caveira pré-histórica"
+      },
+      {
+        "key": "(O)582",
+        "itemId": "(O)582",
+        "nameEn": "Skeletal Hand",
+        "namePt": "Mão de esqueleto"
+      },
+      {
+        "key": "(O)583",
+        "itemId": "(O)583",
+        "nameEn": "Prehistoric Rib",
+        "namePt": "Costela pré-história"
+      },
+      {
+        "key": "(O)584",
+        "itemId": "(O)584",
+        "nameEn": "Prehistoric Vertebra",
+        "namePt": "Vértebra pré-histórica"
+      },
+      {
+        "key": "(O)585",
+        "itemId": "(O)585",
+        "nameEn": "Skeletal Tail",
+        "namePt": "Esqueleto de cauda"
+      },
+      {
+        "key": "(O)586",
+        "itemId": "(O)586",
+        "nameEn": "Nautilus Fossil",
+        "namePt": "Fóssil de náutilo"
+      },
+      {
+        "key": "(O)587",
+        "itemId": "(O)587",
+        "nameEn": "Amphibian Fossil",
+        "namePt": "Fóssil de anfíbio"
+      },
+      {
+        "key": "(O)588",
+        "itemId": "(O)588",
+        "nameEn": "Palm Fossil",
+        "namePt": "Fóssil de Palma"
+      },
+      {
+        "key": "(O)589",
+        "itemId": "(O)589",
+        "nameEn": "Trilobite",
+        "namePt": "Trilobita"
+      }
+    ],
+    "minerals": [
+      {
+        "key": "(O)60",
+        "itemId": "(O)60",
+        "nameEn": "Emerald",
+        "namePt": "Esmeralda"
+      },
+      {
+        "key": "(O)62",
+        "itemId": "(O)62",
+        "nameEn": "Aquamarine",
+        "namePt": "Água-marinha"
+      },
+      {
+        "key": "(O)64",
+        "itemId": "(O)64",
+        "nameEn": "Ruby",
+        "namePt": "Rubi"
+      },
+      {
+        "key": "(O)66",
+        "itemId": "(O)66",
+        "nameEn": "Amethyst",
+        "namePt": "Ametista"
+      },
+      {
+        "key": "(O)68",
+        "itemId": "(O)68",
+        "nameEn": "Topaz",
+        "namePt": "Topázio"
+      },
+      {
+        "key": "(O)70",
+        "itemId": "(O)70",
+        "nameEn": "Jade",
+        "namePt": "Jade"
+      },
+      {
+        "key": "(O)72",
+        "itemId": "(O)72",
+        "nameEn": "Diamond",
+        "namePt": "Diamante"
+      },
+      {
+        "key": "(O)74",
+        "itemId": "(O)74",
+        "nameEn": "Prismatic Shard",
+        "namePt": "Fragmento prismático"
+      },
+      {
+        "key": "(O)80",
+        "itemId": "(O)80",
+        "nameEn": "Quartz",
+        "namePt": "Quartzo"
+      },
+      {
+        "key": "(O)82",
+        "itemId": "(O)82",
+        "nameEn": "Fire Quartz",
+        "namePt": "Quartzo de fogo"
+      },
+      {
+        "key": "(O)84",
+        "itemId": "(O)84",
+        "nameEn": "Frozen Tear",
+        "namePt": "Lágrima congelada"
+      },
+      {
+        "key": "(O)86",
+        "itemId": "(O)86",
+        "nameEn": "Earth Crystal",
+        "namePt": "Cristal de terra"
+      },
+      {
+        "key": "(O)538",
+        "itemId": "(O)538",
+        "nameEn": "Alamite",
+        "namePt": "Alamita"
+      },
+      {
+        "key": "(O)539",
+        "itemId": "(O)539",
+        "nameEn": "Bixite",
+        "namePt": "Bixbita"
+      },
+      {
+        "key": "(O)540",
+        "itemId": "(O)540",
+        "nameEn": "Baryte",
+        "namePt": "Barita"
+      },
+      {
+        "key": "(O)541",
+        "itemId": "(O)541",
+        "nameEn": "Aerinite",
+        "namePt": "Aerinita"
+      },
+      {
+        "key": "(O)542",
+        "itemId": "(O)542",
+        "nameEn": "Calcite",
+        "namePt": "Calcita"
+      },
+      {
+        "key": "(O)543",
+        "itemId": "(O)543",
+        "nameEn": "Dolomite",
+        "namePt": "Dolomita"
+      },
+      {
+        "key": "(O)544",
+        "itemId": "(O)544",
+        "nameEn": "Esperite",
+        "namePt": "Esperita"
+      },
+      {
+        "key": "(O)545",
+        "itemId": "(O)545",
+        "nameEn": "Fluorapatite",
+        "namePt": "Fluorapatita"
+      },
+      {
+        "key": "(O)546",
+        "itemId": "(O)546",
+        "nameEn": "Geminite",
+        "namePt": "Geminita"
+      },
+      {
+        "key": "(O)547",
+        "itemId": "(O)547",
+        "nameEn": "Helvite",
+        "namePt": "Helvita"
+      },
+      {
+        "key": "(O)548",
+        "itemId": "(O)548",
+        "nameEn": "Jamborite",
+        "namePt": "Jamborita"
+      },
+      {
+        "key": "(O)549",
+        "itemId": "(O)549",
+        "nameEn": "Jagoite",
+        "namePt": "Jagoíta"
+      },
+      {
+        "key": "(O)550",
+        "itemId": "(O)550",
+        "nameEn": "Kyanite",
+        "namePt": "Cianita"
+      },
+      {
+        "key": "(O)551",
+        "itemId": "(O)551",
+        "nameEn": "Lunarite",
+        "namePt": "Lunarita"
+      },
+      {
+        "key": "(O)552",
+        "itemId": "(O)552",
+        "nameEn": "Malachite",
+        "namePt": "Malachita"
+      },
+      {
+        "key": "(O)553",
+        "itemId": "(O)553",
+        "nameEn": "Neptunite",
+        "namePt": "Netunita"
+      },
+      {
+        "key": "(O)554",
+        "itemId": "(O)554",
+        "nameEn": "Lemon Stone",
+        "namePt": "Pedra de limão"
+      },
+      {
+        "key": "(O)555",
+        "itemId": "(O)555",
+        "nameEn": "Nekoite",
+        "namePt": "Necoíta"
+      },
+      {
+        "key": "(O)556",
+        "itemId": "(O)556",
+        "nameEn": "Orpiment",
+        "namePt": "Auripigmento"
+      },
+      {
+        "key": "(O)557",
+        "itemId": "(O)557",
+        "nameEn": "Petrified Slime",
+        "namePt": "Gosma petrificada"
+      },
+      {
+        "key": "(O)558",
+        "itemId": "(O)558",
+        "nameEn": "Thunder Egg",
+        "namePt": "Ovo-trovão"
+      },
+      {
+        "key": "(O)559",
+        "itemId": "(O)559",
+        "nameEn": "Pyrite",
+        "namePt": "Pirita"
+      },
+      {
+        "key": "(O)560",
+        "itemId": "(O)560",
+        "nameEn": "Ocean Stone",
+        "namePt": "Pedra do Oceano"
+      },
+      {
+        "key": "(O)561",
+        "itemId": "(O)561",
+        "nameEn": "Ghost Crystal",
+        "namePt": "Cristal-fantasma"
+      },
+      {
+        "key": "(O)562",
+        "itemId": "(O)562",
+        "nameEn": "Tigerseye",
+        "namePt": "Olho de tigre"
+      },
+      {
+        "key": "(O)563",
+        "itemId": "(O)563",
+        "nameEn": "Jasper",
+        "namePt": "Jaspe"
+      },
+      {
+        "key": "(O)564",
+        "itemId": "(O)564",
+        "nameEn": "Opal",
+        "namePt": "Opala"
+      },
+      {
+        "key": "(O)565",
+        "itemId": "(O)565",
+        "nameEn": "Fire Opal",
+        "namePt": "Opala de fogo"
+      },
+      {
+        "key": "(O)566",
+        "itemId": "(O)566",
+        "nameEn": "Celestine",
+        "namePt": "Celestina"
+      },
+      {
+        "key": "(O)567",
+        "itemId": "(O)567",
+        "nameEn": "Marble",
+        "namePt": "Mármore"
+      },
+      {
+        "key": "(O)568",
+        "itemId": "(O)568",
+        "nameEn": "Sandstone",
+        "namePt": "Arenito"
+      },
+      {
+        "key": "(O)569",
+        "itemId": "(O)569",
+        "nameEn": "Granite",
+        "namePt": "Granito"
+      },
+      {
+        "key": "(O)570",
+        "itemId": "(O)570",
+        "nameEn": "Basalt",
+        "namePt": "Basalto"
+      },
+      {
+        "key": "(O)571",
+        "itemId": "(O)571",
+        "nameEn": "Limestone",
+        "namePt": "Calcário"
+      },
+      {
+        "key": "(O)572",
+        "itemId": "(O)572",
+        "nameEn": "Soapstone",
+        "namePt": "Pedra-sabão"
+      },
+      {
+        "key": "(O)573",
+        "itemId": "(O)573",
+        "nameEn": "Hematite",
+        "namePt": "Hematita"
+      },
+      {
+        "key": "(O)574",
+        "itemId": "(O)574",
+        "nameEn": "Mudstone",
+        "namePt": "Lamito"
+      },
+      {
+        "key": "(O)575",
+        "itemId": "(O)575",
+        "nameEn": "Obsidian",
+        "namePt": "Obsidiana"
+      },
+      {
+        "key": "(O)576",
+        "itemId": "(O)576",
+        "nameEn": "Slate",
+        "namePt": "Ardósia"
+      },
+      {
+        "key": "(O)577",
+        "itemId": "(O)577",
+        "nameEn": "Fairy Stone",
+        "namePt": "Pedra de fada"
+      },
+      {
+        "key": "(O)578",
+        "itemId": "(O)578",
+        "nameEn": "Star Shards",
+        "namePt": "Fragmentos de estrela"
+      }
+    ]
+  },
+  "cooking": [
+    {
+      "key": "(O)194",
+      "itemId": "(O)194",
+      "nameEn": "Fried Egg",
+      "namePt": "Ovo frito"
+    },
+    {
+      "key": "(O)195",
+      "itemId": "(O)195",
+      "nameEn": "Omelet",
+      "namePt": "Omelete"
+    },
+    {
+      "key": "(O)196",
+      "itemId": "(O)196",
+      "nameEn": "Salad",
+      "namePt": "Salada"
+    },
+    {
+      "key": "(O)197",
+      "itemId": "(O)197",
+      "nameEn": "Cheese Cauliflower",
+      "namePt": "Couve-flor com queijo"
+    },
+    {
+      "key": "(O)198",
+      "itemId": "(O)198",
+      "nameEn": "Baked Fish",
+      "namePt": "Peixe Assado"
+    },
+    {
+      "key": "(O)199",
+      "itemId": "(O)199",
+      "nameEn": "Parsnip Soup",
+      "namePt": "Sopa de chirívia"
+    },
+    {
+      "key": "(O)200",
+      "itemId": "(O)200",
+      "nameEn": "Vegetable Medley",
+      "namePt": "Mexido de legumes"
+    },
+    {
+      "key": "(O)201",
+      "itemId": "(O)201",
+      "nameEn": "Complete Breakfast",
+      "namePt": "Café da manhã completo"
+    },
+    {
+      "key": "(O)202",
+      "itemId": "(O)202",
+      "nameEn": "Fried Calamari",
+      "namePt": "Lula frita"
+    },
+    {
+      "key": "(O)203",
+      "itemId": "(O)203",
+      "nameEn": "Strange Bun",
+      "namePt": "Pão estranho"
+    },
+    {
+      "key": "(O)730",
+      "itemId": "(O)730",
+      "nameEn": "Lobster Bisque",
+      "namePt": "Bisque de lagosta"
+    },
+    {
+      "key": "(O)731",
+      "itemId": "(O)731",
+      "nameEn": "Maple Bar",
+      "namePt": "Pão de ácer"
+    },
+    {
+      "key": "(O)732",
+      "itemId": "(O)732",
+      "nameEn": "Crab Cakes",
+      "namePt": "Bolinhos de caranguejo"
+    },
+    {
+      "key": "(O)733",
+      "itemId": "(O)733",
+      "nameEn": "Shrimp Cocktail",
+      "namePt": "Coquetel de Camarão"
+    },
+    {
+      "key": "(O)903",
+      "itemId": "(O)903",
+      "nameEn": "Ginger Ale",
+      "namePt": "Ginger Ale"
+    },
+    {
+      "key": "(O)904",
+      "itemId": "(O)904",
+      "nameEn": "Banana Pudding",
+      "namePt": "Pudim de Banana"
+    },
+    {
+      "key": "(O)905",
+      "itemId": "(O)905",
+      "nameEn": "Mango Sticky Rice",
+      "namePt": "Arroz Doce de Manga"
+    },
+    {
+      "key": "(O)906",
+      "itemId": "(O)906",
+      "nameEn": "Poi",
+      "namePt": "Poi"
+    },
+    {
+      "key": "(O)907",
+      "itemId": "(O)907",
+      "nameEn": "Tropical Curry",
+      "namePt": "Curry Tropical"
+    },
+    {
+      "key": "(O)921",
+      "itemId": "(O)921",
+      "nameEn": "Squid Ink Ravioli",
+      "namePt": "Ravioli de Tinta de Lula"
+    },
+    {
+      "key": "(O)204",
+      "itemId": "(O)204",
+      "nameEn": "Lucky Lunch",
+      "namePt": "Almoço da sorte"
+    },
+    {
+      "key": "(O)205",
+      "itemId": "(O)205",
+      "nameEn": "Fried Mushroom",
+      "namePt": "Cogumelo frito"
+    },
+    {
+      "key": "(O)206",
+      "itemId": "(O)206",
+      "nameEn": "Pizza",
+      "namePt": "Pizza"
+    },
+    {
+      "key": "(O)207",
+      "itemId": "(O)207",
+      "nameEn": "Bean Hotpot",
+      "namePt": "Sopa de Vagens"
+    },
+    {
+      "key": "(O)208",
+      "itemId": "(O)208",
+      "nameEn": "Glazed Yams",
+      "namePt": "Inhames com cobertura"
+    },
+    {
+      "key": "(O)209",
+      "itemId": "(O)209",
+      "nameEn": "Carp Surprise",
+      "namePt": "Carpa-surpresa"
+    },
+    {
+      "key": "(O)210",
+      "itemId": "(O)210",
+      "nameEn": "Hashbrowns",
+      "namePt": "Batata-palha"
+    },
+    {
+      "key": "(O)211",
+      "itemId": "(O)211",
+      "nameEn": "Pancakes",
+      "namePt": "Panquecas"
+    },
+    {
+      "key": "(O)212",
+      "itemId": "(O)212",
+      "nameEn": "Salmon Dinner",
+      "namePt": "Jantar de salmão"
+    },
+    {
+      "key": "(O)213",
+      "itemId": "(O)213",
+      "nameEn": "Fish Taco",
+      "namePt": "Taco de peixe"
+    },
+    {
+      "key": "(O)MossSoup",
+      "itemId": "(O)MossSoup",
+      "nameEn": "Moss Soup",
+      "namePt": "Sopa de Musgo"
+    },
+    {
+      "key": "(O)214",
+      "itemId": "(O)214",
+      "nameEn": "Crispy Bass",
+      "namePt": "Achigã Crocante"
+    },
+    {
+      "key": "(O)215",
+      "itemId": "(O)215",
+      "nameEn": "Pepper Poppers",
+      "namePt": "Enroladinhos de pimenta"
+    },
+    {
+      "key": "(O)216",
+      "itemId": "(O)216",
+      "nameEn": "Bread",
+      "namePt": "Pão"
+    },
+    {
+      "key": "(O)218",
+      "itemId": "(O)218",
+      "nameEn": "Tom Kha Soup",
+      "namePt": "Sopa Tom Kha"
+    },
+    {
+      "key": "(O)219",
+      "itemId": "(O)219",
+      "nameEn": "Trout Soup",
+      "namePt": "Sopa de truta"
+    },
+    {
+      "key": "(O)220",
+      "itemId": "(O)220",
+      "nameEn": "Chocolate Cake",
+      "namePt": "Bolo de chocolate"
+    },
+    {
+      "key": "(O)221",
+      "itemId": "(O)221",
+      "nameEn": "Pink Cake",
+      "namePt": "Bolo rosa"
+    },
+    {
+      "key": "(O)222",
+      "itemId": "(O)222",
+      "nameEn": "Rhubarb Pie",
+      "namePt": "Torta de ruibarbo"
+    },
+    {
+      "key": "(O)223",
+      "itemId": "(O)223",
+      "nameEn": "Cookie",
+      "namePt": "Biscoitos"
+    },
+    {
+      "key": "(O)224",
+      "itemId": "(O)224",
+      "nameEn": "Spaghetti",
+      "namePt": "Espaguete"
+    },
+    {
+      "key": "(O)225",
+      "itemId": "(O)225",
+      "nameEn": "Fried Eel",
+      "namePt": "Enguia frita"
+    },
+    {
+      "key": "(O)226",
+      "itemId": "(O)226",
+      "nameEn": "Spicy Eel",
+      "namePt": "Enguia picante"
+    },
+    {
+      "key": "(O)227",
+      "itemId": "(O)227",
+      "nameEn": "Sashimi",
+      "namePt": "Sashimi"
+    },
+    {
+      "key": "(O)228",
+      "itemId": "(O)228",
+      "nameEn": "Maki Roll",
+      "namePt": "Rolinhos de arroz"
+    },
+    {
+      "key": "(O)229",
+      "itemId": "(O)229",
+      "nameEn": "Tortilla",
+      "namePt": "Tortilha"
+    },
+    {
+      "key": "(O)230",
+      "itemId": "(O)230",
+      "nameEn": "Red Plate",
+      "namePt": "Prato vermelho"
+    },
+    {
+      "key": "(O)231",
+      "itemId": "(O)231",
+      "nameEn": "Eggplant Parmesan",
+      "namePt": "Parmesão com berinjela"
+    },
+    {
+      "key": "(O)232",
+      "itemId": "(O)232",
+      "nameEn": "Rice Pudding",
+      "namePt": "Pudim de arroz"
+    },
+    {
+      "key": "(O)233",
+      "itemId": "(O)233",
+      "nameEn": "Ice Cream",
+      "namePt": "Sorvete"
+    },
+    {
+      "key": "(O)234",
+      "itemId": "(O)234",
+      "nameEn": "Blueberry Tart",
+      "namePt": "Torta de Mirtilo"
+    },
+    {
+      "key": "(O)235",
+      "itemId": "(O)235",
+      "nameEn": "Autumn's Bounty",
+      "namePt": "Prato de outono"
+    },
+    {
+      "key": "(O)236",
+      "itemId": "(O)236",
+      "nameEn": "Pumpkin Soup",
+      "namePt": "Sopa de abóbora"
+    },
+    {
+      "key": "(O)237",
+      "itemId": "(O)237",
+      "nameEn": "Super Meal",
+      "namePt": "Superprato"
+    },
+    {
+      "key": "(O)238",
+      "itemId": "(O)238",
+      "nameEn": "Cranberry Sauce",
+      "namePt": "Molho de oxicoco"
+    },
+    {
+      "key": "(O)239",
+      "itemId": "(O)239",
+      "nameEn": "Stuffing",
+      "namePt": "Recheio"
+    },
+    {
+      "key": "(O)240",
+      "itemId": "(O)240",
+      "nameEn": "Farmer's Lunch",
+      "namePt": "Almoço de fazendeiro"
+    },
+    {
+      "key": "(O)241",
+      "itemId": "(O)241",
+      "nameEn": "Survival Burger",
+      "namePt": "Hambúrguer de Sobrevivência"
+    },
+    {
+      "key": "(O)242",
+      "itemId": "(O)242",
+      "nameEn": "Dish O' The Sea",
+      "namePt": "Prato do mar"
+    },
+    {
+      "key": "(O)243",
+      "itemId": "(O)243",
+      "nameEn": "Miner's Treat",
+      "namePt": "Refeição de mineiro"
+    },
+    {
+      "key": "(O)244",
+      "itemId": "(O)244",
+      "nameEn": "Roots Platter",
+      "namePt": "Prato de raízes"
+    },
+    {
+      "key": "(O)253",
+      "itemId": "(O)253",
+      "nameEn": "Triple Shot Espresso",
+      "namePt": "Café Expresso Triplo"
+    },
+    {
+      "key": "(O)265",
+      "itemId": "(O)265",
+      "nameEn": "Seafoam Pudding",
+      "namePt": "Pudim de espuma do mar"
+    },
+    {
+      "key": "(O)456",
+      "itemId": "(O)456",
+      "nameEn": "Algae Soup",
+      "namePt": "Sopa de alga"
+    },
+    {
+      "key": "(O)457",
+      "itemId": "(O)457",
+      "nameEn": "Pale Broth",
+      "namePt": "Caldo pálido"
+    },
+    {
+      "key": "(O)604",
+      "itemId": "(O)604",
+      "nameEn": "Plum Pudding",
+      "namePt": "Pudim de ameixa"
+    },
+    {
+      "key": "(O)605",
+      "itemId": "(O)605",
+      "nameEn": "Artichoke Dip",
+      "namePt": "Molho de alcachofra"
+    },
+    {
+      "key": "(O)606",
+      "itemId": "(O)606",
+      "nameEn": "Stir Fry",
+      "namePt": "Refogado"
+    },
+    {
+      "key": "(O)607",
+      "itemId": "(O)607",
+      "nameEn": "Roasted Hazelnuts",
+      "namePt": "Avelãs torradas"
+    },
+    {
+      "key": "(O)608",
+      "itemId": "(O)608",
+      "nameEn": "Pumpkin Pie",
+      "namePt": "Torta de abóbora"
+    },
+    {
+      "key": "(O)609",
+      "itemId": "(O)609",
+      "nameEn": "Radish Salad",
+      "namePt": "Salada de rabanete"
+    },
+    {
+      "key": "(O)610",
+      "itemId": "(O)610",
+      "nameEn": "Fruit Salad",
+      "namePt": "Salada de frutas"
+    },
+    {
+      "key": "(O)611",
+      "itemId": "(O)611",
+      "nameEn": "Blackberry Cobbler",
+      "namePt": "Torta de Amoras"
+    },
+    {
+      "key": "(O)612",
+      "itemId": "(O)612",
+      "nameEn": "Cranberry Candy",
+      "namePt": "Doce de oxicoco"
+    },
+    {
+      "key": "(O)618",
+      "itemId": "(O)618",
+      "nameEn": "Bruschetta",
+      "namePt": "Brusqueta"
+    },
+    {
+      "key": "(O)648",
+      "itemId": "(O)648",
+      "nameEn": "Coleslaw",
+      "namePt": "Salada de repolho"
+    },
+    {
+      "key": "(O)649",
+      "itemId": "(O)649",
+      "nameEn": "Fiddlehead Risotto",
+      "namePt": "Risoto de samambaia"
+    },
+    {
+      "key": "(O)651",
+      "itemId": "(O)651",
+      "nameEn": "Poppyseed Muffin",
+      "namePt": "Bolinho de papoula"
+    },
+    {
+      "key": "(O)727",
+      "itemId": "(O)727",
+      "nameEn": "Chowder",
+      "namePt": "Sopa de peixe"
+    },
+    {
+      "key": "(O)728",
+      "itemId": "(O)728",
+      "nameEn": "Fish Stew",
+      "namePt": "Guisado de peixe"
+    },
+    {
+      "key": "(O)729",
+      "itemId": "(O)729",
+      "nameEn": "Escargot",
+      "namePt": "Escargô"
+    }
+  ],
+  "crafting": [
+    {
+      "key": "(O)286",
+      "itemId": "(O)286",
+      "nameEn": "Cherry Bomb",
+      "namePt": "Bombinha"
+    },
+    {
+      "key": "(O)287",
+      "itemId": "(O)287",
+      "nameEn": "Bomb",
+      "namePt": "Bomba"
+    },
+    {
+      "key": "(O)288",
+      "itemId": "(O)288",
+      "nameEn": "Mega Bomb",
+      "namePt": "Megabomba"
+    },
+    {
+      "key": "(O)325",
+      "itemId": "(O)325",
+      "nameEn": "Gate",
+      "namePt": "Portão"
+    },
+    {
+      "key": "(O)322",
+      "itemId": "(O)322",
+      "nameEn": "Wood Fence",
+      "namePt": "Cerca de madeira"
+    },
+    {
+      "key": "(O)323",
+      "itemId": "(O)323",
+      "nameEn": "Stone Fence",
+      "namePt": "Cerca de Pedra"
+    },
+    {
+      "key": "(O)324",
+      "itemId": "(O)324",
+      "nameEn": "Iron Fence",
+      "namePt": "Cerca de ferro"
+    },
+    {
+      "key": "(O)298",
+      "itemId": "(O)298",
+      "nameEn": "Hardwood Fence",
+      "namePt": "Cerca de madeira de lei"
+    },
+    {
+      "key": "(O)599",
+      "itemId": "(O)599",
+      "nameEn": "Sprinkler",
+      "namePt": "Aspersor"
+    },
+    {
+      "key": "(O)621",
+      "itemId": "(O)621",
+      "nameEn": "Quality Sprinkler",
+      "namePt": "Aspersor de qualidade"
+    },
+    {
+      "key": "(O)645",
+      "itemId": "(O)645",
+      "nameEn": "Iridium Sprinkler",
+      "namePt": "Aspersor de irídio"
+    },
+    {
+      "key": "name:mayonnaise-machine",
+      "itemId": null,
+      "nameEn": "Mayonnaise Machine",
+      "namePt": "Máquina de maionese"
+    },
+    {
+      "key": "(BC)10",
+      "itemId": "(BC)10",
+      "nameEn": "Bee House",
+      "namePt": "Apiário"
+    },
+    {
+      "key": "(BC)15",
+      "itemId": "(BC)15",
+      "nameEn": "Preserves Jar",
+      "namePt": "Jarra de conserva"
+    },
+    {
+      "key": "(BC)16",
+      "itemId": "(BC)16",
+      "nameEn": "Cheese Press",
+      "namePt": "Prensa de queijo"
+    },
+    {
+      "key": "name:loom",
+      "itemId": null,
+      "nameEn": "Loom",
+      "namePt": "Tear"
+    },
+    {
+      "key": "(BC)12",
+      "itemId": "(BC)12",
+      "nameEn": "Keg",
+      "namePt": "Barril"
+    },
+    {
+      "key": "name:oil-maker",
+      "itemId": null,
+      "nameEn": "Oil Maker",
+      "namePt": "Gerador de óleo"
+    },
+    {
+      "key": "name:cask",
+      "itemId": null,
+      "nameEn": "Cask",
+      "namePt": "Barril de madeira"
+    },
+    {
+      "key": "name:fish-smoker",
+      "itemId": null,
+      "nameEn": "Fish Smoker",
+      "namePt": "Defumador de Peixes"
+    },
+    {
+      "key": "name:dehydrator",
+      "itemId": null,
+      "nameEn": "Dehydrator",
+      "namePt": "Desidratador"
+    },
+    {
+      "key": "(O)368",
+      "itemId": "(O)368",
+      "nameEn": "Basic Fertilizer",
+      "namePt": "Fertilizante básico"
+    },
+    {
+      "key": "(O)369",
+      "itemId": "(O)369",
+      "nameEn": "Quality Fertilizer",
+      "namePt": "Fertilizante de qualidade"
+    },
+    {
+      "key": "(O)919",
+      "itemId": "(O)919",
+      "nameEn": "Deluxe Fertilizer",
+      "namePt": "Fertilizante Premium"
+    },
+    {
+      "key": "(O)465",
+      "itemId": "(O)465",
+      "nameEn": "Speed-Gro",
+      "namePt": "Solo Foliar"
+    },
+    {
+      "key": "(O)466",
+      "itemId": "(O)466",
+      "nameEn": "Deluxe Speed-Gro",
+      "namePt": "Solo Foliar Premium"
+    },
+    {
+      "key": "(O)918",
+      "itemId": "(O)918",
+      "nameEn": "Hyper Speed-Gro",
+      "namePt": "Hiper Solo Foliar"
+    },
+    {
+      "key": "(O)370",
+      "itemId": "(O)370",
+      "nameEn": "Basic Retaining Soil",
+      "namePt": "Solo retentor"
+    },
+    {
+      "key": "(O)371",
+      "itemId": "(O)371",
+      "nameEn": "Quality Retaining Soil",
+      "namePt": "Solo retentor de qualidade"
+    },
+    {
+      "key": "(O)920",
+      "itemId": "(O)920",
+      "nameEn": "Deluxe Retaining Soil",
+      "namePt": "Solo Retentor Premium"
+    },
+    {
+      "key": "(O)805",
+      "itemId": "(O)805",
+      "nameEn": "Tree Fertilizer",
+      "namePt": "Fertilizante de Árvore"
+    },
+    {
+      "key": "(O)495",
+      "itemId": "(O)495",
+      "nameEn": "Spring Seeds",
+      "namePt": "Sementes de primavera"
+    },
+    {
+      "key": "(O)496",
+      "itemId": "(O)496",
+      "nameEn": "Summer Seeds",
+      "namePt": "Sementes de verão"
+    },
+    {
+      "key": "(O)497",
+      "itemId": "(O)497",
+      "nameEn": "Fall Seeds",
+      "namePt": "Sementes de outono"
+    },
+    {
+      "key": "(O)498",
+      "itemId": "(O)498",
+      "nameEn": "Winter Seeds",
+      "namePt": "Sementes de inverno"
+    },
+    {
+      "key": "(O)499",
+      "itemId": "(O)499",
+      "nameEn": "Ancient Seeds",
+      "namePt": "Sementes antigas"
+    },
+    {
+      "key": "(O)297",
+      "itemId": "(O)297",
+      "nameEn": "Grass Starter",
+      "namePt": "Muda de Grama"
+    },
+    {
+      "key": "name:blue-grass-starter",
+      "itemId": null,
+      "nameEn": "Blue Grass Starter",
+      "namePt": "Muda de Grama Azul"
+    },
+    {
+      "key": "(O)251",
+      "itemId": "(O)251",
+      "nameEn": "Tea Sapling",
+      "namePt": "Broto de Chá"
+    },
+    {
+      "key": "(O)885",
+      "itemId": "(O)885",
+      "nameEn": "Fiber Seeds",
+      "namePt": "Sementes de Fibra"
+    },
+    {
+      "key": "name:mystic-tree-seed",
+      "itemId": null,
+      "nameEn": "Mystic Tree Seed",
+      "namePt": "Semente de Árvore Mística"
+    },
+    {
+      "key": "(O)328",
+      "itemId": "(O)328",
+      "nameEn": "Wood Floor",
+      "namePt": "Piso de madeira"
+    },
+    {
+      "key": "(O)840",
+      "itemId": "(O)840",
+      "nameEn": "Rustic Plank Floor",
+      "namePt": "Piso Rústico de Tábuas"
+    },
+    {
+      "key": "(O)401",
+      "itemId": "(O)401",
+      "nameEn": "Straw Floor",
+      "namePt": "Piso de palha"
+    },
+    {
+      "key": "(O)331",
+      "itemId": "(O)331",
+      "nameEn": "Weathered Floor",
+      "namePt": "Piso desgastado"
+    },
+    {
+      "key": "(O)333",
+      "itemId": "(O)333",
+      "nameEn": "Crystal Floor",
+      "namePt": "Piso de cristal"
+    },
+    {
+      "key": "(O)329",
+      "itemId": "(O)329",
+      "nameEn": "Stone Floor",
+      "namePt": "Piso de pedra"
+    },
+    {
+      "key": "(O)841",
+      "itemId": "(O)841",
+      "nameEn": "Stone Walkway Floor",
+      "namePt": "Piso Passarela de Pedra"
+    },
+    {
+      "key": "(O)293",
+      "itemId": "(O)293",
+      "nameEn": "Brick Floor",
+      "namePt": "Piso de tijolo"
+    },
+    {
+      "key": "(O)405",
+      "itemId": "(O)405",
+      "nameEn": "Wood Path",
+      "namePt": "Caminho de madeira"
+    },
+    {
+      "key": "(O)407",
+      "itemId": "(O)407",
+      "nameEn": "Gravel Path",
+      "namePt": "Caminho de cascalho"
+    },
+    {
+      "key": "(O)411",
+      "itemId": "(O)411",
+      "nameEn": "Cobblestone Path",
+      "namePt": "Caminho Arredondado de Pedra"
+    },
+    {
+      "key": "(O)415",
+      "itemId": "(O)415",
+      "nameEn": "Stepping Stone Path",
+      "namePt": "Caminho de Pedras Polidas"
+    },
+    {
+      "key": "(O)409",
+      "itemId": "(O)409",
+      "nameEn": "Crystal Path",
+      "namePt": "Caminho de cristal"
+    },
+    {
+      "key": "(O)686",
+      "itemId": "(O)686",
+      "nameEn": "Spinner",
+      "namePt": "Anzol Giratório"
+    },
+    {
+      "key": "(O)694",
+      "itemId": "(O)694",
+      "nameEn": "Trap Bobber",
+      "namePt": "Boia-armadilha"
+    },
+    {
+      "key": "name:sonar-bobber",
+      "itemId": null,
+      "nameEn": "Sonar Bobber",
+      "namePt": "Boia Sonar"
+    },
+    {
+      "key": "(O)695",
+      "itemId": "(O)695",
+      "nameEn": "Cork Bobber",
+      "namePt": "Boia de cortiça"
+    },
+    {
+      "key": "(O)877",
+      "itemId": "(O)877",
+      "nameEn": "Quality Bobber",
+      "namePt": "Boia de Qualidade"
+    },
+    {
+      "key": "(O)693",
+      "itemId": "(O)693",
+      "nameEn": "Treasure Hunter",
+      "namePt": "Caça ao tesouro"
+    },
+    {
+      "key": "(O)687",
+      "itemId": "(O)687",
+      "nameEn": "Dressed Spinner",
+      "namePt": "Isca artificial"
+    },
+    {
+      "key": "(O)691",
+      "itemId": "(O)691",
+      "nameEn": "Barbed Hook",
+      "namePt": "Anzol farpado"
+    },
+    {
+      "key": "(O)703",
+      "itemId": "(O)703",
+      "nameEn": "Magnet",
+      "namePt": "Ímã"
+    },
+    {
+      "key": "(O)685",
+      "itemId": "(O)685",
+      "nameEn": "Bait (item)",
+      "namePt": "Isca (item)"
+    },
+    {
+      "key": "name:deluxe-bait",
+      "itemId": null,
+      "nameEn": "Deluxe Bait",
+      "namePt": "Isca de Luxo"
+    },
+    {
+      "key": "(O)774",
+      "itemId": "(O)774",
+      "nameEn": "Wild Bait",
+      "namePt": "Isca selvagem"
+    },
+    {
+      "key": "(O)908",
+      "itemId": "(O)908",
+      "nameEn": "Magic Bait",
+      "namePt": "Isca Mágica"
+    },
+    {
+      "key": "name:challenge-bait",
+      "itemId": null,
+      "nameEn": "Challenge Bait",
+      "namePt": "Isca de Desafio"
+    },
+    {
+      "key": "(O)710",
+      "itemId": "(O)710",
+      "nameEn": "Crab Pot",
+      "namePt": "Covo"
+    },
+    {
+      "key": "(O)525",
+      "itemId": "(O)525",
+      "nameEn": "Sturdy Ring",
+      "namePt": "Anel duro"
+    },
+    {
+      "key": "(O)521",
+      "itemId": "(O)521",
+      "nameEn": "Warrior Ring",
+      "namePt": "Anel de guerreiro"
+    },
+    {
+      "key": "(O)524",
+      "itemId": "(O)524",
+      "nameEn": "Ring of Yoba",
+      "namePt": "Anel de Ioba"
+    },
+    {
+      "key": "(O)839",
+      "itemId": "(O)839",
+      "nameEn": "Thorns Ring",
+      "namePt": "Anel de Espinhos"
+    },
+    {
+      "key": "(O)888",
+      "itemId": "(O)888",
+      "nameEn": "Glowstone Ring",
+      "namePt": "Anel de Pedra Luminosa"
+    },
+    {
+      "key": "(O)527",
+      "itemId": "(O)527",
+      "nameEn": "Iridium Band",
+      "namePt": "Anel de irídio"
+    },
+    {
+      "key": "(O)403",
+      "itemId": "(O)403",
+      "nameEn": "Field Snack",
+      "namePt": "Lanchinho"
+    },
+    {
+      "key": "(O)874",
+      "itemId": "(O)874",
+      "nameEn": "Bug Steak",
+      "namePt": "Filé de Inseto"
+    },
+    {
+      "key": "(O)773",
+      "itemId": "(O)773",
+      "nameEn": "Life Elixir",
+      "namePt": "Elixir da vida"
+    },
+    {
+      "key": "(O)772",
+      "itemId": "(O)772",
+      "nameEn": "Oil of Garlic",
+      "namePt": "Óleo de alho"
+    },
+    {
+      "key": "(O)879",
+      "itemId": "(O)879",
+      "nameEn": "Monster Musk",
+      "namePt": "Almíscar de Monstro"
+    },
+    {
+      "key": "(O)872",
+      "itemId": "(O)872",
+      "nameEn": "Fairy Dust",
+      "namePt": "Pó de Fada"
+    },
+    {
+      "key": "(O)690",
+      "itemId": "(O)690",
+      "nameEn": "Warp Totem: Beach",
+      "namePt": "Totem de teletransporte: Praia"
+    },
+    {
+      "key": "(O)689",
+      "itemId": "(O)689",
+      "nameEn": "Warp Totem: Mountains",
+      "namePt": "Totem de teletransporte: Montanhas"
+    },
+    {
+      "key": "(O)688",
+      "itemId": "(O)688",
+      "nameEn": "Warp Totem: Farm",
+      "namePt": "Totem de teletransporte: Fazenda"
+    },
+    {
+      "key": "(O)261",
+      "itemId": "(O)261",
+      "nameEn": "Warp Totem: Desert",
+      "namePt": "Totem de Teletransporte: Deserto"
+    },
+    {
+      "key": "(O)886",
+      "itemId": "(O)886",
+      "nameEn": "Warp Totem: Island",
+      "namePt": "Totem de Teletransporte: Ilha"
+    },
+    {
+      "key": "(O)681",
+      "itemId": "(O)681",
+      "nameEn": "Rain Totem",
+      "namePt": "Totem de chuva"
+    },
+    {
+      "key": "name:treasure-totem",
+      "itemId": null,
+      "nameEn": "Treasure Totem",
+      "namePt": "Totem de Tesouro"
+    },
+    {
+      "key": "(O)93",
+      "itemId": "(O)93",
+      "nameEn": "Torch",
+      "namePt": "Tocha"
+    },
+    {
+      "key": "name:campfire",
+      "itemId": null,
+      "nameEn": "Campfire",
+      "namePt": "Fogueira"
+    },
+    {
+      "key": "name:wooden-brazier",
+      "itemId": null,
+      "nameEn": "Wooden Brazier",
+      "namePt": "Braseiro de madeira"
+    },
+    {
+      "key": "name:stone-brazier",
+      "itemId": null,
+      "nameEn": "Stone Brazier",
+      "namePt": "Braseiro de pedra"
+    },
+    {
+      "key": "name:gold-brazier",
+      "itemId": null,
+      "nameEn": "Gold Brazier",
+      "namePt": "Braseiro dourado"
+    },
+    {
+      "key": "name:carved-brazier",
+      "itemId": null,
+      "nameEn": "Carved Brazier",
+      "namePt": "Braseiro esculpido"
+    },
+    {
+      "key": "name:stump-brazier",
+      "itemId": null,
+      "nameEn": "Stump Brazier",
+      "namePt": "Braseiro de toco de árvore"
+    },
+    {
+      "key": "name:barrel-brazier",
+      "itemId": null,
+      "nameEn": "Barrel Brazier",
+      "namePt": "Braseiro de barril"
+    },
+    {
+      "key": "name:skull-brazier",
+      "itemId": null,
+      "nameEn": "Skull Brazier",
+      "namePt": "Braseiro de crânio"
+    },
+    {
+      "key": "name:marble-brazier",
+      "itemId": null,
+      "nameEn": "Marble Brazier",
+      "namePt": "Braseiro de mármore"
+    },
+    {
+      "key": "name:wood-lamp-post",
+      "itemId": null,
+      "nameEn": "Wood Lamp-post",
+      "namePt": "Poste de luz lígneo"
+    },
+    {
+      "key": "name:iron-lamp-post",
+      "itemId": null,
+      "nameEn": "Iron Lamp-post",
+      "namePt": "Poste de luz férreo"
+    },
+    {
+      "key": "(O)746",
+      "itemId": "(O)746",
+      "nameEn": "Jack-O-Lantern",
+      "namePt": "Cabeça de abóbora"
+    },
+    {
+      "key": "(BC)114",
+      "itemId": "(BC)114",
+      "nameEn": "Charcoal Kiln",
+      "namePt": "Carvoaria"
+    },
+    {
+      "key": "(BC)21",
+      "itemId": "(BC)21",
+      "nameEn": "Crystalarium",
+      "namePt": "Cristalário"
+    },
+    {
+      "key": "(BC)13",
+      "itemId": "(BC)13",
+      "nameEn": "Furnace",
+      "namePt": "Fornalha"
+    },
+    {
+      "key": "name:heavy-furnace",
+      "itemId": null,
+      "nameEn": "Heavy Furnace",
+      "namePt": "Alto-forno"
+    },
+    {
+      "key": "(BC)9",
+      "itemId": "(BC)9",
+      "nameEn": "Lightning Rod",
+      "namePt": "Para-raios"
+    },
+    {
+      "key": "name:solar-panel",
+      "itemId": null,
+      "nameEn": "Solar Panel",
+      "namePt": "Painel Solar"
+    },
+    {
+      "key": "(BC)20",
+      "itemId": "(BC)20",
+      "nameEn": "Recycling Machine",
+      "namePt": "Máquina de reciclagem"
+    },
+    {
+      "key": "(BC)25",
+      "itemId": "(BC)25",
+      "nameEn": "Seed Maker",
+      "namePt": "Gerador de sementes"
+    },
+    {
+      "key": "name:slime-incubator",
+      "itemId": null,
+      "nameEn": "Slime Incubator",
+      "namePt": "Incubador de gosmas"
+    },
+    {
+      "key": "name:ostrich-incubator",
+      "itemId": null,
+      "nameEn": "Ostrich Incubator",
+      "namePt": "Incubadora de Avestruzes"
+    },
+    {
+      "key": "name:slime-egg-press",
+      "itemId": null,
+      "nameEn": "Slime Egg-Press",
+      "namePt": "Prensa de Gosmas"
+    },
+    {
+      "key": "name:tapper",
+      "itemId": null,
+      "nameEn": "Tapper",
+      "namePt": "Torneirinha"
+    },
+    {
+      "key": "name:heavy-tapper",
+      "itemId": null,
+      "nameEn": "Heavy Tapper",
+      "namePt": "Torneirinha Pesada"
+    },
+    {
+      "key": "name:worm-bin",
+      "itemId": null,
+      "nameEn": "Worm Bin",
+      "namePt": "Cesto de minhocas"
+    },
+    {
+      "key": "name:deluxe-worm-bin",
+      "itemId": null,
+      "nameEn": "Deluxe Worm Bin",
+      "namePt": "Cesto de Minhocas de Luxo"
+    },
+    {
+      "key": "name:bone-mill",
+      "itemId": null,
+      "nameEn": "Bone Mill",
+      "namePt": "Moedor de Ossos"
+    },
+    {
+      "key": "name:geode-crusher",
+      "itemId": null,
+      "nameEn": "Geode Crusher",
+      "namePt": "Esmagador de Geodos"
+    },
+    {
+      "key": "name:mushroom-log",
+      "itemId": null,
+      "nameEn": "Mushroom Log",
+      "namePt": "Tronco de Cogumelo"
+    },
+    {
+      "key": "name:bait-maker",
+      "itemId": null,
+      "nameEn": "Bait Maker",
+      "namePt": "Máquina de Iscas"
+    },
+    {
+      "key": "name:tub-o-flowers",
+      "itemId": null,
+      "nameEn": "Tub o' Flowers",
+      "namePt": "Barril de flores"
+    },
+    {
+      "key": "name:wicked-statue",
+      "itemId": null,
+      "nameEn": "Wicked Statue",
+      "namePt": "Estátua maligna"
+    },
+    {
+      "key": "(O)464",
+      "itemId": "(O)464",
+      "nameEn": "Flute Block",
+      "namePt": "Bloco de flauta"
+    },
+    {
+      "key": "(O)463",
+      "itemId": "(O)463",
+      "nameEn": "Drum Block",
+      "namePt": "Bloco de bateria"
+    },
+    {
+      "key": "name:chest",
+      "itemId": null,
+      "nameEn": "Chest",
+      "namePt": "Baú"
+    },
+    {
+      "key": "name:stone-chest",
+      "itemId": null,
+      "nameEn": "Stone Chest",
+      "namePt": "Baú de Pedra"
+    },
+    {
+      "key": "name:big-chest",
+      "itemId": null,
+      "nameEn": "Big Chest",
+      "namePt": "Baú Grande"
+    },
+    {
+      "key": "name:big-stone-chest",
+      "itemId": null,
+      "nameEn": "Big Stone Chest",
+      "namePt": "Baú Grande de Pedra"
+    },
+    {
+      "key": "name:wood-sign",
+      "itemId": null,
+      "nameEn": "Wood Sign",
+      "namePt": "Placa de Madeira"
+    },
+    {
+      "key": "name:stone-sign",
+      "itemId": null,
+      "nameEn": "Stone Sign",
+      "namePt": "Placa de Pedra"
+    },
+    {
+      "key": "name:dark-sign",
+      "itemId": null,
+      "nameEn": "Dark Sign",
+      "namePt": "Placa Negra"
+    },
+    {
+      "key": "name:text-sign",
+      "itemId": null,
+      "nameEn": "Text Sign",
+      "namePt": "Placa de Texto"
+    },
+    {
+      "key": "name:garden-pot",
+      "itemId": null,
+      "nameEn": "Garden Pot",
+      "namePt": "Vaso de Jardim"
+    },
+    {
+      "key": "name:scarecrow",
+      "itemId": null,
+      "nameEn": "Scarecrow",
+      "namePt": "Espantalho"
+    },
+    {
+      "key": "name:deluxe-scarecrow",
+      "itemId": null,
+      "nameEn": "Deluxe Scarecrow",
+      "namePt": "Espantalho de Luxo"
+    },
+    {
+      "key": "name:staircase",
+      "itemId": null,
+      "nameEn": "Staircase",
+      "namePt": "Escadaria"
+    },
+    {
+      "key": "(O)441",
+      "itemId": "(O)441",
+      "nameEn": "Explosive Ammo",
+      "namePt": "Munição explosiva"
+    },
+    {
+      "key": "name:transmute-fe",
+      "itemId": null,
+      "nameEn": "Transmute (Fe)",
+      "namePt": null
+    },
+    {
+      "key": "name:transmute-au",
+      "itemId": null,
+      "nameEn": "Transmute (Au)",
+      "namePt": null
+    },
+    {
+      "key": "name:mini-jukebox",
+      "itemId": null,
+      "nameEn": "Mini-Jukebox",
+      "namePt": "Mini-Jukebox"
+    },
+    {
+      "key": "name:mini-obelisk",
+      "itemId": null,
+      "nameEn": "Mini-Obelisk",
+      "namePt": "Mini Obelisco"
+    },
+    {
+      "key": "name:farm-computer",
+      "itemId": null,
+      "nameEn": "Farm Computer",
+      "namePt": "Computador da Fazenda"
+    },
+    {
+      "key": "name:hopper",
+      "itemId": null,
+      "nameEn": "Hopper",
+      "namePt": "Funil"
+    },
+    {
+      "key": "(O)926",
+      "itemId": "(O)926",
+      "nameEn": "Cookout Kit",
+      "namePt": "Cozinha Portátil"
+    },
+    {
+      "key": "name:tent-kit",
+      "itemId": null,
+      "nameEn": "Tent Kit",
+      "namePt": "Kit de Barraca"
+    },
+    {
+      "key": "name:statue-of-the-dwarf-king",
+      "itemId": null,
+      "nameEn": "Statue Of The Dwarf King",
+      "namePt": "Estátua do Rei Anão"
+    },
+    {
+      "key": "name:statue-of-blessings",
+      "itemId": null,
+      "nameEn": "Statue Of Blessings",
+      "namePt": "Estátua das Bênçãos"
+    },
+    {
+      "key": "name:anvil",
+      "itemId": null,
+      "nameEn": "Anvil",
+      "namePt": "Bigorna"
+    },
+    {
+      "key": "name:mini-forge",
+      "itemId": null,
+      "nameEn": "Mini-Forge",
+      "namePt": "Mini-Forja"
+    }
+  ]
+}

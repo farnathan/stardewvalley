@@ -7,7 +7,7 @@
 import { z } from "zod";
 import { DAYS_PER_SEASON } from "../lib/calendar.ts";
 import { AREAS } from "../lib/spoilers.ts";
-import { db as defaultDb, SCHEMA_VERSION, type CompanionDB } from "./db.ts";
+import { COLLECTION_KINDS, db as defaultDb, SCHEMA_VERSION, type CollectionKind, type CompanionDB } from "./db.ts";
 
 export const BACKUP_APP = "stardew-companion";
 
@@ -66,7 +66,7 @@ const NoteRow = z.object({
 const CollectionRow = z.object({
   farmId: Id,
   playerId: z.number().int().min(0),
-  kind: z.enum(["fish", "shipped", "recipe", "museum"]),
+  kind: z.enum(COLLECTION_KINDS as unknown as [CollectionKind, ...CollectionKind[]]),
   itemId: z.string(),
   quantity: z.number().int().min(0),
 });

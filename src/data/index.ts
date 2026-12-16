@@ -3,6 +3,7 @@
  * Para trocar de versão do jogo, mude só o caminho abaixo.
  */
 import bundlesJson from "./1.6/bundles.json";
+import collectionsJson from "./1.6/collections.json";
 import cropsJson from "./1.6/crops.json";
 import fertilizersJson from "./1.6/fertilizers.json";
 import festivalsJson from "./1.6/festivals.json";
@@ -10,11 +11,25 @@ import fishJson from "./1.6/fish.json";
 import itemsJson from "./1.6/items.json";
 import metaJson from "./1.6/meta.json";
 import pageNamesJson from "./1.6/page-names.json";
+import perfectionJson from "./1.6/perfection.json";
 import recipesJson from "./1.6/recipes.json";
 import universalGiftsJson from "./1.6/universal-gifts.json";
 import villagersJson from "./1.6/villagers.json";
 import { setFertilizers } from "../lib/crops.ts";
-import type { BundlesFile, Crop, Fertilizer, Festival, Fish, Item, Meta, Recipe, UniversalGifts, Villager } from "./schema.ts";
+import type {
+  BundlesFile,
+  Collections,
+  Crop,
+  Fertilizer,
+  Festival,
+  Fish,
+  Item,
+  Meta,
+  PerfectionCategory,
+  Recipe,
+  UniversalGifts,
+  Villager,
+} from "./schema.ts";
 
 export const items = itemsJson as Item[];
 export const villagers = villagersJson as Villager[];
@@ -27,6 +42,8 @@ setFertilizers(fertilizers);
 export const fish = fishJson as Fish[];
 export const recipes = recipesJson as Recipe[];
 export const pageNames = pageNamesJson as Record<string, string>;
+export const collections = collectionsJson as Collections;
+export const perfection = perfectionJson as PerfectionCategory[];
 export const meta = metaJson as Meta;
 
 export const itemsById = new Map(items.map((i) => [i.id, i]));

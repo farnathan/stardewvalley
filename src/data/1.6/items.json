@@ -1,5 +1,29 @@
 [
   {
+    "id": "(O)541",
+    "nameEn": "Aerinite",
+    "namePt": "Aerinita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)447",
+    "nameEn": "Aged Roe",
+    "namePt": "Ovas Maturadas",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)538",
+    "nameEn": "Alamite",
+    "namePt": "Alamita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)705",
     "nameEn": "Albacore",
     "namePt": "Albacora",
@@ -56,6 +80,22 @@
     "price": null
   },
   {
+    "id": "(O)587",
+    "nameEn": "Amphibian Fossil",
+    "namePt": "Fóssil de anfíbio",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)117",
+    "nameEn": "Anchor",
+    "namePt": "Âncora",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)129",
     "nameEn": "Anchovy",
     "namePt": "Anchova",
@@ -79,6 +119,14 @@
     "price": null
   },
   {
+    "id": "(O)123",
+    "nameEn": "Ancient Drum",
+    "namePt": "Tambor antigo",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)454",
     "nameEn": "Ancient Fruit",
     "namePt": "Fruta antiga",
@@ -91,6 +139,14 @@
     ],
     "category": "crop",
     "price": 550
+  },
+  {
+    "id": "(O)114",
+    "nameEn": "Ancient Seed",
+    "namePt": "Semente antiga",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)499",
@@ -161,6 +217,14 @@
     "price": null
   },
   {
+    "id": "(O)101",
+    "nameEn": "Arrowhead",
+    "namePt": "Ponta de flecha",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)274",
     "nameEn": "Artichoke",
     "namePt": "Alcachofra",
@@ -210,6 +274,14 @@
     "price": 350
   },
   {
+    "id": "(O)685",
+    "nameEn": "Bait (item)",
+    "namePt": "Isca (item)",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)SkillBook_1",
     "nameEn": "Bait And Bobber",
     "namePt": "Isca e o Anzol",
@@ -246,6 +318,46 @@
     ],
     "category": "cooking",
     "price": 260
+  },
+  {
+    "id": "(O)691",
+    "nameEn": "Barbed Hook",
+    "namePt": "Anzol farpado",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)540",
+    "nameEn": "Baryte",
+    "namePt": "Barita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)570",
+    "nameEn": "Basalt",
+    "namePt": "Basalto",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)368",
+    "nameEn": "Basic Fertilizer",
+    "namePt": "Fertilizante básico",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)370",
+    "nameEn": "Basic Retaining Soil",
+    "namePt": "Solo retentor",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)BasiliskPaw",
@@ -339,6 +451,14 @@
       "Oasis"
     ],
     "category": "seed",
+    "price": null
+  },
+  {
+    "id": "(O)539",
+    "nameEn": "Bixite",
+    "namePt": "Bixbita",
+    "sources": [],
+    "category": "other",
     "price": null
   },
   {
@@ -452,6 +572,14 @@
     "price": null
   },
   {
+    "id": "(O)287",
+    "nameEn": "Bomb",
+    "namePt": "Bomba",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)119",
     "nameEn": "Bone Flute",
     "namePt": "Flauta de ossos",
@@ -512,9 +640,17 @@
     "price": 45
   },
   {
+    "id": "(O)293",
+    "nameEn": "Brick Floor",
+    "namePt": "Piso de tijolo",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)Broccoli",
     "nameEn": "Broccoli",
-    "namePt": null,
+    "namePt": "Brócolis",
     "sources": [
       "Fall",
       "Farming"
@@ -525,7 +661,7 @@
   {
     "id": "(O)BroccoliSeeds",
     "nameEn": "Broccoli Seeds",
-    "namePt": null,
+    "namePt": "Sementes de Brócolis",
     "sources": [],
     "category": "seed",
     "price": null
@@ -542,12 +678,28 @@
     "price": null
   },
   {
+    "id": "(O)180",
+    "nameEn": "Brown Egg",
+    "namePt": "Ovo",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)618",
     "nameEn": "Bruschetta",
     "namePt": "Brusqueta",
     "sources": [],
     "category": "cooking",
     "price": 210
+  },
+  {
+    "id": "(O)684",
+    "nameEn": "Bug Meat",
+    "namePt": "Carne de inseto",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)874",
@@ -596,6 +748,14 @@
     "price": null
   },
   {
+    "id": "(O)542",
+    "nameEn": "Calcite",
+    "namePt": "Calcita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)142",
     "nameEn": "Carp",
     "namePt": "Carpa",
@@ -625,7 +785,7 @@
   {
     "id": "(O)Carrot",
     "nameEn": "Carrot",
-    "namePt": null,
+    "namePt": "Cenoura",
     "sources": [
       "Farming",
       "Spring"
@@ -636,7 +796,7 @@
   {
     "id": "(O)CarrotSeeds",
     "nameEn": "Carrot Seeds",
-    "namePt": null,
+    "namePt": "Sementes de Cenoura",
     "sources": [],
     "category": "seed",
     "price": null
@@ -708,6 +868,14 @@
     "price": null
   },
   {
+    "id": "(O)566",
+    "nameEn": "Celestine",
+    "namePt": "Celestina",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)281",
     "nameEn": "Chanterelle",
     "namePt": "Cantarelo",
@@ -764,6 +932,38 @@
       "Spring",
       "The Cave"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)286",
+    "nameEn": "Cherry Bomb",
+    "namePt": "Bombinha",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)105",
+    "nameEn": "Chewing Stick",
+    "namePt": "Palito para Mascar",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)113",
+    "nameEn": "Chicken Statue",
+    "namePt": "Estátua de galinha",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)100",
+    "nameEn": "Chipped Amphora",
+    "namePt": "Ânfora quebrada",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -853,6 +1053,14 @@
     "sources": [
       "Mining"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)411",
+    "nameEn": "Cobblestone Path",
+    "namePt": "Caminho Arredondado de Pedra",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -1004,6 +1212,14 @@
     "price": null
   },
   {
+    "id": "(O)695",
+    "nameEn": "Cork Bobber",
+    "namePt": "Boia de cortiça",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)270",
     "nameEn": "Corn",
     "namePt": "Milho",
@@ -1144,6 +1360,14 @@
     "price": null
   },
   {
+    "id": "(O)333",
+    "nameEn": "Crystal Floor",
+    "namePt": "Piso de cristal",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)414",
     "nameEn": "Crystal Fruit",
     "namePt": "Fruta de cristal",
@@ -1153,6 +1377,14 @@
       "The Mines",
       "Winter"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)409",
+    "nameEn": "Crystal Path",
+    "namePt": "Caminho de cristal",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -1191,9 +1423,25 @@
     "price": null
   },
   {
+    "id": "(O)919",
+    "nameEn": "Deluxe Fertilizer",
+    "namePt": "Fertilizante Premium",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)920",
+    "nameEn": "Deluxe Retaining Soil",
+    "namePt": "Solo Retentor Premium",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)466",
     "nameEn": "Deluxe Speed-Gro",
-    "namePt": null,
+    "namePt": "Solo Foliar Premium",
     "sources": [],
     "category": "other",
     "price": null
@@ -1240,6 +1488,14 @@
     "price": 220
   },
   {
+    "id": "(O)543",
+    "nameEn": "Dolomite",
+    "namePt": "Dolomita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)704",
     "nameEn": "Dorado",
     "namePt": "Dourado",
@@ -1267,6 +1523,14 @@
     "id": "(O)687",
     "nameEn": "Dressed Spinner",
     "namePt": "Isca artificial",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)116",
+    "nameEn": "Dried Starfish",
+    "namePt": "Estrela-do-mar ressecada",
     "sources": [],
     "category": "other",
     "price": null
@@ -1448,6 +1712,14 @@
     "price": null
   },
   {
+    "id": "(O)104",
+    "nameEn": "Elvish Jewelry",
+    "namePt": "Joias Élficas",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)60",
     "nameEn": "Emerald",
     "namePt": "Esmeralda",
@@ -1474,6 +1746,14 @@
     ],
     "category": "cooking",
     "price": 125
+  },
+  {
+    "id": "(O)544",
+    "nameEn": "Esperite",
+    "namePt": "Esperita",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)441",
@@ -1524,6 +1804,14 @@
     "price": null
   },
   {
+    "id": "(O)577",
+    "nameEn": "Fairy Stone",
+    "namePt": "Pedra de fada",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)497",
     "nameEn": "Fall Seeds",
     "namePt": "Sementes de outono",
@@ -1540,6 +1828,22 @@
     ],
     "category": "cooking",
     "price": 150
+  },
+  {
+    "id": "(O)771",
+    "nameEn": "Fiber",
+    "namePt": "Fibra",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)885",
+    "nameEn": "Fiber Seeds",
+    "namePt": "Sementes de Fibra",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)259",
@@ -1572,6 +1876,14 @@
     "sources": [
       "Crafting"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)565",
+    "nameEn": "Fire Opal",
+    "namePt": "Opala de fogo",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -1621,6 +1933,14 @@
     ],
     "category": "fish",
     "price": 100
+  },
+  {
+    "id": "(O)545",
+    "nameEn": "Fluorapatite",
+    "namePt": "Fluorapatita",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)464",
@@ -1746,6 +2066,30 @@
     "price": null
   },
   {
+    "id": "(O)325",
+    "nameEn": "Gate",
+    "namePt": "Portão",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)546",
+    "nameEn": "Geminite",
+    "namePt": "Geminita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)561",
+    "nameEn": "Ghost Crystal",
+    "namePt": "Cristal-fantasma",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)156",
     "nameEn": "Ghostfish",
     "namePt": "Peixe-fantasma",
@@ -1802,6 +2146,14 @@
     "price": 1000
   },
   {
+    "id": "(O)118",
+    "nameEn": "Glass Shards",
+    "namePt": "Cacos de vidro",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)208",
     "nameEn": "Glazed Yams",
     "namePt": "Inhames com cobertura",
@@ -1815,6 +2167,14 @@
     "id": "(O)517",
     "nameEn": "Glow Ring",
     "namePt": "Anel brilhante",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)888",
+    "nameEn": "Glowstone Ring",
+    "namePt": "Anel de Pedra Luminosa",
     "sources": [],
     "category": "other",
     "price": null
@@ -1881,9 +2241,33 @@
     "price": null
   },
   {
+    "id": "(O)124",
+    "nameEn": "Golden Mask",
+    "namePt": "Máscara dourada",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)373",
     "nameEn": "Golden Pumpkin",
     "namePt": "Abóbora dourada",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)125",
+    "nameEn": "Golden Relic",
+    "namePt": "Relíquia dourada",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)569",
+    "nameEn": "Granite",
+    "namePt": "Granito",
     "sources": [],
     "category": "other",
     "price": null
@@ -1921,6 +2305,14 @@
     "price": null
   },
   {
+    "id": "(O)407",
+    "nameEn": "Gravel Path",
+    "namePt": "Caminho de cascalho",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)153",
     "nameEn": "Green Algae",
     "namePt": "Algas Verdes",
@@ -1939,14 +2331,6 @@
     ],
     "category": "crop",
     "price": 40
-  },
-  {
-    "id": "(O)413",
-    "nameEn": "Green Slime Egg",
-    "namePt": "Ovo de gosma",
-    "sources": [],
-    "category": "other",
-    "price": null
   },
   {
     "id": "(O)614",
@@ -1988,6 +2372,14 @@
     "price": null
   },
   {
+    "id": "(O)298",
+    "nameEn": "Hardwood Fence",
+    "namePt": "Cerca de madeira de lei",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)210",
     "nameEn": "Hashbrowns",
     "namePt": "Batata-palha",
@@ -2025,6 +2417,22 @@
     "id": "(BC)104",
     "nameEn": "Heater",
     "namePt": "Aquecedor",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)547",
+    "nameEn": "Helvite",
+    "namePt": "Helvita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)573",
+    "nameEn": "Hematite",
+    "namePt": "Hematita",
     "sources": [],
     "category": "other",
     "price": null
@@ -2131,6 +2539,14 @@
     "price": 500
   },
   {
+    "id": "(O)527",
+    "nameEn": "Iridium Band",
+    "namePt": "Anel de irídio",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)337",
     "nameEn": "Iridium Bar",
     "namePt": "Barra de irídio",
@@ -2151,6 +2567,14 @@
     "price": null
   },
   {
+    "id": "(O)645",
+    "nameEn": "Iridium Sprinkler",
+    "namePt": "Aspersor de irídio",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)335",
     "nameEn": "Iron Bar",
     "namePt": "Barra de ferro",
@@ -2159,6 +2583,14 @@
       "Furnace",
       "Iron Ore"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)324",
+    "nameEn": "Iron Fence",
+    "namePt": "Cerca de ferro",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -2199,6 +2631,30 @@
     "price": null
   },
   {
+    "id": "(O)549",
+    "nameEn": "Jagoite",
+    "namePt": "Jagoíta",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)548",
+    "nameEn": "Jamborite",
+    "namePt": "Jamborita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)563",
+    "nameEn": "Jasper",
+    "namePt": "Jaspe",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)429",
     "nameEn": "Jazz Seeds",
     "namePt": "Sementes de Jasmim-azul",
@@ -2234,6 +2690,14 @@
     "price": null
   },
   {
+    "id": "(O)350",
+    "nameEn": "Juice",
+    "namePt": "Suco",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)250",
     "nameEn": "Kale",
     "namePt": "Couve",
@@ -2259,6 +2723,14 @@
     "id": "(BC)12",
     "nameEn": "Keg",
     "namePt": "Barril",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)550",
+    "nameEn": "Kyanite",
+    "namePt": "Cianita",
     "sources": [],
     "category": "other",
     "price": null
@@ -2389,6 +2861,14 @@
     "price": null
   },
   {
+    "id": "(O)571",
+    "nameEn": "Limestone",
+    "namePt": "Calcário",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)707",
     "nameEn": "Lingcod",
     "namePt": "Ófis",
@@ -2442,6 +2922,22 @@
     "price": 250
   },
   {
+    "id": "(O)551",
+    "nameEn": "Lunarite",
+    "namePt": "Lunarita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)908",
+    "nameEn": "Magic Bait",
+    "namePt": "Isca Mágica",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)279",
     "nameEn": "Magic Rock Candy",
     "namePt": "Doce-Pedra Mágico",
@@ -2461,6 +2957,14 @@
     "price": null
   },
   {
+    "id": "(O)703",
+    "nameEn": "Magnet",
+    "namePt": "Ímã",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)228",
     "nameEn": "Maki Roll",
     "namePt": "Rolinhos de arroz",
@@ -2471,6 +2975,14 @@
     ],
     "category": "cooking",
     "price": 220
+  },
+  {
+    "id": "(O)552",
+    "nameEn": "Malachite",
+    "namePt": "Malachita",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)834",
@@ -2514,6 +3026,14 @@
     "price": null
   },
   {
+    "id": "(O)567",
+    "nameEn": "Marble",
+    "namePt": "Mármore",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)306",
     "nameEn": "Mayonnaise",
     "namePt": "Maionese",
@@ -2530,6 +3050,14 @@
     "sources": [
       "Keg"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)288",
+    "nameEn": "Mega Bomb",
+    "namePt": "Megabomba",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -2677,6 +3205,14 @@
     "price": 900
   },
   {
+    "id": "(O)574",
+    "nameEn": "Mudstone",
+    "namePt": "Lamito",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)351",
     "nameEn": "Muscle Remedy",
     "namePt": null,
@@ -2708,6 +3244,14 @@
     "price": 1000
   },
   {
+    "id": "(O)586",
+    "nameEn": "Nautilus Fossil",
+    "namePt": "Fóssil de náutilo",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)392",
     "nameEn": "Nautilus Shell",
     "namePt": "Concha de náutilo",
@@ -2719,6 +3263,22 @@
       "The Beach",
       "Winter"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)555",
+    "nameEn": "Nekoite",
+    "namePt": "Necoíta",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)553",
+    "nameEn": "Neptunite",
+    "namePt": "Netunita",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -2742,6 +3302,14 @@
       "Magma Geode",
       "Omni Geode"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)560",
+    "nameEn": "Ocean Stone",
+    "namePt": "Pedra do Oceano",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -2797,6 +3365,14 @@
     "price": null
   },
   {
+    "id": "(O)564",
+    "nameEn": "Opal",
+    "namePt": "Opala",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)635",
     "nameEn": "Orange",
     "namePt": "Laranja",
@@ -2806,6 +3382,22 @@
       "Summer",
       "The Cave"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)106",
+    "nameEn": "Ornamental Fan",
+    "namePt": "Leque ornamental",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)556",
+    "nameEn": "Orpiment",
+    "namePt": "Auripigmento",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -2850,6 +3442,14 @@
     ],
     "category": "cooking",
     "price": 150
+  },
+  {
+    "id": "(O)588",
+    "nameEn": "Palm Fossil",
+    "namePt": "Fóssil de Palma",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)211",
@@ -2969,6 +3569,14 @@
     ],
     "category": "fish",
     "price": 20
+  },
+  {
+    "id": "(O)557",
+    "nameEn": "Petrified Slime",
+    "namePt": "Gosma petrificada",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)342",
@@ -3166,6 +3774,62 @@
     "price": null
   },
   {
+    "id": "(O)120",
+    "nameEn": "Prehistoric Handaxe",
+    "namePt": "Biface pré-histórico",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)583",
+    "nameEn": "Prehistoric Rib",
+    "namePt": "Costela pré-história",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)579",
+    "nameEn": "Prehistoric Scapula",
+    "namePt": "Escápula pré-histórica",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)581",
+    "nameEn": "Prehistoric Skull",
+    "namePt": "Caveira pré-histórica",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)580",
+    "nameEn": "Prehistoric Tibia",
+    "namePt": "Tíbia pré-histórica",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)115",
+    "nameEn": "Prehistoric Tool",
+    "namePt": "Ferramenta pré-histórica",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)584",
+    "nameEn": "Prehistoric Vertebra",
+    "namePt": "Vértebra pré-histórica",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(BC)15",
     "nameEn": "Preserves Jar",
     "namePt": "Jarra de conserva",
@@ -3265,6 +3929,14 @@
     "price": null
   },
   {
+    "id": "(O)559",
+    "nameEn": "Pyrite",
+    "namePt": "Pirita",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)889",
     "nameEn": "Qi Fruit",
     "namePt": "Fruta Qi",
@@ -3281,9 +3953,25 @@
     "price": null
   },
   {
+    "id": "(O)877",
+    "nameEn": "Quality Bobber",
+    "namePt": "Boia de Qualidade",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)369",
     "nameEn": "Quality Fertilizer",
     "namePt": "Fertilizante de qualidade",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)371",
+    "nameEn": "Quality Retaining Soil",
+    "namePt": "Solo retentor de qualidade",
     "sources": [],
     "category": "other",
     "price": null
@@ -3423,6 +4111,14 @@
     "sources": [
       "Dehydrator"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)108",
+    "nameEn": "Rare Disc",
+    "namePt": "Disco raro",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -3596,6 +4292,14 @@
     "price": null
   },
   {
+    "id": "(O)524",
+    "nameEn": "Ring of Yoba",
+    "namePt": "Anel de Ioba",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)607",
     "nameEn": "Roasted Hazelnuts",
     "namePt": "Avelãs torradas",
@@ -3630,6 +4334,38 @@
     "sources": [
       "Mining"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)840",
+    "nameEn": "Rustic Plank Floor",
+    "namePt": "Piso Rústico de Tábuas",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)112",
+    "nameEn": "Rusty Cog",
+    "namePt": "Engrenagem velha",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)110",
+    "nameEn": "Rusty Spoon",
+    "namePt": "Colher enferrujada",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)111",
+    "nameEn": "Rusty Spur",
+    "namePt": "Esporão enferrujado",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -3688,6 +4424,14 @@
     ],
     "category": "fish",
     "price": 75
+  },
+  {
+    "id": "(O)568",
+    "nameEn": "Sandstone",
+    "namePt": "Arenito",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)92",
@@ -3828,6 +4572,30 @@
     "price": 160
   },
   {
+    "id": "(O)582",
+    "nameEn": "Skeletal Hand",
+    "namePt": "Mão de esqueleto",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)585",
+    "nameEn": "Skeletal Tail",
+    "namePt": "Esqueleto de cauda",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)576",
+    "nameEn": "Slate",
+    "namePt": "Ardósia",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)766",
     "nameEn": "Slime",
     "namePt": "Gosma",
@@ -3892,6 +4660,14 @@
       "Hoes",
       "Winter"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)572",
+    "nameEn": "Soapstone",
+    "namePt": "Pedra-sabão",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -3979,6 +4755,14 @@
     "price": 175
   },
   {
+    "id": "(O)686",
+    "nameEn": "Spinner",
+    "namePt": "Anzol Giratório",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)799",
     "nameEn": "Spook Fish",
     "namePt": "Peixe Assustador",
@@ -4005,6 +4789,14 @@
     "id": "(O)495",
     "nameEn": "Spring Seeds",
     "namePt": "Sementes de primavera",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)599",
+    "nameEn": "Sprinkler",
+    "namePt": "Aspersor",
     "sources": [],
     "category": "other",
     "price": null
@@ -4041,6 +4833,14 @@
     "price": 150
   },
   {
+    "id": "(O)578",
+    "nameEn": "Star Shards",
+    "namePt": "Fragmentos de estrela",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)SkillBook_0",
     "nameEn": "Stardew Valley Almanac",
     "namePt": "Almanaque do Vale do Orvalho",
@@ -4069,6 +4869,14 @@
       "Oasis"
     ],
     "category": "seed",
+    "price": null
+  },
+  {
+    "id": "(O)415",
+    "nameEn": "Stepping Stone Path",
+    "namePt": "Caminho de Pedras Polidas",
+    "sources": [],
+    "category": "other",
     "price": null
   },
   {
@@ -4104,6 +4912,30 @@
     "price": null
   },
   {
+    "id": "(O)323",
+    "nameEn": "Stone Fence",
+    "namePt": "Cerca de Pedra",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)329",
+    "nameEn": "Stone Floor",
+    "namePt": "Piso de pedra",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)841",
+    "nameEn": "Stone Walkway Floor",
+    "namePt": "Piso Passarela de Pedra",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)158",
     "nameEn": "Stonefish",
     "namePt": "Peixe-pedra",
@@ -4131,6 +4963,24 @@
     "sources": [
       "Artifacts"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)127",
+    "nameEn": "Strange Doll (yellow)",
+    "namePt": "Boneco estranho (amarelo)",
+    "sources": [
+      "Artifacts"
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)401",
+    "nameEn": "Straw Floor",
+    "namePt": "Piso de palha",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -4164,6 +5014,14 @@
     ],
     "category": "cooking",
     "price": 165
+  },
+  {
+    "id": "(O)525",
+    "nameEn": "Sturdy Ring",
+    "namePt": "Anel duro",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)698",
@@ -4356,6 +5214,14 @@
     "price": null
   },
   {
+    "id": "(O)251",
+    "nameEn": "Tea Sapling",
+    "namePt": "Broto de Chá",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)341",
     "nameEn": "Tea Set",
     "namePt": "Conjunto de chá",
@@ -4370,6 +5236,22 @@
     "sources": [
       "Books"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)839",
+    "nameEn": "Thorns Ring",
+    "namePt": "Anel de Espinhos",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)558",
+    "nameEn": "Thunder Egg",
+    "namePt": "Ovo-trovão",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -4475,6 +5357,14 @@
     "price": 50
   },
   {
+    "id": "(O)694",
+    "nameEn": "Trap Bobber",
+    "namePt": "Boia-armadilha",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)166",
     "nameEn": "Treasure Chest",
     "namePt": "Baú do tesouro",
@@ -4485,6 +5375,30 @@
       "Secret Notes",
       "SquidFest"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)693",
+    "nameEn": "Treasure Hunter",
+    "namePt": "Caça ao tesouro",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)805",
+    "nameEn": "Tree Fertilizer",
+    "namePt": "Fertilizante de Árvore",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)589",
+    "nameEn": "Trilobite",
+    "namePt": "Trilobita",
+    "sources": [],
     "category": "other",
     "price": null
   },
@@ -4712,6 +5626,22 @@
     "price": null
   },
   {
+    "id": "(O)521",
+    "nameEn": "Warrior Ring",
+    "namePt": "Anel de guerreiro",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)331",
+    "nameEn": "Weathered Floor",
+    "namePt": "Piso desgastado",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
     "id": "(O)262",
     "nameEn": "Wheat",
     "namePt": "Trigo",
@@ -4828,6 +5758,30 @@
       "Carpenter's Shop",
       "Trees"
     ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)322",
+    "nameEn": "Wood Fence",
+    "namePt": "Cerca de madeira",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)328",
+    "nameEn": "Wood Floor",
+    "namePt": "Piso de madeira",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)405",
+    "nameEn": "Wood Path",
+    "namePt": "Caminho de madeira",
+    "sources": [],
     "category": "other",
     "price": null
   },

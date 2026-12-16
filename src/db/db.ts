@@ -73,13 +73,17 @@ export interface Note {
 }
 
 /**
- * Coleções: peixes pescados (por jogador) agora; museu, enviados e receitas na Fase 4.
+ * Coleções e contadores (Fase 3 e 4). itemId é a key da coleção (src/data/.../collections.json)
+ * ou, nos contadores, o nome do contador ("obelisks", "skill:farming"...).
  * playerId 0 = da fazenda (o IndexedDB não aceita null em chave composta).
  */
+export type CollectionKind = "fish" | "shipped" | "cooked" | "crafted" | "museum" | "farmStat" | "playerStat";
+export const COLLECTION_KINDS: readonly CollectionKind[] = ["fish", "shipped", "cooked", "crafted", "museum", "farmStat", "playerStat"];
+
 export interface CollectionEntry {
   farmId: number;
   playerId: number;
-  kind: "fish" | "shipped" | "recipe" | "museum";
+  kind: CollectionKind;
   itemId: string;
   quantity: number;
 }

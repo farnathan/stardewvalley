@@ -18,6 +18,12 @@ npm run data -- --refresh    # busca tudo de novo na wiki
 bloqueia o `fetch` do Node. O relatório sai em [scripts/report.md](scripts/report.md) e as
 correções à mão ficam em [scripts/overrides.json](scripts/overrides.json).
 
+## Progresso e backup
+
+Todo o progresso fica no navegador (IndexedDB). Em Configurações → Backup dá para salvar um
+arquivo JSON ou gerar um link/QR code que leva o progresso para outro aparelho (o backup vai
+comprimido no fragmento `#backup=` da URL e não passa por servidor).
+
 ## Publicação
 
 Cada push no branch padrão publica no GitHub Pages

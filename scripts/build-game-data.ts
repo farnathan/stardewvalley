@@ -38,6 +38,7 @@ import {
 import { ptTitles, wikitext } from "./lib/wiki.ts";
 import { buildCrops, buildFertilizers } from "./sources/crops.ts";
 import { buildFish } from "./sources/fish.ts";
+import { buildCollections } from "./sources/collections.ts";
 import { buildRecipes } from "./sources/recipes.ts";
 import { allTables, plain, section, sections, season, SEASONS, slug, tables, to24h, type Season } from "./lib/wikitext.ts";
 
@@ -87,6 +88,8 @@ async function loadItemIds() {
     if (!m) continue;
     const alts = m[1].split("|").map((a) => a.trim());
     if (alts.length < 2 || !/^\d+$/.test(alts[0])) continue;
+    // "|126|127|strange doll|...": dois IDs numa linha não dá para parear com os nomes; vai para overrides
+    if (/^\d+$/.test(alts[1])) continue;
     const id = `(O)${alts[0]}`;
     for (const name of alts.slice(1)) {
       if (!idByName.has(name)) idByName.set(name, id);
@@ -592,6 +595,8 @@ function composeLocationPt(l: { key: string; labelEn: string; page: string | nul
 
 // ---------------------------------------------------------------- main
 
+const missingCollectionPt = new Set<string>();
+
 async function main() {
   await loadItemIds();
   const villagersRaw = await buildVillagers();
@@ -704,8 +709,32 @@ async function main() {
     recipesRaw.push({ id: r.id, itemId: id, type: "cooking", ingredients: ingredients.filter((i) => i.itemId || i.labelPt), unlocks });
   }
 
+  // ---- coleções e Perfeição (Fase 4)
+  const rawCollections = await buildCollections();
+  const collectionLists = {
+    shipped: rawCollections.shipped,
+    fish: rawCollections.fish,
+    artifacts: rawCollections.artifacts,
+    minerals: rawCollections.minerals,
+    cooking: rawCollections.cooking,
+    crafting: rawCollections.crafting,
+  };
+  const collectionIds = Object.fromEntries(
+    Object.entries(collectionLists).map(([k, names]) => [k, names.map((n) => ({ nameEn: n, itemId: itemId(n, `coleção ${k}`) }))]),
+  ) as Record<keyof typeof collectionLists, { nameEn: string; itemId: string | null }[]>;
+  const expected: Record<string, number | undefined> = {
+    shipped: rawCollections.perfection.find((c) => c.id === "shipped")?.total,
+    fish: rawCollections.perfection.find((c) => c.id === "fish")?.total,
+    cooking: rawCollections.perfection.find((c) => c.id === "cooking")?.total,
+    crafting: rawCollections.perfection.find((c) => c.id === "crafting")?.total,
+  };
+  for (const [k, total] of Object.entries(expected))
+    if (total !== undefined && collectionLists[k as keyof typeof collectionLists].length !== total)
+      warn(`Coleção ${k}: ${collectionLists[k as keyof typeof collectionLists].length} itens, a Perfeição pede ${total}`);
+
   // nomes em português
   const pt = await ptTitles([
+    ...Object.values(collectionLists).flat(),
     ...villagersRaw.map((v) => v.nameEn),
     ...festivalsRaw.map((f) => f.nameEn),
     ...festivalsRaw.flatMap((f) => [f.location, `The ${f.location}`]),
@@ -784,7 +813,30 @@ async function main() {
     source: "Stardew Valley Wiki (stardewvalleywiki.com, pt.stardewvalleywiki.com)",
     license: "CC BY-NC-SA 3.0",
   };
-  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, pageNames, meta };
+  const itemPt = new Map(items.map((i) => [i.id, i.namePt]));
+  const toEntries = (list: { nameEn: string; itemId: string | null }[]) =>
+    list.map((e) => ({
+      key: e.itemId ?? `name:${slug(e.nameEn)}`,
+      itemId: e.itemId,
+      nameEn: e.nameEn,
+      namePt: (e.itemId ? itemPt.get(e.itemId) : null) ?? overrides.itemNamesPt[`name:${slug(e.nameEn)}`] ?? pt.get(e.nameEn) ?? null,
+    }));
+  const collections = {
+    shipped: toEntries(collectionIds.shipped),
+    fish: toEntries(collectionIds.fish),
+    museum: { artifacts: toEntries(collectionIds.artifacts), minerals: toEntries(collectionIds.minerals) },
+    cooking: toEntries(collectionIds.cooking),
+    crafting: toEntries(collectionIds.crafting),
+  };
+  for (const [k, list] of Object.entries({ ...collections, ...collections.museum })) {
+    if (!Array.isArray(list)) continue;
+    const keys = list.map((e) => e.key);
+    if (new Set(keys).size !== keys.length) warn(`Coleção ${k}: itens repetidos`);
+    for (const e of list) if (!e.namePt) missingCollectionPt.add(`${k}: ${e.nameEn}`);
+  }
+  const perfection = rawCollections.perfection;
+
+  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, pageNames, collections, perfection, meta };
 
   // validação: nada é gravado se algo não bater com o schema
   const errors: string[] = [];
@@ -799,6 +851,7 @@ async function main() {
   }
 
   const missingPt = [
+    ...[...missingCollectionPt].map((x) => `coleção ${x}`),
     ...items.filter((i) => !i.namePt).map((i) => `item ${i.id} ${i.nameEn}`),
     ...festivals.filter((f) => !f.namePt).map((f) => `festival ${f.id} ${f.nameEn}`),
     ...bundles.bundles.filter((b) => !b.namePt).map((b) => `pacote ${b.id} ${b.nameEn}`),
@@ -828,6 +881,8 @@ async function main() {
     fish: "fish.json",
     recipes: "recipes.json",
     pageNames: "page-names.json",
+    collections: "collections.json",
+    perfection: "perfection.json",
     meta: "meta.json",
   };
   for (const [key, file] of Object.entries(names))

@@ -11,7 +11,7 @@ import {
 } from "../lib/calendar.ts";
 import type { Bundle, Villager } from "../data/schema.ts";
 import { bundleStatus, fillBundle, toggleDelivered } from "../lib/bundles.ts";
-import { MAX_PLAYERS, PLAYER_COLORS, progressOwner } from "../lib/coop.ts";
+import { MAX_PLAYERS, PLAYER_COLORS, progressOwner, type Tracked } from "../lib/coop.ts";
 import { clampHearts, giveGift, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
 import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type Player, type Settings } from "./db.ts";
@@ -353,7 +353,15 @@ export async function deleteNote(noteId: number, db: CompanionDB = defaultDb): P
 
 // ---------------------------------------------------------------- coleções
 
-const COLLECTION_SCOPE = { fish: "fish", shipped: "shipped", recipe: "recipes", museum: "museum" } as const;
+const COLLECTION_SCOPE = {
+  fish: "fish",
+  shipped: "shipped",
+  cooked: "recipes",
+  crafted: "recipes",
+  museum: "museum",
+  farmStat: "farmStats",
+  playerStat: "playerStats",
+} as const satisfies Record<CollectionEntry["kind"], Tracked>;
 
 /** Toque num item da coleção: marca ou desmarca (peixe pescado vai para o jogador ativo). */
 export async function toggleCollected(
@@ -373,4 +381,20 @@ export async function toggleCollected(
     await db.collections.put({ farmId, playerId: owner, kind, itemId, quantity: 1 });
     return true;
   });
+}
+
+/** Contador (obeliscos, nível de habilidade, Frutas-estrela...): grava o valor; 0 apaga. */
+export async function setStat(
+  farmId: number,
+  activePlayerId: number | null,
+  kind: "farmStat" | "playerStat",
+  key: string,
+  value: number,
+  db: CompanionDB = defaultDb,
+): Promise<void> {
+  const owner = progressOwner(COLLECTION_SCOPE[kind], activePlayerId) ?? FARM_OWNER;
+  const k: [number, number, string, string] = [farmId, owner, kind, key];
+  const v = Math.max(0, Math.round(value));
+  if (v === 0) await db.collections.delete(k);
+  else await db.collections.put({ farmId, playerId: owner, kind, itemId: key, quantity: v });
 }

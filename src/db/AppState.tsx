@@ -23,6 +23,8 @@ export interface AppState {
   notes: Note[];
   /** Coleções do jogador ativo e da fazenda: kind -> itemIds marcados. */
   collected: ReadonlyMap<CollectionEntry["kind"], ReadonlySet<string>>;
+  /** Contadores do jogador ativo e da fazenda: "playerStat|skill:farming" -> 7. */
+  quantities: ReadonlyMap<string, number>;
 }
 
 const Ctx = createContext<AppState | null>(null);
@@ -58,7 +60,9 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     if (!state) return null;
     const { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections } = state;
     const collected = new Map<CollectionEntry["kind"], Set<string>>();
+    const quantities = new Map<string, number>();
     for (const c of collections) {
+      quantities.set(`${c.kind}|${c.itemId}`, c.quantity);
       if (!collected.has(c.kind)) collected.set(c.kind, new Set());
       collected.get(c.kind)!.add(c.itemId);
     }
@@ -73,6 +77,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       friendships: new Map(friendships.map((f) => [f.villagerId, f])),
       notes,
       collected,
+      quantities,
     };
   }, [state]);
 

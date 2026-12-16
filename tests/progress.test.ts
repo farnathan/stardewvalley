@@ -13,6 +13,7 @@ import {
   setDate,
   setHearts,
   toggleBundleItem,
+  setStat,
   toggleCollected,
   toggleNote,
   undoGift,
@@ -111,6 +112,23 @@ describe("peixes pescados (por jogador)", () => {
     expect((await exportBackup(db)).data.collections).toHaveLength(1);
     await removePlayer(other, db);
     expect(await db.collections.count()).toBe(0);
+  });
+});
+
+describe("contadores da Perfeição", () => {
+  it("os da fazenda não têm dono; os de jogador vão para o ativo; 0 apaga", async () => {
+    await setStat(farmId, me, "farmStat", "walnuts", 12, db);
+    expect(await db.collections.get([farmId, 0, "farmStat", "walnuts"])).toMatchObject({ quantity: 12 });
+    await setStat(farmId, me, "playerStat", "skill:farming", 7, db);
+    expect(await db.collections.get([farmId, me, "playerStat", "skill:farming"])).toMatchObject({ quantity: 7 });
+    expect(await db.collections.get([farmId, other, "playerStat", "skill:farming"])).toBeUndefined();
+    await setStat(farmId, me, "playerStat", "skill:farming", 0, db);
+    expect(await db.collections.get([farmId, me, "playerStat", "skill:farming"])).toBeUndefined();
+  });
+
+  it("museu é da fazenda: marcado por um jogador vale para todos", async () => {
+    await toggleCollected(farmId, other, "museum", "(O)96", db);
+    expect(await db.collections.get([farmId, 0, "museum", "(O)96"])).toBeTruthy();
   });
 });
 
