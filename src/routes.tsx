@@ -1,4 +1,5 @@
 import { createBrowserRouter, Link } from "react-router-dom";
+import { RouteErrorScreen } from "./components/ErrorScreens.tsx";
 import { Layout } from "./components/Layout.tsx";
 import { BundlesPage } from "./features/bundles/BundlesPage.tsx";
 import { CalendarPage } from "./features/calendar/CalendarPage.tsx";
@@ -17,6 +18,7 @@ export const router = createBrowserRouter(
   [
     {
       element: <Layout />,
+      errorElement: <RouteErrorScreen />,
       children: [
         { path: "/", element: <TodayPage /> },
         { path: "/pacotes", element: <BundlesPage /> },

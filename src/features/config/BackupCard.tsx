@@ -2,7 +2,9 @@ import { useEffect, useRef, useState } from "react";
 import { Card } from "../../components/Card.tsx";
 import { QrCode, qrMatrix } from "../../components/QrCode.tsx";
 import { useAppState } from "../../db/AppState.tsx";
-import { backupFileName, exportBackup, parseBackup, restoreBackup, type Backup } from "../../db/backup.ts";
+import { exportBackup, parseBackup, restoreBackup, type Backup } from "../../db/backup.ts";
+import { markBackupDone, saveBackupFile } from "../../db/backupFile.ts";
+import { ProtectionStatus } from "../backup/BackupReminder.tsx";
 import { backupLink, decodeFromLink, encodedFromHash, encodeForLink } from "../../lib/share.ts";
 
 const button = "min-h-12 flex-1 rounded-xl px-4 font-semibold active:scale-95";
@@ -44,37 +46,22 @@ export function BackupCard() {
     if (navigator.share) {
       try {
         await navigator.share({ title: "Backup do Stardew Companion", url: link.url });
+        markBackupDone();
         return;
       } catch (e) {
         if ((e as DOMException).name === "AbortError") return;
       }
     }
     await navigator.clipboard?.writeText(link.url);
+    markBackupDone();
     setMessage({ tone: "ok", text: "Link copiado." });
   }
 
   async function save() {
     setMessage(null);
-    const backup = await exportBackup();
-    const name = backupFileName(farm.name);
-    const file = new File([JSON.stringify(backup, null, 2)], name, { type: "application/json" });
-    // No celular, a folha de compartilhar permite salvar em Arquivos ou mandar para outro aparelho.
-    if (navigator.canShare?.({ files: [file] })) {
-      try {
-        await navigator.share({ files: [file], title: "Backup do Stardew Companion" });
-        setMessage({ tone: "ok", text: "Backup pronto." });
-        return;
-      } catch (e) {
-        if ((e as DOMException).name === "AbortError") return;
-      }
-    }
-    const url = URL.createObjectURL(file);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = name;
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(url), 10_000);
-    setMessage({ tone: "ok", text: `Backup salvo como ${name}.` });
+    const { result, fileName } = await saveBackupFile(farm.name);
+    if (result === "shared") setMessage({ tone: "ok", text: "Backup pronto." });
+    if (result === "downloaded") setMessage({ tone: "ok", text: `Backup salvo como ${fileName}.` });
   }
 
   async function restore(file: File) {
@@ -94,6 +81,7 @@ export function BackupCard() {
     )
       return;
     await restoreBackup(parsed.backup);
+    markBackupDone();
     setMessage({ tone: "ok", text: "Backup restaurado." });
   }
 
@@ -111,6 +99,7 @@ export function BackupCard() {
           className={`${button} bg-leaf text-cream`}
           onClick={async () => {
             await restoreBackup(incoming);
+            markBackupDone();
             setIncoming(null);
             clearHash();
             setMessage({ tone: "ok", text: "Backup do link restaurado." });
@@ -135,6 +124,7 @@ export function BackupCard() {
   return (
     <Card title="Backup">
       {incomingSummary}
+      <ProtectionStatus />
       <p className="mb-3 text-xs text-soil-light">
         Seu progresso fica só neste navegador. Salve um backup de vez em quando: limpar os dados do navegador apaga tudo. O
         arquivo também serve para levar o progresso para outro aparelho.

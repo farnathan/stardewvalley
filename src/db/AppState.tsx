@@ -3,7 +3,9 @@
  * qualquer marcação atualiza as telas sozinha, sem biblioteca de estado.
  */
 import { useLiveQuery } from "dexie-react-hooks";
-import { createContext, useContext, useEffect, useMemo, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { DatabaseErrorScreen } from "../components/ErrorScreens.tsx";
+import { trackChanges } from "./changeTracking.ts";
 import type { SpoilerContext } from "../lib/spoilers.ts";
 import { ensureSetup } from "./actions.ts";
 import { db, FARM_OWNER, type BundleProgress, type CollectionEntry, type Farm, type Friendship, type Note, type Player, type Settings } from "./db.ts";
@@ -29,9 +31,24 @@ export interface AppState {
 
 const Ctx = createContext<AppState | null>(null);
 
+let tracking = false;
+
 export function AppStateProvider({ children }: { children: ReactNode }) {
+  const [error, setError] = useState<unknown>(null);
   useEffect(() => {
-    void ensureSetup();
+    ensureSetup()
+      .then(() => {
+        // depois da criação da fazenda inicial: só marcações do usuário contam para o lembrete de backup
+        if (!tracking) {
+          tracking = true;
+          try {
+            trackChanges(db, localStorage);
+          } catch {
+            /* sem localStorage */
+          }
+        }
+      })
+      .catch(setError);
   }, []);
 
   const state = useLiveQuery(async () => {
@@ -81,6 +98,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     };
   }, [state]);
 
+  if (error) return <DatabaseErrorScreen error={error} />;
   if (!value) {
     return (
       <div className="flex min-h-dvh items-center justify-center bg-cream text-soil-light" role="status">

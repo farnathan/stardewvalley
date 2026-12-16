@@ -9,6 +9,7 @@ import { lastPlantingDate } from "../../lib/crops.ts";
 import type { Crop, Festival, Item, Villager } from "../../data/schema.ts";
 import { GiftChips, GiftStatus, useGifting } from "../villagers/gifting.tsx";
 import { AddNote, NoteList, useDayNotes } from "../notes/Notes.tsx";
+import { BackupReminder } from "../backup/BackupReminder.tsx";
 import { setTomorrowForecast, shiftDay } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import {
@@ -48,6 +49,8 @@ export function TodayPage() {
 
   return (
     <div className="space-y-4">
+      <BackupReminder />
+
       {/* Data do jogo */}
       <section className="overflow-hidden rounded-2xl bg-parchment shadow-sm ring-1 ring-soil/10">
         <div className={`h-2 ${SEASON_BG[date.season]}`} aria-hidden />
