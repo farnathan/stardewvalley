@@ -33,3 +33,18 @@ export const MAX_PLAYERS = 8;
 
 /** Cores para distinguir os jogadores no seletor. */
 export const PLAYER_COLORS = ["#3d7fb6", "#b5446e", "#c8642b", "#4f9d48", "#7b5ea7", "#d9a400", "#2a9d8f", "#5b3a24"];
+
+/**
+ * Dono de uma marcação: null para o que é da fazenda, o jogador ativo para o que é
+ * de cada jogador. Toda escrita de progresso passa por aqui.
+ */
+export function progressOwner(kind: Tracked, activePlayerId: number | null): number | null {
+  if (scopeOf(kind) === "farm") return null;
+  if (activePlayerId == null) throw new Error(`"${kind}" é por jogador e não há jogador ativo`);
+  return activePlayerId;
+}
+
+/** Quem vê uma marcação: as da fazenda valem para todos; as de jogador, só para o dono. */
+export function isVisibleTo(kind: Tracked, ownerPlayerId: number | null, viewerPlayerId: number | null): boolean {
+  return scopeOf(kind) === "farm" || ownerPlayerId === viewerPlayerId;
+}

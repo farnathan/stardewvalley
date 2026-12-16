@@ -5,8 +5,9 @@
  * O esquema é versionado. Para mudar uma tabela, adicione db.version(n + 1)
  * com .upgrade() que migra os dados; nunca apague o progresso do usuário.
  */
-import Dexie, { type EntityTable } from "dexie";
+import Dexie, { type EntityTable, type Table } from "dexie";
 import type { Forecasts, GameDate } from "../lib/calendar.ts";
+import type { GiftEntry } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
 
 export interface Farm {
@@ -37,10 +38,47 @@ export interface Settings {
   activePlayerId: number | null;
 }
 
+/** Pacote do Centro Comunitário (da fazenda). */
+export interface BundleProgress {
+  farmId: number;
+  bundleId: string;
+  /** Posições (índices em bundle.items) já entregues. */
+  delivered: number[];
+  /** Pacotes do cofre (ouro). */
+  paid: boolean;
+}
+
+/** Amizade de um jogador com um aldeão (por jogador). */
+export interface Friendship {
+  farmId: number;
+  playerId: number;
+  villagerId: string;
+  hearts: number;
+  /** Presentes dados, com o dia do jogo; a contagem da semana sai daqui. */
+  gifts: GiftEntry[];
+  /** Histórico de corações: dia do jogo (toIndex) e quantos corações ficou. */
+  heartsLog: { day: number; hearts: number }[];
+}
+
+/** Tarefa de um dia do jogo (da fazenda), com jogador responsável opcional. */
+export interface Note {
+  id: number;
+  farmId: number;
+  /** Dia do jogo (toIndex). */
+  day: number;
+  text: string;
+  playerId: number | null;
+  done: boolean;
+  createdAt: number;
+}
+
 export class CompanionDB extends Dexie {
   farms!: EntityTable<Farm, "id">;
   players!: EntityTable<Player, "id">;
   settings!: EntityTable<Settings, "key">;
+  bundleProgress!: Table<BundleProgress, [number, string]>;
+  friendships!: Table<Friendship, [number, number, string]>;
+  notes!: EntityTable<Note, "id">;
 
   constructor(name = "stardew-companion") {
     super(name);
@@ -49,7 +87,17 @@ export class CompanionDB extends Dexie {
       players: "++id, farmId",
       settings: "key",
     });
+    // Fase 2: tabelas novas de marcação. As da versão 1 continuam iguais,
+    // então não há dado para migrar (nenhum .upgrade() necessário).
+    this.version(2).stores({
+      bundleProgress: "[farmId+bundleId], farmId",
+      friendships: "[farmId+playerId+villagerId], farmId, playerId, [farmId+playerId]",
+      notes: "++id, farmId, [farmId+day], playerId",
+    });
   }
 }
+
+/** Versão atual do esquema (vai no backup). */
+export const SCHEMA_VERSION = 2;
 
 export const db = new CompanionDB();

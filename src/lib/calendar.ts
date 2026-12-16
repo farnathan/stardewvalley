@@ -107,7 +107,7 @@ export function birthdaysOn(d: Pick<GameDate, "season" | "day">, villagers: read
   return villagers.filter((v) => v.birthday.season === d.season && v.birthday.day === d.day);
 }
 
-export function isBirthday(v: Villager, d: Pick<GameDate, "season" | "day">): boolean {
+export function isBirthday(v: Pick<Villager, "birthday">, d: Pick<GameDate, "season" | "day">): boolean {
   return v.birthday.season === d.season && v.birthday.day === d.day;
 }
 
@@ -142,6 +142,12 @@ export function upcomingFestivals(from: GameDate, festivals: readonly Festival[]
 
 export function upcomingBirthdays(from: GameDate, villagers: readonly Villager[], limit = 1, includeToday = false) {
   return upcoming(from, (d) => birthdaysOn(d, villagers), limit, includeToday);
+}
+
+/** Próxima vez (hoje ou depois) que cai em estação+dia: usado nas notas do Calendário. */
+export function nextOccurrence(today: GameDate, d: Pick<GameDate, "season" | "day">): GameDate {
+  const sameYear = { year: today.year, season: d.season, day: d.day };
+  return toIndex(sameYear) >= toIndex(today) ? sameYear : { ...sameYear, year: today.year + 1 };
 }
 
 /** "hoje", "amanhã", "em 3 dias" */

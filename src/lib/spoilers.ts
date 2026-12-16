@@ -137,3 +137,12 @@ export function suggestedGifts(
 ): Item[] {
   return filterItems(ctx, v.gifts.love.items, itemsById).visible.slice(0, max);
 }
+
+/**
+ * O Mercado Joja abandonado (Pacote Desaparecido) só abre depois do Centro Comunitário
+ * completo; até lá a sala fica escondida.
+ */
+export function isRoomVisible(ctx: SpoilerContext, roomId: string, communityCenterDone: boolean): boolean {
+  if (!ctx.enabled) return true;
+  return roomId !== "abandoned-jojamart" || communityCenterDone;
+}

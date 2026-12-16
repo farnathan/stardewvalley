@@ -1,0 +1,183 @@
+import "fake-indexeddb/auto";
+import Dexie from "dexie";
+import { beforeEach, describe, expect, it } from "vitest";
+import { bundles as data, villagers } from "../src/data/index.ts";
+import {
+  addNote,
+  completeBundle,
+  deleteFarm,
+  ensureSetup,
+  giveGiftTo,
+  removePlayer,
+  setActivePlayer,
+  setDate,
+  setHearts,
+  toggleBundleItem,
+  toggleNote,
+  undoGift,
+} from "../src/db/actions.ts";
+import { exportBackup, parseBackup, restoreBackup } from "../src/db/backup.ts";
+import { CompanionDB } from "../src/db/db.ts";
+import { toIndex } from "../src/lib/calendar.ts";
+
+let db: CompanionDB;
+let n = 0;
+let farmId: number;
+let me: number;
+let other: number;
+beforeEach(async () => {
+  db = new CompanionDB(`progress-${n++}`);
+  await ensureSetup(db);
+  const s = (await db.settings.get("app"))!;
+  farmId = s.activeFarmId!;
+  [me, other] = (await db.players.where("farmId").equals(farmId).sortBy("order")).map((p) => p.id);
+});
+const abigail = villagers.find((v) => v.id === "abigail")!;
+const bundle = (id: string) => data.bundles.find((b) => b.id === id)!;
+
+describe("presentes por jogador (critério de aceite)", () => {
+  it("tocar em um presente marca para o jogador ativo, separado do outro jogador", async () => {
+    await setDate(farmId, { season: "fall", day: 8 }, db);
+    expect(await giveGiftTo(farmId, me, abigail, "(O)276", db)).toEqual({ ok: true });
+    expect((await db.friendships.get([farmId, me, "abigail"]))!.gifts).toHaveLength(1);
+    expect(await db.friendships.get([farmId, other, "abigail"])).toBeUndefined();
+    // o outro jogador pode dar o dele no mesmo dia
+    expect(await giveGiftTo(farmId, other, abigail, "(O)276", db)).toEqual({ ok: true });
+  });
+
+  it("terceiro presente na semana bloqueado, menos no aniversário; zera no domingo", async () => {
+    await setDate(farmId, { season: "fall", day: 8 }, db); // segunda
+    await giveGiftTo(farmId, me, abigail, "(O)276", db);
+    await setDate(farmId, { day: 9 }, db);
+    await giveGiftTo(farmId, me, abigail, "(O)276", db);
+    await setDate(farmId, { day: 10 }, db);
+    expect(await giveGiftTo(farmId, me, abigail, "(O)276", db)).toEqual({ ok: false, reason: "week" });
+    await setDate(farmId, { day: 13 }, db); // aniversário
+    expect(await giveGiftTo(farmId, me, abigail, "(O)276", db)).toEqual({ ok: true });
+    await setDate(farmId, { day: 14 }, db); // domingo
+    expect(await giveGiftTo(farmId, me, abigail, "(O)276", db)).toEqual({ ok: true });
+  });
+
+  it("um por dia; desfazer libera", async () => {
+    await giveGiftTo(farmId, me, abigail, "(O)276", db);
+    expect(await giveGiftTo(farmId, me, abigail, "(O)276", db)).toEqual({ ok: false, reason: "today" });
+    await undoGift(farmId, me, "abigail", db);
+    expect(await giveGiftTo(farmId, me, abigail, "(O)276", db)).toEqual({ ok: true });
+  });
+
+  it("sem jogador ativo não marca nada", async () => {
+    await expect(giveGiftTo(farmId, null, abigail, "(O)276", db)).rejects.toThrow();
+  });
+
+  it("corações por jogador, com histórico de um registro por dia", async () => {
+    await setHearts(farmId, me, abigail, 3, db);
+    await setHearts(farmId, me, abigail, 4, db);
+    await setHearts(farmId, me, abigail, 20, db); // limita a 14
+    const f = (await db.friendships.get([farmId, me, "abigail"]))!;
+    expect(f.hearts).toBe(14);
+    expect(f.heartsLog).toEqual([{ day: 0, hearts: 14 }]);
+    expect(await db.friendships.get([farmId, other, "abigail"])).toBeUndefined();
+  });
+});
+
+describe("pacotes da fazenda", () => {
+  it("o toque que preenche a última vaga avisa que concluiu", async () => {
+    const b = bundle("spring-foraging");
+    for (const i of [0, 1, 2]) expect((await toggleBundleItem(farmId, b, i, db)).completedNow).toBe(false);
+    expect((await toggleBundleItem(farmId, b, 3, db)).completedNow).toBe(true);
+    expect((await db.bundleProgress.get([farmId, b.id]))!.delivered).toEqual([0, 1, 2, 3]);
+  });
+
+  it("é da fazenda: trocar o jogador ativo não muda o pacote", async () => {
+    const b = bundle("crab-pot");
+    await completeBundle(farmId, b, db);
+    await setActivePlayer(other, db);
+    expect((await db.bundleProgress.get([farmId, b.id]))!.delivered).toHaveLength(5);
+  });
+});
+
+describe("notas e exclusões", () => {
+  it("notas do dia com responsável; remover o jogador deixa a nota sem responsável e apaga as amizades dele", async () => {
+    const id = (await addNote(farmId, 12, "comprar 5 sementes de morango", other, db))!;
+    expect(await addNote(farmId, 12, "   ", null, db)).toBeNull();
+    await toggleNote(id, db);
+    await setHearts(farmId, other, abigail, 2, db);
+    await removePlayer(other, db);
+    expect(await db.notes.get(id)).toMatchObject({ done: true, playerId: null, day: 12 });
+    expect(await db.friendships.where("playerId").equals(other).count()).toBe(0);
+  });
+
+  it("apagar a fazenda apaga todo o progresso dela", async () => {
+    await addNote(farmId, 0, "x", null, db);
+    await completeBundle(farmId, bundle("construction"), db);
+    await setHearts(farmId, me, abigail, 2, db);
+    await deleteFarm(farmId, db);
+    expect(await db.notes.count()).toBe(0);
+    expect(await db.bundleProgress.count()).toBe(0);
+    expect(await db.friendships.count()).toBe(0);
+  });
+});
+
+describe("backup", () => {
+  it("salvar e restaurar devolve o mesmo progresso", async () => {
+    await setDate(farmId, { season: "summer", day: 9, year: 2 }, db);
+    await completeBundle(farmId, bundle("crab-pot"), db);
+    await giveGiftTo(farmId, me, abigail, "(O)276", db);
+    await addNote(farmId, toIndex({ year: 2, season: "summer", day: 9 }), "pescar", me, db);
+    const backup = await exportBackup(db);
+
+    const other = new CompanionDB(`restore-${n++}`);
+    await ensureSetup(other);
+    const parsed = parseBackup(JSON.stringify(backup));
+    expect(parsed.ok).toBe(true);
+    if (!parsed.ok) return;
+    await restoreBackup(parsed.backup, other);
+    const again = await exportBackup(other);
+    expect(again.data).toEqual(backup.data);
+  });
+
+  it("recusa arquivos que não são backup, inválidos ou de versão mais nova", async () => {
+    expect(parseBackup("{oops").ok).toBe(false);
+    expect(parseBackup(JSON.stringify({ app: "outro" })).ok).toBe(false);
+    const backup = await exportBackup(db);
+    expect(parseBackup(JSON.stringify({ ...backup, schemaVersion: 99 })).ok).toBe(false);
+    const broken = structuredClone(backup);
+    broken.data.players[0].farmId = 999;
+    expect(parseBackup(JSON.stringify(broken))).toMatchObject({ ok: false });
+    const bad = structuredClone(backup) as any;
+    bad.data.farms[0].date.day = 40;
+    expect(parseBackup(JSON.stringify(bad)).ok).toBe(false);
+  });
+
+  it("aceita backup da versão 1 (sem as tabelas da Fase 2)", async () => {
+    const backup = await exportBackup(db);
+    const v1 = { ...backup, schemaVersion: 1, data: { farms: backup.data.farms, players: backup.data.players, settings: backup.data.settings } };
+    const parsed = parseBackup(JSON.stringify(v1));
+    expect(parsed.ok).toBe(true);
+    if (parsed.ok) expect(parsed.backup.data.notes).toEqual([]);
+  });
+});
+
+describe("migração do esquema", () => {
+  it("abrir a versão 2 sobre um banco da versão 1 mantém o progresso", async () => {
+    const name = `migration-${n++}`;
+    const v1 = new Dexie(name);
+    v1.version(1).stores({ farms: "++id", players: "++id, farmId", settings: "key" });
+    await v1.table("farms").add({
+      name: "Antiga",
+      date: { year: 3, season: "fall", day: 20 },
+      forecasts: {},
+      unlockedAreas: ["mines"],
+      createdAt: 1,
+    });
+    await v1.table("settings").put({ key: "app", language: "pt-BR", spoilerFree: false, activeFarmId: 1, activePlayerId: null });
+    v1.close();
+
+    const v2 = new CompanionDB(name);
+    await v2.open();
+    expect(v2.verno).toBe(2);
+    expect((await v2.farms.get(1))!).toMatchObject({ name: "Antiga", date: { year: 3, season: "fall", day: 20 } });
+    expect((await v2.settings.get("app"))!.spoilerFree).toBe(false);
+    expect(await v2.notes.count()).toBe(0);
+  });
+});

@@ -4,7 +4,9 @@ import { formatTimeRange } from "../../components/format.ts";
 import { HiddenNote, ItemList } from "../../components/ItemChip.tsx";
 import { SEASON_BG } from "../../components/SeasonChip.tsx";
 import { festivals, itemsById, villagers } from "../../data/index.ts";
-import type { Festival, Villager } from "../../data/schema.ts";
+import type { Festival, Item, Villager } from "../../data/schema.ts";
+import { GiftChips, GiftStatus, useGifting } from "../villagers/gifting.tsx";
+import { AddNote, NoteList, useDayNotes } from "../notes/Notes.tsx";
 import { setTomorrowForecast, shiftDay } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import {
@@ -21,6 +23,7 @@ import {
   WEATHER_LABEL,
   weatherOn,
   WEEKDAYS,
+  toIndex,
   weekday,
   type GameDate,
 } from "../../lib/calendar.ts";
@@ -127,6 +130,8 @@ export function TodayPage() {
           highlight={nextFestival.inDays === 1}
         />
       )}
+
+      <NotesCard />
     </div>
   );
 }
@@ -142,14 +147,44 @@ function BirthdayCard({ villager, spoilers, heading }: { villager: Villager; spo
         {villager.namePt}
       </Link>
       <p className="mb-2 mt-1 text-sm text-soil-light">
-        Presentes amados{isToday ? " (no aniversário valem 8×)" : ""}:
+        {isToday ? "Presentes amados (valem 8× hoje). Toque para marcar:" : "Presentes amados:"}
       </p>
-      {gifts.length ? (
-        <ItemList items={gifts} tone="love" />
-      ) : (
+      {gifts.length === 0 ? (
         <p className="text-sm text-soil">Nenhum amado liberado ainda. Veja os apreciados na página do aldeão.</p>
+      ) : isToday ? (
+        <BirthdayGifts villager={villager} gifts={gifts} />
+      ) : (
+        <ItemList items={gifts} tone="love" />
       )}
       {hidden > 0 && gifts.length < 3 && <HiddenNote count={hidden} />}
+    </Card>
+  );
+}
+
+function BirthdayGifts({ villager, gifts }: { villager: Villager; gifts: Item[] }) {
+  const g = useGifting(villager);
+  return (
+    <div className="space-y-2">
+      <GiftChips items={gifts} g={g} tone="love" />
+      <GiftStatus g={g} />
+    </div>
+  );
+}
+
+function NotesCard() {
+  const { farm } = useAppState();
+  const today = toIndex(farm.date);
+  const { dayNotes, overdue } = useDayNotes(today);
+  return (
+    <Card title="Notas do dia">
+      {dayNotes.length > 0 && <NoteList notes={dayNotes} />}
+      {overdue.length > 0 && (
+        <div className="mt-2">
+          <p className="text-xs font-semibold uppercase tracking-wide text-berry">Pendentes de dias anteriores</p>
+          <NoteList notes={overdue} showDate />
+        </div>
+      )}
+      <AddNote day={today} />
     </Card>
   );
 }

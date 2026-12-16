@@ -6,7 +6,7 @@ import { useLiveQuery } from "dexie-react-hooks";
 import { createContext, useContext, useEffect, useMemo, type ReactNode } from "react";
 import type { SpoilerContext } from "../lib/spoilers.ts";
 import { ensureSetup } from "./actions.ts";
-import { db, type Farm, type Player, type Settings } from "./db.ts";
+import { db, type BundleProgress, type Farm, type Friendship, type Note, type Player, type Settings } from "./db.ts";
 
 export interface AppState {
   settings: Settings;
@@ -15,6 +15,12 @@ export interface AppState {
   players: Player[];
   activePlayer: Player | null;
   spoilers: SpoilerContext;
+  /** Pacotes da fazenda, por bundleId. */
+  bundleProgress: ReadonlyMap<string, BundleProgress>;
+  /** Amizades do jogador ativo, por villagerId. */
+  friendships: ReadonlyMap<string, Friendship>;
+  /** Notas da fazenda, em ordem de dia. */
+  notes: Note[];
 }
 
 const Ctx = createContext<AppState | null>(null);
@@ -29,23 +35,32 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     if (!settings?.activeFarmId) return null;
     const farm = await db.farms.get(settings.activeFarmId);
     if (!farm) return null;
-    const [farms, players] = await Promise.all([
+    const [farms, players, bundleProgress, notes] = await Promise.all([
       db.farms.toArray(),
       db.players.where("farmId").equals(farm.id).sortBy("order"),
+      db.bundleProgress.where("farmId").equals(farm.id).toArray(),
+      db.notes.where("farmId").equals(farm.id).sortBy("day"),
     ]);
-    return { settings, farm, farms, players };
+    const activePlayer = players.find((p) => p.id === settings.activePlayerId) ?? players[0] ?? null;
+    const friendships = activePlayer
+      ? await db.friendships.where("[farmId+playerId]").equals([farm.id, activePlayer.id]).toArray()
+      : [];
+    return { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships };
   });
 
   const value = useMemo<AppState | null>(() => {
     if (!state) return null;
-    const { settings, farm, farms, players } = state;
+    const { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships } = state;
     return {
       settings,
       farm,
       farms,
       players,
-      activePlayer: players.find((p) => p.id === settings.activePlayerId) ?? players[0] ?? null,
+      activePlayer,
       spoilers: { enabled: settings.spoilerFree, unlockedAreas: farm.unlockedAreas, date: farm.date },
+      bundleProgress: new Map(bundleProgress.map((b) => [b.bundleId, b])),
+      friendships: new Map(friendships.map((f) => [f.villagerId, f])),
+      notes,
     };
   }, [state]);
 

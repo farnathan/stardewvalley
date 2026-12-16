@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Card } from "../../components/Card.tsx";
+import { BackupCard } from "./BackupCard.tsx";
 import {
   addPlayer,
   createFarm,
@@ -78,6 +79,8 @@ export function ConfigPage() {
           </select>
         </div>
       </Card>
+
+      <BackupCard />
 
       <Card
         title={`Jogadores (${players.length}/${MAX_PLAYERS})`}

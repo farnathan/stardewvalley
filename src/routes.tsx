@@ -1,6 +1,7 @@
 import { createBrowserRouter } from "react-router-dom";
 import { Layout } from "./components/Layout.tsx";
 import { PlaceholderPage } from "./components/PlaceholderPage.tsx";
+import { BundlesPage } from "./features/bundles/BundlesPage.tsx";
 import { CalendarPage } from "./features/calendar/CalendarPage.tsx";
 import { ConfigPage } from "./features/config/ConfigPage.tsx";
 import { TodayPage } from "./features/today/TodayPage.tsx";
@@ -14,10 +15,7 @@ export const router = createBrowserRouter(
       element: <Layout />,
       children: [
         { path: "/", element: <TodayPage /> },
-        {
-          path: "/pacotes",
-          element: <PlaceholderPage title="Pacotes" phase={2}>Salas em abas, cada pacote com barra de progresso.</PlaceholderPage>,
-        },
+        { path: "/pacotes", element: <BundlesPage /> },
         { path: "/aldeoes", element: <VillagersPage /> },
         { path: "/aldeoes/:id", element: <VillagerPage /> },
         { path: "/calendario", element: <CalendarPage /> },

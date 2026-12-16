@@ -14,15 +14,19 @@ import {
   formatDay,
   SEASON_LABEL,
   SEASONS,
+  nextOccurrence,
+  toIndex,
   WEEKDAYS,
   WEEKDAYS_SHORT,
 } from "../../lib/calendar.ts";
+import { AddNote, NoteList, useDayNotes } from "../notes/Notes.tsx";
 import { isFestivalVisible, isVillagerVisible, suggestedGifts } from "../../lib/spoilers.ts";
 
 const DAYS = Array.from({ length: DAYS_PER_SEASON }, (_, i) => i + 1);
 
 export function CalendarPage() {
-  const { farm, spoilers } = useAppState();
+  const { farm, spoilers, notes } = useAppState();
+  const pendingNoteDays = new Set(notes.filter((n) => !n.done).map((n) => n.day));
   const [season, setSeason] = useState<Season>(farm.date.season);
   const [selected, setSelected] = useState<number | null>(null);
 
@@ -87,6 +91,7 @@ export function CalendarPage() {
                 <span className="mt-0.5 flex flex-wrap justify-center text-base leading-none" aria-hidden>
                   {f.length > 0 && "🎪"}
                   {b.length > 0 && "🎂"}
+                  {pendingNoteDays.has(toIndex(nextOccurrence(farm.date, { season, day }))) && "📝"}
                 </span>
                 {b.length > 0 && (
                   <span className={`mt-0.5 w-full truncate text-[0.6rem] leading-tight ${sel ? "text-cream" : "text-soil"}`} aria-hidden>
@@ -102,61 +107,86 @@ export function CalendarPage() {
       {selected ? (
         <DayDetail season={season} day={selected} />
       ) : (
-        <SeasonEvents season={season} />
+        <SeasonEvents season={season} onSelect={setSelected} />
       )}
       <HiddenNote count={hidden} singular="evento" plural="eventos" />
     </div>
   );
+}
 
-  function DayDetail({ season, day }: { season: Season; day: number }) {
-    const b = birthdaysOn({ season, day }, visibleVillagers);
-    const f = festivalsOn({ season, day }, visibleFestivals);
-    return (
-      <Card title={`O que preparar · ${formatDay({ season, day })}`}>
-        {!b.length && !f.length && <p className="text-soil">Nenhum aniversário ou festival neste dia.</p>}
-        <div className="space-y-4">
-          {f.map((x) => (
-            <div key={x.id}>
-              <p className="text-lg font-bold text-bark">🎪 {x.namePt ?? x.nameEn}</p>
-              <p className="text-sm text-soil">
-                {formatTimeRange(x.time)} · {x.locationPt ?? x.location}
-              </p>
-            </div>
-          ))}
-          {b.map((v) => (
-            <div key={v.id}>
-              <Link to={`/aldeoes/${v.id}`} className="text-lg font-bold text-bark underline-offset-4 hover:underline">
-                🎂 {v.namePt}
-              </Link>
-              <p className="mb-1.5 text-sm text-soil-light">Presentes amados:</p>
-              <ItemList items={suggestedGifts(spoilers, v, itemsById, 3)} tone="love" />
-            </div>
-          ))}
-        </div>
-      </Card>
-    );
-  }
+/** Hooks de visibilidade compartilhados pela página e pelos painéis. */
+function useVisible() {
+  const { spoilers } = useAppState();
+  return {
+    visibleVillagers: villagers.filter((v) => isVillagerVisible(spoilers, v)),
+    visibleFestivals: festivals.filter((f) => isFestivalVisible(spoilers, f)),
+  };
+}
 
-  function SeasonEvents({ season }: { season: Season }) {
-    const events = DAYS.flatMap((day) => [
-      ...festivalsOn({ season, day }, visibleFestivals)
-        .filter((f) => f.startDay === day)
-        .map((f) => ({ day, key: f.id, label: `🎪 ${f.namePt ?? f.nameEn}${f.endDay !== f.startDay ? ` (até ${f.endDay})` : ""}` })),
-      ...birthdaysOn({ season, day }, visibleVillagers).map((v) => ({ day, key: v.id, label: `🎂 ${v.namePt}` })),
-    ]);
-    return (
-      <Card title={`${SEASON_LABEL[season]}: aniversários e festivais`}>
-        <ul className="divide-y divide-soil/10">
-          {events.map((e) => (
-            <li key={e.key}>
-              <button type="button" onClick={() => setSelected(e.day)} className="flex min-h-11 w-full items-center gap-3 text-left">
-                <span className="w-7 shrink-0 text-right font-bold text-soil-light">{e.day}</span>
-                <span className="text-bark">{e.label}</span>
-              </button>
-            </li>
-          ))}
-        </ul>
-      </Card>
-    );
-  }
+function DayDetail({ season, day }: { season: Season; day: number }) {
+  const { farm, spoilers } = useAppState();
+  const { visibleVillagers, visibleFestivals } = useVisible();
+  const b = birthdaysOn({ season, day }, visibleVillagers);
+  const f = festivalsOn({ season, day }, visibleFestivals);
+  const when = nextOccurrence(farm.date, { season, day });
+  return (
+    <Card title={`O que preparar · ${formatDay({ season, day })}, Ano ${when.year}`}>
+      {!b.length && !f.length && <p className="text-soil">Nenhum aniversário ou festival neste dia.</p>}
+      <div className="space-y-4">
+        {f.map((x) => (
+          <div key={x.id}>
+            <p className="text-lg font-bold text-bark">🎪 {x.namePt ?? x.nameEn}</p>
+            <p className="text-sm text-soil">
+              {formatTimeRange(x.time)} · {x.locationPt ?? x.location}
+            </p>
+          </div>
+        ))}
+        {b.map((v) => (
+          <div key={v.id}>
+            <Link to={`/aldeoes/${v.id}`} className="text-lg font-bold text-bark underline-offset-4 hover:underline">
+              🎂 {v.namePt}
+            </Link>
+            <p className="mb-1.5 text-sm text-soil-light">Presentes amados:</p>
+            <ItemList items={suggestedGifts(spoilers, v, itemsById, 3)} tone="love" />
+          </div>
+        ))}
+      </div>
+      <DayNotes day={toIndex(when)} />
+    </Card>
+  );
+}
+
+function SeasonEvents({ season, onSelect }: { season: Season; onSelect: (day: number) => void }) {
+  const { visibleVillagers, visibleFestivals } = useVisible();
+  const events = DAYS.flatMap((day) => [
+    ...festivalsOn({ season, day }, visibleFestivals)
+      .filter((f) => f.startDay === day)
+      .map((f) => ({ day, key: f.id, label: `🎪 ${f.namePt ?? f.nameEn}${f.endDay !== f.startDay ? ` (até ${f.endDay})` : ""}` })),
+    ...birthdaysOn({ season, day }, visibleVillagers).map((v) => ({ day, key: v.id, label: `🎂 ${v.namePt}` })),
+  ]);
+  return (
+    <Card title={`${SEASON_LABEL[season]}: aniversários e festivais`}>
+      <ul className="divide-y divide-soil/10">
+        {events.map((e) => (
+          <li key={e.key}>
+            <button type="button" onClick={() => onSelect(e.day)} className="flex min-h-11 w-full items-center gap-3 text-left">
+              <span className="w-7 shrink-0 text-right font-bold text-soil-light">{e.day}</span>
+              <span className="text-bark">{e.label}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </Card>
+  );
+}
+
+function DayNotes({ day }: { day: number }) {
+  const { dayNotes } = useDayNotes(day);
+  return (
+    <div className="mt-4 border-t border-soil/10 pt-3">
+      <h3 className="text-sm font-bold uppercase tracking-wide text-soil-light">Notas</h3>
+      {dayNotes.length > 0 && <NoteList notes={dayNotes} />}
+      <AddNote day={day} />
+    </div>
+  );
 }

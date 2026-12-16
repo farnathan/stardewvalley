@@ -1,12 +1,13 @@
 import { Link, useParams } from "react-router-dom";
 import { Card } from "../../components/Card.tsx";
-import { HiddenNote, ItemList } from "../../components/ItemChip.tsx";
+import { HiddenNote } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
 import { itemsById, universalGifts, villagers } from "../../data/index.ts";
-import { TASTES, type Taste } from "../../data/schema.ts";
+import { TASTES, type Taste, type Villager } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
-import { DAYS_PER_YEAR, formatDay, isBirthday, relativeDays, toIndex } from "../../lib/calendar.ts";
+import { DAYS_PER_YEAR, formatDay, fromIndex, isBirthday, relativeDays, toIndex } from "../../lib/calendar.ts";
 import { filterItems, isVillagerVisible } from "../../lib/spoilers.ts";
+import { GiftChips, GiftStatus, HeartsBar, useGifting } from "./gifting.tsx";
 
 const TASTE_LABEL: Record<Taste, string> = {
   love: "Amados",
@@ -18,7 +19,7 @@ const TASTE_LABEL: Record<Taste, string> = {
 
 export function VillagerPage() {
   const { id } = useParams();
-  const { farm, spoilers } = useAppState();
+  const { spoilers } = useAppState();
   const v = villagers.find((x) => x.id === id);
 
   if (!v || !isVillagerVisible(spoilers, v)) {
@@ -32,6 +33,12 @@ export function VillagerPage() {
     );
   }
 
+  return <VillagerBody v={v} />;
+}
+
+function VillagerBody({ v }: { v: Villager }) {
+  const { farm, spoilers, activePlayer } = useAppState();
+  const g = useGifting(v);
   const bday = toIndex({ year: farm.date.year, ...v.birthday });
   // exceções: um item universal que o aldeão tem em outro gosto não entra na lista universal
   const own = new Set(TASTES.flatMap((t) => v.gifts[t].items));
@@ -52,8 +59,15 @@ export function VillagerPage() {
           <span className="text-sm text-soil-light">{relativeDays(inDays)}</span>
           {v.marriageable && <span className="rounded-full bg-berry/10 px-2.5 py-0.5 text-sm font-semibold text-berry">casável</span>}
         </div>
-        <p className="mt-2 text-sm text-soil-light">Corações e presentes da semana chegam na Fase 2.</p>
       </header>
+
+      <Card title={`Amizade de ${activePlayer?.name ?? "—"}`}>
+        <HeartsBar villager={v} hearts={g.hearts} />
+        <div className="mt-3">
+          <GiftStatus g={g} />
+        </div>
+        <p className="mt-2 text-xs text-soil-light">Toque num presente abaixo para marcar que ele foi dado hoje.</p>
+      </Card>
 
       {TASTES.map((taste) => {
         const { visible, hidden } = filterItems(spoilers, v.gifts[taste].items, itemsById);
@@ -63,7 +77,7 @@ export function VillagerPage() {
         if (!visible.length && !hidden && !universal?.visible.length) return null;
         return (
           <Card key={taste} title={TASTE_LABEL[taste]}>
-            {visible.length > 0 && <ItemList items={visible} tone={taste === "love" ? "love" : "default"} />}
+            {visible.length > 0 && <GiftChips items={visible} g={g} tone={taste === "love" ? "love" : "default"} />}
             <HiddenNote count={hidden} />
             {universal && universal.visible.length > 0 && (
               <details className="mt-3">
@@ -71,13 +85,31 @@ export function VillagerPage() {
                   + {TASTE_LABEL[taste].toLowerCase()} universais ({universal.visible.length})
                 </summary>
                 <div className="mt-2">
-                  <ItemList items={universal.visible} />
+                  <GiftChips items={universal.visible} g={g} />
                 </div>
               </details>
             )}
           </Card>
         );
       })}
+
+      {g.friendship && g.friendship.heartsLog.length > 0 && (
+        <Card title="Histórico de corações">
+          <ul className="space-y-1 text-sm text-soil">
+            {[...g.friendship.heartsLog].reverse().map((h) => {
+              const d = fromIndex(h.day);
+              return (
+                <li key={h.day} className="flex justify-between">
+                  <span>
+                    {formatDay(d)}, Ano {d.year}
+                  </span>
+                  <span className="font-semibold text-berry">{h.hearts} ♥</span>
+                </li>
+              );
+            })}
+          </ul>
+        </Card>
+      )}
     </div>
   );
 }

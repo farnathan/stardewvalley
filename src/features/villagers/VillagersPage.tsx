@@ -6,17 +6,20 @@ import { villagers } from "../../data/index.ts";
 import type { Season } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import { DAYS_PER_YEAR, isBirthday, relativeDays, toIndex } from "../../lib/calendar.ts";
+import { giftsThisWeek, GIFTS_PER_WEEK } from "../../lib/gifts.ts";
 import { isVillagerVisible } from "../../lib/spoilers.ts";
 
-type Filter = "all" | "marriageable" | "season";
+type Filter = "all" | "noGift" | "marriageable" | "season";
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "Todos" },
+  { id: "noGift", label: "Sem presente na semana" },
   { id: "marriageable", label: "Casáveis" },
   { id: "season", label: "Aniversário nesta estação" },
 ];
 
 export function VillagersPage() {
-  const { farm, spoilers } = useAppState();
+  const { farm, spoilers, friendships, activePlayer } = useAppState();
+  const weekGifts = (id: string) => giftsThisWeek(friendships.get(id)?.gifts ?? [], farm.date).length;
   const [filter, setFilter] = useState<Filter>("all");
   const [order, setOrder] = useState<"name" | "birthday">("name");
 
@@ -31,6 +34,7 @@ export function VillagersPage() {
 
   const list = visible
     .filter((v) => filter !== "marriageable" || v.marriageable)
+    .filter((v) => filter !== "noGift" || weekGifts(v.id) === 0)
     .filter((v) => filter !== "season" || v.birthday.season === farm.date.season)
     .sort((a, b) =>
       order === "name"
@@ -42,7 +46,10 @@ export function VillagersPage() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold text-leaf-dark">Aldeões</h1>
+      <div className="flex items-baseline justify-between gap-2">
+        <h1 className="text-2xl font-bold text-leaf-dark">Aldeões</h1>
+        <span className="truncate text-sm text-soil-light">corações de {activePlayer?.name ?? "—"}</span>
+      </div>
 
       <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1">
         {FILTERS.map((f) => (
@@ -86,7 +93,17 @@ export function VillagersPage() {
                     {today && <span aria-label="aniversário hoje">🎂 </span>}
                     {v.namePt}
                   </span>
-                  {v.marriageable && <span className="text-xs font-semibold text-berry">casável</span>}
+                  <span className="flex items-center gap-2 text-xs">
+                    <span className="font-semibold text-berry" aria-label={`${friendships.get(v.id)?.hearts ?? 0} corações`}>
+                      ♥ {friendships.get(v.id)?.hearts ?? 0}
+                    </span>
+                    <span className="flex gap-0.5" aria-label={`${weekGifts(v.id)} de ${GIFTS_PER_WEEK} presentes na semana`}>
+                      {Array.from({ length: GIFTS_PER_WEEK }, (_, i) => (
+                        <span key={i} className={`h-2 w-2 rounded-full ${i < weekGifts(v.id) ? "bg-berry" : "bg-soil/15"}`} />
+                      ))}
+                    </span>
+                    {v.marriageable && <span className="font-semibold text-soil-light">casável</span>}
+                  </span>
                 </span>
                 <span className="flex shrink-0 flex-col items-end gap-0.5">
                   <SeasonChip season={v.birthday.season}>

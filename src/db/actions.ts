@@ -5,12 +5,16 @@ import {
   isValidDate,
   pruneForecasts,
   setTomorrowWeather,
+  toIndex,
   type GameDate,
   type Weather,
 } from "../lib/calendar.ts";
-import { MAX_PLAYERS, PLAYER_COLORS } from "../lib/coop.ts";
+import type { Bundle, Villager } from "../data/schema.ts";
+import { bundleStatus, fillBundle, toggleDelivered } from "../lib/bundles.ts";
+import { MAX_PLAYERS, PLAYER_COLORS, progressOwner } from "../lib/coop.ts";
+import { clampHearts, giveGift, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
-import { db as defaultDb, type CompanionDB, type Player, type Settings } from "./db.ts";
+import { db as defaultDb, type CompanionDB, type Friendship, type Player, type Settings } from "./db.ts";
 
 const DEFAULT_SETTINGS: Settings = {
   key: "app",
@@ -76,8 +80,11 @@ export async function createFarm(name: string, db: CompanionDB = defaultDb): Pro
 }
 
 export async function deleteFarm(farmId: number, db: CompanionDB = defaultDb): Promise<void> {
-  await db.transaction("rw", db.farms, db.players, db.settings, async () => {
+  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes], async () => {
     await db.players.where("farmId").equals(farmId).delete();
+    await db.bundleProgress.where("farmId").equals(farmId).delete();
+    await db.friendships.where("farmId").equals(farmId).delete();
+    await db.notes.where("farmId").equals(farmId).delete();
     await db.farms.delete(farmId);
   });
   await ensureSetup(db);
@@ -180,14 +187,19 @@ export async function setMe(playerId: number, db: CompanionDB = defaultDb): Prom
   });
 }
 
-/** Remove um jogador (a fazenda sempre fica com pelo menos um). */
+/**
+ * Remove um jogador (a fazenda sempre fica com pelo menos um), com as amizades dele.
+ * As notas em que ele era responsável ficam sem responsável.
+ */
 export async function removePlayer(playerId: number, db: CompanionDB = defaultDb): Promise<void> {
-  await db.transaction("rw", db.players, db.settings, async () => {
+  await db.transaction("rw", [db.players, db.settings, db.friendships, db.notes], async () => {
     const p = await db.players.get(playerId);
     if (!p) return;
     const others = (await db.players.where("farmId").equals(p.farmId).sortBy("order")).filter((x) => x.id !== playerId);
     if (others.length === 0) return;
     await db.players.delete(playerId);
+    await db.friendships.where("playerId").equals(playerId).delete();
+    await db.notes.where("playerId").equals(playerId).modify({ playerId: null });
     if (p.isMe) await db.players.update(others[0].id, { isMe: true });
     const s = await db.settings.get("app");
     if (s?.activePlayerId === playerId) await db.settings.update("app", { activePlayerId: others[0].id });
@@ -196,4 +208,143 @@ export async function removePlayer(playerId: number, db: CompanionDB = defaultDb
 
 export async function setSpoilerFree(on: boolean, db: CompanionDB = defaultDb): Promise<void> {
   await db.settings.update("app", { spoilerFree: on });
+}
+
+// ---------------------------------------------------------------- pacotes (da fazenda)
+
+/** Toque num item do pacote: entrega ou desfaz. Devolve se o toque concluiu o pacote. */
+export async function toggleBundleItem(
+  farmId: number,
+  bundle: Bundle,
+  index: number,
+  db: CompanionDB = defaultDb,
+): Promise<{ completedNow: boolean }> {
+  progressOwner("bundles", null); // da fazenda: vale para todos os jogadores
+  return db.transaction("rw", db.bundleProgress, async () => {
+    const cur = await db.bundleProgress.get([farmId, bundle.id]);
+    const before = bundleStatus(bundle, cur);
+    const delivered = toggleDelivered(bundle, cur?.delivered ?? [], index);
+    const next = { farmId, bundleId: bundle.id, delivered, paid: cur?.paid ?? false };
+    await db.bundleProgress.put(next);
+    return { completedNow: !before.complete && bundleStatus(bundle, next).complete };
+  });
+}
+
+/** Um toque conclui o pacote (cofre: pago; outros: preenche as vagas). */
+export async function completeBundle(farmId: number, bundle: Bundle, db: CompanionDB = defaultDb): Promise<void> {
+  await db.transaction("rw", db.bundleProgress, async () => {
+    const cur = await db.bundleProgress.get([farmId, bundle.id]);
+    await db.bundleProgress.put({
+      farmId,
+      bundleId: bundle.id,
+      delivered: bundle.goldCost ? [] : fillBundle(bundle, cur?.delivered ?? []),
+      paid: bundle.goldCost ? true : (cur?.paid ?? false),
+    });
+  });
+}
+
+export async function resetBundle(farmId: number, bundleId: string, db: CompanionDB = defaultDb): Promise<void> {
+  await db.bundleProgress.delete([farmId, bundleId]);
+}
+
+// ---------------------------------------------------------------- presentes e corações (por jogador)
+
+function emptyFriendship(farmId: number, playerId: number, villagerId: string): Friendship {
+  return { farmId, playerId, villagerId, hearts: 0, gifts: [], heartsLog: [] };
+}
+
+/**
+ * Toque num presente: registra para o jogador ativo, se as regras deixarem
+ * (1 por dia, 2 por semana, aniversário sempre).
+ */
+export async function giveGiftTo(
+  farmId: number,
+  activePlayerId: number | null,
+  villager: Villager,
+  itemId: string,
+  db: CompanionDB = defaultDb,
+): Promise<{ ok: true } | { ok: false; reason: "today" | "week" }> {
+  const playerId = progressOwner("friendships", activePlayerId)!;
+  return db.transaction("rw", db.farms, db.friendships, async () => {
+    const farm = await db.farms.get(farmId);
+    if (!farm) throw new Error("Fazenda não encontrada");
+    const cur = (await db.friendships.get([farmId, playerId, villager.id])) ?? emptyFriendship(farmId, playerId, villager.id);
+    const r = giveGift(cur.gifts, farm.date, villager, itemId);
+    if (!r.ok) return r;
+    await db.friendships.put({ ...cur, gifts: r.log });
+    return { ok: true as const };
+  });
+}
+
+/** Desfaz o presente de hoje do jogador ativo para o aldeão. */
+export async function undoGift(farmId: number, activePlayerId: number | null, villagerId: string, db: CompanionDB = defaultDb) {
+  const playerId = progressOwner("friendships", activePlayerId)!;
+  await db.transaction("rw", db.farms, db.friendships, async () => {
+    const farm = await db.farms.get(farmId);
+    const cur = await db.friendships.get([farmId, playerId, villagerId]);
+    if (!farm || !cur) return;
+    await db.friendships.put({ ...cur, gifts: undoTodayGift(cur.gifts, farm.date) });
+  });
+}
+
+/** Marca os corações do jogador ativo com o aldeão (e guarda no histórico). */
+export async function setHearts(
+  farmId: number,
+  activePlayerId: number | null,
+  villager: Villager,
+  hearts: number,
+  db: CompanionDB = defaultDb,
+): Promise<void> {
+  const playerId = progressOwner("friendships", activePlayerId)!;
+  await db.transaction("rw", db.farms, db.friendships, async () => {
+    const farm = await db.farms.get(farmId);
+    if (!farm) return;
+    const cur = (await db.friendships.get([farmId, playerId, villager.id])) ?? emptyFriendship(farmId, playerId, villager.id);
+    const value = clampHearts(villager, hearts);
+    if (value === cur.hearts) return;
+    const day = toIndex(farm.date);
+    // várias mudanças no mesmo dia viram um registro só
+    const log = cur.heartsLog.filter((h) => h.day !== day);
+    await db.friendships.put({ ...cur, hearts: value, heartsLog: [...log, { day, hearts: value }].slice(-30) });
+  });
+}
+
+// ---------------------------------------------------------------- notas (da fazenda)
+
+export async function addNote(
+  farmId: number,
+  day: number,
+  text: string,
+  playerId: number | null,
+  db: CompanionDB = defaultDb,
+): Promise<number | null> {
+  const t = text.trim();
+  if (!t) return null;
+  return db.notes.add({ farmId, day, text: t.slice(0, 200), playerId, done: false, createdAt: Date.now() } as Parameters<
+    typeof db.notes.add
+  >[0]);
+}
+
+export async function toggleNote(noteId: number, db: CompanionDB = defaultDb): Promise<void> {
+  await db.transaction("rw", db.notes, async () => {
+    const n = await db.notes.get(noteId);
+    if (n) await db.notes.update(noteId, { done: !n.done });
+  });
+}
+
+export async function updateNote(
+  noteId: number,
+  changes: { text?: string; playerId?: number | null },
+  db: CompanionDB = defaultDb,
+): Promise<void> {
+  const next: { text?: string; playerId?: number | null } = { ...changes };
+  if (next.text !== undefined) {
+    next.text = next.text.trim().slice(0, 200);
+    if (!next.text) return deleteNote(noteId, db);
+  }
+  await db.notes.update(noteId, next);
+}
+
+export async function deleteNote(noteId: number, db: CompanionDB = defaultDb): Promise<void> {
+  await db.notes.delete(noteId);
 }
