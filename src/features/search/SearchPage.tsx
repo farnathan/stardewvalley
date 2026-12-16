@@ -8,23 +8,8 @@ import { formatTime } from "../../components/format.ts";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
-import {
-  bundles,
-  craftingByKey,
-  craftingEntryByKey,
-  craftingRecipes,
-  cropByHarvestId,
-  crops,
-  fishByItemId,
-  items,
-  itemsById,
-  pagePt,
-  recipeByItemId,
-  recipes,
-  universalGifts,
-  villagers,
-  villagersById,
-} from "../../data/index.ts";
+import { bundles, cropByHarvestId, crops, fishByItemId, items, itemsById, pagePt, universalGifts, villagers, villagersById } from "../../data/index.ts";
+import { craftingByKey, craftingEntryByKey, craftingRecipes, recipeByItemId, recipes } from "../../data/extra.ts";
 import type { CraftingRecipe, Item, RecipeUnlock } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import { bundleStatus, QUALITY_LABEL } from "../../lib/bundles.ts";

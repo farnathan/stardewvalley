@@ -62,7 +62,7 @@ describe("imagens (da wiki)", () => {
 
 describe("receitas de criação", () => {
   it("todas as 149 da Perfeição têm ingredientes e a mesma key da coleção", async () => {
-    const { craftingRecipes, collections } = await import("../src/data/index.ts");
+    const { craftingRecipes, collections } = await import("../src/data/extra.ts");
     expect(craftingRecipes).toHaveLength(collections.crafting.length);
     const keys = new Set(collections.crafting.map((e) => e.key));
     for (const r of craftingRecipes) {

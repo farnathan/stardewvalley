@@ -1,0 +1,54 @@
+# Busca os dados da Stardew Valley Wiki de novo toda semana (e quando o overrides.json muda no main).
+# Se algo mudou, abre (ou atualiza) um pull request com os JSON novos e o relatório,
+# para revisar antes de ir para o site. Útil quando a wiki for atualizada para a 1.7.
+name: Atualizar dados da wiki
+
+on:
+  schedule:
+    - cron: "17 9 * * 1" # segundas, 9h17 UTC
+  push:
+    branches: [main]
+    paths: [scripts/overrides.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # sem cache: busca tudo de novo (o script espera entre pedidos e tenta de novo se a wiki recusar)
+      - run: npm run data -- --refresh
+      - run: npm test
+      - name: Abrir pull request se os dados mudaram
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # meta.json muda a cada execução (data de geração): só conta se mais algum arquivo mudou
+          if git diff --quiet -- src/data scripts/report.md ':!src/data/1.6/meta.json'; then
+            echo "Nada mudou na wiki."
+            exit 0
+          fi
+          branch=dados-da-wiki
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add src/data scripts/report.md
+          git commit -m "Dados da wiki atualizados ($(date -u +%Y-%m-%d))"
+          git push --force origin "$branch"
+          if [ -z "$(gh pr list --head "$branch" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --base main --head "$branch" --title "Dados da wiki atualizados" \
+              --body "Atualização automática dos dados do jogo a partir da Stardew Valley Wiki. Veja as mudanças e o scripts/report.md antes de mesclar."
+          fi

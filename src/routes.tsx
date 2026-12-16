@@ -1,36 +1,31 @@
 import { createBrowserRouter, Link } from "react-router-dom";
 import { RouteErrorScreen } from "./components/ErrorScreens.tsx";
 import { Layout } from "./components/Layout.tsx";
-import { BundlesPage } from "./features/bundles/BundlesPage.tsx";
-import { CalendarPage } from "./features/calendar/CalendarPage.tsx";
-import { CollectionsPage } from "./features/collections/CollectionsPage.tsx";
-import { PerfectionPage } from "./features/perfection/PerfectionPage.tsx";
-import { ConfigPage } from "./features/config/ConfigPage.tsx";
-import { CropsPage } from "./features/crops/CropsPage.tsx";
-import { FishPage } from "./features/fish/FishPage.tsx";
-import { SearchPage } from "./features/search/SearchPage.tsx";
 import { TodayPage } from "./features/today/TodayPage.tsx";
-import { VillagerPage } from "./features/villagers/VillagerPage.tsx";
-import { VillagersPage } from "./features/villagers/VillagersPage.tsx";
 
-/** Uma rota por módulo (docs/PROJETO.md, "Telas e navegação"). */
+/**
+ * Uma rota por módulo (docs/PROJETO.md, "Telas e navegação").
+ * O Hoje vem no pacote inicial; as outras telas carregam quando abrem
+ * (o service worker guarda todas para funcionar offline).
+ */
 export const router = createBrowserRouter(
   [
     {
       element: <Layout />,
       errorElement: <RouteErrorScreen />,
+      HydrateFallback: () => null,
       children: [
         { path: "/", element: <TodayPage /> },
-        { path: "/pacotes", element: <BundlesPage /> },
-        { path: "/aldeoes", element: <VillagersPage /> },
-        { path: "/aldeoes/:id", element: <VillagerPage /> },
-        { path: "/calendario", element: <CalendarPage /> },
-        { path: "/buscar", element: <SearchPage /> },
-        { path: "/cultivos", element: <CropsPage /> },
-        { path: "/peixes", element: <FishPage /> },
-        { path: "/colecoes", element: <CollectionsPage /> },
-        { path: "/perfeicao", element: <PerfectionPage /> },
-        { path: "/config", element: <ConfigPage /> },
+        { path: "/pacotes", lazy: async () => ({ Component: (await import("./features/bundles/BundlesPage.tsx")).BundlesPage }) },
+        { path: "/aldeoes", lazy: async () => ({ Component: (await import("./features/villagers/VillagersPage.tsx")).VillagersPage }) },
+        { path: "/aldeoes/:id", lazy: async () => ({ Component: (await import("./features/villagers/VillagerPage.tsx")).VillagerPage }) },
+        { path: "/calendario", lazy: async () => ({ Component: (await import("./features/calendar/CalendarPage.tsx")).CalendarPage }) },
+        { path: "/buscar", lazy: async () => ({ Component: (await import("./features/search/SearchPage.tsx")).SearchPage }) },
+        { path: "/cultivos", lazy: async () => ({ Component: (await import("./features/crops/CropsPage.tsx")).CropsPage }) },
+        { path: "/peixes", lazy: async () => ({ Component: (await import("./features/fish/FishPage.tsx")).FishPage }) },
+        { path: "/colecoes", lazy: async () => ({ Component: (await import("./features/collections/CollectionsPage.tsx")).CollectionsPage }) },
+        { path: "/perfeicao", lazy: async () => ({ Component: (await import("./features/perfection/PerfectionPage.tsx")).PerfectionPage }) },
+        { path: "/config", lazy: async () => ({ Component: (await import("./features/config/ConfigPage.tsx")).ConfigPage }) },
         {
           path: "*",
           element: (
