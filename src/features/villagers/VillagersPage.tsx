@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { HiddenNote } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
 import { villagers } from "../../data/index.ts";
@@ -88,7 +89,8 @@ export function VillagersPage() {
           return (
             <li key={v.id}>
               <Link to={`/aldeoes/${v.id}`} className="flex min-h-14 items-center justify-between gap-3 px-4 py-2 active:bg-cream">
-                <span className="min-w-0">
+                <GameIcon src={v.image} size={36} />
+                <span className="min-w-0 flex-1">
                   <span className="block truncate text-lg font-bold text-bark">
                     {today && <span aria-label="aniversário hoje">🎂 </span>}
                     {v.namePt}

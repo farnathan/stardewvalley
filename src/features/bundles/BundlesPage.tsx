@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
 import { bundles as data, itemsById } from "../../data/index.ts";
@@ -110,7 +111,10 @@ function BundleCard({ bundle }: { bundle: Bundle }) {
     >
       <header className="p-4 pb-2">
         <div className="flex items-start justify-between gap-2">
-          <h2 className="text-lg font-bold text-bark">{bundle.namePt ?? bundle.nameEn}</h2>
+          <h2 className="flex items-center gap-2 text-lg font-bold text-bark">
+            <GameIcon src={bundle.image} size={32} />
+            {bundle.namePt ?? bundle.nameEn}
+          </h2>
           <span className={`shrink-0 text-sm font-bold ${status.complete ? "text-leaf" : "text-soil-light"}`}>
             {status.complete ? "✓ Concluído" : `${status.filled}/${status.slots}`}
           </span>
@@ -177,6 +181,7 @@ function BundleCard({ bundle }: { bundle: Bundle }) {
                     >
                       {on && "✓"}
                     </span>
+                    <GameIcon src={visible || on ? item.image : null} size={28} className={on ? "opacity-50" : ""} />
                     <span className="min-w-0 flex-1">
                       <span className={`block font-semibold ${on ? "text-soil-light line-through" : "text-bark"}`} title={item.nameEn}>
                         {itemName(item)}

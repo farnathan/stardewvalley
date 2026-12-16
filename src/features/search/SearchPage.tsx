@@ -1,6 +1,7 @@
 import { Link, useSearchParams } from "react-router-dom";
 import { Card } from "../../components/Card.tsx";
 import { formatTime } from "../../components/format.ts";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
 import {
@@ -104,7 +105,8 @@ function Results({ q }: { q: string }) {
           <ul className="flex flex-wrap gap-2">
             {people.map((v) => (
               <li key={v.id}>
-                <Link to={`/aldeoes/${v.id}`} className="inline-flex min-h-10 items-center rounded-full bg-cream px-4 font-semibold text-bark ring-1 ring-soil/15">
+                <Link to={`/aldeoes/${v.id}`} className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-cream px-4 font-semibold text-bark ring-1 ring-soil/15">
+                  <GameIcon src={v.image} size={24} className="-ml-2" />
                   {v.namePt}
                 </Link>
               </li>
@@ -120,7 +122,10 @@ function Results({ q }: { q: string }) {
               {g.list.slice(0, 40).map((i) => (
                 <li key={i.id}>
                   <button type="button" onClick={() => open(i.id)} className="flex min-h-12 w-full items-center justify-between gap-2 text-left">
-                    <span className="font-semibold text-bark">{itemName(i)}</span>
+                    <span className="flex items-center gap-2 font-semibold text-bark">
+                      <GameIcon src={i.image} size={28} />
+                      {itemName(i)}
+                    </span>
                     {i.namePt && <span className="truncate text-xs text-soil-light">{i.nameEn}</span>}
                   </button>
                 </li>
@@ -188,7 +193,10 @@ function ItemDetail({ item, back }: { item: Item; back: () => void }) {
         ← Resultados
       </button>
       <header>
-        <h2 className="text-3xl font-extrabold text-bark">{itemName(item)}</h2>
+        <h2 className="flex items-center gap-3 text-3xl font-extrabold text-bark">
+          <GameIcon src={item.image} size={48} />
+          {itemName(item)}
+        </h2>
         <p className="text-sm text-soil-light">
           {item.nameEn} · {CATEGORY_LABEL[item.category]}
           {item.price !== null && ` · vende por ${item.price}g`}

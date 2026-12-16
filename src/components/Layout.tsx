@@ -63,7 +63,8 @@ export function Layout() {
         <a className="underline" href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noreferrer">
           CC BY-NC-SA 3.0
         </a>
-        . Site pessoal, sem fins comerciais. Stardew Valley é da ConcernedApe.
+        . Imagens do jogo © ConcernedApe, carregadas da wiki. Site pessoal, sem fins comerciais. Stardew Valley é da
+        ConcernedApe.
       </footer>
 
       <nav

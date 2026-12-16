@@ -31,6 +31,19 @@ export default defineConfig({
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,png,webmanifest}"],
         navigateFallback: "index.html",
+        // imagens do jogo vêm da wiki (não ficam no site); guarda no aparelho para usar offline
+        runtimeCaching: [
+          {
+            urlPattern: /^https:\/\/stardewvalleywiki\.com\/mediawiki\/images\//,
+            handler: "CacheFirst",
+            options: {
+              cacheName: "wiki-images",
+              // respostas de outro site sem CORS são "opacas" e ocupam mais cota: limita a quantidade
+              expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 90, purgeOnQuotaError: true },
+              cacheableResponse: { statuses: [0, 200] },
+            },
+          },
+        ],
       },
     }),
   ],

@@ -10,6 +10,7 @@ import {
   setActiveFarm,
   setDate,
   setMe,
+  setShowImages,
   setSpoilerFree,
   toggleArea,
   updatePlayer,
@@ -130,6 +131,25 @@ export function ConfigPage() {
             );
           })}
         </ul>
+      </Card>
+
+      <Card title="Imagens do jogo">
+        <button
+          type="button"
+          role="switch"
+          aria-checked={settings.showImages !== false}
+          onClick={() => void setShowImages(settings.showImages === false)}
+          className="flex min-h-14 w-full items-center justify-between gap-3 text-left"
+        >
+          <span>
+            <span className="block font-semibold text-bark">{settings.showImages !== false ? "Mostrando" : "Escondidas"}</span>
+            <span className="block text-xs text-soil-light">
+              Ícones de itens, aldeões e pacotes, carregados direto da Stardew Valley Wiki (arte © ConcernedApe). Ficam
+              guardados no aparelho para funcionar sem internet.
+            </span>
+          </span>
+          <Toggle on={settings.showImages !== false} />
+        </button>
       </Card>
 
       <Card title="Modo sem spoilers">

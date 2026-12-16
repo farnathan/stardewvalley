@@ -47,3 +47,15 @@ describe("dados do jogo", () => {
     expect(new Set(festivals.map((f) => f.season)).size).toBe(4);
   });
 });
+
+describe("imagens (da wiki)", () => {
+  it("quase todo item e todo aldeão e pacote têm ícone com endereço da wiki", async () => {
+    const { items, villagers, bundles } = await import("../src/data/index.ts");
+    const withImage = items.filter((i) => i.image).length;
+    expect(withImage / items.length).toBeGreaterThan(0.95);
+    for (const v of villagers) expect(v.image, v.id).toMatch(/^https:\/\/stardewvalleywiki\.com\/mediawiki\/images\//);
+    for (const b of bundles.bundles) expect(b.image, b.id).toBeTruthy();
+    // ícone, não retrato
+    for (const v of villagers) expect(v.image, v.id).toMatch(/_Icon\.png$/);
+  });
+});

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SEASON_BG, SEASON_TEXT } from "../../components/SeasonChip.tsx";
 import { crops, fertilizers, itemsById, pagePt } from "../../data/index.ts";
@@ -172,7 +173,9 @@ function CropRow({
   return (
     <li className={`rounded-2xl bg-parchment p-3 ring-1 ${ok ? "ring-soil/10" : "opacity-60 ring-soil/10"}`}>
       <div className="flex items-start justify-between gap-2">
-        <div className="min-w-0">
+        <div className="flex min-w-0 items-start gap-2">
+          <GameIcon src={itemsById.get(crop.harvestItemId)?.image} size={32} />
+          <div className="min-w-0">
           <p className="font-bold text-bark">
             {cropName(crop)}
             {crop.trellis && <span className="ml-1 text-xs font-semibold text-soil-light">treliça</span>}
@@ -181,6 +184,7 @@ function CropRow({
             {growthDays(crop, opts)} dias{crop.regrowDays ? `, rebrota a cada ${crop.regrowDays}` : ""}
             {crop.seasons.length > 1 && ` · ${crop.seasons.map((s) => SEASON_LABEL[s]).join(" e ")}`}
           </p>
+          </div>
         </div>
         <div className="shrink-0 text-right">
           <p className="font-bold text-leaf-dark">{perDay !== null ? `${perDay.toFixed(1)}g/dia` : "—"}</p>

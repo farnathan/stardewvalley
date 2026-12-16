@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { collections as data, itemsById } from "../../data/index.ts";
 import type { CollectionEntry } from "../../data/schema.ts";
 import { toggleCollected } from "../../db/actions.ts";
@@ -109,6 +110,7 @@ function EntryRow({ entry, kind, done }: { entry: CollectionEntry; kind: Collect
         >
           {done && "✓"}
         </span>
+        {!locked && <GameIcon src={entry.image} size={28} className={done ? "opacity-50" : ""} />}
         <span className={`min-w-0 ${done ? "text-soil-light" : "text-bark"}`} title={entry.nameEn}>
           {locked ? "🔒 De uma área ainda não liberada" : (entry.namePt ?? entry.nameEn)}
         </span>

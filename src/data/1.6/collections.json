@@ -4,925 +4,1079 @@
       "key": "(O)16",
       "itemId": "(O)16",
       "nameEn": "Wild Horseradish",
-      "namePt": "Raiz-forte"
+      "namePt": "Raiz-forte",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/90/Wild_Horseradish.png"
     },
     {
       "key": "(O)18",
       "itemId": "(O)18",
       "nameEn": "Daffodil",
-      "namePt": "Narciso"
+      "namePt": "Narciso",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Daffodil.png"
     },
     {
       "key": "(O)20",
       "itemId": "(O)20",
       "nameEn": "Leek",
-      "namePt": "Alho-poró"
+      "namePt": "Alho-poró",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/57/Leek.png"
     },
     {
       "key": "(O)22",
       "itemId": "(O)22",
       "nameEn": "Dandelion",
-      "namePt": "Dente-de-leão"
+      "namePt": "Dente-de-leão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Dandelion.png"
     },
     {
       "key": "(O)24",
       "itemId": "(O)24",
       "nameEn": "Parsnip",
-      "namePt": "Chirívia"
+      "namePt": "Chirívia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Parsnip.png"
     },
     {
       "key": "(O)78",
       "itemId": "(O)78",
       "nameEn": "Cave Carrot",
-      "namePt": "Cenoura subterrânea"
+      "namePt": "Cenoura subterrânea",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Cave_Carrot.png"
     },
     {
       "key": "(O)88",
       "itemId": "(O)88",
       "nameEn": "Coconut",
-      "namePt": "Coco"
+      "namePt": "Coco",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Coconut.png"
     },
     {
       "key": "(O)90",
       "itemId": "(O)90",
       "nameEn": "Cactus Fruit",
-      "namePt": "Fruto do cacto"
+      "namePt": "Fruto do cacto",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/32/Cactus_Fruit.png"
     },
     {
       "key": "(O)91",
       "itemId": "(O)91",
       "nameEn": "Banana",
-      "namePt": "Banana"
+      "namePt": "Banana",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/69/Banana.png"
     },
     {
       "key": "(O)92",
       "itemId": "(O)92",
       "nameEn": "Sap",
-      "namePt": "Seiva"
+      "namePt": "Seiva",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Sap.png"
     },
     {
       "key": "(O)388",
       "itemId": "(O)388",
       "nameEn": "Wood",
-      "namePt": "Madeira"
+      "namePt": "Madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/df/Wood.png"
     },
     {
       "key": "(O)390",
       "itemId": "(O)390",
       "nameEn": "Stone",
-      "namePt": "Pedra"
+      "namePt": "Pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d4/Stone.png"
     },
     {
       "key": "(O)392",
       "itemId": "(O)392",
       "nameEn": "Nautilus Shell",
-      "namePt": "Concha de náutilo"
+      "namePt": "Concha de náutilo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a4/Nautilus_Shell.png"
     },
     {
       "key": "(O)393",
       "itemId": "(O)393",
       "nameEn": "Coral",
-      "namePt": "Coral"
+      "namePt": "Coral",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Coral.png"
     },
     {
       "key": "(O)394",
       "itemId": "(O)394",
       "nameEn": "Rainbow Shell",
-      "namePt": "Concha arco-íris"
+      "namePt": "Concha arco-íris",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Rainbow_Shell.png"
     },
     {
       "key": "(O)396",
       "itemId": "(O)396",
       "nameEn": "Spice Berry",
-      "namePt": "Café de jardim"
+      "namePt": "Café de jardim",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c6/Spice_Berry.png"
     },
     {
       "key": "(O)397",
       "itemId": "(O)397",
       "nameEn": "Sea Urchin",
-      "namePt": "Ouriço-do-mar"
+      "namePt": "Ouriço-do-mar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e7/Sea_Urchin.png"
     },
     {
       "key": "(O)398",
       "itemId": "(O)398",
       "nameEn": "Grape",
-      "namePt": "Uva"
+      "namePt": "Uva",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c2/Grape.png"
     },
     {
       "key": "(O)399",
       "itemId": "(O)399",
       "nameEn": "Spring Onion",
-      "namePt": "Cebolinha"
+      "namePt": "Cebolinha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0c/Spring_Onion.png"
     },
     {
       "key": "(O)400",
       "itemId": "(O)400",
       "nameEn": "Strawberry",
-      "namePt": "Morango"
+      "namePt": "Morango",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6d/Strawberry.png"
     },
     {
       "key": "(O)851",
       "itemId": "(O)851",
       "nameEn": "Magma Cap",
-      "namePt": "Cogumelo de Magma"
+      "namePt": "Cogumelo de Magma",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/77/Magma_Cap.png"
     },
     {
       "key": "(O)881",
       "itemId": "(O)881",
       "nameEn": "Bone Fragment",
-      "namePt": "Fragmento de Osso"
+      "namePt": "Fragmento de Osso",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Bone_Fragment.png"
     },
     {
       "key": "(O)909",
       "itemId": "(O)909",
       "nameEn": "Radioactive Ore",
-      "namePt": "Minério Radioativo"
+      "namePt": "Minério Radioativo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9f/Radioactive_Ore.png"
     },
     {
       "key": "(O)910",
       "itemId": "(O)910",
       "nameEn": "Radioactive Bar",
-      "namePt": "Barra Radioativa"
+      "namePt": "Barra Radioativa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Radioactive_Bar.png"
     },
     {
       "key": "(O)Moss",
       "itemId": "(O)Moss",
       "nameEn": "Moss",
-      "namePt": "Musgo"
+      "namePt": "Musgo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Moss.png"
     },
     {
       "key": "name:mystic-syrup",
       "itemId": null,
       "nameEn": "Mystic Syrup",
-      "namePt": "Xarope Místico"
+      "namePt": "Xarope Místico",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5a/Mystic_Syrup.png"
     },
     {
       "key": "(O)Raisins",
       "itemId": "(O)Raisins",
       "nameEn": "Raisins",
-      "namePt": "Passas"
+      "namePt": "Passas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/06/Raisins.png"
     },
     {
       "key": "(O)184",
       "itemId": "(O)184",
       "nameEn": "Milk",
-      "namePt": "Leite"
+      "namePt": "Leite",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/92/Milk.png"
     },
     {
       "key": "(O)186",
       "itemId": "(O)186",
       "nameEn": "Large Milk",
-      "namePt": "Leite grande"
+      "namePt": "Leite grande",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/67/Large_Milk.png"
     },
     {
       "key": "(O)188",
       "itemId": "(O)188",
       "nameEn": "Green Bean",
-      "namePt": "Vagem"
+      "namePt": "Vagem",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5c/Green_Bean.png"
     },
     {
       "key": "(O)190",
       "itemId": "(O)190",
       "nameEn": "Cauliflower",
-      "namePt": "Couve-flor"
+      "namePt": "Couve-flor",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Cauliflower.png"
     },
     {
       "key": "(O)192",
       "itemId": "(O)192",
       "nameEn": "Potato",
-      "namePt": "Batata"
+      "namePt": "Batata",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c2/Potato.png"
     },
     {
       "key": "(O)248",
       "itemId": "(O)248",
       "nameEn": "Garlic",
-      "namePt": "Alho"
+      "namePt": "Alho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cc/Garlic.png"
     },
     {
       "key": "(O)402",
       "itemId": "(O)402",
       "nameEn": "Sweet Pea",
-      "namePt": "Ervilha-de-cheiro"
+      "namePt": "Ervilha-de-cheiro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d9/Sweet_Pea.png"
     },
     {
       "key": "(O)404",
       "itemId": "(O)404",
       "nameEn": "Common Mushroom",
-      "namePt": "Cogumelo comum"
+      "namePt": "Cogumelo comum",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2e/Common_Mushroom.png"
     },
     {
       "key": "(O)406",
       "itemId": "(O)406",
       "nameEn": "Wild Plum",
-      "namePt": "Ameixa selvagem"
+      "namePt": "Ameixa selvagem",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Wild_Plum.png"
     },
     {
       "key": "(O)408",
       "itemId": "(O)408",
       "nameEn": "Hazelnut",
-      "namePt": "Avelã"
+      "namePt": "Avelã",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Hazelnut.png"
     },
     {
       "key": "(O)410",
       "itemId": "(O)410",
       "nameEn": "Blackberry",
-      "namePt": "Amora"
+      "namePt": "Amora",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/25/Blackberry.png"
     },
     {
       "key": "(O)412",
       "itemId": "(O)412",
       "nameEn": "Winter Root",
-      "namePt": "Raiz de inverno"
+      "namePt": "Raiz de inverno",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/11/Winter_Root.png"
     },
     {
       "key": "(O)414",
       "itemId": "(O)414",
       "nameEn": "Crystal Fruit",
-      "namePt": "Fruta de cristal"
+      "namePt": "Fruta de cristal",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/16/Crystal_Fruit.png"
     },
     {
       "key": "(O)416",
       "itemId": "(O)416",
       "nameEn": "Snow Yam",
-      "namePt": "Inhame de neve"
+      "namePt": "Inhame de neve",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3f/Snow_Yam.png"
     },
     {
       "key": "(O)417",
       "itemId": "(O)417",
       "nameEn": "Sweet Gem Berry",
-      "namePt": "Cereja de Joia Doce"
+      "namePt": "Cereja de Joia Doce",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/88/Sweet_Gem_Berry.png"
     },
     {
       "key": "(O)418",
       "itemId": "(O)418",
       "nameEn": "Crocus",
-      "namePt": "Flor de açafrão"
+      "namePt": "Flor de açafrão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Crocus.png"
     },
     {
       "key": "(O)Carrot",
       "itemId": "(O)Carrot",
       "nameEn": "Carrot",
-      "namePt": "Cenoura"
+      "namePt": "Cenoura",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Carrot.png"
     },
     {
       "key": "(O)SummerSquash",
       "itemId": "(O)SummerSquash",
       "nameEn": "Summer Squash",
-      "namePt": "Abobrinha de Verão"
+      "namePt": "Abobrinha de Verão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Summer_Squash.png"
     },
     {
       "key": "(O)Broccoli",
       "itemId": "(O)Broccoli",
       "nameEn": "Broccoli",
-      "namePt": "Brócolis"
+      "namePt": "Brócolis",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Broccoli.png"
     },
     {
       "key": "(O)Powdermelon",
       "itemId": "(O)Powdermelon",
       "nameEn": "Powdermelon",
-      "namePt": "Melão-Poeiro"
+      "namePt": "Melão-Poeiro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Powdermelon.png"
     },
     {
       "key": "(O)250",
       "itemId": "(O)250",
       "nameEn": "Kale",
-      "namePt": "Couve"
+      "namePt": "Couve",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d1/Kale.png"
     },
     {
       "key": "(O)252",
       "itemId": "(O)252",
       "nameEn": "Rhubarb",
-      "namePt": "Ruibarbo"
+      "namePt": "Ruibarbo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Rhubarb.png"
     },
     {
       "key": "(O)254",
       "itemId": "(O)254",
       "nameEn": "Melon",
-      "namePt": "Melão"
+      "namePt": "Melão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Melon.png"
     },
     {
       "key": "(O)256",
       "itemId": "(O)256",
       "nameEn": "Tomato",
-      "namePt": "Tomate"
+      "namePt": "Tomate",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Tomato.png"
     },
     {
       "key": "(O)257",
       "itemId": "(O)257",
       "nameEn": "Morel",
-      "namePt": "Morel"
+      "namePt": "Morel",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Morel.png"
     },
     {
       "key": "(O)258",
       "itemId": "(O)258",
       "nameEn": "Blueberry",
-      "namePt": "Mirtilo"
+      "namePt": "Mirtilo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Blueberry.png"
     },
     {
       "key": "(O)259",
       "itemId": "(O)259",
       "nameEn": "Fiddlehead Fern",
-      "namePt": "Broto de samambaia"
+      "namePt": "Broto de samambaia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/48/Fiddlehead_Fern.png"
     },
     {
       "key": "(O)260",
       "itemId": "(O)260",
       "nameEn": "Hot Pepper",
-      "namePt": "Pimenta Picante"
+      "namePt": "Pimenta Picante",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Hot_Pepper.png"
     },
     {
       "key": "(O)262",
       "itemId": "(O)262",
       "nameEn": "Wheat",
-      "namePt": "Trigo"
+      "namePt": "Trigo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/Wheat.png"
     },
     {
       "key": "(O)264",
       "itemId": "(O)264",
       "nameEn": "Radish",
-      "namePt": "Rabanete"
+      "namePt": "Rabanete",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d5/Radish.png"
     },
     {
       "key": "(O)420",
       "itemId": "(O)420",
       "nameEn": "Red Mushroom",
-      "namePt": "Cogumelo vermelho"
+      "namePt": "Cogumelo vermelho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Red_Mushroom.png"
     },
     {
       "key": "(O)421",
       "itemId": "(O)421",
       "nameEn": "Sunflower",
-      "namePt": "Girassol"
+      "namePt": "Girassol",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Sunflower.png"
     },
     {
       "key": "(O)422",
       "itemId": "(O)422",
       "nameEn": "Purple Mushroom",
-      "namePt": "Cogumelo roxo"
+      "namePt": "Cogumelo roxo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Purple_Mushroom.png"
     },
     {
       "key": "(O)424",
       "itemId": "(O)424",
       "nameEn": "Cheese",
-      "namePt": "Queijo"
+      "namePt": "Queijo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Cheese.png"
     },
     {
       "key": "(O)426",
       "itemId": "(O)426",
       "nameEn": "Goat Cheese",
-      "namePt": "Queijo de cabra"
+      "namePt": "Queijo de cabra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c8/Goat_Cheese.png"
     },
     {
       "key": "(O)428",
       "itemId": "(O)428",
       "nameEn": "Cloth",
-      "namePt": "Tecido"
+      "namePt": "Tecido",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Cloth.png"
     },
     {
       "key": "(O)430",
       "itemId": "(O)430",
       "nameEn": "Truffle",
-      "namePt": "Trufa"
+      "namePt": "Trufa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Truffle.png"
     },
     {
       "key": "(O)432",
       "itemId": "(O)432",
       "nameEn": "Truffle Oil",
-      "namePt": "Óleo de trufas"
+      "namePt": "Óleo de trufas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Truffle_Oil.png"
     },
     {
       "key": "(O)433",
       "itemId": "(O)433",
       "nameEn": "Coffee Bean",
-      "namePt": "Grão de café"
+      "namePt": "Grão de café",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/33/Coffee_Bean.png"
     },
     {
       "key": "(O)436",
       "itemId": "(O)436",
       "nameEn": "Goat Milk",
-      "namePt": "Leite de cabra"
+      "namePt": "Leite de cabra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/45/Goat_Milk.png"
     },
     {
       "key": "(O)266",
       "itemId": "(O)266",
       "nameEn": "Red Cabbage",
-      "namePt": "Repolho roxo"
+      "namePt": "Repolho roxo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2d/Red_Cabbage.png"
     },
     {
       "key": "(O)268",
       "itemId": "(O)268",
       "nameEn": "Starfruit",
-      "namePt": "Carambola"
+      "namePt": "Carambola",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Starfruit.png"
     },
     {
       "key": "(O)270",
       "itemId": "(O)270",
       "nameEn": "Corn",
-      "namePt": "Milho"
+      "namePt": "Milho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f8/Corn.png"
     },
     {
       "key": "(O)271",
       "itemId": "(O)271",
       "nameEn": "Unmilled Rice",
-      "namePt": "Arroz não moído"
+      "namePt": "Arroz não moído",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fe/Unmilled_Rice.png"
     },
     {
       "key": "(O)272",
       "itemId": "(O)272",
       "nameEn": "Eggplant",
-      "namePt": "Berinjela"
+      "namePt": "Berinjela",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Eggplant.png"
     },
     {
       "key": "(O)274",
       "itemId": "(O)274",
       "nameEn": "Artichoke",
-      "namePt": "Alcachofra"
+      "namePt": "Alcachofra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dd/Artichoke.png"
     },
     {
       "key": "(O)276",
       "itemId": "(O)276",
       "nameEn": "Pumpkin",
-      "namePt": "Abóbora"
+      "namePt": "Abóbora",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Pumpkin.png"
     },
     {
       "key": "(O)278",
       "itemId": "(O)278",
       "nameEn": "Bok Choy",
-      "namePt": "Acelga Chinesa"
+      "namePt": "Acelga Chinesa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Bok_Choy.png"
     },
     {
       "key": "(O)280",
       "itemId": "(O)280",
       "nameEn": "Yam",
-      "namePt": "Inhame"
+      "namePt": "Inhame",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/52/Yam.png"
     },
     {
       "key": "(O)281",
       "itemId": "(O)281",
       "nameEn": "Chanterelle",
-      "namePt": "Cantarelo"
+      "namePt": "Cantarelo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1d/Chanterelle.png"
     },
     {
       "key": "(O)438",
       "itemId": "(O)438",
       "nameEn": "Large Goat Milk",
-      "namePt": "Leite grande de cabra"
+      "namePt": "Leite grande de cabra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Large_Goat_Milk.png"
     },
     {
       "key": "(O)440",
       "itemId": "(O)440",
       "nameEn": "Wool",
-      "namePt": "Lã"
+      "namePt": "Lã",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Wool.png"
     },
     {
       "key": "(O)442",
       "itemId": "(O)442",
       "nameEn": "Duck Egg",
-      "namePt": "Ovo de pata"
+      "namePt": "Ovo de pata",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Duck_Egg.png"
     },
     {
       "key": "(O)444",
       "itemId": "(O)444",
       "nameEn": "Duck Feather",
-      "namePt": "Pena de pato"
+      "namePt": "Pena de pato",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f9/Duck_Feather.png"
     },
     {
       "key": "(O)445",
       "itemId": "(O)445",
       "nameEn": "Caviar",
-      "namePt": "Caviar"
+      "namePt": "Caviar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/89/Caviar.png"
     },
     {
       "key": "(O)446",
       "itemId": "(O)446",
       "nameEn": "Rabbit's Foot",
-      "namePt": "Pé de coelho"
+      "namePt": "Pé de coelho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Rabbit%27s_Foot.png"
     },
     {
       "key": "(O)454",
       "itemId": "(O)454",
       "nameEn": "Ancient Fruit",
-      "namePt": "Fruta antiga"
+      "namePt": "Fruta antiga",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Ancient_Fruit.png"
     },
     {
       "key": "(O)459",
       "itemId": "(O)459",
       "nameEn": "Mead",
-      "namePt": "Hidromel"
+      "namePt": "Hidromel",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/84/Mead.png"
     },
     {
       "key": "(O)591",
       "itemId": "(O)591",
       "nameEn": "Tulip",
-      "namePt": "Tulipa"
+      "namePt": "Tulipa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Tulip.png"
     },
     {
       "key": "(O)282",
       "itemId": "(O)282",
       "nameEn": "Cranberries",
-      "namePt": "Oxicoco"
+      "namePt": "Oxicoco",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Cranberries.png"
     },
     {
       "key": "(O)283",
       "itemId": "(O)283",
       "nameEn": "Holly",
-      "namePt": "Azevinho"
+      "namePt": "Azevinho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b8/Holly.png"
     },
     {
       "key": "(O)284",
       "itemId": "(O)284",
       "nameEn": "Beet",
-      "namePt": "Beterraba"
+      "namePt": "Beterraba",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a4/Beet.png"
     },
     {
       "key": "(O)289",
       "itemId": "(O)289",
       "nameEn": "Ostrich Egg",
-      "namePt": "Ovo de Avestruz"
+      "namePt": "Ovo de Avestruz",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Ostrich_Egg.png"
     },
     {
       "key": "(O)296",
       "itemId": "(O)296",
       "nameEn": "Salmonberry",
-      "namePt": "Amora-silvestre"
+      "namePt": "Amora-silvestre",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Salmonberry.png"
     },
     {
       "key": "(O)300",
       "itemId": "(O)300",
       "nameEn": "Amaranth",
-      "namePt": "Amaranto"
+      "namePt": "Amaranto",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f6/Amaranth.png"
     },
     {
       "key": "(O)303",
       "itemId": "(O)303",
       "nameEn": "Pale Ale",
-      "namePt": "Pale Ale"
+      "namePt": "Pale Ale",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/78/Pale_Ale.png"
     },
     {
       "key": "(O)304",
       "itemId": "(O)304",
       "nameEn": "Hops",
-      "namePt": "Lúpulo"
+      "namePt": "Lúpulo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Hops.png"
     },
     {
       "key": "(O)305",
       "itemId": "(O)305",
       "nameEn": "Void Egg",
-      "namePt": "Ovo nulo"
+      "namePt": "Ovo nulo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Void_Egg.png"
     },
     {
       "key": "(O)306",
       "itemId": "(O)306",
       "nameEn": "Mayonnaise",
-      "namePt": "Maionese"
+      "namePt": "Maionese",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Mayonnaise.png"
     },
     {
       "key": "(O)593",
       "itemId": "(O)593",
       "nameEn": "Summer Spangle",
-      "namePt": "Flor-Miçanga"
+      "namePt": "Flor-Miçanga",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9f/Summer_Spangle.png"
     },
     {
       "key": "(O)595",
       "itemId": "(O)595",
       "nameEn": "Fairy Rose",
-      "namePt": "Rosa-de-fada"
+      "namePt": "Rosa-de-fada",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5c/Fairy_Rose.png"
     },
     {
       "key": "(O)597",
       "itemId": "(O)597",
       "nameEn": "Blue Jazz",
-      "namePt": "Jasmim-Azul"
+      "namePt": "Jasmim-Azul",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Blue_Jazz.png"
     },
     {
       "key": "(O)613",
       "itemId": "(O)613",
       "nameEn": "Apple",
-      "namePt": "Maçã"
+      "namePt": "Maçã",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7d/Apple.png"
     },
     {
       "key": "(O)614",
       "itemId": "(O)614",
       "nameEn": "Green Tea",
-      "namePt": "Chá Verde"
+      "namePt": "Chá Verde",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Green_Tea.png"
     },
     {
       "key": "(O)634",
       "itemId": "(O)634",
       "nameEn": "Apricot",
-      "namePt": "Damasco"
+      "namePt": "Damasco",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fc/Apricot.png"
     },
     {
       "key": "(O)635",
       "itemId": "(O)635",
       "nameEn": "Orange",
-      "namePt": "Laranja"
+      "namePt": "Laranja",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Orange.png"
     },
     {
       "key": "(O)636",
       "itemId": "(O)636",
       "nameEn": "Peach",
-      "namePt": "Pêssego"
+      "namePt": "Pêssego",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/Peach.png"
     },
     {
       "key": "(O)637",
       "itemId": "(O)637",
       "nameEn": "Pomegranate",
-      "namePt": "Romã"
+      "namePt": "Romã",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Pomegranate.png"
     },
     {
       "key": "(O)638",
       "itemId": "(O)638",
       "nameEn": "Cherry",
-      "namePt": "Cereja"
+      "namePt": "Cereja",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/20/Cherry.png"
     },
     {
       "key": "(O)307",
       "itemId": "(O)307",
       "nameEn": "Duck Mayonnaise",
-      "namePt": "Maionese de Ovo de Pata"
+      "namePt": "Maionese de Ovo de Pata",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/23/Duck_Mayonnaise.png"
     },
     {
       "key": "(O)308",
       "itemId": "(O)308",
       "nameEn": "Void Mayonnaise",
-      "namePt": "Maionese nula"
+      "namePt": "Maionese nula",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f3/Void_Mayonnaise.png"
     },
     {
       "key": "(O)330",
       "itemId": "(O)330",
       "nameEn": "Clay",
-      "namePt": "Argila"
+      "namePt": "Argila",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a2/Clay.png"
     },
     {
       "key": "(O)334",
       "itemId": "(O)334",
       "nameEn": "Copper Bar",
-      "namePt": "Barra de cobre"
+      "namePt": "Barra de cobre",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Copper_Bar.png"
     },
     {
       "key": "(O)335",
       "itemId": "(O)335",
       "nameEn": "Iron Bar",
-      "namePt": "Barra de ferro"
+      "namePt": "Barra de ferro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6c/Iron_Bar.png"
     },
     {
       "key": "(O)336",
       "itemId": "(O)336",
       "nameEn": "Gold Bar",
-      "namePt": "Barra de ouro"
+      "namePt": "Barra de ouro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Gold_Bar.png"
     },
     {
       "key": "(O)337",
       "itemId": "(O)337",
       "nameEn": "Iridium Bar",
-      "namePt": "Barra de irídio"
+      "namePt": "Barra de irídio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c4/Iridium_Bar.png"
     },
     {
       "key": "(O)338",
       "itemId": "(O)338",
       "nameEn": "Refined Quartz",
-      "namePt": "Quartzo refinado"
+      "namePt": "Quartzo refinado",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/98/Refined_Quartz.png"
     },
     {
       "key": "(O)684",
       "itemId": "(O)684",
       "nameEn": "Bug Meat",
-      "namePt": "Carne de inseto"
+      "namePt": "Carne de inseto",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b6/Bug_Meat.png"
     },
     {
       "key": "(O)709",
       "itemId": "(O)709",
       "nameEn": "Hardwood",
-      "namePt": "Madeira de lei"
+      "namePt": "Madeira de lei",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Hardwood.png"
     },
     {
       "key": "(O)724",
       "itemId": "(O)724",
       "nameEn": "Maple Syrup",
-      "namePt": "Xarope de ácer"
+      "namePt": "Xarope de ácer",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6a/Maple_Syrup.png"
     },
     {
       "key": "(O)725",
       "itemId": "(O)725",
       "nameEn": "Oak Resin",
-      "namePt": "Resina de carvalho"
+      "namePt": "Resina de carvalho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Oak_Resin.png"
     },
     {
       "key": "(O)726",
       "itemId": "(O)726",
       "nameEn": "Pine Tar",
-      "namePt": "Alcatrão de pinho"
+      "namePt": "Alcatrão de pinho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Pine_Tar.png"
     },
     {
       "key": "(O)766",
       "itemId": "(O)766",
       "nameEn": "Slime",
-      "namePt": "Gosma"
+      "namePt": "Gosma",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/38/Slime.png"
     },
     {
       "key": "(O)767",
       "itemId": "(O)767",
       "nameEn": "Bat Wing",
-      "namePt": "Asa de morcego"
+      "namePt": "Asa de morcego",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/35/Bat_Wing.png"
     },
     {
       "key": "(O)768",
       "itemId": "(O)768",
       "nameEn": "Solar Essence",
-      "namePt": "Essência solar"
+      "namePt": "Essência solar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f4/Solar_Essence.png"
     },
     {
       "key": "(O)769",
       "itemId": "(O)769",
       "nameEn": "Void Essence",
-      "namePt": "Essência nula"
+      "namePt": "Essência nula",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1f/Void_Essence.png"
     },
     {
       "key": "(O)771",
       "itemId": "(O)771",
       "nameEn": "Fiber",
-      "namePt": "Fibra"
+      "namePt": "Fibra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/45/Fiber.png"
     },
     {
       "key": "(O)346",
       "itemId": "(O)346",
       "nameEn": "Beer",
-      "namePt": "Cerveja"
+      "namePt": "Cerveja",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b3/Beer.png"
     },
     {
       "key": "(O)376",
       "itemId": "(O)376",
       "nameEn": "Poppy",
-      "namePt": "Papoula"
+      "namePt": "Papoula",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/37/Poppy.png"
     },
     {
       "key": "(O)378",
       "itemId": "(O)378",
       "nameEn": "Copper Ore",
-      "namePt": "Minério de cobre"
+      "namePt": "Minério de cobre",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/78/Copper_Ore.png"
     },
     {
       "key": "(O)380",
       "itemId": "(O)380",
       "nameEn": "Iron Ore",
-      "namePt": "Minério de ferro"
+      "namePt": "Minério de ferro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Iron_Ore.png"
     },
     {
       "key": "(O)382",
       "itemId": "(O)382",
       "nameEn": "Coal",
-      "namePt": "Carvão"
+      "namePt": "Carvão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a7/Coal.png"
     },
     {
       "key": "(O)384",
       "itemId": "(O)384",
       "nameEn": "Gold Ore",
-      "namePt": "Minério de ouro"
+      "namePt": "Minério de ouro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f7/Gold_Ore.png"
     },
     {
       "key": "(O)386",
       "itemId": "(O)386",
       "nameEn": "Iridium Ore",
-      "namePt": "Minério de irídio"
+      "namePt": "Minério de irídio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e9/Iridium_Ore.png"
     },
     {
       "key": "(O)787",
       "itemId": "(O)787",
       "nameEn": "Battery Pack",
-      "namePt": "Conjunto de pilhas"
+      "namePt": "Conjunto de pilhas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/25/Battery_Pack.png"
     },
     {
       "key": "(O)807",
       "itemId": "(O)807",
       "nameEn": "Dinosaur Mayonnaise",
-      "namePt": "Maionese de Dinossauro"
+      "namePt": "Maionese de Dinossauro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Dinosaur_Mayonnaise.png"
     },
     {
       "key": "(O)814",
       "itemId": "(O)814",
       "nameEn": "Squid Ink",
-      "namePt": "Tinta de Lula"
+      "namePt": "Tinta de Lula",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ac/Squid_Ink.png"
     },
     {
       "key": "(O)815",
       "itemId": "(O)815",
       "nameEn": "Tea Leaves",
-      "namePt": "Folhas de Chá"
+      "namePt": "Folhas de Chá",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5b/Tea_Leaves.png"
     },
     {
       "key": "(O)829",
       "itemId": "(O)829",
       "nameEn": "Ginger",
-      "namePt": "Gengibre"
+      "namePt": "Gengibre",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/85/Ginger.png"
     },
     {
       "key": "(O)830",
       "itemId": "(O)830",
       "nameEn": "Taro Root",
-      "namePt": "Inhame-coco"
+      "namePt": "Inhame-coco",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Taro_Root.png"
     },
     {
       "key": "(O)832",
       "itemId": "(O)832",
       "nameEn": "Pineapple",
-      "namePt": "Abacaxi"
+      "namePt": "Abacaxi",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fb/Pineapple.png"
     },
     {
       "key": "(O)834",
       "itemId": "(O)834",
       "nameEn": "Mango",
-      "namePt": "Manga"
+      "namePt": "Manga",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/38/Mango.png"
     },
     {
       "key": "(O)848",
       "itemId": "(O)848",
       "nameEn": "Cinder Shard",
-      "namePt": "Fragmento de Brasa"
+      "namePt": "Fragmento de Brasa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fd/Cinder_Shard.png"
     },
     {
       "key": "(O)174",
       "itemId": "(O)174",
       "nameEn": "Large Egg",
-      "namePt": "Ovo Grande"
+      "namePt": "Ovo Grande",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Large_Egg.png"
     },
     {
       "key": "(O)176",
       "itemId": "(O)176",
       "nameEn": "Egg",
-      "namePt": "Ovo"
+      "namePt": "Ovo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/26/Egg.png"
     },
     {
       "key": "(O)180",
       "itemId": "(O)180",
       "nameEn": "Brown Egg",
-      "namePt": "Ovo"
+      "namePt": "Ovo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Brown_Egg.png"
     },
     {
       "key": "(O)182",
       "itemId": "(O)182",
       "nameEn": "Large Brown Egg",
-      "namePt": "Ovo Grande"
+      "namePt": "Ovo Grande",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Large_Brown_Egg.png"
     },
     {
       "key": "(O)340",
       "itemId": "(O)340",
       "nameEn": "Honey",
-      "namePt": "Mel"
+      "namePt": "Mel",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c6/Honey.png"
     },
     {
       "key": "(O)342",
       "itemId": "(O)342",
       "nameEn": "Pickles",
-      "namePt": "Geléias e Picles"
+      "namePt": "Geléias e Picles",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c7/Pickles.png"
     },
     {
       "key": "(O)344",
       "itemId": "(O)344",
       "nameEn": "Jelly",
-      "namePt": null
+      "namePt": null,
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Jelly.png"
     },
     {
       "key": "(O)348",
       "itemId": "(O)348",
       "nameEn": "Wine",
-      "namePt": "Vinho"
+      "namePt": "Vinho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/69/Wine.png"
     },
     {
       "key": "(O)350",
       "itemId": "(O)350",
       "nameEn": "Juice",
-      "namePt": "Suco"
+      "namePt": "Suco",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Juice.png"
     },
     {
       "key": "(O)447",
       "itemId": "(O)447",
       "nameEn": "Aged Roe",
-      "namePt": "Ovas Maturadas"
+      "namePt": "Ovas Maturadas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0e/Aged_Roe.png"
     },
     {
       "key": "(O)812",
       "itemId": "(O)812",
       "nameEn": "Roe",
-      "namePt": "Ovas"
+      "namePt": "Ovas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Roe.png"
     },
     {
       "key": "name:smoked-fish",
       "itemId": null,
       "nameEn": "Smoked Fish",
-      "namePt": "Peixe Defumado"
+      "namePt": "Peixe Defumado",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4c/Smoked_Fish.png"
     },
     {
       "key": "name:dried-fruit",
       "itemId": null,
       "nameEn": "Dried Fruit",
-      "namePt": "Fruta Seca"
+      "namePt": "Fruta Seca",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/66/Dried_Fruit.png"
     },
     {
       "key": "name:dried-mushrooms",
       "itemId": null,
       "nameEn": "Dried Mushrooms",
-      "namePt": "Cogumelos Desidratados"
+      "namePt": "Cogumelos Desidratados",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1a/Dried_Mushrooms.png"
     }
   ],
   "fish": [
@@ -930,433 +1084,505 @@
       "key": "(O)128",
       "itemId": "(O)128",
       "nameEn": "Pufferfish",
-      "namePt": "Baiacu"
+      "namePt": "Baiacu",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/ba/Pufferfish.png"
     },
     {
       "key": "(O)129",
       "itemId": "(O)129",
       "nameEn": "Anchovy",
-      "namePt": "Anchova"
+      "namePt": "Anchova",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Anchovy.png"
     },
     {
       "key": "(O)130",
       "itemId": "(O)130",
       "nameEn": "Tuna",
-      "namePt": "Atum"
+      "namePt": "Atum",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c5/Tuna.png"
     },
     {
       "key": "(O)131",
       "itemId": "(O)131",
       "nameEn": "Sardine",
-      "namePt": "Sardinha"
+      "namePt": "Sardinha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/04/Sardine.png"
     },
     {
       "key": "(O)132",
       "itemId": "(O)132",
       "nameEn": "Bream",
-      "namePt": "Brema"
+      "namePt": "Brema",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/82/Bream.png"
     },
     {
       "key": "(O)136",
       "itemId": "(O)136",
       "nameEn": "Largemouth Bass",
-      "namePt": "Achigã"
+      "namePt": "Achigã",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/11/Largemouth_Bass.png"
     },
     {
       "key": "(O)137",
       "itemId": "(O)137",
       "nameEn": "Smallmouth Bass",
-      "namePt": "Achigã-pequeno"
+      "namePt": "Achigã-pequeno",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Smallmouth_Bass.png"
     },
     {
       "key": "(O)138",
       "itemId": "(O)138",
       "nameEn": "Rainbow Trout",
-      "namePt": "Truta arco-íris"
+      "namePt": "Truta arco-íris",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/14/Rainbow_Trout.png"
     },
     {
       "key": "(O)139",
       "itemId": "(O)139",
       "nameEn": "Salmon",
-      "namePt": "Salmão"
+      "namePt": "Salmão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Salmon.png"
     },
     {
       "key": "(O)140",
       "itemId": "(O)140",
       "nameEn": "Walleye",
-      "namePt": "Picão-verde"
+      "namePt": "Picão-verde",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Walleye.png"
     },
     {
       "key": "name:sea-jelly",
       "itemId": null,
       "nameEn": "Sea Jelly",
-      "namePt": "Geléia do Mar"
+      "namePt": "Geléia do Mar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d5/Sea_Jelly.png"
     },
     {
       "key": "(O)Goby",
       "itemId": "(O)Goby",
       "nameEn": "Goby",
-      "namePt": "Gobi"
+      "namePt": "Gobi",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/67/Goby.png"
     },
     {
       "key": "(O)141",
       "itemId": "(O)141",
       "nameEn": "Perch",
-      "namePt": "Perca"
+      "namePt": "Perca",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Perch.png"
     },
     {
       "key": "(O)142",
       "itemId": "(O)142",
       "nameEn": "Carp",
-      "namePt": "Carpa"
+      "namePt": "Carpa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a8/Carp.png"
     },
     {
       "key": "(O)143",
       "itemId": "(O)143",
       "nameEn": "Catfish",
-      "namePt": "Bagre"
+      "namePt": "Bagre",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/99/Catfish.png"
     },
     {
       "key": "(O)144",
       "itemId": "(O)144",
       "nameEn": "Pike",
-      "namePt": "Lúcio"
+      "namePt": "Lúcio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Pike.png"
     },
     {
       "key": "(O)145",
       "itemId": "(O)145",
       "nameEn": "Sunfish",
-      "namePt": "Peixe-sol"
+      "namePt": "Peixe-sol",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Sunfish.png"
     },
     {
       "key": "(O)146",
       "itemId": "(O)146",
       "nameEn": "Red Mullet",
-      "namePt": "Salmonete"
+      "namePt": "Salmonete",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Red_Mullet.png"
     },
     {
       "key": "(O)147",
       "itemId": "(O)147",
       "nameEn": "Herring",
-      "namePt": "Arenque"
+      "namePt": "Arenque",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Herring.png"
     },
     {
       "key": "(O)148",
       "itemId": "(O)148",
       "nameEn": "Eel",
-      "namePt": "Enguia"
+      "namePt": "Enguia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Eel.png"
     },
     {
       "key": "(O)149",
       "itemId": "(O)149",
       "nameEn": "Octopus",
-      "namePt": "Polvo"
+      "namePt": "Polvo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5a/Octopus.png"
     },
     {
       "key": "(O)150",
       "itemId": "(O)150",
       "nameEn": "Red Snapper",
-      "namePt": "Cioba"
+      "namePt": "Cioba",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d3/Red_Snapper.png"
     },
     {
       "key": "(O)151",
       "itemId": "(O)151",
       "nameEn": "Squid",
-      "namePt": "Lula"
+      "namePt": "Lula",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Squid.png"
     },
     {
       "key": "(O)152",
       "itemId": "(O)152",
       "nameEn": "Seaweed",
-      "namePt": "Algas marinhas"
+      "namePt": "Algas marinhas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/13/Seaweed.png"
     },
     {
       "key": "(O)153",
       "itemId": "(O)153",
       "nameEn": "Green Algae",
-      "namePt": "Algas Verdes"
+      "namePt": "Algas Verdes",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6d/Green_Algae.png"
     },
     {
       "key": "(O)154",
       "itemId": "(O)154",
       "nameEn": "Sea Cucumber",
-      "namePt": "Pepino-do-mar"
+      "namePt": "Pepino-do-mar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a9/Sea_Cucumber.png"
     },
     {
       "key": "(O)155",
       "itemId": "(O)155",
       "nameEn": "Super Cucumber",
-      "namePt": "Superpepino"
+      "namePt": "Superpepino",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d5/Super_Cucumber.png"
     },
     {
       "key": "(O)156",
       "itemId": "(O)156",
       "nameEn": "Ghostfish",
-      "namePt": "Peixe-fantasma"
+      "namePt": "Peixe-fantasma",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/72/Ghostfish.png"
     },
     {
       "key": "(O)157",
       "itemId": "(O)157",
       "nameEn": "White Algae",
-      "namePt": "Algas brancas"
+      "namePt": "Algas brancas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f7/White_Algae.png"
     },
     {
       "key": "(O)158",
       "itemId": "(O)158",
       "nameEn": "Stonefish",
-      "namePt": "Peixe-pedra"
+      "namePt": "Peixe-pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/03/Stonefish.png"
     },
     {
       "key": "(O)159",
       "itemId": "(O)159",
       "nameEn": "Crimsonfish",
-      "namePt": "Peixe-carmim"
+      "namePt": "Peixe-carmim",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dc/Crimsonfish.png"
     },
     {
       "key": "(O)160",
       "itemId": "(O)160",
       "nameEn": "Angler",
-      "namePt": "Tamboril"
+      "namePt": "Tamboril",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bf/Angler.png"
     },
     {
       "key": "(O)161",
       "itemId": "(O)161",
       "nameEn": "Ice Pip",
-      "namePt": "Chione"
+      "namePt": "Chione",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Ice_Pip.png"
     },
     {
       "key": "(O)162",
       "itemId": "(O)162",
       "nameEn": "Lava Eel",
-      "namePt": "Enguia de lava"
+      "namePt": "Enguia de lava",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/12/Lava_Eel.png"
     },
     {
       "key": "(O)163",
       "itemId": "(O)163",
       "nameEn": "Legend",
-      "namePt": "Lenda"
+      "namePt": "Lenda",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/10/Legend.png"
     },
     {
       "key": "(O)164",
       "itemId": "(O)164",
       "nameEn": "Sandfish",
-      "namePt": "Areinha"
+      "namePt": "Areinha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bb/Sandfish.png"
     },
     {
       "key": "(O)165",
       "itemId": "(O)165",
       "nameEn": "Scorpion Carp",
-      "namePt": "Carpa escorpiônica"
+      "namePt": "Carpa escorpiônica",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/76/Scorpion_Carp.png"
     },
     {
       "key": "(O)267",
       "itemId": "(O)267",
       "nameEn": "Flounder",
-      "namePt": "Linguado"
+      "namePt": "Linguado",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/85/Flounder.png"
     },
     {
       "key": "(O)269",
       "itemId": "(O)269",
       "nameEn": "Midnight Carp",
-      "namePt": "Carpa da meia-noite"
+      "namePt": "Carpa da meia-noite",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/33/Midnight_Carp.png"
     },
     {
       "key": "(O)372",
       "itemId": "(O)372",
       "nameEn": "Clam",
-      "namePt": "Concha"
+      "namePt": "Concha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Clam.png"
     },
     {
       "key": "(O)682",
       "itemId": "(O)682",
       "nameEn": "Mutant Carp",
-      "namePt": "Carpa mutante"
+      "namePt": "Carpa mutante",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cb/Mutant_Carp.png"
     },
     {
       "key": "(O)698",
       "itemId": "(O)698",
       "nameEn": "Sturgeon",
-      "namePt": "Esturjão"
+      "namePt": "Esturjão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/42/Sturgeon.png"
     },
     {
       "key": "(O)699",
       "itemId": "(O)699",
       "nameEn": "Tiger Trout",
-      "namePt": "Salmão híbrido"
+      "namePt": "Salmão híbrido",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Tiger_Trout.png"
     },
     {
       "key": "(O)700",
       "itemId": "(O)700",
       "nameEn": "Bullhead",
-      "namePt": "Peixe-gato-cabeçudo"
+      "namePt": "Peixe-gato-cabeçudo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Bullhead.png"
     },
     {
       "key": "(O)701",
       "itemId": "(O)701",
       "nameEn": "Tilapia",
-      "namePt": "Tilápia"
+      "namePt": "Tilápia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Tilapia.png"
     },
     {
       "key": "(O)702",
       "itemId": "(O)702",
       "nameEn": "Chub",
-      "namePt": "Esquálio"
+      "namePt": "Esquálio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bd/Chub.png"
     },
     {
       "key": "(O)704",
       "itemId": "(O)704",
       "nameEn": "Dorado",
-      "namePt": "Dourado"
+      "namePt": "Dourado",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Dorado.png"
     },
     {
       "key": "(O)705",
       "itemId": "(O)705",
       "nameEn": "Albacore",
-      "namePt": "Albacora"
+      "namePt": "Albacora",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Albacore.png"
     },
     {
       "key": "(O)706",
       "itemId": "(O)706",
       "nameEn": "Shad",
-      "namePt": "Alocine"
+      "namePt": "Alocine",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ef/Shad.png"
     },
     {
       "key": "(O)707",
       "itemId": "(O)707",
       "nameEn": "Lingcod",
-      "namePt": "Ófis"
+      "namePt": "Ófis",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Lingcod.png"
     },
     {
       "key": "(O)708",
       "itemId": "(O)708",
       "nameEn": "Halibut",
-      "namePt": "Halibute"
+      "namePt": "Halibute",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/02/Halibut.png"
     },
     {
       "key": "(O)715",
       "itemId": "(O)715",
       "nameEn": "Lobster",
-      "namePt": "Lagosta"
+      "namePt": "Lagosta",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9f/Lobster.png"
     },
     {
       "key": "(O)716",
       "itemId": "(O)716",
       "nameEn": "Crayfish",
-      "namePt": "Lagostim"
+      "namePt": "Lagostim",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Crayfish.png"
     },
     {
       "key": "(O)717",
       "itemId": "(O)717",
       "nameEn": "Crab",
-      "namePt": "Caranguejo"
+      "namePt": "Caranguejo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Crab.png"
     },
     {
       "key": "(O)718",
       "itemId": "(O)718",
       "nameEn": "Cockle",
-      "namePt": "Berbigão"
+      "namePt": "Berbigão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Cockle.png"
     },
     {
       "key": "(O)719",
       "itemId": "(O)719",
       "nameEn": "Mussel",
-      "namePt": "Mexilhão"
+      "namePt": "Mexilhão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Mussel.png"
     },
     {
       "key": "(O)720",
       "itemId": "(O)720",
       "nameEn": "Shrimp",
-      "namePt": "Camarão"
+      "namePt": "Camarão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Shrimp.png"
     },
     {
       "key": "(O)721",
       "itemId": "(O)721",
       "nameEn": "Snail",
-      "namePt": "Lesma"
+      "namePt": "Lesma",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d2/Snail.png"
     },
     {
       "key": "(O)722",
       "itemId": "(O)722",
       "nameEn": "Periwinkle",
-      "namePt": "Caramujo"
+      "namePt": "Caramujo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1d/Periwinkle.png"
     },
     {
       "key": "(O)723",
       "itemId": "(O)723",
       "nameEn": "Oyster",
-      "namePt": "Ostra"
+      "namePt": "Ostra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/54/Oyster.png"
     },
     {
       "key": "(O)734",
       "itemId": "(O)734",
       "nameEn": "Woodskip",
-      "namePt": "Madeirão"
+      "namePt": "Madeirão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Woodskip.png"
     },
     {
       "key": "(O)775",
       "itemId": "(O)775",
       "nameEn": "Glacierfish",
-      "namePt": "Peixe-gelo"
+      "namePt": "Peixe-gelo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fd/Glacierfish.png"
     },
     {
       "key": "(O)795",
       "itemId": "(O)795",
       "nameEn": "Void Salmon",
-      "namePt": "Salmão nulo"
+      "namePt": "Salmão nulo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Void_Salmon.png"
     },
     {
       "key": "(O)796",
       "itemId": "(O)796",
       "nameEn": "Slimejack",
-      "namePt": "Salmão mutante"
+      "namePt": "Salmão mutante",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Slimejack.png"
     },
     {
       "key": "(O)798",
       "itemId": "(O)798",
       "nameEn": "Midnight Squid",
-      "namePt": "Lula da Meia-noite"
+      "namePt": "Lula da Meia-noite",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/83/Midnight_Squid.png"
     },
     {
       "key": "(O)799",
       "itemId": "(O)799",
       "nameEn": "Spook Fish",
-      "namePt": "Peixe Assustador"
+      "namePt": "Peixe Assustador",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8c/Spook_Fish.png"
     },
     {
       "key": "(O)800",
       "itemId": "(O)800",
       "nameEn": "Blobfish",
-      "namePt": "Peixe-bolha"
+      "namePt": "Peixe-bolha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7f/Blobfish.png"
     },
     {
       "key": "(O)836",
       "itemId": "(O)836",
       "nameEn": "Stingray",
-      "namePt": "Arraia"
+      "namePt": "Arraia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3a/Stingray.png"
     },
     {
       "key": "(O)837",
       "itemId": "(O)837",
       "nameEn": "Lionfish",
-      "namePt": "Peixe-Leão"
+      "namePt": "Peixe-Leão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bb/Lionfish.png"
     },
     {
       "key": "(O)838",
       "itemId": "(O)838",
       "nameEn": "Blue Discus",
-      "namePt": "Acará-disco Azul"
+      "namePt": "Acará-disco Azul",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ee/Blue_Discus.png"
     },
     {
       "key": "name:river-jelly",
       "itemId": null,
       "nameEn": "River Jelly",
-      "namePt": "Geléia do Rio"
+      "namePt": "Geléia do Rio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/80/River_Jelly.png"
     },
     {
       "key": "name:cave-jelly",
       "itemId": null,
       "nameEn": "Cave Jelly",
-      "namePt": "Geléia da Caverna"
+      "namePt": "Geléia da Caverna",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0a/Cave_Jelly.png"
     }
   ],
   "museum": {
@@ -1365,253 +1591,295 @@
         "key": "(O)96",
         "itemId": "(O)96",
         "nameEn": "Dwarf Scroll I",
-        "namePt": "Pergaminho dos anões"
+        "namePt": "Pergaminho dos anões",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b9/Dwarf_Scroll_I.png"
       },
       {
         "key": "(O)97",
         "itemId": "(O)97",
         "nameEn": "Dwarf Scroll II",
-        "namePt": "Pergaminho dos anões II"
+        "namePt": "Pergaminho dos anões II",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Dwarf_Scroll_II.png"
       },
       {
         "key": "(O)98",
         "itemId": "(O)98",
         "nameEn": "Dwarf Scroll III",
-        "namePt": "Pergaminho dos anões III"
+        "namePt": "Pergaminho dos anões III",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Dwarf_Scroll_III.png"
       },
       {
         "key": "(O)99",
         "itemId": "(O)99",
         "nameEn": "Dwarf Scroll IV",
-        "namePt": "Pergaminho dos anões IV"
+        "namePt": "Pergaminho dos anões IV",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/85/Dwarf_Scroll_IV.png"
       },
       {
         "key": "(O)100",
         "itemId": "(O)100",
         "nameEn": "Chipped Amphora",
-        "namePt": "Ânfora quebrada"
+        "namePt": "Ânfora quebrada",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Chipped_Amphora.png"
       },
       {
         "key": "(O)101",
         "itemId": "(O)101",
         "nameEn": "Arrowhead",
-        "namePt": "Ponta de flecha"
+        "namePt": "Ponta de flecha",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d1/Arrowhead.png"
       },
       {
         "key": "(O)103",
         "itemId": "(O)103",
         "nameEn": "Ancient Doll",
-        "namePt": "Boneco antigo"
+        "namePt": "Boneco antigo",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c0/Ancient_Doll.png"
       },
       {
         "key": "(O)104",
         "itemId": "(O)104",
         "nameEn": "Elvish Jewelry",
-        "namePt": "Joias Élficas"
+        "namePt": "Joias Élficas",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Elvish_Jewelry.png"
       },
       {
         "key": "(O)105",
         "itemId": "(O)105",
         "nameEn": "Chewing Stick",
-        "namePt": "Palito para Mascar"
+        "namePt": "Palito para Mascar",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d2/Chewing_Stick.png"
       },
       {
         "key": "(O)106",
         "itemId": "(O)106",
         "nameEn": "Ornamental Fan",
-        "namePt": "Leque ornamental"
+        "namePt": "Leque ornamental",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ab/Ornamental_Fan.png"
       },
       {
         "key": "(O)107",
         "itemId": "(O)107",
         "nameEn": "Dinosaur Egg",
-        "namePt": "Ovo de Dinossauro"
+        "namePt": "Ovo de Dinossauro",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a1/Dinosaur_Egg.png"
       },
       {
         "key": "(O)108",
         "itemId": "(O)108",
         "nameEn": "Rare Disc",
-        "namePt": "Disco raro"
+        "namePt": "Disco raro",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Rare_Disc.png"
       },
       {
         "key": "(O)109",
         "itemId": "(O)109",
         "nameEn": "Ancient Sword",
-        "namePt": "Espada antiga"
+        "namePt": "Espada antiga",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/76/Ancient_Sword.png"
       },
       {
         "key": "(O)110",
         "itemId": "(O)110",
         "nameEn": "Rusty Spoon",
-        "namePt": "Colher enferrujada"
+        "namePt": "Colher enferrujada",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Rusty_Spoon.png"
       },
       {
         "key": "(O)111",
         "itemId": "(O)111",
         "nameEn": "Rusty Spur",
-        "namePt": "Esporão enferrujado"
+        "namePt": "Esporão enferrujado",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cd/Rusty_Spur.png"
       },
       {
         "key": "(O)112",
         "itemId": "(O)112",
         "nameEn": "Rusty Cog",
-        "namePt": "Engrenagem velha"
+        "namePt": "Engrenagem velha",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/74/Rusty_Cog.png"
       },
       {
         "key": "(O)113",
         "itemId": "(O)113",
         "nameEn": "Chicken Statue",
-        "namePt": "Estátua de galinha"
+        "namePt": "Estátua de galinha",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/af/Chicken_Statue.png"
       },
       {
         "key": "(O)114",
         "itemId": "(O)114",
         "nameEn": "Ancient Seed",
-        "namePt": "Semente antiga"
+        "namePt": "Semente antiga",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/af/Ancient_Seed.png"
       },
       {
         "key": "(O)115",
         "itemId": "(O)115",
         "nameEn": "Prehistoric Tool",
-        "namePt": "Ferramenta pré-histórica"
+        "namePt": "Ferramenta pré-histórica",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/26/Prehistoric_Tool.png"
       },
       {
         "key": "(O)116",
         "itemId": "(O)116",
         "nameEn": "Dried Starfish",
-        "namePt": "Estrela-do-mar ressecada"
+        "namePt": "Estrela-do-mar ressecada",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/df/Dried_Starfish.png"
       },
       {
         "key": "(O)117",
         "itemId": "(O)117",
         "nameEn": "Anchor",
-        "namePt": "Âncora"
+        "namePt": "Âncora",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c0/Anchor.png"
       },
       {
         "key": "(O)118",
         "itemId": "(O)118",
         "nameEn": "Glass Shards",
-        "namePt": "Cacos de vidro"
+        "namePt": "Cacos de vidro",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b9/Glass_Shards.png"
       },
       {
         "key": "(O)119",
         "itemId": "(O)119",
         "nameEn": "Bone Flute",
-        "namePt": "Flauta de ossos"
+        "namePt": "Flauta de ossos",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fc/Bone_Flute.png"
       },
       {
         "key": "(O)120",
         "itemId": "(O)120",
         "nameEn": "Prehistoric Handaxe",
-        "namePt": "Biface pré-histórico"
+        "namePt": "Biface pré-histórico",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/07/Prehistoric_Handaxe.png"
       },
       {
         "key": "(O)121",
         "itemId": "(O)121",
         "nameEn": "Dwarvish Helm",
-        "namePt": "Elmo anão"
+        "namePt": "Elmo anão",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8b/Dwarvish_Helm.png"
       },
       {
         "key": "(O)122",
         "itemId": "(O)122",
         "nameEn": "Dwarf Gadget",
-        "namePt": "Dispositivo de anão"
+        "namePt": "Dispositivo de anão",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Dwarf_Gadget.png"
       },
       {
         "key": "(O)123",
         "itemId": "(O)123",
         "nameEn": "Ancient Drum",
-        "namePt": "Tambor antigo"
+        "namePt": "Tambor antigo",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1e/Ancient_Drum.png"
       },
       {
         "key": "(O)124",
         "itemId": "(O)124",
         "nameEn": "Golden Mask",
-        "namePt": "Máscara dourada"
+        "namePt": "Máscara dourada",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Golden_Mask.png"
       },
       {
         "key": "(O)125",
         "itemId": "(O)125",
         "nameEn": "Golden Relic",
-        "namePt": "Relíquia dourada"
+        "namePt": "Relíquia dourada",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/37/Golden_Relic.png"
       },
       {
         "key": "(O)126",
         "itemId": "(O)126",
         "nameEn": "Strange Doll (green)",
-        "namePt": "Boneco estranho (verde)"
+        "namePt": "Boneco estranho (verde)",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/39/Strange_Doll_%28green%29.png"
       },
       {
         "key": "(O)127",
         "itemId": "(O)127",
         "nameEn": "Strange Doll (yellow)",
-        "namePt": "Boneco estranho (amarelo)"
+        "namePt": "Boneco estranho (amarelo)",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ef/Strange_Doll_%28yellow%29.png"
       },
       {
         "key": "(O)579",
         "itemId": "(O)579",
         "nameEn": "Prehistoric Scapula",
-        "namePt": "Escápula pré-histórica"
+        "namePt": "Escápula pré-histórica",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ee/Prehistoric_Scapula.png"
       },
       {
         "key": "(O)580",
         "itemId": "(O)580",
         "nameEn": "Prehistoric Tibia",
-        "namePt": "Tíbia pré-histórica"
+        "namePt": "Tíbia pré-histórica",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Prehistoric_Tibia.png"
       },
       {
         "key": "(O)581",
         "itemId": "(O)581",
         "nameEn": "Prehistoric Skull",
-        "namePt": "Caveira pré-histórica"
+        "namePt": "Caveira pré-histórica",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Prehistoric_Skull.png"
       },
       {
         "key": "(O)582",
         "itemId": "(O)582",
         "nameEn": "Skeletal Hand",
-        "namePt": "Mão de esqueleto"
+        "namePt": "Mão de esqueleto",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Skeletal_Hand.png"
       },
       {
         "key": "(O)583",
         "itemId": "(O)583",
         "nameEn": "Prehistoric Rib",
-        "namePt": "Costela pré-história"
+        "namePt": "Costela pré-história",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/62/Prehistoric_Rib.png"
       },
       {
         "key": "(O)584",
         "itemId": "(O)584",
         "nameEn": "Prehistoric Vertebra",
-        "namePt": "Vértebra pré-histórica"
+        "namePt": "Vértebra pré-histórica",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e9/Prehistoric_Vertebra.png"
       },
       {
         "key": "(O)585",
         "itemId": "(O)585",
         "nameEn": "Skeletal Tail",
-        "namePt": "Esqueleto de cauda"
+        "namePt": "Esqueleto de cauda",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/29/Skeletal_Tail.png"
       },
       {
         "key": "(O)586",
         "itemId": "(O)586",
         "nameEn": "Nautilus Fossil",
-        "namePt": "Fóssil de náutilo"
+        "namePt": "Fóssil de náutilo",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Nautilus_Fossil.png"
       },
       {
         "key": "(O)587",
         "itemId": "(O)587",
         "nameEn": "Amphibian Fossil",
-        "namePt": "Fóssil de anfíbio"
+        "namePt": "Fóssil de anfíbio",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Amphibian_Fossil.png"
       },
       {
         "key": "(O)588",
         "itemId": "(O)588",
         "nameEn": "Palm Fossil",
-        "namePt": "Fóssil de Palma"
+        "namePt": "Fóssil de Palma",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Palm_Fossil.png"
       },
       {
         "key": "(O)589",
         "itemId": "(O)589",
         "nameEn": "Trilobite",
-        "namePt": "Trilobita"
+        "namePt": "Trilobita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2b/Trilobite.png"
       }
     ],
     "minerals": [
@@ -1619,319 +1887,372 @@
         "key": "(O)60",
         "itemId": "(O)60",
         "nameEn": "Emerald",
-        "namePt": "Esmeralda"
+        "namePt": "Esmeralda",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6a/Emerald.png"
       },
       {
         "key": "(O)62",
         "itemId": "(O)62",
         "nameEn": "Aquamarine",
-        "namePt": "Água-marinha"
+        "namePt": "Água-marinha",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a2/Aquamarine.png"
       },
       {
         "key": "(O)64",
         "itemId": "(O)64",
         "nameEn": "Ruby",
-        "namePt": "Rubi"
+        "namePt": "Rubi",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a9/Ruby.png"
       },
       {
         "key": "(O)66",
         "itemId": "(O)66",
         "nameEn": "Amethyst",
-        "namePt": "Ametista"
+        "namePt": "Ametista",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2e/Amethyst.png"
       },
       {
         "key": "(O)68",
         "itemId": "(O)68",
         "nameEn": "Topaz",
-        "namePt": "Topázio"
+        "namePt": "Topázio",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Topaz.png"
       },
       {
         "key": "(O)70",
         "itemId": "(O)70",
         "nameEn": "Jade",
-        "namePt": "Jade"
+        "namePt": "Jade",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Jade.png"
       },
       {
         "key": "(O)72",
         "itemId": "(O)72",
         "nameEn": "Diamond",
-        "namePt": "Diamante"
+        "namePt": "Diamante",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ea/Diamond.png"
       },
       {
         "key": "(O)74",
         "itemId": "(O)74",
         "nameEn": "Prismatic Shard",
-        "namePt": "Fragmento prismático"
+        "namePt": "Fragmento prismático",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Prismatic_Shard.png"
       },
       {
         "key": "(O)80",
         "itemId": "(O)80",
         "nameEn": "Quartz",
-        "namePt": "Quartzo"
+        "namePt": "Quartzo",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Quartz.png"
       },
       {
         "key": "(O)82",
         "itemId": "(O)82",
         "nameEn": "Fire Quartz",
-        "namePt": "Quartzo de fogo"
+        "namePt": "Quartzo de fogo",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5b/Fire_Quartz.png"
       },
       {
         "key": "(O)84",
         "itemId": "(O)84",
         "nameEn": "Frozen Tear",
-        "namePt": "Lágrima congelada"
+        "namePt": "Lágrima congelada",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Frozen_Tear.png"
       },
       {
         "key": "(O)86",
         "itemId": "(O)86",
         "nameEn": "Earth Crystal",
-        "namePt": "Cristal de terra"
+        "namePt": "Cristal de terra",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/74/Earth_Crystal.png"
       },
       {
         "key": "(O)538",
         "itemId": "(O)538",
         "nameEn": "Alamite",
-        "namePt": "Alamita"
+        "namePt": "Alamita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7c/Alamite.png"
       },
       {
         "key": "(O)539",
         "itemId": "(O)539",
         "nameEn": "Bixite",
-        "namePt": "Bixbita"
+        "namePt": "Bixbita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/98/Bixite.png"
       },
       {
         "key": "(O)540",
         "itemId": "(O)540",
         "nameEn": "Baryte",
-        "namePt": "Barita"
+        "namePt": "Barita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Baryte.png"
       },
       {
         "key": "(O)541",
         "itemId": "(O)541",
         "nameEn": "Aerinite",
-        "namePt": "Aerinita"
+        "namePt": "Aerinita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6b/Aerinite.png"
       },
       {
         "key": "(O)542",
         "itemId": "(O)542",
         "nameEn": "Calcite",
-        "namePt": "Calcita"
+        "namePt": "Calcita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Calcite.png"
       },
       {
         "key": "(O)543",
         "itemId": "(O)543",
         "nameEn": "Dolomite",
-        "namePt": "Dolomita"
+        "namePt": "Dolomita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d4/Dolomite.png"
       },
       {
         "key": "(O)544",
         "itemId": "(O)544",
         "nameEn": "Esperite",
-        "namePt": "Esperita"
+        "namePt": "Esperita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Esperite.png"
       },
       {
         "key": "(O)545",
         "itemId": "(O)545",
         "nameEn": "Fluorapatite",
-        "namePt": "Fluorapatita"
+        "namePt": "Fluorapatita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4a/Fluorapatite.png"
       },
       {
         "key": "(O)546",
         "itemId": "(O)546",
         "nameEn": "Geminite",
-        "namePt": "Geminita"
+        "namePt": "Geminita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/54/Geminite.png"
       },
       {
         "key": "(O)547",
         "itemId": "(O)547",
         "nameEn": "Helvite",
-        "namePt": "Helvita"
+        "namePt": "Helvita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3f/Helvite.png"
       },
       {
         "key": "(O)548",
         "itemId": "(O)548",
         "nameEn": "Jamborite",
-        "namePt": "Jamborita"
+        "namePt": "Jamborita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Jamborite.png"
       },
       {
         "key": "(O)549",
         "itemId": "(O)549",
         "nameEn": "Jagoite",
-        "namePt": "Jagoíta"
+        "namePt": "Jagoíta",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Jagoite.png"
       },
       {
         "key": "(O)550",
         "itemId": "(O)550",
         "nameEn": "Kyanite",
-        "namePt": "Cianita"
+        "namePt": "Cianita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e4/Kyanite.png"
       },
       {
         "key": "(O)551",
         "itemId": "(O)551",
         "nameEn": "Lunarite",
-        "namePt": "Lunarita"
+        "namePt": "Lunarita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/06/Lunarite.png"
       },
       {
         "key": "(O)552",
         "itemId": "(O)552",
         "nameEn": "Malachite",
-        "namePt": "Malachita"
+        "namePt": "Malachita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Malachite.png"
       },
       {
         "key": "(O)553",
         "itemId": "(O)553",
         "nameEn": "Neptunite",
-        "namePt": "Netunita"
+        "namePt": "Netunita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Neptunite.png"
       },
       {
         "key": "(O)554",
         "itemId": "(O)554",
         "nameEn": "Lemon Stone",
-        "namePt": "Pedra de limão"
+        "namePt": "Pedra de limão",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Lemon_Stone.png"
       },
       {
         "key": "(O)555",
         "itemId": "(O)555",
         "nameEn": "Nekoite",
-        "namePt": "Necoíta"
+        "namePt": "Necoíta",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Nekoite.png"
       },
       {
         "key": "(O)556",
         "itemId": "(O)556",
         "nameEn": "Orpiment",
-        "namePt": "Auripigmento"
+        "namePt": "Auripigmento",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/41/Orpiment.png"
       },
       {
         "key": "(O)557",
         "itemId": "(O)557",
         "nameEn": "Petrified Slime",
-        "namePt": "Gosma petrificada"
+        "namePt": "Gosma petrificada",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/24/Petrified_Slime.png"
       },
       {
         "key": "(O)558",
         "itemId": "(O)558",
         "nameEn": "Thunder Egg",
-        "namePt": "Ovo-trovão"
+        "namePt": "Ovo-trovão",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/14/Thunder_Egg.png"
       },
       {
         "key": "(O)559",
         "itemId": "(O)559",
         "nameEn": "Pyrite",
-        "namePt": "Pirita"
+        "namePt": "Pirita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Pyrite.png"
       },
       {
         "key": "(O)560",
         "itemId": "(O)560",
         "nameEn": "Ocean Stone",
-        "namePt": "Pedra do Oceano"
+        "namePt": "Pedra do Oceano",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Ocean_Stone.png"
       },
       {
         "key": "(O)561",
         "itemId": "(O)561",
         "nameEn": "Ghost Crystal",
-        "namePt": "Cristal-fantasma"
+        "namePt": "Cristal-fantasma",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d0/Ghost_Crystal.png"
       },
       {
         "key": "(O)562",
         "itemId": "(O)562",
         "nameEn": "Tigerseye",
-        "namePt": "Olho de tigre"
+        "namePt": "Olho de tigre",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Tigerseye.png"
       },
       {
         "key": "(O)563",
         "itemId": "(O)563",
         "nameEn": "Jasper",
-        "namePt": "Jaspe"
+        "namePt": "Jaspe",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9b/Jasper.png"
       },
       {
         "key": "(O)564",
         "itemId": "(O)564",
         "nameEn": "Opal",
-        "namePt": "Opala"
+        "namePt": "Opala",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3c/Opal.png"
       },
       {
         "key": "(O)565",
         "itemId": "(O)565",
         "nameEn": "Fire Opal",
-        "namePt": "Opala de fogo"
+        "namePt": "Opala de fogo",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/60/Fire_Opal.png"
       },
       {
         "key": "(O)566",
         "itemId": "(O)566",
         "nameEn": "Celestine",
-        "namePt": "Celestina"
+        "namePt": "Celestina",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Celestine.png"
       },
       {
         "key": "(O)567",
         "itemId": "(O)567",
         "nameEn": "Marble",
-        "namePt": "Mármore"
+        "namePt": "Mármore",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/82/Marble.png"
       },
       {
         "key": "(O)568",
         "itemId": "(O)568",
         "nameEn": "Sandstone",
-        "namePt": "Arenito"
+        "namePt": "Arenito",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d6/Sandstone.png"
       },
       {
         "key": "(O)569",
         "itemId": "(O)569",
         "nameEn": "Granite",
-        "namePt": "Granito"
+        "namePt": "Granito",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4a/Granite.png"
       },
       {
         "key": "(O)570",
         "itemId": "(O)570",
         "nameEn": "Basalt",
-        "namePt": "Basalto"
+        "namePt": "Basalto",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/22/Basalt.png"
       },
       {
         "key": "(O)571",
         "itemId": "(O)571",
         "nameEn": "Limestone",
-        "namePt": "Calcário"
+        "namePt": "Calcário",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Limestone.png"
       },
       {
         "key": "(O)572",
         "itemId": "(O)572",
         "nameEn": "Soapstone",
-        "namePt": "Pedra-sabão"
+        "namePt": "Pedra-sabão",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Soapstone.png"
       },
       {
         "key": "(O)573",
         "itemId": "(O)573",
         "nameEn": "Hematite",
-        "namePt": "Hematita"
+        "namePt": "Hematita",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Hematite.png"
       },
       {
         "key": "(O)574",
         "itemId": "(O)574",
         "nameEn": "Mudstone",
-        "namePt": "Lamito"
+        "namePt": "Lamito",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/52/Mudstone.png"
       },
       {
         "key": "(O)575",
         "itemId": "(O)575",
         "nameEn": "Obsidian",
-        "namePt": "Obsidiana"
+        "namePt": "Obsidiana",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/23/Obsidian.png"
       },
       {
         "key": "(O)576",
         "itemId": "(O)576",
         "nameEn": "Slate",
-        "namePt": "Ardósia"
+        "namePt": "Ardósia",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Slate.png"
       },
       {
         "key": "(O)577",
         "itemId": "(O)577",
         "nameEn": "Fairy Stone",
-        "namePt": "Pedra de fada"
+        "namePt": "Pedra de fada",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d9/Fairy_Stone.png"
       },
       {
         "key": "(O)578",
         "itemId": "(O)578",
         "nameEn": "Star Shards",
-        "namePt": "Fragmentos de estrela"
+        "namePt": "Fragmentos de estrela",
+        "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3f/Star_Shards.png"
       }
     ]
   },
@@ -1940,487 +2261,568 @@
       "key": "(O)194",
       "itemId": "(O)194",
       "nameEn": "Fried Egg",
-      "namePt": "Ovo frito"
+      "namePt": "Ovo frito",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Fried_Egg.png"
     },
     {
       "key": "(O)195",
       "itemId": "(O)195",
       "nameEn": "Omelet",
-      "namePt": "Omelete"
+      "namePt": "Omelete",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/12/Omelet.png"
     },
     {
       "key": "(O)196",
       "itemId": "(O)196",
       "nameEn": "Salad",
-      "namePt": "Salada"
+      "namePt": "Salada",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Salad.png"
     },
     {
       "key": "(O)197",
       "itemId": "(O)197",
       "nameEn": "Cheese Cauliflower",
-      "namePt": "Couve-flor com queijo"
+      "namePt": "Couve-flor com queijo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Cheese_Cauliflower.png"
     },
     {
       "key": "(O)198",
       "itemId": "(O)198",
       "nameEn": "Baked Fish",
-      "namePt": "Peixe Assado"
+      "namePt": "Peixe Assado",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/94/Baked_Fish.png"
     },
     {
       "key": "(O)199",
       "itemId": "(O)199",
       "nameEn": "Parsnip Soup",
-      "namePt": "Sopa de chirívia"
+      "namePt": "Sopa de chirívia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/76/Parsnip_Soup.png"
     },
     {
       "key": "(O)200",
       "itemId": "(O)200",
       "nameEn": "Vegetable Medley",
-      "namePt": "Mexido de legumes"
+      "namePt": "Mexido de legumes",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0a/Vegetable_Medley.png"
     },
     {
       "key": "(O)201",
       "itemId": "(O)201",
       "nameEn": "Complete Breakfast",
-      "namePt": "Café da manhã completo"
+      "namePt": "Café da manhã completo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Complete_Breakfast.png"
     },
     {
       "key": "(O)202",
       "itemId": "(O)202",
       "nameEn": "Fried Calamari",
-      "namePt": "Lula frita"
+      "namePt": "Lula frita",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/25/Fried_Calamari.png"
     },
     {
       "key": "(O)203",
       "itemId": "(O)203",
       "nameEn": "Strange Bun",
-      "namePt": "Pão estranho"
+      "namePt": "Pão estranho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5e/Strange_Bun.png"
     },
     {
       "key": "(O)730",
       "itemId": "(O)730",
       "nameEn": "Lobster Bisque",
-      "namePt": "Bisque de lagosta"
+      "namePt": "Bisque de lagosta",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0a/Lobster_Bisque.png"
     },
     {
       "key": "(O)731",
       "itemId": "(O)731",
       "nameEn": "Maple Bar",
-      "namePt": "Pão de ácer"
+      "namePt": "Pão de ácer",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Maple_Bar.png"
     },
     {
       "key": "(O)732",
       "itemId": "(O)732",
       "nameEn": "Crab Cakes",
-      "namePt": "Bolinhos de caranguejo"
+      "namePt": "Bolinhos de caranguejo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/70/Crab_Cakes.png"
     },
     {
       "key": "(O)733",
       "itemId": "(O)733",
       "nameEn": "Shrimp Cocktail",
-      "namePt": "Coquetel de Camarão"
+      "namePt": "Coquetel de Camarão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8e/Shrimp_Cocktail.png"
     },
     {
       "key": "(O)903",
       "itemId": "(O)903",
       "nameEn": "Ginger Ale",
-      "namePt": "Ginger Ale"
+      "namePt": "Ginger Ale",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1a/Ginger_Ale.png"
     },
     {
       "key": "(O)904",
       "itemId": "(O)904",
       "nameEn": "Banana Pudding",
-      "namePt": "Pudim de Banana"
+      "namePt": "Pudim de Banana",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Banana_Pudding.png"
     },
     {
       "key": "(O)905",
       "itemId": "(O)905",
       "nameEn": "Mango Sticky Rice",
-      "namePt": "Arroz Doce de Manga"
+      "namePt": "Arroz Doce de Manga",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Mango_Sticky_Rice.png"
     },
     {
       "key": "(O)906",
       "itemId": "(O)906",
       "nameEn": "Poi",
-      "namePt": "Poi"
+      "namePt": "Poi",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Poi.png"
     },
     {
       "key": "(O)907",
       "itemId": "(O)907",
       "nameEn": "Tropical Curry",
-      "namePt": "Curry Tropical"
+      "namePt": "Curry Tropical",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/32/Tropical_Curry.png"
     },
     {
       "key": "(O)921",
       "itemId": "(O)921",
       "nameEn": "Squid Ink Ravioli",
-      "namePt": "Ravioli de Tinta de Lula"
+      "namePt": "Ravioli de Tinta de Lula",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/86/Squid_Ink_Ravioli.png"
     },
     {
       "key": "(O)204",
       "itemId": "(O)204",
       "nameEn": "Lucky Lunch",
-      "namePt": "Almoço da sorte"
+      "namePt": "Almoço da sorte",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Lucky_Lunch.png"
     },
     {
       "key": "(O)205",
       "itemId": "(O)205",
       "nameEn": "Fried Mushroom",
-      "namePt": "Cogumelo frito"
+      "namePt": "Cogumelo frito",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4a/Fried_Mushroom.png"
     },
     {
       "key": "(O)206",
       "itemId": "(O)206",
       "nameEn": "Pizza",
-      "namePt": "Pizza"
+      "namePt": "Pizza",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f4/Pizza.png"
     },
     {
       "key": "(O)207",
       "itemId": "(O)207",
       "nameEn": "Bean Hotpot",
-      "namePt": "Sopa de Vagens"
+      "namePt": "Sopa de Vagens",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/24/Bean_Hotpot.png"
     },
     {
       "key": "(O)208",
       "itemId": "(O)208",
       "nameEn": "Glazed Yams",
-      "namePt": "Inhames com cobertura"
+      "namePt": "Inhames com cobertura",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/30/Glazed_Yams.png"
     },
     {
       "key": "(O)209",
       "itemId": "(O)209",
       "nameEn": "Carp Surprise",
-      "namePt": "Carpa-surpresa"
+      "namePt": "Carpa-surpresa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cc/Carp_Surprise.png"
     },
     {
       "key": "(O)210",
       "itemId": "(O)210",
       "nameEn": "Hashbrowns",
-      "namePt": "Batata-palha"
+      "namePt": "Batata-palha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Hashbrowns.png"
     },
     {
       "key": "(O)211",
       "itemId": "(O)211",
       "nameEn": "Pancakes",
-      "namePt": "Panquecas"
+      "namePt": "Panquecas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6b/Pancakes.png"
     },
     {
       "key": "(O)212",
       "itemId": "(O)212",
       "nameEn": "Salmon Dinner",
-      "namePt": "Jantar de salmão"
+      "namePt": "Jantar de salmão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8b/Salmon_Dinner.png"
     },
     {
       "key": "(O)213",
       "itemId": "(O)213",
       "nameEn": "Fish Taco",
-      "namePt": "Taco de peixe"
+      "namePt": "Taco de peixe",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d5/Fish_Taco.png"
     },
     {
       "key": "(O)MossSoup",
       "itemId": "(O)MossSoup",
       "nameEn": "Moss Soup",
-      "namePt": "Sopa de Musgo"
+      "namePt": "Sopa de Musgo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/df/Moss_Soup.png"
     },
     {
       "key": "(O)214",
       "itemId": "(O)214",
       "nameEn": "Crispy Bass",
-      "namePt": "Achigã Crocante"
+      "namePt": "Achigã Crocante",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Crispy_Bass.png"
     },
     {
       "key": "(O)215",
       "itemId": "(O)215",
       "nameEn": "Pepper Poppers",
-      "namePt": "Enroladinhos de pimenta"
+      "namePt": "Enroladinhos de pimenta",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/08/Pepper_Poppers.png"
     },
     {
       "key": "(O)216",
       "itemId": "(O)216",
       "nameEn": "Bread",
-      "namePt": "Pão"
+      "namePt": "Pão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Bread.png"
     },
     {
       "key": "(O)218",
       "itemId": "(O)218",
       "nameEn": "Tom Kha Soup",
-      "namePt": "Sopa Tom Kha"
+      "namePt": "Sopa Tom Kha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Tom_Kha_Soup.png"
     },
     {
       "key": "(O)219",
       "itemId": "(O)219",
       "nameEn": "Trout Soup",
-      "namePt": "Sopa de truta"
+      "namePt": "Sopa de truta",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/48/Trout_Soup.png"
     },
     {
       "key": "(O)220",
       "itemId": "(O)220",
       "nameEn": "Chocolate Cake",
-      "namePt": "Bolo de chocolate"
+      "namePt": "Bolo de chocolate",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Chocolate_Cake.png"
     },
     {
       "key": "(O)221",
       "itemId": "(O)221",
       "nameEn": "Pink Cake",
-      "namePt": "Bolo rosa"
+      "namePt": "Bolo rosa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/32/Pink_Cake.png"
     },
     {
       "key": "(O)222",
       "itemId": "(O)222",
       "nameEn": "Rhubarb Pie",
-      "namePt": "Torta de ruibarbo"
+      "namePt": "Torta de ruibarbo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/21/Rhubarb_Pie.png"
     },
     {
       "key": "(O)223",
       "itemId": "(O)223",
       "nameEn": "Cookie",
-      "namePt": "Biscoitos"
+      "namePt": "Biscoitos",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/70/Cookie.png"
     },
     {
       "key": "(O)224",
       "itemId": "(O)224",
       "nameEn": "Spaghetti",
-      "namePt": "Espaguete"
+      "namePt": "Espaguete",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/08/Spaghetti.png"
     },
     {
       "key": "(O)225",
       "itemId": "(O)225",
       "nameEn": "Fried Eel",
-      "namePt": "Enguia frita"
+      "namePt": "Enguia frita",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/84/Fried_Eel.png"
     },
     {
       "key": "(O)226",
       "itemId": "(O)226",
       "nameEn": "Spicy Eel",
-      "namePt": "Enguia picante"
+      "namePt": "Enguia picante",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Spicy_Eel.png"
     },
     {
       "key": "(O)227",
       "itemId": "(O)227",
       "nameEn": "Sashimi",
-      "namePt": "Sashimi"
+      "namePt": "Sashimi",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/41/Sashimi.png"
     },
     {
       "key": "(O)228",
       "itemId": "(O)228",
       "nameEn": "Maki Roll",
-      "namePt": "Rolinhos de arroz"
+      "namePt": "Rolinhos de arroz",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b6/Maki_Roll.png"
     },
     {
       "key": "(O)229",
       "itemId": "(O)229",
       "nameEn": "Tortilla",
-      "namePt": "Tortilha"
+      "namePt": "Tortilha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d7/Tortilla.png"
     },
     {
       "key": "(O)230",
       "itemId": "(O)230",
       "nameEn": "Red Plate",
-      "namePt": "Prato vermelho"
+      "namePt": "Prato vermelho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/45/Red_Plate.png"
     },
     {
       "key": "(O)231",
       "itemId": "(O)231",
       "nameEn": "Eggplant Parmesan",
-      "namePt": "Parmesão com berinjela"
+      "namePt": "Parmesão com berinjela",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Eggplant_Parmesan.png"
     },
     {
       "key": "(O)232",
       "itemId": "(O)232",
       "nameEn": "Rice Pudding",
-      "namePt": "Pudim de arroz"
+      "namePt": "Pudim de arroz",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Rice_Pudding.png"
     },
     {
       "key": "(O)233",
       "itemId": "(O)233",
       "nameEn": "Ice Cream",
-      "namePt": "Sorvete"
+      "namePt": "Sorvete",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Ice_Cream.png"
     },
     {
       "key": "(O)234",
       "itemId": "(O)234",
       "nameEn": "Blueberry Tart",
-      "namePt": "Torta de Mirtilo"
+      "namePt": "Torta de Mirtilo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9b/Blueberry_Tart.png"
     },
     {
       "key": "(O)235",
       "itemId": "(O)235",
       "nameEn": "Autumn's Bounty",
-      "namePt": "Prato de outono"
+      "namePt": "Prato de outono",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f4/Autumn%27s_Bounty.png"
     },
     {
       "key": "(O)236",
       "itemId": "(O)236",
       "nameEn": "Pumpkin Soup",
-      "namePt": "Sopa de abóbora"
+      "namePt": "Sopa de abóbora",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Pumpkin_Soup.png"
     },
     {
       "key": "(O)237",
       "itemId": "(O)237",
       "nameEn": "Super Meal",
-      "namePt": "Superprato"
+      "namePt": "Superprato",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d2/Super_Meal.png"
     },
     {
       "key": "(O)238",
       "itemId": "(O)238",
       "nameEn": "Cranberry Sauce",
-      "namePt": "Molho de oxicoco"
+      "namePt": "Molho de oxicoco",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0b/Cranberry_Sauce.png"
     },
     {
       "key": "(O)239",
       "itemId": "(O)239",
       "nameEn": "Stuffing",
-      "namePt": "Recheio"
+      "namePt": "Recheio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9a/Stuffing.png"
     },
     {
       "key": "(O)240",
       "itemId": "(O)240",
       "nameEn": "Farmer's Lunch",
-      "namePt": "Almoço de fazendeiro"
+      "namePt": "Almoço de fazendeiro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Farmer%27s_Lunch.png"
     },
     {
       "key": "(O)241",
       "itemId": "(O)241",
       "nameEn": "Survival Burger",
-      "namePt": "Hambúrguer de Sobrevivência"
+      "namePt": "Hambúrguer de Sobrevivência",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Survival_Burger.png"
     },
     {
       "key": "(O)242",
       "itemId": "(O)242",
       "nameEn": "Dish O' The Sea",
-      "namePt": "Prato do mar"
+      "namePt": "Prato do mar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/ff/Dish_O%27_The_Sea.png"
     },
     {
       "key": "(O)243",
       "itemId": "(O)243",
       "nameEn": "Miner's Treat",
-      "namePt": "Refeição de mineiro"
+      "namePt": "Refeição de mineiro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/12/Miner%27s_Treat.png"
     },
     {
       "key": "(O)244",
       "itemId": "(O)244",
       "nameEn": "Roots Platter",
-      "namePt": "Prato de raízes"
+      "namePt": "Prato de raízes",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Roots_Platter.png"
     },
     {
       "key": "(O)253",
       "itemId": "(O)253",
       "nameEn": "Triple Shot Espresso",
-      "namePt": "Café Expresso Triplo"
+      "namePt": "Café Expresso Triplo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/36/Triple_Shot_Espresso.png"
     },
     {
       "key": "(O)265",
       "itemId": "(O)265",
       "nameEn": "Seafoam Pudding",
-      "namePt": "Pudim de espuma do mar"
+      "namePt": "Pudim de espuma do mar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/33/Seafoam_Pudding.png"
     },
     {
       "key": "(O)456",
       "itemId": "(O)456",
       "nameEn": "Algae Soup",
-      "namePt": "Sopa de alga"
+      "namePt": "Sopa de alga",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Algae_Soup.png"
     },
     {
       "key": "(O)457",
       "itemId": "(O)457",
       "nameEn": "Pale Broth",
-      "namePt": "Caldo pálido"
+      "namePt": "Caldo pálido",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Pale_Broth.png"
     },
     {
       "key": "(O)604",
       "itemId": "(O)604",
       "nameEn": "Plum Pudding",
-      "namePt": "Pudim de ameixa"
+      "namePt": "Pudim de ameixa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a0/Plum_Pudding.png"
     },
     {
       "key": "(O)605",
       "itemId": "(O)605",
       "nameEn": "Artichoke Dip",
-      "namePt": "Molho de alcachofra"
+      "namePt": "Molho de alcachofra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/77/Artichoke_Dip.png"
     },
     {
       "key": "(O)606",
       "itemId": "(O)606",
       "nameEn": "Stir Fry",
-      "namePt": "Refogado"
+      "namePt": "Refogado",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Stir_Fry.png"
     },
     {
       "key": "(O)607",
       "itemId": "(O)607",
       "nameEn": "Roasted Hazelnuts",
-      "namePt": "Avelãs torradas"
+      "namePt": "Avelãs torradas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Roasted_Hazelnuts.png"
     },
     {
       "key": "(O)608",
       "itemId": "(O)608",
       "nameEn": "Pumpkin Pie",
-      "namePt": "Torta de abóbora"
+      "namePt": "Torta de abóbora",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7d/Pumpkin_Pie.png"
     },
     {
       "key": "(O)609",
       "itemId": "(O)609",
       "nameEn": "Radish Salad",
-      "namePt": "Salada de rabanete"
+      "namePt": "Salada de rabanete",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b9/Radish_Salad.png"
     },
     {
       "key": "(O)610",
       "itemId": "(O)610",
       "nameEn": "Fruit Salad",
-      "namePt": "Salada de frutas"
+      "namePt": "Salada de frutas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Fruit_Salad.png"
     },
     {
       "key": "(O)611",
       "itemId": "(O)611",
       "nameEn": "Blackberry Cobbler",
-      "namePt": "Torta de Amoras"
+      "namePt": "Torta de Amoras",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/70/Blackberry_Cobbler.png"
     },
     {
       "key": "(O)612",
       "itemId": "(O)612",
       "nameEn": "Cranberry Candy",
-      "namePt": "Doce de oxicoco"
+      "namePt": "Doce de oxicoco",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Cranberry_Candy.png"
     },
     {
       "key": "(O)618",
       "itemId": "(O)618",
       "nameEn": "Bruschetta",
-      "namePt": "Brusqueta"
+      "namePt": "Brusqueta",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Bruschetta.png"
     },
     {
       "key": "(O)648",
       "itemId": "(O)648",
       "nameEn": "Coleslaw",
-      "namePt": "Salada de repolho"
+      "namePt": "Salada de repolho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Coleslaw.png"
     },
     {
       "key": "(O)649",
       "itemId": "(O)649",
       "nameEn": "Fiddlehead Risotto",
-      "namePt": "Risoto de samambaia"
+      "namePt": "Risoto de samambaia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2d/Fiddlehead_Risotto.png"
     },
     {
       "key": "(O)651",
       "itemId": "(O)651",
       "nameEn": "Poppyseed Muffin",
-      "namePt": "Bolinho de papoula"
+      "namePt": "Bolinho de papoula",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8e/Poppyseed_Muffin.png"
     },
     {
       "key": "(O)727",
       "itemId": "(O)727",
       "nameEn": "Chowder",
-      "namePt": "Sopa de peixe"
+      "namePt": "Sopa de peixe",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/95/Chowder.png"
     },
     {
       "key": "(O)728",
       "itemId": "(O)728",
       "nameEn": "Fish Stew",
-      "namePt": "Guisado de peixe"
+      "namePt": "Guisado de peixe",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6f/Fish_Stew.png"
     },
     {
       "key": "(O)729",
       "itemId": "(O)729",
       "nameEn": "Escargot",
-      "namePt": "Escargô"
+      "namePt": "Escargô",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/78/Escargot.png"
     }
   ],
   "crafting": [
@@ -2428,895 +2830,1044 @@
       "key": "(O)286",
       "itemId": "(O)286",
       "nameEn": "Cherry Bomb",
-      "namePt": "Bombinha"
+      "namePt": "Bombinha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Cherry_Bomb.png"
     },
     {
       "key": "(O)287",
       "itemId": "(O)287",
       "nameEn": "Bomb",
-      "namePt": "Bomba"
+      "namePt": "Bomba",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Bomb.png"
     },
     {
       "key": "(O)288",
       "itemId": "(O)288",
       "nameEn": "Mega Bomb",
-      "namePt": "Megabomba"
+      "namePt": "Megabomba",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4f/Mega_Bomb.png"
     },
     {
       "key": "(O)325",
       "itemId": "(O)325",
       "nameEn": "Gate",
-      "namePt": "Portão"
+      "namePt": "Portão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/94/Gate.png"
     },
     {
       "key": "(O)322",
       "itemId": "(O)322",
       "nameEn": "Wood Fence",
-      "namePt": "Cerca de madeira"
+      "namePt": "Cerca de madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1e/Wood_Fence.png"
     },
     {
       "key": "(O)323",
       "itemId": "(O)323",
       "nameEn": "Stone Fence",
-      "namePt": "Cerca de Pedra"
+      "namePt": "Cerca de Pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2d/Stone_Fence.png"
     },
     {
       "key": "(O)324",
       "itemId": "(O)324",
       "nameEn": "Iron Fence",
-      "namePt": "Cerca de ferro"
+      "namePt": "Cerca de ferro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Iron_Fence.png"
     },
     {
       "key": "(O)298",
       "itemId": "(O)298",
       "nameEn": "Hardwood Fence",
-      "namePt": "Cerca de madeira de lei"
+      "namePt": "Cerca de madeira de lei",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5c/Hardwood_Fence.png"
     },
     {
       "key": "(O)599",
       "itemId": "(O)599",
       "nameEn": "Sprinkler",
-      "namePt": "Aspersor"
+      "namePt": "Aspersor",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/08/Sprinkler.png"
     },
     {
       "key": "(O)621",
       "itemId": "(O)621",
       "nameEn": "Quality Sprinkler",
-      "namePt": "Aspersor de qualidade"
+      "namePt": "Aspersor de qualidade",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/af/Quality_Sprinkler.png"
     },
     {
       "key": "(O)645",
       "itemId": "(O)645",
       "nameEn": "Iridium Sprinkler",
-      "namePt": "Aspersor de irídio"
+      "namePt": "Aspersor de irídio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/90/Iridium_Sprinkler.png"
     },
     {
       "key": "name:mayonnaise-machine",
       "itemId": null,
       "nameEn": "Mayonnaise Machine",
-      "namePt": "Máquina de maionese"
+      "namePt": "Máquina de maionese",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ef/Mayonnaise_Machine.png"
     },
     {
       "key": "(BC)10",
       "itemId": "(BC)10",
       "nameEn": "Bee House",
-      "namePt": "Apiário"
+      "namePt": "Apiário",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Bee_House.png"
     },
     {
       "key": "(BC)15",
       "itemId": "(BC)15",
       "nameEn": "Preserves Jar",
-      "namePt": "Jarra de conserva"
+      "namePt": "Jarra de conserva",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1e/Preserves_Jar.png"
     },
     {
       "key": "(BC)16",
       "itemId": "(BC)16",
       "nameEn": "Cheese Press",
-      "namePt": "Prensa de queijo"
+      "namePt": "Prensa de queijo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Cheese_Press.png"
     },
     {
       "key": "name:loom",
       "itemId": null,
       "nameEn": "Loom",
-      "namePt": "Tear"
+      "namePt": "Tear",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Loom.png"
     },
     {
       "key": "(BC)12",
       "itemId": "(BC)12",
       "nameEn": "Keg",
-      "namePt": "Barril"
+      "namePt": "Barril",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7c/Keg.png"
     },
     {
       "key": "name:oil-maker",
       "itemId": null,
       "nameEn": "Oil Maker",
-      "namePt": "Gerador de óleo"
+      "namePt": "Gerador de óleo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c5/Oil_Maker.png"
     },
     {
       "key": "name:cask",
       "itemId": null,
       "nameEn": "Cask",
-      "namePt": "Barril de madeira"
+      "namePt": "Barril de madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7c/Cask.png"
     },
     {
       "key": "name:fish-smoker",
       "itemId": null,
       "nameEn": "Fish Smoker",
-      "namePt": "Defumador de Peixes"
+      "namePt": "Defumador de Peixes",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Fish_Smoker.png"
     },
     {
       "key": "name:dehydrator",
       "itemId": null,
       "nameEn": "Dehydrator",
-      "namePt": "Desidratador"
+      "namePt": "Desidratador",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/02/Dehydrator.png"
     },
     {
       "key": "(O)368",
       "itemId": "(O)368",
       "nameEn": "Basic Fertilizer",
-      "namePt": "Fertilizante básico"
+      "namePt": "Fertilizante básico",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9b/Basic_Fertilizer.png"
     },
     {
       "key": "(O)369",
       "itemId": "(O)369",
       "nameEn": "Quality Fertilizer",
-      "namePt": "Fertilizante de qualidade"
+      "namePt": "Fertilizante de qualidade",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a0/Quality_Fertilizer.png"
     },
     {
       "key": "(O)919",
       "itemId": "(O)919",
       "nameEn": "Deluxe Fertilizer",
-      "namePt": "Fertilizante Premium"
+      "namePt": "Fertilizante Premium",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1c/Deluxe_Fertilizer.png"
     },
     {
       "key": "(O)465",
       "itemId": "(O)465",
       "nameEn": "Speed-Gro",
-      "namePt": "Solo Foliar"
+      "namePt": "Solo Foliar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/94/Speed-Gro.png"
     },
     {
       "key": "(O)466",
       "itemId": "(O)466",
       "nameEn": "Deluxe Speed-Gro",
-      "namePt": "Solo Foliar Premium"
+      "namePt": "Solo Foliar Premium",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6d/Deluxe_Speed-Gro.png"
     },
     {
       "key": "(O)918",
       "itemId": "(O)918",
       "nameEn": "Hyper Speed-Gro",
-      "namePt": "Hiper Solo Foliar"
+      "namePt": "Hiper Solo Foliar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Hyper_Speed-Gro.png"
     },
     {
       "key": "(O)370",
       "itemId": "(O)370",
       "nameEn": "Basic Retaining Soil",
-      "namePt": "Solo retentor"
+      "namePt": "Solo retentor",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c7/Basic_Retaining_Soil.png"
     },
     {
       "key": "(O)371",
       "itemId": "(O)371",
       "nameEn": "Quality Retaining Soil",
-      "namePt": "Solo retentor de qualidade"
+      "namePt": "Solo retentor de qualidade",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0a/Quality_Retaining_Soil.png"
     },
     {
       "key": "(O)920",
       "itemId": "(O)920",
       "nameEn": "Deluxe Retaining Soil",
-      "namePt": "Solo Retentor Premium"
+      "namePt": "Solo Retentor Premium",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Deluxe_Retaining_Soil.png"
     },
     {
       "key": "(O)805",
       "itemId": "(O)805",
       "nameEn": "Tree Fertilizer",
-      "namePt": "Fertilizante de Árvore"
+      "namePt": "Fertilizante de Árvore",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Tree_Fertilizer.png"
     },
     {
       "key": "(O)495",
       "itemId": "(O)495",
       "nameEn": "Spring Seeds",
-      "namePt": "Sementes de primavera"
+      "namePt": "Sementes de primavera",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/39/Spring_Seeds.png"
     },
     {
       "key": "(O)496",
       "itemId": "(O)496",
       "nameEn": "Summer Seeds",
-      "namePt": "Sementes de verão"
+      "namePt": "Sementes de verão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c4/Summer_Seeds.png"
     },
     {
       "key": "(O)497",
       "itemId": "(O)497",
       "nameEn": "Fall Seeds",
-      "namePt": "Sementes de outono"
+      "namePt": "Sementes de outono",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/55/Fall_Seeds.png"
     },
     {
       "key": "(O)498",
       "itemId": "(O)498",
       "nameEn": "Winter Seeds",
-      "namePt": "Sementes de inverno"
+      "namePt": "Sementes de inverno",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dd/Winter_Seeds.png"
     },
     {
       "key": "(O)499",
       "itemId": "(O)499",
       "nameEn": "Ancient Seeds",
-      "namePt": "Sementes antigas"
+      "namePt": "Sementes antigas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Ancient_Seeds.png"
     },
     {
       "key": "(O)297",
       "itemId": "(O)297",
       "nameEn": "Grass Starter",
-      "namePt": "Muda de Grama"
+      "namePt": "Muda de Grama",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/14/Grass_Starter.png"
     },
     {
       "key": "name:blue-grass-starter",
       "itemId": null,
       "nameEn": "Blue Grass Starter",
-      "namePt": "Muda de Grama Azul"
+      "namePt": "Muda de Grama Azul",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Blue_Grass_Starter.png"
     },
     {
       "key": "(O)251",
       "itemId": "(O)251",
       "nameEn": "Tea Sapling",
-      "namePt": "Broto de Chá"
+      "namePt": "Broto de Chá",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/12/Tea_Sapling.png"
     },
     {
       "key": "(O)885",
       "itemId": "(O)885",
       "nameEn": "Fiber Seeds",
-      "namePt": "Sementes de Fibra"
+      "namePt": "Sementes de Fibra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Fiber_Seeds.png"
     },
     {
       "key": "name:mystic-tree-seed",
       "itemId": null,
       "nameEn": "Mystic Tree Seed",
-      "namePt": "Semente de Árvore Mística"
+      "namePt": "Semente de Árvore Mística",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/ff/Mystic_Tree_Seed.png"
     },
     {
       "key": "(O)328",
       "itemId": "(O)328",
       "nameEn": "Wood Floor",
-      "namePt": "Piso de madeira"
+      "namePt": "Piso de madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Wood_Floor.png"
     },
     {
       "key": "(O)840",
       "itemId": "(O)840",
       "nameEn": "Rustic Plank Floor",
-      "namePt": "Piso Rústico de Tábuas"
+      "namePt": "Piso Rústico de Tábuas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Rustic_Plank_Floor.png"
     },
     {
       "key": "(O)401",
       "itemId": "(O)401",
       "nameEn": "Straw Floor",
-      "namePt": "Piso de palha"
+      "namePt": "Piso de palha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/85/Straw_Floor.png"
     },
     {
       "key": "(O)331",
       "itemId": "(O)331",
       "nameEn": "Weathered Floor",
-      "namePt": "Piso desgastado"
+      "namePt": "Piso desgastado",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2a/Weathered_Floor.png"
     },
     {
       "key": "(O)333",
       "itemId": "(O)333",
       "nameEn": "Crystal Floor",
-      "namePt": "Piso de cristal"
+      "namePt": "Piso de cristal",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a4/Crystal_Floor.png"
     },
     {
       "key": "(O)329",
       "itemId": "(O)329",
       "nameEn": "Stone Floor",
-      "namePt": "Piso de pedra"
+      "namePt": "Piso de pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Stone_Floor.png"
     },
     {
       "key": "(O)841",
       "itemId": "(O)841",
       "nameEn": "Stone Walkway Floor",
-      "namePt": "Piso Passarela de Pedra"
+      "namePt": "Piso Passarela de Pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Stone_Walkway_Floor.png"
     },
     {
       "key": "(O)293",
       "itemId": "(O)293",
       "nameEn": "Brick Floor",
-      "namePt": "Piso de tijolo"
+      "namePt": "Piso de tijolo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/29/Brick_Floor.png"
     },
     {
       "key": "(O)405",
       "itemId": "(O)405",
       "nameEn": "Wood Path",
-      "namePt": "Caminho de madeira"
+      "namePt": "Caminho de madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e3/Wood_Path.png"
     },
     {
       "key": "(O)407",
       "itemId": "(O)407",
       "nameEn": "Gravel Path",
-      "namePt": "Caminho de cascalho"
+      "namePt": "Caminho de cascalho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/15/Gravel_Path.png"
     },
     {
       "key": "(O)411",
       "itemId": "(O)411",
       "nameEn": "Cobblestone Path",
-      "namePt": "Caminho Arredondado de Pedra"
+      "namePt": "Caminho Arredondado de Pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/90/Cobblestone_Path.png"
     },
     {
       "key": "(O)415",
       "itemId": "(O)415",
       "nameEn": "Stepping Stone Path",
-      "namePt": "Caminho de Pedras Polidas"
+      "namePt": "Caminho de Pedras Polidas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Stepping_Stone_Path.png"
     },
     {
       "key": "(O)409",
       "itemId": "(O)409",
       "nameEn": "Crystal Path",
-      "namePt": "Caminho de cristal"
+      "namePt": "Caminho de cristal",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9b/Crystal_Path.png"
     },
     {
       "key": "(O)686",
       "itemId": "(O)686",
       "nameEn": "Spinner",
-      "namePt": "Anzol Giratório"
+      "namePt": "Anzol Giratório",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7b/Spinner.png"
     },
     {
       "key": "(O)694",
       "itemId": "(O)694",
       "nameEn": "Trap Bobber",
-      "namePt": "Boia-armadilha"
+      "namePt": "Boia-armadilha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Trap_Bobber.png"
     },
     {
       "key": "name:sonar-bobber",
       "itemId": null,
       "nameEn": "Sonar Bobber",
-      "namePt": "Boia Sonar"
+      "namePt": "Boia Sonar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/33/Sonar_Bobber.png"
     },
     {
       "key": "(O)695",
       "itemId": "(O)695",
       "nameEn": "Cork Bobber",
-      "namePt": "Boia de cortiça"
+      "namePt": "Boia de cortiça",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0b/Cork_Bobber.png"
     },
     {
       "key": "(O)877",
       "itemId": "(O)877",
       "nameEn": "Quality Bobber",
-      "namePt": "Boia de Qualidade"
+      "namePt": "Boia de Qualidade",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Quality_Bobber.png"
     },
     {
       "key": "(O)693",
       "itemId": "(O)693",
       "nameEn": "Treasure Hunter",
-      "namePt": "Caça ao tesouro"
+      "namePt": "Caça ao tesouro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Treasure_Hunter.png"
     },
     {
       "key": "(O)687",
       "itemId": "(O)687",
       "nameEn": "Dressed Spinner",
-      "namePt": "Isca artificial"
+      "namePt": "Isca artificial",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e8/Dressed_Spinner.png"
     },
     {
       "key": "(O)691",
       "itemId": "(O)691",
       "nameEn": "Barbed Hook",
-      "namePt": "Anzol farpado"
+      "namePt": "Anzol farpado",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4f/Barbed_Hook.png"
     },
     {
       "key": "(O)703",
       "itemId": "(O)703",
       "nameEn": "Magnet",
-      "namePt": "Ímã"
+      "namePt": "Ímã",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8c/Magnet.png"
     },
     {
       "key": "(O)685",
       "itemId": "(O)685",
       "nameEn": "Bait (item)",
-      "namePt": "Isca (item)"
+      "namePt": "Isca (item)",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/ff/Bait.png"
     },
     {
       "key": "name:deluxe-bait",
       "itemId": null,
       "nameEn": "Deluxe Bait",
-      "namePt": "Isca de Luxo"
+      "namePt": "Isca de Luxo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Deluxe_Bait.png"
     },
     {
       "key": "(O)774",
       "itemId": "(O)774",
       "nameEn": "Wild Bait",
-      "namePt": "Isca selvagem"
+      "namePt": "Isca selvagem",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Wild_Bait.png"
     },
     {
       "key": "(O)908",
       "itemId": "(O)908",
       "nameEn": "Magic Bait",
-      "namePt": "Isca Mágica"
+      "namePt": "Isca Mágica",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/58/Magic_Bait.png"
     },
     {
       "key": "name:challenge-bait",
       "itemId": null,
       "nameEn": "Challenge Bait",
-      "namePt": "Isca de Desafio"
+      "namePt": "Isca de Desafio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/96/Challenge_Bait.png"
     },
     {
       "key": "(O)710",
       "itemId": "(O)710",
       "nameEn": "Crab Pot",
-      "namePt": "Covo"
+      "namePt": "Covo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/92/Crab_Pot.png"
     },
     {
       "key": "(O)525",
       "itemId": "(O)525",
       "nameEn": "Sturdy Ring",
-      "namePt": "Anel duro"
+      "namePt": "Anel duro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7e/Sturdy_Ring.png"
     },
     {
       "key": "(O)521",
       "itemId": "(O)521",
       "nameEn": "Warrior Ring",
-      "namePt": "Anel de guerreiro"
+      "namePt": "Anel de guerreiro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/13/Warrior_Ring.png"
     },
     {
       "key": "(O)524",
       "itemId": "(O)524",
       "nameEn": "Ring of Yoba",
-      "namePt": "Anel de Ioba"
+      "namePt": "Anel de Ioba",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/21/Ring_of_Yoba.png"
     },
     {
       "key": "(O)839",
       "itemId": "(O)839",
       "nameEn": "Thorns Ring",
-      "namePt": "Anel de Espinhos"
+      "namePt": "Anel de Espinhos",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5b/Thorns_Ring.png"
     },
     {
       "key": "(O)888",
       "itemId": "(O)888",
       "nameEn": "Glowstone Ring",
-      "namePt": "Anel de Pedra Luminosa"
+      "namePt": "Anel de Pedra Luminosa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/65/Glowstone_Ring.png"
     },
     {
       "key": "(O)527",
       "itemId": "(O)527",
       "nameEn": "Iridium Band",
-      "namePt": "Anel de irídio"
+      "namePt": "Anel de irídio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/77/Iridium_Band.png"
     },
     {
       "key": "(O)403",
       "itemId": "(O)403",
       "nameEn": "Field Snack",
-      "namePt": "Lanchinho"
+      "namePt": "Lanchinho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Field_Snack.png"
     },
     {
       "key": "(O)874",
       "itemId": "(O)874",
       "nameEn": "Bug Steak",
-      "namePt": "Filé de Inseto"
+      "namePt": "Filé de Inseto",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b7/Bug_Steak.png"
     },
     {
       "key": "(O)773",
       "itemId": "(O)773",
       "nameEn": "Life Elixir",
-      "namePt": "Elixir da vida"
+      "namePt": "Elixir da vida",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Life_Elixir.png"
     },
     {
       "key": "(O)772",
       "itemId": "(O)772",
       "nameEn": "Oil of Garlic",
-      "namePt": "Óleo de alho"
+      "namePt": "Óleo de alho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Oil_of_Garlic.png"
     },
     {
       "key": "(O)879",
       "itemId": "(O)879",
       "nameEn": "Monster Musk",
-      "namePt": "Almíscar de Monstro"
+      "namePt": "Almíscar de Monstro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/af/Monster_Musk.png"
     },
     {
       "key": "(O)872",
       "itemId": "(O)872",
       "nameEn": "Fairy Dust",
-      "namePt": "Pó de Fada"
+      "namePt": "Pó de Fada",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fc/Fairy_Dust.png"
     },
     {
       "key": "(O)690",
       "itemId": "(O)690",
       "nameEn": "Warp Totem: Beach",
-      "namePt": "Totem de teletransporte: Praia"
+      "namePt": "Totem de teletransporte: Praia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Warp_Totem_Beach.png"
     },
     {
       "key": "(O)689",
       "itemId": "(O)689",
       "nameEn": "Warp Totem: Mountains",
-      "namePt": "Totem de teletransporte: Montanhas"
+      "namePt": "Totem de teletransporte: Montanhas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d8/Warp_Totem_Mountains.png"
     },
     {
       "key": "(O)688",
       "itemId": "(O)688",
       "nameEn": "Warp Totem: Farm",
-      "namePt": "Totem de teletransporte: Fazenda"
+      "namePt": "Totem de teletransporte: Fazenda",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e4/Warp_Totem_Farm.png"
     },
     {
       "key": "(O)261",
       "itemId": "(O)261",
       "nameEn": "Warp Totem: Desert",
-      "namePt": "Totem de Teletransporte: Deserto"
+      "namePt": "Totem de Teletransporte: Deserto",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/83/Warp_Totem_Desert.png"
     },
     {
       "key": "(O)886",
       "itemId": "(O)886",
       "nameEn": "Warp Totem: Island",
-      "namePt": "Totem de Teletransporte: Ilha"
+      "namePt": "Totem de Teletransporte: Ilha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b9/Warp_Totem_Island.png"
     },
     {
       "key": "(O)681",
       "itemId": "(O)681",
       "nameEn": "Rain Totem",
-      "namePt": "Totem de chuva"
+      "namePt": "Totem de chuva",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f7/Rain_Totem.png"
     },
     {
       "key": "name:treasure-totem",
       "itemId": null,
       "nameEn": "Treasure Totem",
-      "namePt": "Totem de Tesouro"
+      "namePt": "Totem de Tesouro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/06/Treasure_Totem.png"
     },
     {
       "key": "(O)93",
       "itemId": "(O)93",
       "nameEn": "Torch",
-      "namePt": "Tocha"
+      "namePt": "Tocha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b2/Torch.png"
     },
     {
       "key": "name:campfire",
       "itemId": null,
       "nameEn": "Campfire",
-      "namePt": "Fogueira"
+      "namePt": "Fogueira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Campfire.png"
     },
     {
       "key": "name:wooden-brazier",
       "itemId": null,
       "nameEn": "Wooden Brazier",
-      "namePt": "Braseiro de madeira"
+      "namePt": "Braseiro de madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Wooden_Brazier.png"
     },
     {
       "key": "name:stone-brazier",
       "itemId": null,
       "nameEn": "Stone Brazier",
-      "namePt": "Braseiro de pedra"
+      "namePt": "Braseiro de pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1a/Stone_Brazier.png"
     },
     {
       "key": "name:gold-brazier",
       "itemId": null,
       "nameEn": "Gold Brazier",
-      "namePt": "Braseiro dourado"
+      "namePt": "Braseiro dourado",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b7/Gold_Brazier.png"
     },
     {
       "key": "name:carved-brazier",
       "itemId": null,
       "nameEn": "Carved Brazier",
-      "namePt": "Braseiro esculpido"
+      "namePt": "Braseiro esculpido",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3c/Carved_Brazier.png"
     },
     {
       "key": "name:stump-brazier",
       "itemId": null,
       "nameEn": "Stump Brazier",
-      "namePt": "Braseiro de toco de árvore"
+      "namePt": "Braseiro de toco de árvore",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Stump_Brazier.png"
     },
     {
       "key": "name:barrel-brazier",
       "itemId": null,
       "nameEn": "Barrel Brazier",
-      "namePt": "Braseiro de barril"
+      "namePt": "Braseiro de barril",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/78/Barrel_Brazier.png"
     },
     {
       "key": "name:skull-brazier",
       "itemId": null,
       "nameEn": "Skull Brazier",
-      "namePt": "Braseiro de crânio"
+      "namePt": "Braseiro de crânio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e6/Skull_Brazier.png"
     },
     {
       "key": "name:marble-brazier",
       "itemId": null,
       "nameEn": "Marble Brazier",
-      "namePt": "Braseiro de mármore"
+      "namePt": "Braseiro de mármore",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Marble_Brazier.png"
     },
     {
       "key": "name:wood-lamp-post",
       "itemId": null,
       "nameEn": "Wood Lamp-post",
-      "namePt": "Poste de luz lígneo"
+      "namePt": "Poste de luz lígneo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c8/Wood_Lamp-post.png"
     },
     {
       "key": "name:iron-lamp-post",
       "itemId": null,
       "nameEn": "Iron Lamp-post",
-      "namePt": "Poste de luz férreo"
+      "namePt": "Poste de luz férreo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b0/Iron_Lamp-post.png"
     },
     {
       "key": "(O)746",
       "itemId": "(O)746",
       "nameEn": "Jack-O-Lantern",
-      "namePt": "Cabeça de abóbora"
+      "namePt": "Cabeça de abóbora",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/17/Jack-O-Lantern.png"
     },
     {
       "key": "(BC)114",
       "itemId": "(BC)114",
       "nameEn": "Charcoal Kiln",
-      "namePt": "Carvoaria"
+      "namePt": "Carvoaria",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/76/Charcoal_Kiln.png"
     },
     {
       "key": "(BC)21",
       "itemId": "(BC)21",
       "nameEn": "Crystalarium",
-      "namePt": "Cristalário"
+      "namePt": "Cristalário",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Crystalarium.png"
     },
     {
       "key": "(BC)13",
       "itemId": "(BC)13",
       "nameEn": "Furnace",
-      "namePt": "Fornalha"
+      "namePt": "Fornalha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0f/Furnace.png"
     },
     {
       "key": "name:heavy-furnace",
       "itemId": null,
       "nameEn": "Heavy Furnace",
-      "namePt": "Alto-forno"
+      "namePt": "Alto-forno",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a9/Heavy_Furnace.png"
     },
     {
       "key": "(BC)9",
       "itemId": "(BC)9",
       "nameEn": "Lightning Rod",
-      "namePt": "Para-raios"
+      "namePt": "Para-raios",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/62/Lightning_Rod.png"
     },
     {
       "key": "name:solar-panel",
       "itemId": null,
       "nameEn": "Solar Panel",
-      "namePt": "Painel Solar"
+      "namePt": "Painel Solar",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Solar_Panel.png"
     },
     {
       "key": "(BC)20",
       "itemId": "(BC)20",
       "nameEn": "Recycling Machine",
-      "namePt": "Máquina de reciclagem"
+      "namePt": "Máquina de reciclagem",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/26/Recycling_Machine.png"
     },
     {
       "key": "(BC)25",
       "itemId": "(BC)25",
       "nameEn": "Seed Maker",
-      "namePt": "Gerador de sementes"
+      "namePt": "Gerador de sementes",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Seed_Maker.png"
     },
     {
       "key": "name:slime-incubator",
       "itemId": null,
       "nameEn": "Slime Incubator",
-      "namePt": "Incubador de gosmas"
+      "namePt": "Incubador de gosmas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c0/Slime_Incubator.png"
     },
     {
       "key": "name:ostrich-incubator",
       "itemId": null,
       "nameEn": "Ostrich Incubator",
-      "namePt": "Incubadora de Avestruzes"
+      "namePt": "Incubadora de Avestruzes",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Ostrich_Incubator.png"
     },
     {
       "key": "name:slime-egg-press",
       "itemId": null,
       "nameEn": "Slime Egg-Press",
-      "namePt": "Prensa de Gosmas"
+      "namePt": "Prensa de Gosmas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/79/Slime_Egg-Press.png"
     },
     {
       "key": "name:tapper",
       "itemId": null,
       "nameEn": "Tapper",
-      "namePt": "Torneirinha"
+      "namePt": "Torneirinha",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Tapper.png"
     },
     {
       "key": "name:heavy-tapper",
       "itemId": null,
       "nameEn": "Heavy Tapper",
-      "namePt": "Torneirinha Pesada"
+      "namePt": "Torneirinha Pesada",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0c/Heavy_Tapper.png"
     },
     {
       "key": "name:worm-bin",
       "itemId": null,
       "nameEn": "Worm Bin",
-      "namePt": "Cesto de minhocas"
+      "namePt": "Cesto de minhocas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/71/Worm_Bin.png"
     },
     {
       "key": "name:deluxe-worm-bin",
       "itemId": null,
       "nameEn": "Deluxe Worm Bin",
-      "namePt": "Cesto de Minhocas de Luxo"
+      "namePt": "Cesto de Minhocas de Luxo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ea/Deluxe_Worm_Bin.png"
     },
     {
       "key": "name:bone-mill",
       "itemId": null,
       "nameEn": "Bone Mill",
-      "namePt": "Moedor de Ossos"
+      "namePt": "Moedor de Ossos",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cc/Bone_Mill.png"
     },
     {
       "key": "name:geode-crusher",
       "itemId": null,
       "nameEn": "Geode Crusher",
-      "namePt": "Esmagador de Geodos"
+      "namePt": "Esmagador de Geodos",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/02/Geode_Crusher.png"
     },
     {
       "key": "name:mushroom-log",
       "itemId": null,
       "nameEn": "Mushroom Log",
-      "namePt": "Tronco de Cogumelo"
+      "namePt": "Tronco de Cogumelo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/39/Mushroom_Log.png"
     },
     {
       "key": "name:bait-maker",
       "itemId": null,
       "nameEn": "Bait Maker",
-      "namePt": "Máquina de Iscas"
+      "namePt": "Máquina de Iscas",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c0/Bait_Maker.png"
     },
     {
       "key": "name:tub-o-flowers",
       "itemId": null,
       "nameEn": "Tub o' Flowers",
-      "namePt": "Barril de flores"
+      "namePt": "Barril de flores",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d9/Tub_o%27_Flowers.png"
     },
     {
       "key": "name:wicked-statue",
       "itemId": null,
       "nameEn": "Wicked Statue",
-      "namePt": "Estátua maligna"
+      "namePt": "Estátua maligna",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4a/Wicked_Statue.png"
     },
     {
       "key": "(O)464",
       "itemId": "(O)464",
       "nameEn": "Flute Block",
-      "namePt": "Bloco de flauta"
+      "namePt": "Bloco de flauta",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Flute_Block.png"
     },
     {
       "key": "(O)463",
       "itemId": "(O)463",
       "nameEn": "Drum Block",
-      "namePt": "Bloco de bateria"
+      "namePt": "Bloco de bateria",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dc/Drum_Block.png"
     },
     {
       "key": "name:chest",
       "itemId": null,
       "nameEn": "Chest",
-      "namePt": "Baú"
+      "namePt": "Baú",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b3/Chest.png"
     },
     {
       "key": "name:stone-chest",
       "itemId": null,
       "nameEn": "Stone Chest",
-      "namePt": "Baú de Pedra"
+      "namePt": "Baú de Pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Stone_Chest.png"
     },
     {
       "key": "name:big-chest",
       "itemId": null,
       "nameEn": "Big Chest",
-      "namePt": "Baú Grande"
+      "namePt": "Baú Grande",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/89/Big_Chest.png"
     },
     {
       "key": "name:big-stone-chest",
       "itemId": null,
       "nameEn": "Big Stone Chest",
-      "namePt": "Baú Grande de Pedra"
+      "namePt": "Baú Grande de Pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a6/Big_Stone_Chest.png"
     },
     {
       "key": "name:wood-sign",
       "itemId": null,
       "nameEn": "Wood Sign",
-      "namePt": "Placa de Madeira"
+      "namePt": "Placa de Madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Wood_Sign.png"
     },
     {
       "key": "name:stone-sign",
       "itemId": null,
       "nameEn": "Stone Sign",
-      "namePt": "Placa de Pedra"
+      "namePt": "Placa de Pedra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f3/Stone_Sign.png"
     },
     {
       "key": "name:dark-sign",
       "itemId": null,
       "nameEn": "Dark Sign",
-      "namePt": "Placa Negra"
+      "namePt": "Placa Negra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/72/Dark_Sign.png"
     },
     {
       "key": "name:text-sign",
       "itemId": null,
       "nameEn": "Text Sign",
-      "namePt": "Placa de Texto"
+      "namePt": "Placa de Texto",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/93/Text_Sign.png"
     },
     {
       "key": "name:garden-pot",
       "itemId": null,
       "nameEn": "Garden Pot",
-      "namePt": "Vaso de Jardim"
+      "namePt": "Vaso de Jardim",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/2c/Garden_Pot.png"
     },
     {
       "key": "name:scarecrow",
       "itemId": null,
       "nameEn": "Scarecrow",
-      "namePt": "Espantalho"
+      "namePt": "Espantalho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/75/Scarecrow.png"
     },
     {
       "key": "name:deluxe-scarecrow",
       "itemId": null,
       "nameEn": "Deluxe Scarecrow",
-      "namePt": "Espantalho de Luxo"
+      "namePt": "Espantalho de Luxo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Deluxe_Scarecrow.png"
     },
     {
       "key": "name:staircase",
       "itemId": null,
       "nameEn": "Staircase",
-      "namePt": "Escadaria"
+      "namePt": "Escadaria",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8c/Staircase.png"
     },
     {
       "key": "(O)441",
       "itemId": "(O)441",
       "nameEn": "Explosive Ammo",
-      "namePt": "Munição explosiva"
+      "namePt": "Munição explosiva",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f3/Explosive_Ammo.png"
     },
     {
       "key": "name:transmute-fe",
       "itemId": null,
       "nameEn": "Transmute (Fe)",
-      "namePt": null
+      "namePt": null,
+      "image": null
     },
     {
       "key": "name:transmute-au",
       "itemId": null,
       "nameEn": "Transmute (Au)",
-      "namePt": null
+      "namePt": null,
+      "image": null
     },
     {
       "key": "name:mini-jukebox",
       "itemId": null,
       "nameEn": "Mini-Jukebox",
-      "namePt": "Mini-Jukebox"
+      "namePt": "Mini-Jukebox",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/02/Mini-Jukebox.png"
     },
     {
       "key": "name:mini-obelisk",
       "itemId": null,
       "nameEn": "Mini-Obelisk",
-      "namePt": "Mini Obelisco"
+      "namePt": "Mini Obelisco",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c9/Mini-Obelisk.png"
     },
     {
       "key": "name:farm-computer",
       "itemId": null,
       "nameEn": "Farm Computer",
-      "namePt": "Computador da Fazenda"
+      "namePt": "Computador da Fazenda",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f8/Farm_Computer.png"
     },
     {
       "key": "name:hopper",
       "itemId": null,
       "nameEn": "Hopper",
-      "namePt": "Funil"
+      "namePt": "Funil",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Hopper.png"
     },
     {
       "key": "(O)926",
       "itemId": "(O)926",
       "nameEn": "Cookout Kit",
-      "namePt": "Cozinha Portátil"
+      "namePt": "Cozinha Portátil",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Cookout_Kit.png"
     },
     {
       "key": "name:tent-kit",
       "itemId": null,
       "nameEn": "Tent Kit",
-      "namePt": "Kit de Barraca"
+      "namePt": "Kit de Barraca",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Tent_Kit.png"
     },
     {
       "key": "name:statue-of-the-dwarf-king",
       "itemId": null,
       "nameEn": "Statue Of The Dwarf King",
-      "namePt": "Estátua do Rei Anão"
+      "namePt": "Estátua do Rei Anão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e4/Statue_Of_The_Dwarf_King.png"
     },
     {
       "key": "name:statue-of-blessings",
       "itemId": null,
       "nameEn": "Statue Of Blessings",
-      "namePt": "Estátua das Bênçãos"
+      "namePt": "Estátua das Bênçãos",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e9/Statue_Of_Blessings.png"
     },
     {
       "key": "name:anvil",
       "itemId": null,
       "nameEn": "Anvil",
-      "namePt": "Bigorna"
+      "namePt": "Bigorna",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/dd/Anvil.png"
     },
     {
       "key": "name:mini-forge",
       "itemId": null,
       "nameEn": "Mini-Forge",
-      "namePt": "Mini-Forja"
+      "namePt": "Mini-Forja",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6c/Mini-Forge.png"
     }
   ]
 }

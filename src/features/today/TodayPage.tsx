@@ -4,6 +4,7 @@ import { formatTimeRange } from "../../components/format.ts";
 import { HiddenNote, ItemList } from "../../components/ItemChip.tsx";
 import { SEASON_BG } from "../../components/SeasonChip.tsx";
 import { crops, festivals, itemsById, villagers } from "../../data/index.ts";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { lastPlantingDate } from "../../lib/crops.ts";
 import type { Crop, Festival, Item, Villager } from "../../data/schema.ts";
@@ -150,7 +151,8 @@ function BirthdayCard({ villager, spoilers, heading }: { villager: Villager; spo
   const isToday = heading === "Aniversário hoje";
   return (
     <Card title={heading} className={isToday ? "ring-2 ring-berry/50" : ""}>
-      <Link to={`/aldeoes/${villager.id}`} className="text-2xl font-extrabold text-bark underline-offset-4 hover:underline">
+      <Link to={`/aldeoes/${villager.id}`} className="flex items-center gap-2 text-2xl font-extrabold text-bark underline-offset-4 hover:underline">
+        <GameIcon src={villager.image} size={40} />
         {isToday && <span aria-hidden>🎂 </span>}
         {villager.namePt}
       </Link>

@@ -35,7 +35,7 @@ import {
   type UniversalGifts,
   type Villager,
 } from "../src/data/schema.ts";
-import { ptTitles, wikitext } from "./lib/wiki.ts";
+import { imageUrls, ptTitles, wikitext } from "./lib/wiki.ts";
 import { buildCrops, buildFertilizers } from "./sources/crops.ts";
 import { buildFish } from "./sources/fish.ts";
 import { buildCollections } from "./sources/collections.ts";
@@ -307,6 +307,7 @@ async function buildVillagers(): Promise<Villager[]> {
       namePt: v.name,
       birthday: v.birthday as Villager["birthday"],
       marriageable: v.marriageable,
+      image: null,
       gifts,
     });
   }
@@ -467,6 +468,9 @@ function bundleRow(row: string[], collectSources = true): { nameEn: string; quan
   return { nameEn: name, quantity: /^\d+$/.test(qty ?? "") ? Number(qty) : 1, minQuality: 0, source };
 }
 
+/** Arquivo de imagem de cada pacote (o mesmo da tabela da wiki). */
+const bundleImageFile = new Map<string, string>();
+
 async function buildBundles() {
   const en = section(await wikitext("Bundles"), /^==\s*Standard Bundles\s*==\s*$/m);
   const ptText = await wikitext("Conjuntos", "pt");
@@ -546,7 +550,9 @@ async function buildBundles() {
         slots: gold ? 1 : (b.table.raw.match(/Bundle Slot\.png/g) ?? []).length,
         goldCost: gold ? Number(gold[1]) : null,
         reward,
+        image: null,
       });
+      if (b.image) bundleImageFile.set(id, `${b.image}.png`);
       room.bundleIds.push(id);
     }
     if (room.bundleIds.length) rooms.push(room);
@@ -792,6 +798,7 @@ async function main() {
       sources: [...(sourcesByName.get(nameEn.toLowerCase()) ?? [])].sort(),
       category: category.get(id) ?? ("other" as const),
       price: price.get(id) ?? null,
+      image: null as string | null,
     }))
     .sort((a, b) => a.nameEn.localeCompare(b.nameEn));
 
@@ -820,6 +827,7 @@ async function main() {
       itemId: e.itemId,
       nameEn: e.nameEn,
       namePt: (e.itemId ? itemPt.get(e.itemId) : null) ?? overrides.itemNamesPt[`name:${slug(e.nameEn)}`] ?? pt.get(e.nameEn) ?? null,
+      image: null as string | null,
     }));
   const collections = {
     shipped: toEntries(collectionIds.shipped),
@@ -835,6 +843,28 @@ async function main() {
     for (const e of list) if (!e.namePt) missingCollectionPt.add(`${k}: ${e.nameEn}`);
   }
   const perfection = rawCollections.perfection;
+
+  // ---- imagens (arte do jogo, carregada pelo navegador direto da wiki)
+  const fileOf = (name: string) => `${name.replace(/:/g, "")}.png`;
+  const itemFiles = (i: { id: string; nameEn: string }) => [fileOf(i.nameEn), fileOf(descriptionName.get(i.id) ?? "")];
+  const blockedImages: string[] = [];
+  const urls = await imageUrls([
+    ...items.flatMap(itemFiles),
+    ...villagers.map((v) => `${v.nameEn} Icon.png`),
+    ...bundleImageFile.values(),
+    ...Object.values({ ...collections, ...collections.museum }).flatMap((l) => (Array.isArray(l) ? l.map((e) => fileOf(e.nameEn)) : [])),
+  ], blockedImages);
+  if (blockedImages.length) warn(`Imagens que a wiki recusou consultar (filtro do Cloudflare): ${blockedImages.join(", ")}`);
+  const firstUrl = (files: string[]) => files.map((f) => urls.get(f)).find(Boolean) ?? null;
+  for (const i of items) i.image = firstUrl(itemFiles(i));
+  const imageById = new Map(items.map((i) => [i.id, i.image]));
+  for (const v of villagers) v.image = urls.get(`${v.nameEn} Icon.png`) ?? null;
+  for (const b of bundles.bundles) b.image = urls.get(bundleImageFile.get(b.id) ?? "") ?? null;
+  for (const list of [collections.shipped, collections.fish, collections.cooking, collections.crafting, collections.museum.artifacts, collections.museum.minerals])
+    for (const e of list) e.image = (e.itemId ? imageById.get(e.itemId) : null) ?? urls.get(fileOf(e.nameEn)) ?? null;
+  const withoutImage = items.filter((i) => !i.image).map((i) => `${i.id} ${i.nameEn}`);
+  if (withoutImage.length) warn(`${withoutImage.length} itens sem imagem na wiki: ${withoutImage.slice(0, 15).join(", ")}${withoutImage.length > 15 ? "…" : ""}`);
+  for (const v of villagers) if (!v.image) warn(`${v.nameEn}: sem ícone na wiki`);
 
   const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, pageNames, collections, perfection, meta };
 

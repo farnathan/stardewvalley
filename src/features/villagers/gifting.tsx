@@ -1,5 +1,6 @@
 /** Presentes e corações do jogador ativo com um aldeão (marcação em um toque). */
 import { useState } from "react";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { itemsById } from "../../data/index.ts";
 import type { Item, Villager } from "../../data/schema.ts";
@@ -92,11 +93,11 @@ export function GiftChips({ items, g, tone = "default" }: { items: Item[]; g: Gi
               aria-label={`Dar ${itemName(i)}`}
               aria-disabled={!g.check.ok}
               onClick={() => void g.give(i)}
-              className={`min-h-10 rounded-full border px-3 py-1 text-[0.95rem] font-medium active:scale-95 ${
+              className={`inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3 py-1 text-[0.95rem] font-medium active:scale-95 ${
                 given ? "border-leaf bg-leaf text-cream" : base
               } ${!g.check.ok && !given ? "opacity-60" : ""}`}
             >
-              {given && "✓ "}
+              {given ? "✓ " : <GameIcon src={i.image} size={20} className="-ml-1" />}
               {itemName(i)}
             </button>
           </li>

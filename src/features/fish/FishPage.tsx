@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { formatTime } from "../../components/format.ts";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
 import { festivals, fish, itemsById } from "../../data/index.ts";
@@ -136,6 +137,7 @@ function FishRow({ fish: f, caught, showSeasons }: { fish: Fish; caught: boolean
         >
           {caught && "✓"}
         </span>
+        <GameIcon src={item.image} size={32} />
         <span className="min-w-0 flex-1">
           <span className="flex flex-wrap items-baseline gap-x-2">
             <span className="font-bold text-bark" title={item.nameEn}>

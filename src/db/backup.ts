@@ -39,6 +39,7 @@ const SettingsRow = z.object({
   spoilerFree: z.boolean(),
   activeFarmId: Id.nullable(),
   activePlayerId: Id.nullable(),
+  showImages: z.boolean().optional(),
 });
 const BundleProgressRow = z.object({
   farmId: Id,
@@ -165,6 +166,7 @@ export async function restoreBackup(backup: Backup, db: CompanionDB = defaultDb)
       key: "app",
       language: "pt-BR",
       spoilerFree: s?.spoilerFree ?? true,
+      ...(s?.showImages !== undefined ? { showImages: s.showImages } : {}),
       activeFarmId: farmId,
       activePlayerId:
         s?.activePlayerId && players.some((p) => p.id === s.activePlayerId)

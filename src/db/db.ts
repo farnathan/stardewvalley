@@ -38,6 +38,8 @@ export interface Settings {
   spoilerFree: boolean;
   activeFarmId: number | null;
   activePlayerId: number | null;
+  /** Mostrar imagens do jogo (da wiki). Ausente = ligado. Campo opcional: não muda o esquema. */
+  showImages?: boolean;
 }
 
 /** Pacote do Centro Comunitário (da fazenda). */

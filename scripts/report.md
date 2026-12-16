@@ -1,6 +1,6 @@
 # Relatório dos dados do jogo (1.6)
 
-Gerado por `npm run data` em 2026-12-16T19:54:34.950Z.
+Gerado por `npm run data` em 2026-12-16T21:13:04.570Z.
 
 ## Contagens
 
@@ -128,6 +128,7 @@ Geralmente a página em inglês redireciona para outro item. Corrija em `itemNam
 
 - Receita Banana Pudding: forma de aprender não reconhecida ("for Bone Fragment")
 - Peixe woodskip: local "Forest Farm" sem nome em português
+- 1 itens sem imagem na wiki: (O)FrogEgg Frog Egg
 
 ## Presentes completados com os dados do jogo
 

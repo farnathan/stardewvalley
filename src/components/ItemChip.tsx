@@ -1,4 +1,5 @@
 import type { Item } from "../data/schema.ts";
+import { GameIcon } from "./GameIcon.tsx";
 
 export const itemName = (i: Pick<Item, "namePt" | "nameEn">) => i.namePt ?? i.nameEn;
 
@@ -6,7 +7,8 @@ export const itemName = (i: Pick<Item, "namePt" | "nameEn">) => i.namePt ?? i.na
 export function ItemChip({ item, tone = "default" }: { item: Item; tone?: "default" | "love" }) {
   const cls = tone === "love" ? "bg-berry/10 text-berry border-berry/30" : "bg-cream text-soil border-soil/15";
   return (
-    <li className={`rounded-full border px-3 py-1 text-[0.95rem] font-medium ${cls}`} title={item.nameEn}>
+    <li className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[0.95rem] font-medium ${cls}`} title={item.nameEn}>
+      <GameIcon src={item.image} size={20} className="-ml-1" />
       {itemName(item)}
     </li>
   );

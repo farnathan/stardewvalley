@@ -212,6 +212,10 @@ export async function setSpoilerFree(on: boolean, db: CompanionDB = defaultDb): 
   await db.settings.update("app", { spoilerFree: on });
 }
 
+export async function setShowImages(on: boolean, db: CompanionDB = defaultDb): Promise<void> {
+  await db.settings.update("app", { showImages: on });
+}
+
 // ---------------------------------------------------------------- pacotes (da fazenda)
 
 /** Toque num item do pacote: entrega ou desfaz. Devolve se o toque concluiu o pacote. */

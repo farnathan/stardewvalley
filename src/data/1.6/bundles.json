@@ -136,7 +136,8 @@
       "reward": {
         "itemId": "(O)495",
         "quantity": 30
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8a/Spring_Foraging_Bundle.png"
     },
     {
       "id": "summer-foraging",
@@ -171,7 +172,8 @@
       "reward": {
         "itemId": "(O)496",
         "quantity": 30
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fd/Summer_Foraging_Bundle.png"
     },
     {
       "id": "fall-foraging",
@@ -213,7 +215,8 @@
       "reward": {
         "itemId": "(O)497",
         "quantity": 30
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Fall_Foraging_Bundle.png"
     },
     {
       "id": "winter-foraging",
@@ -255,7 +258,8 @@
       "reward": {
         "itemId": "(O)498",
         "quantity": 30
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/17/Winter_Foraging_Bundle.png"
     },
     {
       "id": "construction",
@@ -297,7 +301,8 @@
       "reward": {
         "itemId": "(BC)114",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7a/Construction_Bundle.png"
     },
     {
       "id": "exotic-foraging",
@@ -374,7 +379,8 @@
       "reward": {
         "itemId": "(O)235",
         "quantity": 5
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5a/Exotic_Foraging_Bundle.png"
     },
     {
       "id": "spring-crops",
@@ -416,7 +422,8 @@
       "reward": {
         "itemId": "(O)465",
         "quantity": 20
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Spring_Crops_Bundle.png"
     },
     {
       "id": "summer-crops",
@@ -458,7 +465,8 @@
       "reward": {
         "itemId": "(O)621",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/27/Summer_Crops_Bundle.png"
     },
     {
       "id": "fall-crops",
@@ -500,7 +508,8 @@
       "reward": {
         "itemId": "(BC)10",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0d/Fall_Crops_Bundle.png"
     },
     {
       "id": "quality-crops",
@@ -542,7 +551,8 @@
       "reward": {
         "itemId": "(BC)15",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/86/Quality_Crops_Bundle.png"
     },
     {
       "id": "animal",
@@ -598,7 +608,8 @@
       "reward": {
         "itemId": "(BC)16",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/52/Animal_Bundle.png"
     },
     {
       "id": "artisan",
@@ -696,7 +707,8 @@
       "reward": {
         "itemId": "(BC)12",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7a/Artisan_Bundle.png"
     },
     {
       "id": "river-fish",
@@ -735,7 +747,8 @@
       ],
       "slots": 4,
       "goldCost": null,
-      "reward": null
+      "reward": null,
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c6/River_Fish_Bundle.png"
     },
     {
       "id": "lake-fish",
@@ -777,7 +790,8 @@
       "reward": {
         "itemId": "(O)687",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/46/Lake_Fish_Bundle.png"
     },
     {
       "id": "ocean-fish",
@@ -819,7 +833,8 @@
       "reward": {
         "itemId": "(O)690",
         "quantity": 5
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ac/Ocean_Fish_Bundle.png"
     },
     {
       "id": "night-fishing",
@@ -854,7 +869,8 @@
       "reward": {
         "itemId": "(O)517",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a7/Night_Fishing_Bundle.png"
     },
     {
       "id": "crab-pot",
@@ -938,7 +954,8 @@
       "reward": {
         "itemId": "(O)710",
         "quantity": 3
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/22/Crab_Pot_Bundle.png"
     },
     {
       "id": "specialty-fish",
@@ -980,7 +997,8 @@
       "reward": {
         "itemId": "(O)242",
         "quantity": 5
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/03/Specialty_Fish_Bundle.png"
     },
     {
       "id": "blacksmith",
@@ -1015,7 +1033,8 @@
       "reward": {
         "itemId": "(BC)13",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c8/Blacksmith_Bundle.png"
     },
     {
       "id": "geologist",
@@ -1057,7 +1076,8 @@
       "reward": {
         "itemId": "(O)749",
         "quantity": 5
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/68/Geologist%27s_Bundle.png"
     },
     {
       "id": "adventurer",
@@ -1099,7 +1119,8 @@
       "reward": {
         "itemId": "(O)518",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5e/Adventurer%27s_Bundle.png"
     },
     {
       "id": "chef",
@@ -1155,7 +1176,8 @@
       "reward": {
         "itemId": "(O)221",
         "quantity": 3
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ea/Chef%27s_Bundle.png"
     },
     {
       "id": "dye",
@@ -1211,7 +1233,8 @@
       "reward": {
         "itemId": "(BC)25",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Dye_Bundle.png"
     },
     {
       "id": "field-research",
@@ -1253,7 +1276,8 @@
       "reward": {
         "itemId": "(BC)20",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/86/Field_Research_Bundle.png"
     },
     {
       "id": "fodder",
@@ -1288,7 +1312,8 @@
       "reward": {
         "itemId": "(BC)104",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/32/Fodder_Bundle.png"
     },
     {
       "id": "enchanter",
@@ -1330,7 +1355,8 @@
       "reward": {
         "itemId": "(O)336",
         "quantity": 5
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/69/Enchanter%27s_Bundle.png"
     },
     {
       "id": "vault-2500",
@@ -1343,7 +1369,8 @@
       "reward": {
         "itemId": "(O)220",
         "quantity": 3
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/2500_Bundle.png"
     },
     {
       "id": "vault-5000",
@@ -1356,7 +1383,8 @@
       "reward": {
         "itemId": "(O)369",
         "quantity": 30
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/17/5000_Bundle.png"
     },
     {
       "id": "vault-10000",
@@ -1369,7 +1397,8 @@
       "reward": {
         "itemId": "(BC)9",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/11/10000_Bundle.png"
     },
     {
       "id": "vault-25000",
@@ -1382,7 +1411,8 @@
       "reward": {
         "itemId": "(BC)21",
         "quantity": 1
-      }
+      },
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a7/25000_Bundle.png"
     },
     {
       "id": "the-missing",
@@ -1435,7 +1465,8 @@
       ],
       "slots": 5,
       "goldCost": null,
-      "reward": null
+      "reward": null,
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/24/The_Missing_Bundle.png"
     }
   ]
 }

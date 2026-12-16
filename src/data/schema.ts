@@ -5,6 +5,9 @@
  */
 import { z } from "zod";
 
+/** Endereço de uma imagem na Stardew Valley Wiki, ou null quando a wiki não tem. */
+export const WikiImage = z.string().regex(/^https:\/\/stardewvalleywiki\.com\/mediawiki\/images\//).nullable();
+
 /** ID qualificado do jogo, como (O)24 ou (BC)12. */
 export const ItemId = z.string().regex(/^\((O|BC|W|H|F|T|B|S|P|TR|FL|WP)\)[\w.'-]+$/, "ID qualificado inválido");
 export const Season = z.enum(["spring", "summer", "fall", "winter"]);
@@ -20,6 +23,8 @@ export const Item = z.object({
   /** Páginas da wiki citadas como fonte (ex.: "The Mines", "Fishing"); usadas pelo modo sem spoilers. */
   sources: z.array(z.string()),
   category: z.enum(["fish", "crop", "seed", "cooking", "other"]),
+  /** Ícone do item na wiki (arte do jogo, © ConcernedApe); carregado direto da wiki. */
+  image: WikiImage,
   /** Preço base de venda, quando conhecido. */
   price: z.number().int().nonnegative().nullable(),
 });
@@ -40,6 +45,8 @@ export const Villager = z.object({
   namePt: z.string().min(1),
   birthday: z.object({ season: Season, day: Day }),
   marriageable: z.boolean(),
+  /** Ícone pequeno do aldeão (não o retrato). */
+  image: WikiImage,
   gifts: z.object({
     love: GiftList,
     like: GiftList,
@@ -91,6 +98,7 @@ export const Bundle = z
     /** Pacotes do cofre: pagos em ouro, sem itens. */
     goldCost: z.number().int().positive().nullable(),
     reward: z.object({ itemId: ItemId, quantity: z.number().int().min(1) }).nullable(),
+    image: WikiImage,
   })
   .refine((b) => (b.goldCost ? b.items.length === 0 : b.items.length >= b.slots), {
     message: "pacote com menos itens do que vagas (ou cofre com itens)",
@@ -195,6 +203,7 @@ export const CollectionEntry = z.object({
   itemId: ItemId.nullable(),
   nameEn: z.string().min(1),
   namePt: z.string().min(1).nullable(),
+  image: WikiImage,
 });
 
 export const Collections = z.object({

@@ -66,7 +66,7 @@ Site estático em React com TypeScript, sem backend: hospeda de graça e roda of
 
 **Nomes.** Os nomes em português vêm das páginas em português da wiki. O relatório da Fase 0 lista os itens sem nome em português, e você completa esses nomes no overrides.json conforme aparecem no seu Switch.
 
-**Licença.** O texto da wiki é licenciado em CC BY-NC-SA 3.0, mas imagens e arte do desenvolvedor ficam fora dessa licença. Para um site pessoal sem fins comerciais, basta dar crédito à wiki no rodapé, e retratos e ícones do jogo ficam de fora se o site for público.
+**Licença.** O texto da wiki é licenciado em CC BY-NC-SA 3.0, mas imagens e arte do desenvolvedor ficam fora dessa licença. Para um site pessoal sem fins comerciais, basta dar crédito à wiki no rodapé. Decisão (dez/2026): os ícones do jogo são carregados direto da wiki pelo navegador (não ficam no repositório), com crédito à ConcernedApe e opção para desligar; retratos continuam de fora.
 
 ```
 stardew-companion/
@@ -189,8 +189,10 @@ useLiveQuery, zod, vite-plugin-pwa, Vitest. Sem backend e sem biblioteca de esta
   a partir da Stardew Valley Wiki, com cache e correções em overrides.json.
   Nunca digitar dados do jogo à mão nos componentes.
 - Nomes em português iguais aos do jogo; itens sem nome vão para o relatório.
-- Crédito à Stardew Valley Wiki (CC BY-NC-SA 3.0) no rodapé. Sem retratos
-  nem ícones do jogo se o site for público.
+- Crédito à Stardew Valley Wiki (CC BY-NC-SA 3.0) no rodapé. Ícones do jogo
+  (arte © ConcernedApe) só carregados direto da wiki pelo navegador, nunca
+  copiados para o repositório; com opção para desligar em Configurações.
+  Sem retratos.
 - Dados do jogo (só leitura) e progresso do usuário (Dexie) nunca se misturam.
 - Lógica de datas do jogo só em src/lib/calendar.ts (28 dias por estação,
   4 estações; o dia 1 de cada estação é segunda-feira).
@@ -231,7 +233,7 @@ Sem acesso ao save, os dois riscos principais são a qualidade dos dados vindos 
 | Regras do co-op (o que é da fazenda ou de cada um) | Progresso de um jogador marcado para o outro | Regra centralizada em src/lib/coop.ts e conferida na wiki na Fase 0 |
 | Marcar tudo à mão cansa | Site abandonado depois de uma semana | Fase 1 útil sem marcar nada; depois, um toque por marcação e marcações que se propagam (pacote completo marca seus itens) |
 | Atualização 1.7 muda itens e regras | Site desatualizado | Dados em src/data/\<versão>; rodar o script de novo quando a wiki atualizar |
-| Licença da wiki (CC BY-NC-SA 3.0) | Uso comercial proibido; imagens do jogo não estão incluídas | Site pessoal, crédito à wiki no rodapé, sem retratos nem ícones se ficar público |
+| Licença da wiki (CC BY-NC-SA 3.0) | Uso comercial proibido; imagens do jogo não estão incluídas | Site pessoal, crédito à wiki no rodapé; ícones carregados da wiki (não copiados), com opção para desligar; sem retratos |
 | Progresso só no navegador de um aparelho | Celular e PC mostram progressos diferentes; limpar o navegador apaga tudo | Backup e restauração em JSON desde a Fase 2, quando a marcação começa; na Fase 4, link ou QR code para levar o backup |
 
 Plataforma definida: Nintendo Switch 2, fazenda em co-op com 2 jogadores e pacotes padrão, e só você marca o progresso. Por isso não há importação de save nem sincronização online no plano.
