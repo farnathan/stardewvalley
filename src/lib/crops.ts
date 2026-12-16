@@ -115,3 +115,34 @@ export function profitPerDay(crop: Crop, opts: GrowthOptions = NO_BOOST): number
   const r = profitFrom(crop, { year: 1, season: crop.seasons[0], day: 1 }, opts);
   return r ? r.perDay : null;
 }
+
+export interface PlanRow {
+  crop: Crop;
+  tiles: number;
+}
+
+/**
+ * Resumo do plano de plantio: canteiros, custo das sementes e lucro estimado plantando
+ * em `plant` (lucro por canteiro de profitFrom, que já desconta as sementes).
+ */
+export function planSummary(rows: readonly PlanRow[], plant: GameDate, opts: GrowthOptions = NO_BOOST) {
+  let tiles = 0;
+  let seedCost = 0;
+  let profit = 0;
+  let unknownPrices = false;
+  let tooLate = 0;
+  for (const { crop, tiles: n } of rows) {
+    if (n <= 0) continue;
+    tiles += n;
+    const r = profitFrom(crop, plant, opts);
+    if (!r || r.harvests === 0) {
+      tooLate += n;
+      continue;
+    }
+    if (!r.knownPrices) unknownPrices = true;
+    // sem rebrota, cada colheita replanta (compra semente de novo)
+    seedCost += n * (crop.seedPrice ?? 0) * (crop.regrowDays ? 1 : r.harvests);
+    profit += n * r.profit;
+  }
+  return { tiles, seedCost, profit, unknownPrices, tooLate };
+}

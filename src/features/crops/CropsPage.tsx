@@ -5,6 +5,8 @@ import { SEASON_BG, SEASON_TEXT } from "../../components/SeasonChip.tsx";
 import { crops, fertilizers, itemsById, pagePt } from "../../data/index.ts";
 import type { Crop, Season } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
+import { setStat } from "../../db/actions.ts";
+import { Stepper } from "../../components/Stepper.tsx";
 import { DAYS_PER_SEASON, formatDay, relativeDays, SEASON_LABEL, SEASONS, toIndex, type GameDate } from "../../lib/calendar.ts";
 import {
   growsAllYear,
@@ -13,6 +15,7 @@ import {
   lastPlantingDate,
   profitFrom,
   profitPerDay,
+  planSummary,
   type FertilizerId,
   type GrowthOptions,
 } from "../../lib/crops.ts";
@@ -120,6 +123,8 @@ export function CropsPage() {
         </p>
       </section>
 
+      <PlanCard season={season} plant={plant} opts={opts} rows={rows.map((r) => r.crop)} />
+
       <div className="flex items-center gap-2 text-sm text-soil-light">
         Ordenar:
         {(
@@ -137,7 +142,7 @@ export function CropsPage() {
 
       <ul className="space-y-2">
         {rows.map((r) => (
-          <CropRow key={r.crop.id} {...r} plant={plant} opts={opts} />
+          <CropRow key={r.crop.id} {...r} plant={plant} opts={opts} season={season} />
         ))}
       </ul>
       {hidden > 0 && <p className="text-xs text-soil-light">{hidden} cultivos ocultos pelo modo sem spoilers</p>}
@@ -157,6 +162,7 @@ function CropRow({
   perDay,
   plant,
   opts,
+  season,
 }: {
   crop: Crop;
   harvests: GameDate[];
@@ -165,8 +171,11 @@ function CropRow({
   perDay: number | null;
   plant: GameDate;
   opts: GrowthOptions;
+  season: Season;
 }) {
-  const { farm } = useAppState();
+  const { farm, quantities } = useAppState();
+  const planKey = `plan:${season}:${crop.id}`;
+  const tiles = quantities.get(`farmStat|${planKey}`) ?? 0;
   const seed = itemsById.get(crop.seedItemId)!;
   const ok = harvests.length > 0;
   const daysLeft = last ? toIndex(last) - toIndex(farm.date) : null;
@@ -209,6 +218,51 @@ function CropRow({
         Semente: {itemName(seed)}
         {crop.seedSources.length > 0 && ` · ${[...new Set(crop.seedSources.map(pagePt))].join(", ")}`}
       </p>
+      {ok && (
+        <div className="mt-2 flex items-center justify-between gap-2 border-t border-soil/10 pt-2">
+          <span className="text-sm font-semibold text-soil">Plano: canteiros</span>
+          <div className="flex items-center gap-1.5">
+            <Stepper label={`canteiros de ${cropName(crop)}`} value={tiles} max={999} onChange={(v) => void setStat(farm.id, null, "farmStat", planKey, v)} />
+            <button
+              type="button"
+              aria-label={`Mais 10 canteiros de ${cropName(crop)}`}
+              className="min-h-11 rounded-xl bg-cream px-2 text-sm font-semibold text-soil ring-1 ring-soil/20"
+              onClick={() => void setStat(farm.id, null, "farmStat", planKey, Math.min(999, tiles + 10))}
+            >
+              +10
+            </button>
+          </div>
+        </div>
+      )}
     </li>
+  );
+}
+
+/** Resumo do plano de plantio da estação (canteiros marcados em cada cultivo). */
+function PlanCard({ season, plant, opts, rows }: { season: Season; plant: GameDate; opts: GrowthOptions; rows: Crop[] }) {
+  const { farm, quantities } = useAppState();
+  const plan = rows.map((crop) => ({ crop, tiles: quantities.get(`farmStat|plan:${season}:${crop.id}`) ?? 0 })).filter((r) => r.tiles > 0);
+  if (!plan.length) return null;
+  const s = planSummary(plan, plant, opts);
+  const g = (n: number) => `${Math.round(n).toLocaleString("pt-BR")}g`;
+  return (
+    <section className="rounded-2xl bg-leaf p-4 text-cream shadow" aria-label="Plano de plantio">
+      <p className="text-sm font-semibold opacity-80">Plano de {SEASON_LABEL[season]} · plantando em {formatDay(plant)}</p>
+      <p className="mt-1 text-2xl font-extrabold">Lucro estimado: {g(s.profit)}</p>
+      <p className="text-sm">
+        {s.tiles} canteiros em {plan.length} cultivo{plan.length > 1 ? "s" : ""} · sementes: {g(s.seedCost)}
+      </p>
+      {s.tooLate > 0 && <p className="mt-1 text-sm font-semibold">{s.tooLate} canteiros não dão colheita plantando nesse dia.</p>}
+      {s.unknownPrices && <p className="mt-1 text-xs opacity-80">Alguma semente sem preço de loja: o custo dela não entra.</p>}
+      <button
+        type="button"
+        className="mt-2 text-xs font-semibold underline"
+        onClick={() => {
+          if (confirm("Zerar o plano desta estação?")) for (const r of plan) void setStat(farm.id, null, "farmStat", `plan:${season}:${r.crop.id}`, 0);
+        }}
+      >
+        Zerar plano
+      </button>
+    </section>
   );
 }

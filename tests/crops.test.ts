@@ -89,3 +89,21 @@ describe("lucro", () => {
     expect(profitPerDay(blueberry)).toBeGreaterThan(profitPerDay(parsnip)!);
   });
 });
+
+describe("plano de plantio", () => {
+  it("soma canteiros, sementes e lucro; conta o que não dá tempo", async () => {
+    const { planSummary } = await import("../src/lib/crops.ts");
+    const parsnip = crop("parsnip");
+    const plant = d("spring", 1);
+    const one = profitFrom(parsnip, plant)!;
+    const s = planSummary([{ crop: parsnip, tiles: 10 }], plant);
+    expect(s.tiles).toBe(10);
+    expect(s.profit).toBe(10 * one.profit);
+    expect(s.seedCost).toBe(10 * parsnip.seedPrice! * one.harvests); // replanta a cada colheita
+    const late = planSummary([{ crop: parsnip, tiles: 5 }], d("spring", 26));
+    expect(late.tooLate).toBe(5);
+    expect(late.profit).toBe(0);
+    const blueberry = crop("blueberry");
+    expect(planSummary([{ crop: blueberry, tiles: 2 }], d("summer", 1)).seedCost).toBe(2 * blueberry.seedPrice!);
+  });
+});
