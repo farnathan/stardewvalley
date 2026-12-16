@@ -1,4 +1,5 @@
-/** Presentes e corações do jogador ativo com um aldeão (marcação em um toque). */
+/** Presentes e corações de um jogador com um aldeão (marcação em um toque). */
+import { useLiveQuery } from "dexie-react-hooks";
 import { useState } from "react";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
@@ -6,12 +7,23 @@ import { itemsById } from "../../data/index.ts";
 import type { Item, Villager } from "../../data/schema.ts";
 import { giveGiftTo, setHearts, setSpouse, undoGift } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
+import { db } from "../../db/db.ts";
 import { isBirthday } from "../../lib/calendar.ts";
 import { canGive, GIFT_BLOCK_MESSAGE, giftsThisWeek, GIFTS_PER_WEEK, giftToday, heartsAfterTap, maxHearts } from "../../lib/gifts.ts";
 
-export function useGifting(villager: Villager) {
-  const { farm, activePlayer, friendships } = useAppState();
-  const friendship = friendships.get(villager.id);
+/**
+ * Presentes de um jogador com o aldeão: o jogador ativo por padrão, ou outro
+ * (ex.: marcar o presente de aniversário do outro jogador sem trocar o ativo).
+ */
+export function useGifting(villager: Villager, playerId?: number) {
+  const { farm, activePlayer: active, players, friendships } = useAppState();
+  const activePlayer = (playerId !== undefined ? players.find((p) => p.id === playerId) : active) ?? active;
+  const isActive = activePlayer?.id === active?.id;
+  const other = useLiveQuery(
+    () => (isActive || !activePlayer ? undefined : db.friendships.get([farm.id, activePlayer.id, villager.id])),
+    [isActive, activePlayer?.id, farm.id, villager.id],
+  );
+  const friendship = isActive ? friendships.get(villager.id) : other;
   const log = friendship?.gifts ?? [];
   const week = giftsThisWeek(log, farm.date);
   const today = giftToday(log, farm.date);
