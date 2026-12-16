@@ -12,7 +12,7 @@ import {
 import type { Bundle, Villager } from "../data/schema.ts";
 import { bundleStatus, fillBundle, toggleDelivered } from "../lib/bundles.ts";
 import { MAX_PLAYERS, PLAYER_COLORS, progressOwner, type Tracked } from "../lib/coop.ts";
-import { clampHearts, giveGift, undoTodayGift } from "../lib/gifts.ts";
+import { clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
 import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type Player, type Settings } from "./db.ts";
 
@@ -267,11 +267,12 @@ export async function giveGiftTo(
   db: CompanionDB = defaultDb,
 ): Promise<{ ok: true } | { ok: false; reason: "today" | "week" }> {
   const playerId = progressOwner("friendships", activePlayerId)!;
-  return db.transaction("rw", db.farms, db.friendships, async () => {
+  return db.transaction("rw", db.farms, db.friendships, db.players, async () => {
     const farm = await db.farms.get(farmId);
     if (!farm) throw new Error("Fazenda não encontrada");
     const cur = (await db.friendships.get([farmId, playerId, villager.id])) ?? emptyFriendship(farmId, playerId, villager.id);
-    const r = giveGift(cur.gifts, farm.date, villager, itemId);
+    const isSpouse = (await db.players.get(playerId))?.spouseId === villager.id;
+    const r = giveGift(cur.gifts, farm.date, villager, itemId, { isSpouse });
     if (!r.ok) return r;
     await db.friendships.put({ ...cur, gifts: r.log });
     return { ok: true as const };
@@ -298,11 +299,12 @@ export async function setHearts(
   db: CompanionDB = defaultDb,
 ): Promise<void> {
   const playerId = progressOwner("friendships", activePlayerId)!;
-  await db.transaction("rw", db.farms, db.friendships, async () => {
+  await db.transaction("rw", db.farms, db.friendships, db.players, async () => {
     const farm = await db.farms.get(farmId);
     if (!farm) return;
     const cur = (await db.friendships.get([farmId, playerId, villager.id])) ?? emptyFriendship(farmId, playerId, villager.id);
-    const value = clampHearts(villager, hearts);
+    const isSpouse = (await db.players.get(playerId))?.spouseId === villager.id;
+    const value = clampHearts(hearts, { isSpouse });
     if (value === cur.hearts) return;
     const day = toIndex(farm.date);
     // várias mudanças no mesmo dia viram um registro só
@@ -397,4 +399,34 @@ export async function setStat(
   const v = Math.max(0, Math.round(value));
   if (v === 0) await db.collections.delete(k);
   else await db.collections.put({ farmId, playerId: owner, kind, itemId: key, quantity: v });
+}
+
+// ---------------------------------------------------------------- casamento (por jogador)
+
+/**
+ * Marca (ou desfaz, com null) o casamento do jogador ativo com um aldeão casável.
+ * Cada aldeão só casa com um jogador (wiki, Multiplayer). Ao desfazer, os corações
+ * acima de 10 voltam para 10.
+ */
+export async function setSpouse(
+  farmId: number,
+  activePlayerId: number | null,
+  villager: Villager | null,
+  db: CompanionDB = defaultDb,
+): Promise<{ ok: true } | { ok: false; reason: "taken" | "notMarriageable"; byPlayerId?: number }> {
+  const playerId = progressOwner("friendships", activePlayerId)!;
+  if (villager && !villager.marriageable) return { ok: false, reason: "notMarriageable" };
+  return db.transaction("rw", db.players, db.friendships, async () => {
+    if (villager) {
+      const taken = (await db.players.where("farmId").equals(farmId).toArray()).find((p) => p.id !== playerId && p.spouseId === villager.id);
+      if (taken) return { ok: false as const, reason: "taken" as const, byPlayerId: taken.id };
+    }
+    const previous = (await db.players.get(playerId))?.spouseId ?? null;
+    await db.players.update(playerId, { spouseId: villager?.id ?? null });
+    if (previous && previous !== villager?.id) {
+      const f = await db.friendships.get([farmId, playerId, previous]);
+      if (f && f.hearts > MAX_HEARTS) await db.friendships.put({ ...f, hearts: MAX_HEARTS });
+    }
+    return { ok: true as const };
+  });
 }

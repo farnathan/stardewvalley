@@ -4,7 +4,9 @@
  * Regras do jogo (wiki, página Friendship, seção Gifts):
  * - um presente por dia para cada aldeão;
  * - até dois por semana, e a semana dos presentes começa no domingo;
- * - no aniversário sempre dá para presentear, mesmo depois de dois na semana.
+ * - no aniversário sempre dá para presentear, mesmo depois de dois na semana;
+ * - o cônjuge aceita um presente por dia, todos os dias (sem o limite da semana).
+ * Corações (Friendship): o cônjuge vai até 14; os outros aldeões, até 10.
  */
 import { fromIndex, isBirthday, toIndex, type GameDate } from "./calendar.ts";
 import type { Villager } from "../data/schema.ts";
@@ -52,10 +54,20 @@ export const GIFT_BLOCK_MESSAGE: Record<"today" | "week", string> = {
   week: "Já ganhou 2 presentes nesta semana. A semana recomeça no domingo.",
 };
 
+export interface GiftOptions {
+  /** O aldeão é cônjuge do jogador. */
+  isSpouse?: boolean;
+}
+
 /** Pode dar um presente hoje? */
-export function canGive(log: readonly GiftEntry[], d: GameDate, villager: Pick<Villager, "birthday">): GiftCheck {
+export function canGive(
+  log: readonly GiftEntry[],
+  d: GameDate,
+  villager: Pick<Villager, "birthday">,
+  opts: GiftOptions = {},
+): GiftCheck {
   if (giftToday(log, d)) return { ok: false, reason: "today" };
-  if (!isBirthday(villager, d) && giftsThisWeek(log, d).length >= GIFTS_PER_WEEK)
+  if (!opts.isSpouse && !isBirthday(villager, d) && giftsThisWeek(log, d).length >= GIFTS_PER_WEEK)
     return { ok: false, reason: "week" };
   return { ok: true };
 }
@@ -71,8 +83,9 @@ export function giveGift(
   d: GameDate,
   villager: Pick<Villager, "birthday">,
   itemId: string,
+  opts: GiftOptions = {},
 ): { ok: true; log: GiftEntry[] } | { ok: false; reason: "today" | "week" } {
-  const check = canGive(log, d, villager);
+  const check = canGive(log, d, villager, opts);
   if (!check.ok) return check;
   return { ok: true, log: pruneGiftLog([...log, { day: toIndex(d), itemId }]) };
 }
@@ -85,13 +98,16 @@ export function undoTodayGift(log: readonly GiftEntry[], d: GameDate): GiftEntry
 
 // ---------------------------------------------------------------- corações
 
-/** Casáveis vão até 14 corações (casados); os demais até 10. */
-export function maxHearts(v: Pick<Villager, "marriageable">): number {
-  return v.marriageable ? 14 : 10;
+export const MAX_HEARTS = 10;
+export const MAX_HEARTS_SPOUSE = 14;
+
+/** Só o cônjuge vai até 14 corações; os demais (inclusive casáveis com buquê) até 10. */
+export function maxHearts(opts: GiftOptions = {}): number {
+  return opts.isSpouse ? MAX_HEARTS_SPOUSE : MAX_HEARTS;
 }
 
-export function clampHearts(v: Pick<Villager, "marriageable">, hearts: number): number {
-  return Math.max(0, Math.min(maxHearts(v), Math.round(hearts)));
+export function clampHearts(hearts: number, opts: GiftOptions = {}): number {
+  return Math.max(0, Math.min(maxHearts(opts), Math.round(hearts)));
 }
 
 /**

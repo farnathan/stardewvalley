@@ -49,6 +49,7 @@ export function TodayPage() {
 
   return (
     <div className="space-y-4">
+      <h1 className="sr-only">Hoje</h1>
       <BackupReminder />
 
       {/* Data do jogo */}

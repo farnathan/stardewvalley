@@ -32,11 +32,11 @@ useLiveQuery, zod, vite-plugin-pwa, Vitest. Sem backend e sem biblioteca de esta
 - Mobile first: testar em 375 px de largura.
 
 ## Comandos
-npm run dev | npm test | npm run build | npm run data (-- --refresh ignora o cache)
+npm run dev | npm test | npm run e2e | npm run build | npm run data (-- --refresh ignora o cache)
 
 O script de dados usa curl (o Cloudflare da wiki bloqueia o fetch do Node) e lê
 também pt.stardewvalleywiki.com para nomes de pacotes e salas.
 
 ## Antes de concluir uma tarefa
-npm test e npm run build sem erros, e os critérios de aceite do módulo
-(docs/PROJETO.md) conferidos um a um.
+npm test, npm run e2e e npm run build sem erros, e os critérios de aceite do módulo
+(docs/PROJETO.md) conferidos um a um (os testes em e2e/ cobrem os do MVP).

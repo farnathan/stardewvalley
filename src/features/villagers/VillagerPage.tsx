@@ -7,7 +7,7 @@ import { TASTES, type Taste, type Villager } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import { DAYS_PER_YEAR, formatDay, fromIndex, isBirthday, relativeDays, toIndex } from "../../lib/calendar.ts";
 import { filterItems, isVillagerVisible } from "../../lib/spoilers.ts";
-import { GiftChips, GiftStatus, HeartsBar, useGifting } from "./gifting.tsx";
+import { GiftChips, GiftStatus, HeartsBar, MarriageToggle, useGifting } from "./gifting.tsx";
 
 const TASTE_LABEL: Record<Taste, string> = {
   love: "Amados",
@@ -67,6 +67,7 @@ function VillagerBody({ v }: { v: Villager }) {
           <GiftStatus g={g} />
         </div>
         <p className="mt-2 text-xs text-soil-light">Toque num presente abaixo para marcar que ele foi dado hoje.</p>
+        <MarriageToggle villager={v} />
       </Card>
 
       {TASTES.map((taste) => {

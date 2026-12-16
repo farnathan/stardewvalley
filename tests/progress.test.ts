@@ -13,6 +13,7 @@ import {
   setDate,
   setHearts,
   toggleBundleItem,
+  setSpouse,
   setStat,
   toggleCollected,
   toggleNote,
@@ -74,11 +75,49 @@ describe("presentes por jogador (critério de aceite)", () => {
   it("corações por jogador, com histórico de um registro por dia", async () => {
     await setHearts(farmId, me, abigail, 3, db);
     await setHearts(farmId, me, abigail, 4, db);
-    await setHearts(farmId, me, abigail, 20, db); // limita a 14
+    await setHearts(farmId, me, abigail, 20, db); // sem casamento: limita a 10
     const f = (await db.friendships.get([farmId, me, "abigail"]))!;
-    expect(f.hearts).toBe(14);
-    expect(f.heartsLog).toEqual([{ day: 0, hearts: 14 }]);
+    expect(f.hearts).toBe(10);
+    expect(f.heartsLog).toEqual([{ day: 0, hearts: 10 }]);
     expect(await db.friendships.get([farmId, other, "abigail"])).toBeUndefined();
+  });
+});
+
+describe("casamento", () => {
+  const lewis = villagers.find((v) => v.id === "lewis")!;
+
+  it("cônjuge vai a 14 corações e recebe presente todo dia", async () => {
+    expect(await setSpouse(farmId, me, abigail, db)).toEqual({ ok: true });
+    await setHearts(farmId, me, abigail, 14, db);
+    expect((await db.friendships.get([farmId, me, "abigail"]))!.hearts).toBe(14);
+    await setDate(farmId, { season: "spring", day: 2 }, db);
+    for (const day of [2, 3, 4, 5]) {
+      await setDate(farmId, { day }, db);
+      expect(await giveGiftTo(farmId, me, abigail, "(O)276", db)).toEqual({ ok: true });
+    }
+    // para o outro jogador, Abigail não é cônjuge: vale o limite da semana
+    for (const day of [2, 3]) {
+      await setDate(farmId, { day }, db);
+      await giveGiftTo(farmId, other, abigail, "(O)276", db);
+    }
+    await setDate(farmId, { day: 4 }, db);
+    expect(await giveGiftTo(farmId, other, abigail, "(O)276", db)).toEqual({ ok: false, reason: "week" });
+  });
+
+  it("cada aldeão casa com um jogador só; aldeão não casável recusa; desfazer volta a 10 corações", async () => {
+    await setSpouse(farmId, me, abigail, db);
+    expect(await setSpouse(farmId, other, abigail, db)).toEqual({ ok: false, reason: "taken", byPlayerId: me });
+    expect(await setSpouse(farmId, other, lewis, db)).toEqual({ ok: false, reason: "notMarriageable" });
+    await setHearts(farmId, me, abigail, 13, db);
+    await setSpouse(farmId, me, null, db);
+    expect((await db.players.get(me))!.spouseId).toBeNull();
+    expect((await db.friendships.get([farmId, me, "abigail"]))!.hearts).toBe(10);
+  });
+
+  it("vai no backup", async () => {
+    await setSpouse(farmId, me, abigail, db);
+    const parsed = parseBackup(JSON.stringify(await exportBackup(db)));
+    expect(parsed.ok && parsed.backup.data.players.find((p) => p.id === me)?.spouseId).toBe("abigail");
   });
 });
 

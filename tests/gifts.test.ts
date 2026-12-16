@@ -61,6 +61,13 @@ describe("limite de presentes", () => {
     expect(canGive(log, d(1, "fall", 13), abigail)).toEqual({ ok: true });
   });
 
+  it("cônjuge: um presente por dia, todos os dias, sem limite da semana (wiki, Friendship)", () => {
+    const log = [at(d(1, "spring", 2)), at(d(1, "spring", 3)), at(d(1, "spring", 4))];
+    expect(canGive(log, d(1, "spring", 5), lewis)).toEqual({ ok: false, reason: "week" });
+    expect(canGive(log, d(1, "spring", 5), abigail, { isSpouse: true })).toEqual({ ok: true });
+    expect(canGive(log, d(1, "spring", 4), abigail, { isSpouse: true })).toEqual({ ok: false, reason: "today" });
+  });
+
   it("um presente por dia, mesmo no aniversário", () => {
     const log = [at(d(1, "fall", 13))];
     expect(canGive(log, d(1, "fall", 13), abigail)).toEqual({ ok: false, reason: "today" });
@@ -86,11 +93,12 @@ describe("limite de presentes", () => {
 });
 
 describe("corações", () => {
-  it("casáveis vão até 14, os outros até 10", () => {
-    expect(maxHearts(abigail)).toBe(14);
-    expect(maxHearts(lewis)).toBe(10);
-    expect(clampHearts(lewis, 12)).toBe(10);
-    expect(clampHearts(lewis, -1)).toBe(0);
+  it("só o cônjuge vai até 14; os outros, até 10", () => {
+    expect(maxHearts({ isSpouse: true })).toBe(14);
+    expect(maxHearts()).toBe(10);
+    expect(clampHearts(12)).toBe(10);
+    expect(clampHearts(12, { isSpouse: true })).toBe(12);
+    expect(clampHearts(-1)).toBe(0);
   });
 
   it("tocar no coração n marca n; tocar no último cheio tira um", () => {

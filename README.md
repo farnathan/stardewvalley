@@ -9,6 +9,7 @@ usado no celular ao lado do console. Especificação: [docs/PROJETO.md](docs/PRO
 npm install
 npm run dev                  # site local
 npm test                     # testes (Vitest)
+npm run e2e                  # testes no navegador (Playwright, tela de 375 px)
 npm run build                # build de produção em dist/
 npm run data                 # gera src/data/1.6/ a partir da wiki (usa scripts/cache/)
 npm run data -- --refresh    # busca tudo de novo na wiki
@@ -26,8 +27,8 @@ comprimido no fragmento `#backup=` da URL e não passa por servidor).
 
 ## Publicação
 
-Cada push no branch padrão publica no GitHub Pages
-(`.github/workflows/deploy.yml`). Na Vercel: importar o repositório, sem configuração extra.
+Cada push e pull request roda os testes (Vitest e Playwright). No branch padrão, se passarem,
+o site é publicado no GitHub Pages (`.github/workflows/deploy.yml`). Na Vercel: importar o repositório, sem configuração extra.
 
 ## Créditos
 

@@ -31,6 +31,7 @@ const PlayerRow = z.object({
   color: z.string(),
   isMe: z.boolean(),
   order: z.number(),
+  spouseId: z.string().nullable().optional(),
 });
 const SettingsRow = z.object({
   key: z.literal("app"),

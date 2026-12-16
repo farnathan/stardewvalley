@@ -28,6 +28,8 @@ export interface Player {
   /** O jogador que é você (quem usa o site). */
   isMe: boolean;
   order: number;
+  /** Aldeão casado com o jogador (id), se houver. Campo opcional: não muda o esquema. */
+  spouseId?: string | null;
 }
 
 export interface Settings {

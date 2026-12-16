@@ -34,7 +34,7 @@ export function VillagersPage() {
 
   const list = visible
     .filter((v) => filter !== "marriageable" || v.marriageable)
-    .filter((v) => filter !== "noGift" || weekGifts(v.id) === 0)
+    .filter((v) => filter !== "noGift" || (activePlayer?.spouseId !== v.id && weekGifts(v.id) === 0))
     .filter((v) => filter !== "season" || v.birthday.season === farm.date.season)
     .sort((a, b) =>
       order === "name"
@@ -97,11 +97,15 @@ export function VillagersPage() {
                     <span className="font-semibold text-berry" aria-label={`${friendships.get(v.id)?.hearts ?? 0} corações`}>
                       ♥ {friendships.get(v.id)?.hearts ?? 0}
                     </span>
-                    <span className="flex gap-0.5" aria-label={`${weekGifts(v.id)} de ${GIFTS_PER_WEEK} presentes na semana`}>
-                      {Array.from({ length: GIFTS_PER_WEEK }, (_, i) => (
-                        <span key={i} className={`h-2 w-2 rounded-full ${i < weekGifts(v.id) ? "bg-berry" : "bg-soil/15"}`} />
-                      ))}
-                    </span>
+                    {activePlayer?.spouseId === v.id ? (
+                      <span className="font-semibold text-berry">💍 cônjuge</span>
+                    ) : (
+                      <span className="flex gap-0.5" aria-label={`${weekGifts(v.id)} de ${GIFTS_PER_WEEK} presentes na semana`}>
+                        {Array.from({ length: GIFTS_PER_WEEK }, (_, i) => (
+                          <span key={i} className={`h-2 w-2 rounded-full ${i < weekGifts(v.id) ? "bg-berry" : "bg-soil/15"}`} />
+                        ))}
+                      </span>
+                    )}
                     {v.marriageable && <span className="font-semibold text-soil-light">casável</span>}
                   </span>
                 </span>
