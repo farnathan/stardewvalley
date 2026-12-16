@@ -705,6 +705,8 @@ async function main() {
         if (s) unlocks.push({ kind: "tv", season: s, day: u.day, year: u.year });
       } else if (u.kind === "skill") {
         unlocks.push({ kind: "skill", skill: u.skill as "farming", level: u.level });
+      } else if (u.kind === "mastery") {
+        unlocks.push({ kind: "mastery", skill: u.skill as "farming" });
       } else if (u.kind === "shop") {
         unlocks.push({ kind: "shop", placeEn: u.placeEn, placePt: null, placePage: u.placePage, price: u.price });
       } else if (u.kind === "other") {
@@ -865,6 +867,7 @@ async function main() {
     const unlocks: Recipe["unlocks"] = [];
     for (const u of unlocksOf(row.source)) {
       if (u.kind === "skill") unlocks.push({ kind: "skill", skill: u.skill as "farming", level: u.level });
+      else if (u.kind === "mastery") unlocks.push({ kind: "mastery", skill: u.skill as "farming" });
       else if (u.kind === "shop") unlocks.push({ kind: "shop", placeEn: u.placeEn, placePt: u.placePage ? (pt.get(u.placePage) ?? null) : null, placePage: u.placePage, price: u.price });
       else if (u.kind === "mail" || u.kind === "event") unlocks.push({ kind: u.kind, villagerId: slug(u.villagerEn), hearts: u.hearts });
       else if (u.kind === "starter") unlocks.push(u);
@@ -872,6 +875,11 @@ async function main() {
     }
     craftingRecipes.push({ key: entry.key, itemId: entry.itemId, ingredients, unlocks });
   }
+  // lojas citadas só nas receitas de criação: busca os nomes em português que faltam
+  const shopPages = craftingRecipes.flatMap((r) => r.unlocks.flatMap((u) => (u.kind === "shop" && !u.placePt && u.placePage ? [u.placePage] : [])));
+  const shopPt = await ptTitles(shopPages);
+  for (const r of craftingRecipes)
+    for (const u of r.unlocks) if (u.kind === "shop" && !u.placePt && u.placePage) u.placePt = shopPt.get(u.placePage) ?? null;
 
   // ---- imagens (arte do jogo, carregada pelo navegador direto da wiki)
   const fileOf = (name: string) => `${name.replace(/:/g, "")}.png`;

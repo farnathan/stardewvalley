@@ -18,8 +18,9 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "3"
+        "kind": "skill",
+        "skill": "mining",
+        "level": 1
       }
     ]
   },
@@ -42,8 +43,9 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "5"
+        "kind": "skill",
+        "skill": "mining",
+        "level": 6
       }
     ]
   },
@@ -72,8 +74,9 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "6-8"
+        "kind": "skill",
+        "skill": "mining",
+        "level": 8
       }
     ]
   },
@@ -535,7 +538,7 @@
       {
         "kind": "shop",
         "placeEn": "Fish Shop",
-        "placePt": null,
+        "placePt": "Peixaria",
         "placePage": "Fish Shop",
         "price": 10000
       }
@@ -568,7 +571,7 @@
       {
         "kind": "shop",
         "placeEn": "Pierre's",
-        "placePt": null,
+        "placePt": "Armazém do Pierre",
         "placePage": "Pierre's",
         "price": 10000
       }
@@ -1106,8 +1109,8 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Foraging Mastery"
+        "kind": "mastery",
+        "skill": "foraging"
       }
     ]
   },
@@ -1656,8 +1659,9 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Linus 4-heart event"
+        "kind": "event",
+        "villagerId": "linus",
+        "hearts": 4
       }
     ]
   },
@@ -1704,8 +1708,8 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Fishing Mastery"
+        "kind": "mastery",
+        "skill": "fishing"
       }
     ]
   },
@@ -1949,7 +1953,13 @@
         "quantity": 1
       }
     ],
-    "unlocks": []
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 1
+      }
+    ]
   },
   {
     "key": "(O)874",
@@ -1962,7 +1972,13 @@
         "quantity": 10
       }
     ],
-    "unlocks": []
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 1
+      }
+    ]
   },
   {
     "key": "(O)773",
@@ -1993,7 +2009,13 @@
         "quantity": 1
       }
     ],
-    "unlocks": []
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 2
+      }
+    ]
   },
   {
     "key": "(O)772",
@@ -2012,7 +2034,13 @@
         "quantity": 1
       }
     ],
-    "unlocks": []
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 6
+      }
+    ]
   },
   {
     "key": "(O)879",
@@ -2263,8 +2291,8 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Foraging Mastery"
+        "kind": "mastery",
+        "skill": "foraging"
       }
     ]
   },
@@ -2633,8 +2661,11 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Pierre's stand at Spirit's Eve festival (2000g)"
+        "kind": "shop",
+        "placeEn": "Pierre's stand at Spirit's Eve festival",
+        "placePt": "Pierre",
+        "placePage": "Pierre",
+        "price": 2000
       }
     ]
   },
@@ -2749,8 +2780,8 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Mining Mastery"
+        "kind": "mastery",
+        "skill": "mining"
       }
     ]
   },
@@ -3130,12 +3161,7 @@
         "quantity": 10
       }
     ],
-    "unlocks": [
-      {
-        "kind": "other",
-        "textEn": "Foraging Skill Icon"
-      }
-    ]
+    "unlocks": []
   },
   {
     "key": "name:bait-maker",
@@ -3160,12 +3186,7 @@
         "quantity": 1
       }
     ],
-    "unlocks": [
-      {
-        "kind": "other",
-        "textEn": "Fishing Skill Icon"
-      }
-    ]
+    "unlocks": []
   },
   {
     "key": "name:tub-o-flowers",
@@ -3204,8 +3225,11 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Pierre's stand at Flower Dance (1000g)"
+        "kind": "shop",
+        "placeEn": "Pierre's stand at Flower Dance",
+        "placePt": "Pierre",
+        "placePage": "Pierre",
+        "price": 1000
       }
     ]
   },
@@ -3228,8 +3252,11 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Krobus' Shop (1000g)"
+        "kind": "shop",
+        "placeEn": "Krobus' Shop",
+        "placePt": "Krobus",
+        "placePage": "Krobus",
+        "price": 1000
       }
     ]
   },
@@ -3258,8 +3285,9 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Robin 6-heart event"
+        "kind": "event",
+        "villagerId": "robin",
+        "hearts": 6
       }
     ]
   },
@@ -3288,8 +3316,9 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Robin 6-heart event"
+        "kind": "event",
+        "villagerId": "robin",
+        "hearts": 6
       }
     ]
   },
@@ -3636,8 +3665,9 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Gus 5-Heart Event"
+        "kind": "event",
+        "villagerId": "gus",
+        "hearts": 5
       }
     ]
   },
@@ -3806,8 +3836,8 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Mining Mastery"
+        "kind": "mastery",
+        "skill": "mining"
       }
     ]
   },
@@ -3842,8 +3872,8 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Farming Mastery"
+        "kind": "mastery",
+        "skill": "farming"
       }
     ]
   },
@@ -3860,8 +3890,8 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Combat Mastery"
+        "kind": "mastery",
+        "skill": "combat"
       }
     ]
   },
@@ -3896,8 +3926,8 @@
     ],
     "unlocks": [
       {
-        "kind": "other",
-        "textEn": "Combat Mastery"
+        "kind": "mastery",
+        "skill": "combat"
       }
     ]
   }

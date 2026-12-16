@@ -172,10 +172,12 @@ function unlockText(u: RecipeUnlock): string {
       return `${pagePt("The Queen of Sauce")} (TV): ${SEASON_LABEL[u.season]} ${u.day}, Ano ${u.year}`;
     case "skill":
       return `Nível ${u.level} de ${SKILL_LABEL[u.skill] ?? u.skill}`;
+    case "mastery":
+      return `Maestria de ${SKILL_LABEL[u.skill] ?? u.skill}`;
     case "shop":
       return `Comprar em ${u.placePt ?? u.placeEn} por ${u.price.toLocaleString("pt-BR")}g`;
     case "other":
-      return u.textEn;
+      return `${u.textEn} (texto da wiki em inglês)`;
   }
 }
 

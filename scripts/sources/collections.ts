@@ -98,9 +98,12 @@ export async function craftingRows(): Promise<RawCrafting[]> {
         seen.add(name);
         // cabeçalhos com colspan (ex.: "Duration" nas cercas) deslocam as colunas: o ingrediente é a
         // primeira célula depois do nome com {{Name|...}}, e a fonte da receita vem logo depois
-        const ing = r.findIndex((c, i) => i > 1 && /\{\{Name\|/.test(c));
-        const at = ing >= 0 ? ing : ingCol;
-        out.push({ nameEn: name, ingredients: r[at] ?? "", source: r[ing >= 0 ? ing + 1 : srcCol] ?? "" });
+        // contando do fim da linha: os colspans do cabeçalho ficam antes dessas colunas
+        const header = t.rows[0];
+        const fromEnd = (col: number) => (col >= 0 ? r[r.length - (header.length - col)] : undefined);
+        let ingredients = fromEnd(ingCol) ?? "";
+        if (!/\{\{Name\|/.test(ingredients)) ingredients = r.find((c, i) => i > 1 && /\{\{Name\|/.test(c)) ?? "";
+        out.push({ nameEn: name, ingredients, source: fromEnd(srcCol) ?? "" });
       }
     }
   }

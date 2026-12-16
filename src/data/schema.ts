@@ -172,6 +172,7 @@ export const RecipeUnlock = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("event"), villagerId: z.string(), hearts: z.number().int() }),
   z.object({ kind: z.literal("tv"), season: Season, day: Day, year: z.number().int().min(1) }),
   z.object({ kind: z.literal("skill"), skill: z.enum(["farming", "foraging", "fishing", "mining", "combat"]), level: z.number().int() }),
+  z.object({ kind: z.literal("mastery"), skill: z.enum(["farming", "foraging", "fishing", "mining", "combat"]) }),
   z.object({ kind: z.literal("shop"), placeEn: z.string(), placePt: z.string().nullable(), placePage: z.string().nullable(), price: z.number().int() }),
   z.object({ kind: z.literal("other"), textEn: z.string() }),
 ]);
