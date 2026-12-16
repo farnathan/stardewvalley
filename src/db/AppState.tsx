@@ -6,6 +6,7 @@ import { useLiveQuery } from "dexie-react-hooks";
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { DatabaseErrorScreen } from "../components/ErrorScreens.tsx";
 import { trackChanges } from "./changeTracking.ts";
+import { setNameFixes } from "../lib/names.ts";
 import type { SpoilerContext } from "../lib/spoilers.ts";
 import { ensureSetup } from "./actions.ts";
 import { db, FARM_OWNER, type BundleProgress, type CollectionEntry, type Farm, type Friendship, type Note, type Player, type Settings } from "./db.ts";
@@ -70,12 +71,15 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       .where("[farmId+playerId]")
       .anyOf([[farm.id, FARM_OWNER], ...(activePlayer ? [[farm.id, activePlayer.id]] : [])])
       .toArray();
-    return { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections };
+    const nameFixes = await db.nameFixes.toArray();
+    return { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections, nameFixes };
   });
 
   const value = useMemo<AppState | null>(() => {
     if (!state) return null;
-    const { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections } = state;
+    const { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections, nameFixes } = state;
+    // aplicado antes de desenhar as telas (itemName lê daqui)
+    setNameFixes(new Map(nameFixes.map((f) => [f.key, f.namePt])));
     const collected = new Map<CollectionEntry["kind"], Set<string>>();
     const quantities = new Map<string, number>();
     for (const c of collections) {

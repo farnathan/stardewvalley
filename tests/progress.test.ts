@@ -268,3 +268,21 @@ describe("hora do jogo", () => {
     await expect(setGameTime(farmId, 500, db)).rejects.toThrow();
   });
 });
+
+describe("nomes corrigidos", () => {
+  it("grava, apaga com vazio, vai no backup e muda o nome mostrado", async () => {
+    const { setNameFix } = await import("../src/db/actions.ts");
+    const { displayName, setNameFixes, overridesSnippet } = await import("../src/lib/names.ts");
+    await setNameFix("(O)344", "  Geleia  ", db);
+    expect((await db.nameFixes.get("(O)344"))!.namePt).toBe("Geleia");
+    expect(parseBackup(JSON.stringify(await exportBackup(db))).ok).toBe(true);
+    expect((await exportBackup(db)).data.nameFixes).toEqual([{ key: "(O)344", namePt: "Geleia" }]);
+    setNameFixes(new Map([["(O)344", "Geleia"]]));
+    expect(displayName({ id: "(O)344", namePt: null, nameEn: "Jelly" })).toBe("Geleia");
+    expect(displayName({ id: "(O)1", namePt: null, nameEn: "X" })).toBe("X");
+    expect(JSON.parse(overridesSnippet(new Map([["(O)344", "Geleia"]])))).toEqual({ itemNamesPt: { "(O)344": "Geleia" } });
+    setNameFixes(new Map());
+    await setNameFix("(O)344", "", db);
+    expect(await db.nameFixes.get("(O)344")).toBeUndefined();
+  });
+});

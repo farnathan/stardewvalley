@@ -1,4 +1,8 @@
+import { useLiveQuery } from "dexie-react-hooks";
+import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
+import { db } from "../../db/db.ts";
+import { FixInput } from "../config/NameFixesCard.tsx";
 import { Card } from "../../components/Card.tsx";
 import { formatTime } from "../../components/format.ts";
 import { GameIcon } from "../../components/GameIcon.tsx";
@@ -139,7 +143,7 @@ function Results({ q }: { q: string }) {
                 <button type="button" onClick={() => openCraft(e.key)} className="flex min-h-12 w-full items-center justify-between gap-2 text-left">
                   <span className="flex items-center gap-2 font-semibold text-bark">
                     <GameIcon src={e.image} size={28} />
-                    {e.namePt ?? e.nameEn}
+                    {itemName(e)}
                   </span>
                   {e.namePt && <span className="truncate text-xs text-soil-light">{e.nameEn}</span>}
                 </button>
@@ -233,6 +237,7 @@ function ItemDetail({ item, back }: { item: Item; back: () => void }) {
           <GameIcon src={item.image} size={48} />
           {itemName(item)}
         </h2>
+        <FixName item={item} />
         <p className="text-sm text-soil-light">
           {item.nameEn} · {CATEGORY_LABEL[item.category]}
           {item.price !== null && ` · vende por ${item.price}g`}
@@ -386,7 +391,7 @@ function CraftDetail({ recipeKey, back }: { recipeKey: string; back: () => void 
       <header>
         <h2 className="flex items-center gap-3 text-3xl font-extrabold text-bark">
           <GameIcon src={entry.image} size={48} />
-          {entry.namePt ?? entry.nameEn}
+          {itemName(entry)}
         </h2>
         <p className="text-sm text-soil-light">{entry.nameEn} · Criação</p>
       </header>
@@ -417,12 +422,30 @@ function CraftLinks({ keys }: { keys: string[] }) {
               className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-cream px-3 text-sm font-semibold text-bark ring-1 ring-soil/15"
             >
               <GameIcon src={e.image} size={20} className="-ml-1" />
-              {e.namePt ?? e.nameEn}
+              {itemName(e)}
             </button>
           </li>
         );
       })}
     </ul>
+  );
+}
+
+/** "Corrigir nome": quando o nome não bate com o do Switch. */
+function FixName({ item }: { item: Item }) {
+  const [open, setOpen] = useState(false);
+  const fix = useLiveQuery(() => db.nameFixes.get(item.id), [item.id]);
+  if (!open)
+    return (
+      <button type="button" onClick={() => setOpen(true)} className="text-xs font-semibold text-leaf underline">
+        {fix ? "Nome corrigido por você · editar" : "Corrigir nome"}
+      </button>
+    );
+  return (
+    <div className="mt-1">
+      <FixInput itemKey={item.id} value={fix?.namePt ?? ""} label="Nome como aparece no Switch" />
+      <p className="mt-1 text-xs text-soil-light">Deixe vazio para voltar ao nome da wiki ({item.namePt ?? item.nameEn}).</p>
+    </div>
   );
 }
 

@@ -97,6 +97,12 @@ export interface CollectionEntry {
 /** Dono "fazenda" nas coleções (ex.: museu). */
 export const FARM_OWNER = 0;
 
+/** Nome corrigido pelo usuário (key = itemId ou "name:<slug>"). */
+export interface NameFix {
+  key: string;
+  namePt: string;
+}
+
 export class CompanionDB extends Dexie {
   farms!: EntityTable<Farm, "id">;
   players!: EntityTable<Player, "id">;
@@ -105,6 +111,7 @@ export class CompanionDB extends Dexie {
   friendships!: Table<Friendship, [number, number, string]>;
   notes!: EntityTable<Note, "id">;
   collections!: Table<CollectionEntry, [number, number, string, string]>;
+  nameFixes!: EntityTable<NameFix, "key">;
 
   constructor(name = "stardew-companion") {
     super(name);
@@ -124,10 +131,12 @@ export class CompanionDB extends Dexie {
     this.version(3).stores({
       collections: "[farmId+playerId+kind+itemId], farmId, playerId, [farmId+playerId]",
     });
+    // correções de nome feitas no site (valem para todas as fazendas deste aparelho). Tabela nova.
+    this.version(4).stores({ nameFixes: "key" });
   }
 }
 
 /** Versão atual do esquema (vai no backup). */
-export const SCHEMA_VERSION = 3;
+export const SCHEMA_VERSION = 4;
 
 export const db = new CompanionDB();

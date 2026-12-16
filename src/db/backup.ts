@@ -74,6 +74,8 @@ const CollectionRow = z.object({
   quantity: z.number().int().min(0),
 });
 
+const NameFixRow = z.object({ key: z.string().min(1), namePt: z.string().min(1) });
+
 export const Backup = z.object({
   app: z.literal(BACKUP_APP),
   schemaVersion: z.number().int().min(1).max(SCHEMA_VERSION),
@@ -86,12 +88,13 @@ export const Backup = z.object({
     friendships: z.array(FriendshipRow).default([]),
     notes: z.array(NoteRow).default([]),
     collections: z.array(CollectionRow).default([]),
+    nameFixes: z.array(NameFixRow).default([]),
   }),
 });
 export type Backup = z.infer<typeof Backup>;
 
 export async function exportBackup(db: CompanionDB = defaultDb): Promise<Backup> {
-  return db.transaction("r", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections], async () => ({
+  return db.transaction("r", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes], async () => ({
     app: BACKUP_APP,
     schemaVersion: SCHEMA_VERSION,
     exportedAt: new Date().toISOString(),
@@ -103,6 +106,7 @@ export async function exportBackup(db: CompanionDB = defaultDb): Promise<Backup>
       friendships: await db.friendships.toArray(),
       notes: await db.notes.toArray(),
       collections: await db.collections.toArray(),
+      nameFixes: await db.nameFixes.toArray(),
     },
   }));
 }
@@ -144,8 +148,9 @@ export function parseBackup(text: string): ParseResult {
 /** Troca todo o progresso deste aparelho pelo do backup (tudo ou nada). */
 export async function restoreBackup(backup: Backup, db: CompanionDB = defaultDb): Promise<void> {
   const d = backup.data;
-  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections], async () => {
+  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes], async () => {
     await Promise.all([
+      db.nameFixes.clear(),
       db.collections.clear(),
       db.farms.clear(),
       db.players.clear(),
@@ -160,6 +165,7 @@ export async function restoreBackup(backup: Backup, db: CompanionDB = defaultDb)
     await db.friendships.bulkAdd(d.friendships);
     await db.notes.bulkAdd(d.notes as never[]);
     await db.collections.bulkAdd(d.collections);
+    await db.nameFixes.bulkAdd(d.nameFixes);
     const s = d.settings[0];
     const farmId = s?.activeFarmId && d.farms.some((f) => f.id === s.activeFarmId) ? s.activeFarmId : d.farms[0].id;
     const players = d.players.filter((p) => p.farmId === farmId);

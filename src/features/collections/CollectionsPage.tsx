@@ -1,3 +1,4 @@
+import { itemName } from "../../components/ItemChip.tsx";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { GameIcon } from "../../components/GameIcon.tsx";
@@ -112,7 +113,7 @@ function EntryRow({ entry, kind, done }: { entry: CollectionEntry; kind: Collect
         </span>
         {!locked && <GameIcon src={entry.image} size={28} className={done ? "opacity-50" : ""} />}
         <span className={`min-w-0 ${done ? "text-soil-light" : "text-bark"}`} title={entry.nameEn}>
-          {locked ? "🔒 De uma área ainda não liberada" : (entry.namePt ?? entry.nameEn)}
+          {locked ? "🔒 De uma área ainda não liberada" : itemName(entry)}
         </span>
       </button>
     </li>

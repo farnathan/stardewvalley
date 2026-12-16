@@ -412,6 +412,15 @@ export async function setStat(
   else await db.collections.put({ farmId, playerId: owner, kind, itemId: key, quantity: v });
 }
 
+// ---------------------------------------------------------------- nomes corrigidos
+
+/** Grava (ou apaga, com texto vazio) a correção de nome de um item. */
+export async function setNameFix(key: string, namePt: string, db: CompanionDB = defaultDb): Promise<void> {
+  const name = namePt.trim().slice(0, 60);
+  if (name) await db.nameFixes.put({ key, namePt: name });
+  else await db.nameFixes.delete(key);
+}
+
 // ---------------------------------------------------------------- casamento (por jogador)
 
 /**

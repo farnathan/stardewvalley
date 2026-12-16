@@ -1,7 +1,9 @@
 import type { Item } from "../data/schema.ts";
+import { displayName } from "../lib/names.ts";
 import { GameIcon } from "./GameIcon.tsx";
 
-export const itemName = (i: Pick<Item, "namePt" | "nameEn">) => i.namePt ?? i.nameEn;
+/** Nome do item como aparece no jogo (com a correção do usuário, se houver). */
+export const itemName = (i: { id?: string; key?: string; namePt: string | null; nameEn: string }) => displayName(i);
 
 /** Nome do item como aparece no jogo; o nome em inglês fica no title (busca alternativa). */
 export function ItemChip({ item, tone = "default" }: { item: Item; tone?: "default" | "love" }) {
