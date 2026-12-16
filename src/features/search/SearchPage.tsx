@@ -6,6 +6,9 @@ import { itemName } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
 import {
   bundles,
+  craftingByKey,
+  craftingEntryByKey,
+  craftingRecipes,
   cropByHarvestId,
   crops,
   fishByItemId,
@@ -18,7 +21,7 @@ import {
   villagers,
   villagersById,
 } from "../../data/index.ts";
-import type { Item, RecipeUnlock } from "../../data/schema.ts";
+import type { CraftingRecipe, Item, RecipeUnlock } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import { bundleStatus, QUALITY_LABEL } from "../../lib/bundles.ts";
 import { SEASON_LABEL } from "../../lib/calendar.ts";
@@ -59,6 +62,8 @@ export function SearchPage() {
   const q = params.get("q") ?? "";
   const itemId = params.get("item");
   const item = itemId ? itemsById.get(itemId) : undefined;
+  const craftKey = params.get("craft");
+  const craft = craftKey ? craftingByKey.get(craftKey) : undefined;
 
   return (
     <div className="space-y-4">
@@ -72,7 +77,13 @@ export function SearchPage() {
         value={q}
         onChange={(e) => setParams(e.target.value ? { q: e.target.value } : {}, { replace: true })}
       />
-      {item ? <ItemDetail item={item} back={() => setParams(q ? { q } : {})} /> : <Results q={q} />}
+      {item ? (
+        <ItemDetail item={item} back={() => setParams(q ? { q } : {})} />
+      ) : craft ? (
+        <CraftDetail recipeKey={craft.key} back={() => setParams(q ? { q } : {})} />
+      ) : (
+        <Results q={q} />
+      )}
     </div>
   );
 }
@@ -95,9 +106,15 @@ function Results({ q }: { q: string }) {
     { title: "Itens", list: found.filter((i) => i.category !== "fish" && i.category !== "crop") },
   ];
   const people = villagers.filter((v) => isVillagerVisible(spoilers, v) && match(v.namePt, v.nameEn));
+  // máquinas e outros criáveis sem ID de item (ex.: Barril) só aparecem pela receita
+  const crafted = craftingRecipes
+    .filter((r) => !r.itemId)
+    .map((r) => craftingEntryByKey.get(r.key)!)
+    .filter((e) => match(e.namePt, e.nameEn));
   const open = (id: string) => setParams({ q: params.get("q") ?? "", item: id });
+  const openCraft = (key: string) => setParams({ q: params.get("q") ?? "", craft: key });
 
-  if (!people.length && groups.every((g) => !g.list.length)) return <p className="text-soil-light">Nada encontrado para “{q}”.</p>;
+  if (!people.length && !crafted.length && groups.every((g) => !g.list.length)) return <p className="text-soil-light">Nada encontrado para “{q}”.</p>;
   return (
     <div className="space-y-4">
       {people.length > 0 && (
@@ -109,6 +126,23 @@ function Results({ q }: { q: string }) {
                   <GameIcon src={v.image} size={24} className="-ml-2" />
                   {v.namePt}
                 </Link>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      )}
+      {crafted.length > 0 && (
+        <Card title={`Criação (${crafted.length})`}>
+          <ul className="divide-y divide-soil/10">
+            {crafted.map((e) => (
+              <li key={e.key}>
+                <button type="button" onClick={() => openCraft(e.key)} className="flex min-h-12 w-full items-center justify-between gap-2 text-left">
+                  <span className="flex items-center gap-2 font-semibold text-bark">
+                    <GameIcon src={e.image} size={28} />
+                    {e.namePt ?? e.nameEn}
+                  </span>
+                  {e.namePt && <span className="truncate text-xs text-soil-light">{e.nameEn}</span>}
+                </button>
               </li>
             ))}
           </ul>
@@ -183,6 +217,8 @@ function ItemDetail({ item, back }: { item: Item; back: () => void }) {
     b.items.map((bi, index) => ({ b, bi, index })).filter((x) => x.bi.itemId === item.id),
   );
   const usedIn = recipes.filter((r) => r.ingredients.some((i) => i.itemId === item.id));
+  const craftRecipe = craftingByKey.get(item.id);
+  const usedInCrafting = craftingRecipes.filter((r) => r.ingredients.some((i) => i.itemId === item.id));
   const wiki = item.namePt
     ? `https://pt.stardewvalleywiki.com/${encodeURIComponent(item.namePt.replace(/ /g, "_"))}`
     : `https://stardewvalleywiki.com/${encodeURIComponent(item.nameEn.replace(/ /g, "_"))}`;
@@ -249,6 +285,7 @@ function ItemDetail({ item, back }: { item: Item; back: () => void }) {
               </p>
             </div>
           )}
+          {craftRecipe && <CraftingInfo recipe={craftRecipe} />}
           {otherSources.length > 0 && (
             <ul className="flex flex-wrap gap-1.5">
               {otherSources.map((s) => (
@@ -302,10 +339,90 @@ function ItemDetail({ item, back }: { item: Item; back: () => void }) {
         </Card>
       )}
 
+      {usedInCrafting.length > 0 && (
+        <Card title={`Criação que usa (${usedInCrafting.length})`}>
+          <CraftLinks keys={usedInCrafting.map((r) => r.key)} />
+        </Card>
+      )}
+
       <a href={wiki} target="_blank" rel="noreferrer" className="inline-block text-sm font-semibold text-leaf underline">
         Ver na Stardew Valley Wiki
       </a>
     </div>
+  );
+}
+
+/** Ingredientes e como aprender uma receita de criação. */
+function CraftingInfo({ recipe }: { recipe: CraftingRecipe }) {
+  return (
+    <div>
+      <p className="font-semibold">Criar com:</p>
+      <ul className="ml-4 list-disc text-sm">
+        {recipe.ingredients.map((ing, i) => (
+          <li key={i}>
+            {ing.quantity}× {ing.itemId ? itemName(itemsById.get(ing.itemId)!) : (ing.labelPt ?? ing.labelEn)}
+          </li>
+        ))}
+      </ul>
+      {recipe.unlocks.length > 0 && (
+        <p className="mt-1 text-sm">
+          <span className="font-semibold">Receita:</span> {recipe.unlocks.map(unlockText).join(" · ")}
+        </p>
+      )}
+    </div>
+  );
+}
+
+/** Detalhe de um criável sem ID de item (ex.: máquinas). */
+function CraftDetail({ recipeKey, back }: { recipeKey: string; back: () => void }) {
+  const recipe = craftingByKey.get(recipeKey)!;
+  const entry = craftingEntryByKey.get(recipeKey)!;
+  const wiki = `https://stardewvalleywiki.com/${encodeURIComponent(entry.nameEn.replace(/ /g, "_"))}`;
+  return (
+    <div className="space-y-4">
+      <button type="button" onClick={back} className="py-1 text-sm font-semibold text-leaf">
+        ← Resultados
+      </button>
+      <header>
+        <h2 className="flex items-center gap-3 text-3xl font-extrabold text-bark">
+          <GameIcon src={entry.image} size={48} />
+          {entry.namePt ?? entry.nameEn}
+        </h2>
+        <p className="text-sm text-soil-light">{entry.nameEn} · Criação</p>
+      </header>
+      <Card title="Como fazer">
+        <div className="text-soil">
+          <CraftingInfo recipe={recipe} />
+        </div>
+      </Card>
+      <a href={wiki} target="_blank" rel="noreferrer" className="inline-block text-sm font-semibold text-leaf underline">
+        Ver na Stardew Valley Wiki
+      </a>
+    </div>
+  );
+}
+
+function CraftLinks({ keys }: { keys: string[] }) {
+  const [params, setParams] = useSearchParams();
+  return (
+    <ul className="flex flex-wrap gap-1.5">
+      {keys.map((k) => {
+        const e = craftingEntryByKey.get(k)!;
+        const target: Record<string, string> = e.itemId && itemsById.has(e.itemId) ? { item: e.itemId } : { craft: k };
+        return (
+          <li key={k}>
+            <button
+              type="button"
+              onClick={() => setParams({ q: params.get("q") ?? "", ...target })}
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-cream px-3 text-sm font-semibold text-bark ring-1 ring-soil/15"
+            >
+              <GameIcon src={e.image} size={20} className="-ml-1" />
+              {e.namePt ?? e.nameEn}
+            </button>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 

@@ -23,7 +23,7 @@ export interface RawRecipe {
   sellPrice: number | null;
 }
 
-function ingredientsOf(field: string): RawRecipe["ingredients"] {
+export function ingredientsOf(field: string): RawRecipe["ingredients"] {
   const named = [...field.matchAll(/\{\{Name\|([^|}]+)((?:\|[^}]*)?)\}\}/g)].map((m) => {
     const qty = m[2]
       .split("|")
@@ -40,7 +40,7 @@ function ingredientsOf(field: string): RawRecipe["ingredients"] {
   return [...named, ...any];
 }
 
-function unlocksOf(field: string): RawUnlock[] {
+export function unlocksOf(field: string): RawUnlock[] {
   const out: RawUnlock[] = [];
   for (const part of field.split(/<p[^>]*>|<br\s*\/?>/i)) {
     const mail = part.match(/\{\{NPC\|([^|}]+)\|Mail - (\d+)/i);

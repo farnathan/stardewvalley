@@ -1,0 +1,3904 @@
+[
+  {
+    "key": "(O)286",
+    "itemId": "(O)286",
+    "ingredients": [
+      {
+        "itemId": "(O)378",
+        "labelEn": "Copper Ore",
+        "labelPt": null,
+        "quantity": 4
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "3"
+      }
+    ]
+  },
+  {
+    "key": "(O)287",
+    "itemId": "(O)287",
+    "ingredients": [
+      {
+        "itemId": "(O)380",
+        "labelEn": "Iron Ore",
+        "labelPt": null,
+        "quantity": 4
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "5"
+      }
+    ]
+  },
+  {
+    "key": "(O)288",
+    "itemId": "(O)288",
+    "ingredients": [
+      {
+        "itemId": "(O)384",
+        "labelEn": "Gold Ore",
+        "labelPt": null,
+        "quantity": 4
+      },
+      {
+        "itemId": "(O)768",
+        "labelEn": "Solar Essence",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)769",
+        "labelEn": "Void Essence",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "6-8"
+      }
+    ]
+  },
+  {
+    "key": "(O)325",
+    "itemId": "(O)325",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "(O)322",
+    "itemId": "(O)322",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "(O)323",
+    "itemId": "(O)323",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "key": "(O)324",
+    "itemId": "(O)324",
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "(O)298",
+    "itemId": "(O)298",
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "(O)599",
+    "itemId": "(O)599",
+    "ingredients": [
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "key": "(O)621",
+    "itemId": "(O)621",
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)338",
+        "labelEn": "Refined Quartz",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "(O)645",
+    "itemId": "(O)645",
+    "ingredients": [
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)337",
+        "labelEn": "Iridium Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)787",
+        "labelEn": "Battery Pack",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 9
+      }
+    ]
+  },
+  {
+    "key": "name:mayonnaise-machine",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 15
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 15
+      },
+      {
+        "itemId": "(O)86",
+        "labelEn": "Earth Crystal",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "key": "(BC)10",
+    "itemId": "(BC)10",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 40
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 8
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)724",
+        "labelEn": "Maple Syrup",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "key": "(BC)15",
+    "itemId": "(BC)15",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 40
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 8
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "(BC)16",
+    "itemId": "(BC)16",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 45
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 45
+      },
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "name:loom",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 60
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 30
+      },
+      {
+        "itemId": "(O)726",
+        "labelEn": "Pine Tar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "(BC)12",
+    "itemId": "(BC)12",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 30
+      },
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)725",
+        "labelEn": "Oak Resin",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "name:oil-maker",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)766",
+        "labelEn": "Slime",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 20
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "name:cask",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 20
+      },
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Farmhouse cellar upgrade"
+      }
+    ]
+  },
+  {
+    "key": "name:fish-smoker",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Fish Shop",
+        "placePt": null,
+        "placePage": "Fish Shop",
+        "price": 10000
+      }
+    ]
+  },
+  {
+    "key": "name:dehydrator",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 30
+      },
+      {
+        "itemId": "(O)330",
+        "labelEn": "Clay",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)82",
+        "labelEn": "Fire Quartz",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Pierre's",
+        "placePt": null,
+        "placePage": "Pierre's",
+        "price": 10000
+      }
+    ]
+  },
+  {
+    "key": "(O)368",
+    "itemId": "(O)368",
+    "ingredients": [
+      {
+        "itemId": "(O)92",
+        "labelEn": "Sap",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "key": "(O)369",
+    "itemId": "(O)369",
+    "ingredients": [
+      {
+        "itemId": "(O)92",
+        "labelEn": "Sap",
+        "labelPt": null,
+        "quantity": 4
+      },
+      {
+        "itemId": null,
+        "labelEn": "Any Fish",
+        "labelPt": "Qualquer peixe",
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 9
+      }
+    ]
+  },
+  {
+    "key": "(O)919",
+    "itemId": "(O)919",
+    "ingredients": [
+      {
+        "itemId": "(O)337",
+        "labelEn": "Iridium Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)92",
+        "labelEn": "Sap",
+        "labelPt": null,
+        "quantity": 40
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Purchase from Mr Qi for"
+      }
+    ]
+  },
+  {
+    "key": "(O)465",
+    "itemId": "(O)465",
+    "ingredients": [
+      {
+        "itemId": "(O)726",
+        "labelEn": "Pine Tar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)Moss",
+        "labelEn": "Moss",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "key": "(O)466",
+    "itemId": "(O)466",
+    "ingredients": [
+      {
+        "itemId": "(O)725",
+        "labelEn": "Oak Resin",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)881",
+        "labelEn": "Bone Fragment",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "(O)918",
+    "itemId": "(O)918",
+    "ingredients": [
+      {
+        "itemId": "(O)909",
+        "labelEn": "Radioactive Ore",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)881",
+        "labelEn": "Bone Fragment",
+        "labelPt": null,
+        "quantity": 3
+      },
+      {
+        "itemId": "(O)768",
+        "labelEn": "Solar Essence",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Purchase from Mr Qi for"
+      }
+    ]
+  },
+  {
+    "key": "(O)370",
+    "itemId": "(O)370",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "(O)371",
+    "itemId": "(O)371",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 3
+      },
+      {
+        "itemId": "(O)330",
+        "labelEn": "Clay",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "(O)920",
+    "itemId": "(O)920",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 3
+      },
+      {
+        "itemId": "(O)330",
+        "labelEn": "Clay",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Purchase from Island Trader for Cinder Shard"
+      }
+    ]
+  },
+  {
+    "key": "(O)805",
+    "itemId": "(O)805",
+    "ingredients": [
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "(O)495",
+    "itemId": "(O)495",
+    "ingredients": [
+      {
+        "itemId": "(O)16",
+        "labelEn": "Wild Horseradish",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)18",
+        "labelEn": "Daffodil",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)20",
+        "labelEn": "Leek",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)22",
+        "labelEn": "Dandelion",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "key": "(O)496",
+    "itemId": "(O)496",
+    "ingredients": [
+      {
+        "itemId": "(O)396",
+        "labelEn": "Spice Berry",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)398",
+        "labelEn": "Grape",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)402",
+        "labelEn": "Sweet Pea",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "(O)497",
+    "itemId": "(O)497",
+    "ingredients": [
+      {
+        "itemId": "(O)404",
+        "labelEn": "Common Mushroom",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)406",
+        "labelEn": "Wild Plum",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)408",
+        "labelEn": "Hazelnut",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)410",
+        "labelEn": "Blackberry",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "(O)498",
+    "itemId": "(O)498",
+    "ingredients": [
+      {
+        "itemId": "(O)412",
+        "labelEn": "Winter Root",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)414",
+        "labelEn": "Crystal Fruit",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)416",
+        "labelEn": "Snow Yam",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)418",
+        "labelEn": "Crocus",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "(O)499",
+    "itemId": "(O)499",
+    "ingredients": [
+      {
+        "itemId": "(O)114",
+        "labelEn": "Ancient Seed",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Donating Ancient Seed to museum"
+      }
+    ]
+  },
+  {
+    "key": "(O)297",
+    "itemId": "(O)297",
+    "ingredients": [
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Purchase from Pierre's",
+        "placePt": "Armazém do Pierre",
+        "placePage": "Pierre's General Store",
+        "price": 1000
+      }
+    ]
+  },
+  {
+    "key": "name:blue-grass-starter",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)Moss",
+        "labelEn": "Moss",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Qi's Walnut Room for"
+      }
+    ]
+  },
+  {
+    "key": "(O)251",
+    "itemId": "(O)251",
+    "ingredients": [
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Mail the day after Caroline's 2-heart event"
+      }
+    ]
+  },
+  {
+    "key": "(O)885",
+    "itemId": "(O)885",
+    "ingredients": [
+      {
+        "itemId": "(O)770",
+        "labelEn": "Mixed Seeds",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)92",
+        "labelEn": "Sap",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)330",
+        "labelEn": "Clay",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "name:mystic-tree-seed",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)309",
+        "labelEn": "Acorn",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)310",
+        "labelEn": "Maple Seed",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)311",
+        "labelEn": "Pine Cone",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)292",
+        "labelEn": "Mahogany Seed",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Foraging Mastery"
+      }
+    ]
+  },
+  {
+    "key": "(O)328",
+    "itemId": "(O)328",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 100
+      }
+    ]
+  },
+  {
+    "key": "(O)840",
+    "itemId": "(O)840",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 200
+      }
+    ]
+  },
+  {
+    "key": "(O)401",
+    "itemId": "(O)401",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 200
+      }
+    ]
+  },
+  {
+    "key": "(O)331",
+    "itemId": "(O)331",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "(O)333",
+    "itemId": "(O)333",
+    "ingredients": [
+      {
+        "itemId": "(O)338",
+        "labelEn": "Refined Quartz",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "(O)329",
+    "itemId": "(O)329",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 100
+      }
+    ]
+  },
+  {
+    "key": "(O)841",
+    "itemId": "(O)841",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 200
+      }
+    ]
+  },
+  {
+    "key": "(O)293",
+    "itemId": "(O)293",
+    "ingredients": [
+      {
+        "itemId": "(O)330",
+        "labelEn": "Clay",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 500
+      }
+    ]
+  },
+  {
+    "key": "(O)405",
+    "itemId": "(O)405",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "(O)407",
+    "itemId": "(O)407",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "(O)411",
+    "itemId": "(O)411",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "(O)415",
+    "itemId": "(O)415",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 100
+      }
+    ]
+  },
+  {
+    "key": "(O)409",
+    "itemId": "(O)409",
+    "ingredients": [
+      {
+        "itemId": "(O)338",
+        "labelEn": "Refined Quartz",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 200
+      }
+    ]
+  },
+  {
+    "key": "(O)686",
+    "itemId": "(O)686",
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "(O)694",
+    "itemId": "(O)694",
+    "ingredients": [
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)92",
+        "labelEn": "Sap",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "name:sonar-bobber",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)338",
+        "labelEn": "Refined Quartz",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "(O)695",
+    "itemId": "(O)695",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)766",
+        "labelEn": "Slime",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "(O)877",
+    "itemId": "(O)877",
+    "ingredients": [
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)92",
+        "labelEn": "Sap",
+        "labelPt": null,
+        "quantity": 20
+      },
+      {
+        "itemId": "(O)768",
+        "labelEn": "Solar Essence",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "(O)693",
+    "itemId": "(O)693",
+    "ingredients": [
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "(O)687",
+    "itemId": "(O)687",
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)428",
+        "labelEn": "Cloth",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "(O)691",
+    "itemId": "(O)691",
+    "ingredients": [
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "(O)703",
+    "itemId": "(O)703",
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 9
+      }
+    ]
+  },
+  {
+    "key": "(O)685",
+    "itemId": "(O)685",
+    "ingredients": [
+      {
+        "itemId": "(O)684",
+        "labelEn": "Bug Meat",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "key": "name:deluxe-bait",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)685",
+        "labelEn": "Bait",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)Moss",
+        "labelEn": "Moss",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "(O)774",
+    "itemId": "(O)774",
+    "ingredients": [
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)684",
+        "labelEn": "Bug Meat",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)766",
+        "labelEn": "Slime",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Linus 4-heart event"
+      }
+    ]
+  },
+  {
+    "key": "(O)908",
+    "itemId": "(O)908",
+    "ingredients": [
+      {
+        "itemId": "(O)909",
+        "labelEn": "Radioactive Ore",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)684",
+        "labelEn": "Bug Meat",
+        "labelPt": null,
+        "quantity": 3
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Purchase from Mr Qi for"
+      }
+    ]
+  },
+  {
+    "key": "name:challenge-bait",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)881",
+        "labelEn": "Bone Fragment",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)Moss",
+        "labelEn": "Moss",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Fishing Mastery"
+      }
+    ]
+  },
+  {
+    "key": "(O)710",
+    "itemId": "(O)710",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 40
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 3
+      },
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "key": "(O)525",
+    "itemId": "(O)525",
+    "ingredients": [
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)684",
+        "labelEn": "Bug Meat",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)766",
+        "labelEn": "Slime",
+        "labelPt": null,
+        "quantity": 25
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "key": "(O)521",
+    "itemId": "(O)521",
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)84",
+        "labelEn": "Frozen Tear",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "(O)524",
+    "itemId": "(O)524",
+    "ingredients": [
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)72",
+        "labelEn": "Diamond",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "(O)839",
+    "itemId": "(O)839",
+    "ingredients": [
+      {
+        "itemId": "(O)881",
+        "labelEn": "Bone Fragment",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "(O)888",
+    "itemId": "(O)888",
+    "ingredients": [
+      {
+        "itemId": "(O)768",
+        "labelEn": "Solar Essence",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "mining",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "(O)527",
+    "itemId": "(O)527",
+    "ingredients": [
+      {
+        "itemId": "(O)337",
+        "labelEn": "Iridium Bar",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)768",
+        "labelEn": "Solar Essence",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)769",
+        "labelEn": "Void Essence",
+        "labelPt": null,
+        "quantity": 50
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 9
+      }
+    ]
+  },
+  {
+    "key": "(O)403",
+    "itemId": "(O)403",
+    "ingredients": [
+      {
+        "itemId": "(O)309",
+        "labelEn": "Acorn",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)310",
+        "labelEn": "Maple Seed",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)311",
+        "labelEn": "Pine Cone",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "(O)874",
+    "itemId": "(O)874",
+    "ingredients": [
+      {
+        "itemId": "(O)684",
+        "labelEn": "Bug Meat",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "(O)773",
+    "itemId": "(O)773",
+    "ingredients": [
+      {
+        "itemId": "(O)420",
+        "labelEn": "Red Mushroom",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)422",
+        "labelEn": "Purple Mushroom",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)257",
+        "labelEn": "Morel",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)281",
+        "labelEn": "Chanterelle",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "(O)772",
+    "itemId": "(O)772",
+    "ingredients": [
+      {
+        "itemId": "(O)248",
+        "labelEn": "Garlic",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "(O)879",
+    "itemId": "(O)879",
+    "ingredients": [
+      {
+        "itemId": "(O)767",
+        "labelEn": "Bat Wing",
+        "labelPt": null,
+        "quantity": 30
+      },
+      {
+        "itemId": "(O)766",
+        "labelEn": "Slime",
+        "labelPt": null,
+        "quantity": 30
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "(O)872",
+    "itemId": "(O)872",
+    "ingredients": [
+      {
+        "itemId": "(O)72",
+        "labelEn": "Diamond",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)595",
+        "labelEn": "Fairy Rose",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "The Pirate's Wife Quest"
+      }
+    ]
+  },
+  {
+    "key": "(O)690",
+    "itemId": "(O)690",
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)393",
+        "labelEn": "Coral",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "(O)689",
+    "itemId": "(O)689",
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 25
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "(O)688",
+    "itemId": "(O)688",
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)340",
+        "labelEn": "Honey",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 20
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "(O)261",
+    "itemId": "(O)261",
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)88",
+        "labelEn": "Coconut",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)386",
+        "labelEn": "Iridium Ore",
+        "labelPt": null,
+        "quantity": 4
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Desert Trader for Iridium Bar"
+      }
+    ]
+  },
+  {
+    "key": "(O)886",
+    "itemId": "(O)886",
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)852",
+        "labelEn": "Dragon Tooth",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)829",
+        "labelEn": "Ginger",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Volcano Dwarf shop",
+        "placePt": "Caverna do Vulcão",
+        "placePage": "Volcano Dungeon",
+        "price": 10000
+      }
+    ]
+  },
+  {
+    "key": "(O)681",
+    "itemId": "(O)681",
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)432",
+        "labelEn": "Truffle Oil",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)726",
+        "labelEn": "Pine Tar",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 9
+      }
+    ]
+  },
+  {
+    "key": "name:treasure-totem",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)Moss",
+        "labelEn": "Moss",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Foraging Mastery"
+      }
+    ]
+  },
+  {
+    "key": "(O)93",
+    "itemId": "(O)93",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)92",
+        "labelEn": "Sap",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "name:campfire",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "name:wooden-brazier",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 250
+      }
+    ]
+  },
+  {
+    "key": "name:stone-brazier",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 400
+      }
+    ]
+  },
+  {
+    "key": "name:gold-brazier",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 1000
+      }
+    ]
+  },
+  {
+    "key": "name:carved-brazier",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 2000
+      }
+    ]
+  },
+  {
+    "key": "name:stump-brazier",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 800
+      }
+    ]
+  },
+  {
+    "key": "name:barrel-brazier",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)768",
+        "labelEn": "Solar Essence",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 800
+      }
+    ]
+  },
+  {
+    "key": "name:skull-brazier",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)881",
+        "labelEn": "Bone Fragment",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 3000
+      }
+    ]
+  },
+  {
+    "key": "name:marble-brazier",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)567",
+        "labelEn": "Marble",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)62",
+        "labelEn": "Aquamarine",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 100
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 5000
+      }
+    ]
+  },
+  {
+    "key": "name:wood-lamp-post",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)787",
+        "labelEn": "Battery Pack",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 500
+      }
+    ]
+  },
+  {
+    "key": "name:iron-lamp-post",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)787",
+        "labelEn": "Battery Pack",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 1000
+      }
+    ]
+  },
+  {
+    "key": "(O)746",
+    "itemId": "(O)746",
+    "ingredients": [
+      {
+        "itemId": "(O)276",
+        "labelEn": "Pumpkin",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)93",
+        "labelEn": "Torch",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Pierre's stand at Spirit's Eve festival (2000g)"
+      }
+    ]
+  },
+  {
+    "key": "(BC)114",
+    "itemId": "(BC)114",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 20
+      },
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "key": "(BC)21",
+    "itemId": "(BC)21",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 99
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)337",
+        "labelEn": "Iridium Bar",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)787",
+        "labelEn": "Battery Pack",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "mining",
+        "level": 9
+      }
+    ]
+  },
+  {
+    "key": "(BC)13",
+    "itemId": "(BC)13",
+    "ingredients": [
+      {
+        "itemId": "(O)378",
+        "labelEn": "Copper Ore",
+        "labelPt": null,
+        "quantity": 20
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 25
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Clint (Morning after collecting 1+ Copper Ore)"
+      }
+    ]
+  },
+  {
+    "key": "name:heavy-furnace",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(BC)13",
+        "labelEn": "Furnace",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 3
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 50
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Mining Mastery"
+      }
+    ]
+  },
+  {
+    "key": "(BC)9",
+    "itemId": "(BC)9",
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)338",
+        "labelEn": "Refined Quartz",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)767",
+        "labelEn": "Bat Wing",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "name:solar-panel",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)338",
+        "labelEn": "Refined Quartz",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "(BC)20",
+    "itemId": "(BC)20",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "(BC)25",
+    "itemId": "(BC)25",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 9
+      }
+    ]
+  },
+  {
+    "key": "name:slime-incubator",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)337",
+        "labelEn": "Iridium Bar",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)766",
+        "labelEn": "Slime",
+        "labelPt": null,
+        "quantity": 100
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "name:ostrich-incubator",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)881",
+        "labelEn": "Bone Fragment",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)848",
+        "labelEn": "Cinder Shard",
+        "labelPt": null,
+        "quantity": 20
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Complete the Island Field Office Collection"
+      }
+    ]
+  },
+  {
+    "key": "name:slime-egg-press",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)82",
+        "labelEn": "Fire Quartz",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)787",
+        "labelEn": "Battery Pack",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "key": "name:tapper",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 40
+      },
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "name:heavy-tapper",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 30
+      },
+      {
+        "itemId": "(O)910",
+        "labelEn": "Radioactive Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Purchase from Mr Qi for"
+      }
+    ]
+  },
+  {
+    "key": "name:worm-bin",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 15
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 50
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "name:deluxe-worm-bin",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)Moss",
+        "labelEn": "Moss",
+        "labelPt": null,
+        "quantity": 30
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "name:bone-mill",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)881",
+        "labelEn": "Bone Fragment",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)330",
+        "labelEn": "Clay",
+        "labelPt": null,
+        "quantity": 3
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 20
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "name:geode-crusher",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)72",
+        "labelEn": "Diamond",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "name:mushroom-log",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)Moss",
+        "labelEn": "Moss",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Foraging Skill Icon"
+      }
+    ]
+  },
+  {
+    "key": "name:bait-maker",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 3
+      },
+      {
+        "itemId": "(O)393",
+        "labelEn": "Coral",
+        "labelPt": null,
+        "quantity": 3
+      },
+      {
+        "itemId": "(O)397",
+        "labelEn": "Sea Urchin",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Fishing Skill Icon"
+      }
+    ]
+  },
+  {
+    "key": "name:tub-o-flowers",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 15
+      },
+      {
+        "itemId": "(O)427",
+        "labelEn": "Tulip Bulb",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)429",
+        "labelEn": "Jazz Seeds",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)453",
+        "labelEn": "Poppy Seeds",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)455",
+        "labelEn": "Spangle Seeds",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Pierre's stand at Flower Dance (1000g)"
+      }
+    ]
+  },
+  {
+    "key": "name:wicked-statue",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Krobus' Shop (1000g)"
+      }
+    ]
+  },
+  {
+    "key": "(O)464",
+    "itemId": "(O)464",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)378",
+        "labelEn": "Copper Ore",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 20
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Robin 6-heart event"
+      }
+    ]
+  },
+  {
+    "key": "(O)463",
+    "itemId": "(O)463",
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)378",
+        "labelEn": "Copper Ore",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 20
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Robin 6-heart event"
+      }
+    ]
+  },
+  {
+    "key": "name:chest",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 50
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "name:stone-chest",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 50
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Robin special order"
+      }
+    ]
+  },
+  {
+    "key": "name:big-chest",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 120
+      },
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Carpenter's Shop",
+        "placePt": "Carpintaria",
+        "placePage": "Carpenter's Shop",
+        "price": 5000
+      }
+    ]
+  },
+  {
+    "key": "name:big-stone-chest",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 250
+      }
+    ],
+    "unlocks": []
+  },
+  {
+    "key": "name:wood-sign",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 25
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "name:stone-sign",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 25
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "name:dark-sign",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)767",
+        "labelEn": "Bat Wing",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)881",
+        "labelEn": "Bone Fragment",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "krobus",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "key": "name:text-sign",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 25
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "key": "name:garden-pot",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)330",
+        "labelEn": "Clay",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)338",
+        "labelEn": "Refined Quartz",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Evelyn cutscene after completing the Greenhouse"
+      }
+    ]
+  },
+  {
+    "key": "name:scarecrow",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 20
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "key": "name:deluxe-scarecrow",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 50
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 40
+      },
+      {
+        "itemId": "(O)386",
+        "labelEn": "Iridium Ore",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Mail the day after collecting all rarecrows"
+      }
+    ]
+  },
+  {
+    "key": "name:staircase",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 99
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "mining",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "key": "(O)441",
+    "itemId": "(O)441",
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "name:transmute-fe",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)334",
+        "labelEn": "Copper Bar",
+        "labelPt": null,
+        "quantity": 3
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "mining",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "key": "name:transmute-au",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "mining",
+        "level": 7
+      }
+    ]
+  },
+  {
+    "key": "name:mini-jukebox",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)787",
+        "labelEn": "Battery Pack",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Gus 5-Heart Event"
+      }
+    ]
+  },
+  {
+    "key": "name:mini-obelisk",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 30
+      },
+      {
+        "itemId": "(O)768",
+        "labelEn": "Solar Essence",
+        "labelPt": null,
+        "quantity": 20
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 3
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Wizard special order"
+      }
+    ]
+  },
+  {
+    "key": "name:farm-computer",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)122",
+        "labelEn": "Dwarf Gadget",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)787",
+        "labelEn": "Battery Pack",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)338",
+        "labelEn": "Refined Quartz",
+        "labelPt": null,
+        "quantity": 10
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Demetrius special order"
+      }
+    ]
+  },
+  {
+    "key": "name:hopper",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)337",
+        "labelEn": "Iridium Bar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)910",
+        "labelEn": "Radioactive Bar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Purchase from Mr Qi for"
+      }
+    ]
+  },
+  {
+    "key": "(O)926",
+    "itemId": "(O)926",
+    "ingredients": [
+      {
+        "itemId": "(O)388",
+        "labelEn": "Wood",
+        "labelPt": null,
+        "quantity": 15
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)382",
+        "labelEn": "Coal",
+        "labelPt": null,
+        "quantity": 3
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "key": "name:tent-kit",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)709",
+        "labelEn": "Hardwood",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 25
+      },
+      {
+        "itemId": "(O)428",
+        "labelEn": "Cloth",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "key": "name:statue-of-the-dwarf-king",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)337",
+        "labelEn": "Iridium Bar",
+        "labelPt": null,
+        "quantity": 20
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Mining Mastery"
+      }
+    ]
+  },
+  {
+    "key": "name:statue-of-blessings",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)92",
+        "labelEn": "Sap",
+        "labelPt": null,
+        "quantity": 999
+      },
+      {
+        "itemId": "(O)771",
+        "labelEn": "Fiber",
+        "labelPt": null,
+        "quantity": 999
+      },
+      {
+        "itemId": "(O)390",
+        "labelEn": "Stone",
+        "labelPt": null,
+        "quantity": 999
+      },
+      {
+        "itemId": "(O)Moss",
+        "labelEn": "Moss",
+        "labelPt": null,
+        "quantity": 333
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Farming Mastery"
+      }
+    ]
+  },
+  {
+    "key": "name:anvil",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 50
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Combat Mastery"
+      }
+    ]
+  },
+  {
+    "key": "name:mini-forge",
+    "itemId": null,
+    "ingredients": [
+      {
+        "itemId": "(O)852",
+        "labelEn": "Dragon Tooth",
+        "labelPt": null,
+        "quantity": 5
+      },
+      {
+        "itemId": "(O)335",
+        "labelEn": "Iron Bar",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)336",
+        "labelEn": "Gold Bar",
+        "labelPt": null,
+        "quantity": 10
+      },
+      {
+        "itemId": "(O)337",
+        "labelEn": "Iridium Bar",
+        "labelPt": null,
+        "quantity": 5
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "Combat Mastery"
+      }
+    ]
+  }
+]

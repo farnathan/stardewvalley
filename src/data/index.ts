@@ -4,6 +4,7 @@
  */
 import bundlesJson from "./1.6/bundles.json";
 import collectionsJson from "./1.6/collections.json";
+import craftingRecipesJson from "./1.6/crafting-recipes.json";
 import cropsJson from "./1.6/crops.json";
 import fertilizersJson from "./1.6/fertilizers.json";
 import festivalsJson from "./1.6/festivals.json";
@@ -19,6 +20,7 @@ import { setFertilizers } from "../lib/crops.ts";
 import type {
   BundlesFile,
   Collections,
+  CraftingRecipe,
   Crop,
   Fertilizer,
   Festival,
@@ -51,6 +53,10 @@ export const villagersById = new Map(villagers.map((v) => [v.id, v]));
 export const fishByItemId = new Map(fish.map((f) => [f.itemId, f]));
 export const cropByHarvestId = new Map(crops.map((c) => [c.harvestItemId, c]));
 export const recipeByItemId = new Map(recipes.map((r) => [r.itemId, r]));
+export const craftingRecipes = craftingRecipesJson as CraftingRecipe[];
+export const craftingByKey = new Map(craftingRecipes.map((r) => [r.key, r]));
+/** Item de coleção de criação (nome, imagem) por key. */
+export const craftingEntryByKey = new Map(collections.crafting.map((e) => [e.key, e]));
 
 /** Nome em português de uma página da wiki (local, loja, fonte); cai no inglês se não houver. */
 export const pagePt = (title: string) => pageNames[title] ?? title;

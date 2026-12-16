@@ -38,8 +38,8 @@ import {
 import { imageUrls, ptTitles, wikitext } from "./lib/wiki.ts";
 import { buildCrops, buildFertilizers } from "./sources/crops.ts";
 import { buildFish } from "./sources/fish.ts";
-import { buildCollections } from "./sources/collections.ts";
-import { buildRecipes } from "./sources/recipes.ts";
+import { buildCollections, craftingRows } from "./sources/collections.ts";
+import { buildRecipes, ingredientsOf, unlocksOf } from "./sources/recipes.ts";
 import { allTables, plain, section, sections, season, SEASONS, slug, tables, to24h, type Season } from "./lib/wikitext.ts";
 
 const GAME_VERSION = "1.6";
@@ -844,6 +844,35 @@ async function main() {
   }
   const perfection = rawCollections.perfection;
 
+  // receitas de criação (ingredientes e como aprender), na ordem da coleção
+  const craftingKey = new Map(collections.crafting.map((e) => [e.nameEn, e]));
+  const craftingRecipes = [];
+  for (const row of await craftingRows()) {
+    const entry = craftingKey.get(row.nameEn);
+    if (!entry) continue; // Anel de Casamento
+    const ingredients = ingredientsOf(row.ingredients)
+      .map((i) => ({
+        itemId: i.category ? null : itemId(i.nameEn, `ingrediente de ${row.nameEn}`),
+        labelEn: i.nameEn,
+        labelPt: i.category ? (GENERIC_INGREDIENTS[i.nameEn] ?? null) : null,
+        quantity: i.quantity,
+      }))
+      .filter((i) => i.itemId || i.labelPt);
+    if (!ingredients.length) {
+      warn(`Criação ${row.nameEn}: ingredientes não encontrados`);
+      continue;
+    }
+    const unlocks: Recipe["unlocks"] = [];
+    for (const u of unlocksOf(row.source)) {
+      if (u.kind === "skill") unlocks.push({ kind: "skill", skill: u.skill as "farming", level: u.level });
+      else if (u.kind === "shop") unlocks.push({ kind: "shop", placeEn: u.placeEn, placePt: u.placePage ? (pt.get(u.placePage) ?? null) : null, placePage: u.placePage, price: u.price });
+      else if (u.kind === "mail" || u.kind === "event") unlocks.push({ kind: u.kind, villagerId: slug(u.villagerEn), hearts: u.hearts });
+      else if (u.kind === "starter") unlocks.push(u);
+      else if (u.kind === "other") unlocks.push(u);
+    }
+    craftingRecipes.push({ key: entry.key, itemId: entry.itemId, ingredients, unlocks });
+  }
+
   // ---- imagens (arte do jogo, carregada pelo navegador direto da wiki)
   const fileOf = (name: string) => `${name.replace(/:/g, "")}.png`;
   const itemFiles = (i: { id: string; nameEn: string }) => [fileOf(i.nameEn), fileOf(descriptionName.get(i.id) ?? "")];
@@ -866,7 +895,7 @@ async function main() {
   if (withoutImage.length) warn(`${withoutImage.length} itens sem imagem na wiki: ${withoutImage.slice(0, 15).join(", ")}${withoutImage.length > 15 ? "…" : ""}`);
   for (const v of villagers) if (!v.image) warn(`${v.nameEn}: sem ícone na wiki`);
 
-  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, pageNames, collections, perfection, meta };
+  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, meta };
 
   // validação: nada é gravado se algo não bater com o schema
   const errors: string[] = [];
@@ -910,6 +939,7 @@ async function main() {
     fertilizers: "fertilizers.json",
     fish: "fish.json",
     recipes: "recipes.json",
+    craftingRecipes: "crafting-recipes.json",
     pageNames: "page-names.json",
     collections: "collections.json",
     perfection: "perfection.json",

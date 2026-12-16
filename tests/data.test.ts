@@ -59,3 +59,15 @@ describe("imagens (da wiki)", () => {
     for (const v of villagers) expect(v.image, v.id).toMatch(/_Icon\.png$/);
   });
 });
+
+describe("receitas de criação", () => {
+  it("todas as 149 da Perfeição têm ingredientes e a mesma key da coleção", async () => {
+    const { craftingRecipes, collections } = await import("../src/data/index.ts");
+    expect(craftingRecipes).toHaveLength(collections.crafting.length);
+    const keys = new Set(collections.crafting.map((e) => e.key));
+    for (const r of craftingRecipes) {
+      expect(keys.has(r.key), r.key).toBe(true);
+      expect(r.ingredients.length, r.key).toBeGreaterThan(0);
+    }
+  });
+});

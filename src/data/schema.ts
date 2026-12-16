@@ -225,6 +225,16 @@ export const PerfectionCategory = z.object({
   partial: z.boolean(),
 });
 
+/** Receita de criação; key igual à da coleção de criação (itemId ou "name:<slug>"). */
+export const CraftingRecipe = z.object({
+  key: z.string().min(1),
+  itemId: ItemId.nullable(),
+  ingredients: z
+    .array(z.object({ itemId: ItemId.nullable(), labelPt: z.string().nullable(), labelEn: z.string(), quantity: z.number().int().positive() }))
+    .min(1),
+  unlocks: z.array(RecipeUnlock),
+});
+
 /** Título de página da wiki em inglês -> título em português (locais, lojas, fontes). */
 export const PageNames = z.record(z.string(), z.string());
 
@@ -246,6 +256,7 @@ export const GameData = {
   fertilizers: z.array(Fertilizer).length(3),
   fish: z.array(Fish),
   recipes: z.array(Recipe),
+  craftingRecipes: z.array(CraftingRecipe),
   pageNames: PageNames,
   collections: Collections,
   perfection: z.array(PerfectionCategory).length(11).refine((l) => l.reduce((a, c) => a + c.weight, 0) === 100, "pesos não somam 100%"),
@@ -270,6 +281,7 @@ export type Fish = z.infer<typeof Fish>;
 export type FishLocation = z.infer<typeof FishLocation>;
 export type Recipe = z.infer<typeof Recipe>;
 export type RecipeUnlock = z.infer<typeof RecipeUnlock>;
+export type CraftingRecipe = z.infer<typeof CraftingRecipe>;
 export type ItemCategory = Item["category"];
 export type CollectionEntry = z.infer<typeof CollectionEntry>;
 export type Collections = z.infer<typeof Collections>;
