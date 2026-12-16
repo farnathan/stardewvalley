@@ -14,7 +14,7 @@ import { bundleStatus, fillBundle, toggleDelivered } from "../lib/bundles.ts";
 import { MAX_PLAYERS, PLAYER_COLORS, progressOwner } from "../lib/coop.ts";
 import { clampHearts, giveGift, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
-import { db as defaultDb, type CompanionDB, type Friendship, type Player, type Settings } from "./db.ts";
+import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type Player, type Settings } from "./db.ts";
 
 const DEFAULT_SETTINGS: Settings = {
   key: "app",
@@ -80,8 +80,9 @@ export async function createFarm(name: string, db: CompanionDB = defaultDb): Pro
 }
 
 export async function deleteFarm(farmId: number, db: CompanionDB = defaultDb): Promise<void> {
-  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes], async () => {
+  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections], async () => {
     await db.players.where("farmId").equals(farmId).delete();
+    await db.collections.where("farmId").equals(farmId).delete();
     await db.bundleProgress.where("farmId").equals(farmId).delete();
     await db.friendships.where("farmId").equals(farmId).delete();
     await db.notes.where("farmId").equals(farmId).delete();
@@ -192,13 +193,14 @@ export async function setMe(playerId: number, db: CompanionDB = defaultDb): Prom
  * As notas em que ele era responsável ficam sem responsável.
  */
 export async function removePlayer(playerId: number, db: CompanionDB = defaultDb): Promise<void> {
-  await db.transaction("rw", [db.players, db.settings, db.friendships, db.notes], async () => {
+  await db.transaction("rw", [db.players, db.settings, db.friendships, db.notes, db.collections], async () => {
     const p = await db.players.get(playerId);
     if (!p) return;
     const others = (await db.players.where("farmId").equals(p.farmId).sortBy("order")).filter((x) => x.id !== playerId);
     if (others.length === 0) return;
     await db.players.delete(playerId);
     await db.friendships.where("playerId").equals(playerId).delete();
+    await db.collections.where("playerId").equals(playerId).delete();
     await db.notes.where("playerId").equals(playerId).modify({ playerId: null });
     if (p.isMe) await db.players.update(others[0].id, { isMe: true });
     const s = await db.settings.get("app");
@@ -347,4 +349,28 @@ export async function updateNote(
 
 export async function deleteNote(noteId: number, db: CompanionDB = defaultDb): Promise<void> {
   await db.notes.delete(noteId);
+}
+
+// ---------------------------------------------------------------- coleções
+
+const COLLECTION_SCOPE = { fish: "fish", shipped: "shipped", recipe: "recipes", museum: "museum" } as const;
+
+/** Toque num item da coleção: marca ou desmarca (peixe pescado vai para o jogador ativo). */
+export async function toggleCollected(
+  farmId: number,
+  activePlayerId: number | null,
+  kind: CollectionEntry["kind"],
+  itemId: string,
+  db: CompanionDB = defaultDb,
+): Promise<boolean> {
+  const owner = progressOwner(COLLECTION_SCOPE[kind], activePlayerId) ?? FARM_OWNER;
+  return db.transaction("rw", db.collections, async () => {
+    const key: [number, number, string, string] = [farmId, owner, kind, itemId];
+    if (await db.collections.get(key)) {
+      await db.collections.delete(key);
+      return false;
+    }
+    await db.collections.put({ farmId, playerId: owner, kind, itemId, quantity: 1 });
+    return true;
+  });
 }

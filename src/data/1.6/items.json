@@ -1,11 +1,26 @@
 [
   {
+    "id": "(O)705",
+    "nameEn": "Albacore",
+    "namePt": "Albacora",
+    "sources": [
+      "Fall",
+      "Fishing",
+      "The Beach",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 75
+  },
+  {
     "id": "(O)456",
     "nameEn": "Algae Soup",
     "namePt": "Sopa de alga",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 100
   },
   {
     "id": "(O)300",
@@ -15,7 +30,20 @@
       "Crops",
       "Fall",
       "Farming"
-    ]
+    ],
+    "category": "crop",
+    "price": 150
+  },
+  {
+    "id": "(O)299",
+    "nameEn": "Amaranth Seeds",
+    "namePt": "Sementes de amaranto",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)66",
@@ -23,7 +51,22 @@
     "namePt": "Ametista",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)129",
+    "nameEn": "Anchovy",
+    "namePt": "Anchova",
+    "sources": [
+      "Fall",
+      "Fishing",
+      "Spring",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 30
   },
   {
     "id": "(O)103",
@@ -31,15 +74,33 @@
     "namePt": "Boneco antigo",
     "sources": [
       "Artifacts"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)454",
     "nameEn": "Ancient Fruit",
     "namePt": "Fruta antiga",
     "sources": [
-      "Crops"
-    ]
+      "Crops",
+      "Fall",
+      "Farming",
+      "Spring",
+      "Summer"
+    ],
+    "category": "crop",
+    "price": 550
+  },
+  {
+    "id": "(O)499",
+    "nameEn": "Ancient Seeds",
+    "namePt": "Sementes antigas",
+    "sources": [
+      "Ancient Seed"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)109",
@@ -47,7 +108,21 @@
     "namePt": "Espada antiga",
     "sources": [
       "Artifacts"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)160",
+    "nameEn": "Angler",
+    "namePt": "Tamboril",
+    "sources": [
+      "Fall",
+      "Fishing",
+      "JojaMart"
+    ],
+    "category": "fish",
+    "price": 900
   },
   {
     "id": "(O)613",
@@ -57,7 +132,9 @@
       "Apple Tree",
       "Fall",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)634",
@@ -67,7 +144,9 @@
       "Apricot Tree",
       "Spring",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)62",
@@ -77,13 +156,20 @@
       "Fishing",
       "Mining",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)274",
     "nameEn": "Artichoke",
     "namePt": "Alcachofra",
-    "sources": []
+    "sources": [
+      "Fall",
+      "Farming"
+    ],
+    "category": "crop",
+    "price": 160
   },
   {
     "id": "(O)605",
@@ -91,13 +177,27 @@
     "namePt": "Molho de alcachofra",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 210
+  },
+  {
+    "id": "(O)489",
+    "nameEn": "Artichoke Seeds",
+    "namePt": "Sementes de alcachofra",
+    "sources": [
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)275",
     "nameEn": "Artifact Trove",
     "namePt": "Tesouro de Artefato",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)235",
@@ -105,7 +205,9 @@
     "namePt": "Prato de outono",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 350
   },
   {
     "id": "(O)SkillBook_1",
@@ -113,7 +215,9 @@
     "namePt": "Isca e o Anzol",
     "sources": [
       "Books"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)198",
@@ -121,7 +225,17 @@
     "namePt": "Peixe Assado",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 100
+  },
+  {
+    "id": "(O)91",
+    "nameEn": "Banana",
+    "namePt": "Banana",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)904",
@@ -129,7 +243,9 @@
     "namePt": "Pudim de Banana",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 260
   },
   {
     "id": "(O)BasiliskPaw",
@@ -137,7 +253,9 @@
     "namePt": "Pata de Basilisco",
     "sources": [
       "Trinkets"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)767",
@@ -147,7 +265,9 @@
       "Bats",
       "Skull Cavern",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)787",
@@ -156,7 +276,9 @@
     "sources": [
       "Lightning Rod",
       "Solar Panel"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)207",
@@ -164,13 +286,28 @@
     "namePt": "Sopa de Vagens",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 100
+  },
+  {
+    "id": "(O)473",
+    "nameEn": "Bean Starter",
+    "namePt": "Mudas de Vagem",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(BC)10",
     "nameEn": "Bee House",
     "namePt": "Apiário",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)346",
@@ -179,15 +316,30 @@
     "sources": [
       "Keg",
       "The Stardrop Saloon"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)284",
     "nameEn": "Beet",
     "namePt": "Beterraba",
     "sources": [
+      "Fall",
       "Farming"
-    ]
+    ],
+    "category": "crop",
+    "price": 100
+  },
+  {
+    "id": "(O)494",
+    "nameEn": "Beet Seeds",
+    "namePt": "Sementes de beterraba",
+    "sources": [
+      "Oasis"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)410",
@@ -197,7 +349,9 @@
       "Fall",
       "Foraging",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)611",
@@ -205,7 +359,43 @@
     "namePt": "Torta de Amoras",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 260
+  },
+  {
+    "id": "(O)800",
+    "nameEn": "Blobfish",
+    "namePt": "Peixe-bolha",
+    "sources": [
+      "Fishing",
+      "Night Market",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 500
+  },
+  {
+    "id": "(O)838",
+    "nameEn": "Blue Discus",
+    "namePt": "Acará-disco Azul",
+    "sources": [
+      "Fishing",
+      "Ginger Island"
+    ],
+    "category": "fish",
+    "price": 120
+  },
+  {
+    "id": "(O)597",
+    "nameEn": "Blue Jazz",
+    "namePt": "Jasmim-Azul",
+    "sources": [
+      "Farming",
+      "Spring"
+    ],
+    "category": "crop",
+    "price": 50
   },
   {
     "id": "(O)258",
@@ -215,7 +405,19 @@
       "Crops",
       "Farming",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 50
+  },
+  {
+    "id": "(O)481",
+    "nameEn": "Blueberry Seeds",
+    "namePt": "Sementes de mirtilo",
+    "sources": [
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)234",
@@ -223,13 +425,31 @@
     "namePt": "Torta de Mirtilo",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 150
   },
   {
     "id": "(O)278",
     "nameEn": "Bok Choy",
     "namePt": "Acelga Chinesa",
-    "sources": []
+    "sources": [
+      "Fall",
+      "Farming"
+    ],
+    "category": "crop",
+    "price": 80
+  },
+  {
+    "id": "(O)491",
+    "nameEn": "Bok Choy Seeds",
+    "namePt": "Sementes de Acelga Chinesa",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)119",
@@ -237,7 +457,9 @@
     "namePt": "Flauta de ossos",
     "sources": [
       "Artifacts"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)881",
@@ -245,7 +467,9 @@
     "namePt": "Fragmento de Osso",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)Book_Mystery",
@@ -253,13 +477,17 @@
     "namePt": "Livro de Mistérios",
     "sources": [
       "Mystery Box"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)458",
     "nameEn": "Bouquet",
     "namePt": "Buquê",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)216",
@@ -267,13 +495,40 @@
     "namePt": "Pão",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 60
   },
   {
     "id": "(O)132",
     "nameEn": "Bream",
     "namePt": "Brema",
-    "sources": []
+    "sources": [
+      "Cindersap Forest",
+      "Fishing",
+      "Pelican Town"
+    ],
+    "category": "fish",
+    "price": 45
+  },
+  {
+    "id": "(O)Broccoli",
+    "nameEn": "Broccoli",
+    "namePt": null,
+    "sources": [
+      "Fall",
+      "Farming"
+    ],
+    "category": "crop",
+    "price": 70
+  },
+  {
+    "id": "(O)BroccoliSeeds",
+    "nameEn": "Broccoli Seeds",
+    "namePt": null,
+    "sources": [],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)170",
@@ -282,29 +537,63 @@
     "sources": [
       "Garbage Can",
       "Trash"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)618",
+    "nameEn": "Bruschetta",
+    "namePt": "Brusqueta",
+    "sources": [],
+    "category": "cooking",
+    "price": 210
   },
   {
     "id": "(O)874",
     "nameEn": "Bug Steak",
     "namePt": "Filé de Inseto",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)700",
     "nameEn": "Bullhead",
     "namePt": "Peixe-gato-cabeçudo",
-    "sources": []
+    "sources": [
+      "Fishing",
+      "The Mountain"
+    ],
+    "category": "fish",
+    "price": 75
   },
   {
     "id": "(O)90",
     "nameEn": "Cactus Fruit",
     "namePt": "Fruto do cacto",
     "sources": [
+      "Fall",
+      "Farming",
       "Foraging",
       "Oasis",
-      "The Desert"
-    ]
+      "Spring",
+      "Summer",
+      "The Desert",
+      "Winter"
+    ],
+    "category": "crop",
+    "price": 75
+  },
+  {
+    "id": "(O)802",
+    "nameEn": "Cactus Seeds",
+    "namePt": "Sementes de Cacto",
+    "sources": [
+      "Oasis"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)142",
@@ -312,11 +601,16 @@
     "namePt": "Carpa",
     "sources": [
       "Fall",
+      "Fishing",
+      "Mutant Bug Lair",
       "Secret Woods",
       "Spring",
       "Summer",
+      "The Mountain",
       "The Sewers"
-    ]
+    ],
+    "category": "fish",
+    "price": 30
   },
   {
     "id": "(O)209",
@@ -324,22 +618,47 @@
     "namePt": "Carpa-surpresa",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 150
+  },
+  {
+    "id": "(O)Carrot",
+    "nameEn": "Carrot",
+    "namePt": null,
+    "sources": [
+      "Farming",
+      "Spring"
+    ],
+    "category": "crop",
+    "price": 35
+  },
+  {
+    "id": "(O)CarrotSeeds",
+    "nameEn": "Carrot Seeds",
+    "namePt": null,
+    "sources": [],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)143",
     "nameEn": "Catfish",
     "namePt": "Bagre",
     "sources": [
+      "Cindersap Forest",
       "Fall",
       "Fishing",
+      "Pelican Town",
       "Rain Totem",
       "Secret Woods",
       "Spring",
       "Summer",
       "Winter",
       "Witch's Swamp"
-    ]
+    ],
+    "category": "fish",
+    "price": 200
   },
   {
     "id": "(O)190",
@@ -349,7 +668,20 @@
       "Crops",
       "Farming",
       "Spring"
-    ]
+    ],
+    "category": "crop",
+    "price": 175
+  },
+  {
+    "id": "(O)474",
+    "nameEn": "Cauliflower Seeds",
+    "namePt": "Sementes de Couve-flor",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)78",
@@ -359,7 +691,9 @@
       "Hoes",
       "Mining",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)445",
@@ -369,7 +703,9 @@
       "Preserves Jar",
       "Sturgeon",
       "roe"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)281",
@@ -378,13 +714,17 @@
     "sources": [
       "Fall",
       "Foraging"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(BC)114",
     "nameEn": "Charcoal Kiln",
     "namePt": "Carvoaria",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)424",
@@ -393,7 +733,9 @@
     "sources": [
       "Cheese Press",
       "Desert Trader"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)197",
@@ -401,13 +743,17 @@
     "namePt": "Couve-flor com queijo",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 300
   },
   {
     "id": "(BC)16",
     "nameEn": "Cheese Press",
     "namePt": "Prensa de queijo",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)638",
@@ -417,7 +763,9 @@
       "Cherry Tree",
       "Spring",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)220",
@@ -425,7 +773,9 @@
     "namePt": "Bolo de chocolate",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 200
   },
   {
     "id": "(O)727",
@@ -433,13 +783,21 @@
     "namePt": "Sopa de peixe",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 135
   },
   {
     "id": "(O)702",
     "nameEn": "Chub",
     "namePt": "Esquálio",
-    "sources": []
+    "sources": [
+      "Cindersap Forest",
+      "Fishing",
+      "The Mountain"
+    ],
+    "category": "fish",
+    "price": 50
   },
   {
     "id": "(O)848",
@@ -447,7 +805,9 @@
     "namePt": "Fragmento de Brasa",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)372",
@@ -457,7 +817,9 @@
       "Crab Pot",
       "Foraging",
       "The Beach"
-    ]
+    ],
+    "category": "fish",
+    "price": 50
   },
   {
     "id": "(O)330",
@@ -465,7 +827,9 @@
     "namePt": "Argila",
     "sources": [
       "Hoes"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)428",
@@ -478,7 +842,9 @@
       "Recycling Machine",
       "Skull Cavern",
       "Soggy Newspaper"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)382",
@@ -486,7 +852,9 @@
     "namePt": "Carvão",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)718",
@@ -496,7 +864,9 @@
       "Crab Pot",
       "Foraging",
       "The Beach"
-    ]
+    ],
+    "category": "fish",
+    "price": 50
   },
   {
     "id": "(O)88",
@@ -509,7 +879,9 @@
       "Palm Tree",
       "The Desert",
       "the Desert"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)395",
@@ -518,7 +890,23 @@
     "sources": [
       "Keg",
       "The Stardrop Saloon"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)433",
+    "nameEn": "Coffee Bean",
+    "namePt": "Grão de café",
+    "sources": [
+      "Dust Sprite",
+      "Farming",
+      "Spring",
+      "Summer",
+      "Traveling Cart"
+    ],
+    "category": "crop",
+    "price": 15
   },
   {
     "id": "(O)648",
@@ -526,7 +914,9 @@
     "namePt": "Salada de repolho",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 345
   },
   {
     "id": "(O)SkillBook_4",
@@ -535,7 +925,9 @@
     "sources": [
       "Books",
       "Bookseller"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)404",
@@ -549,7 +941,9 @@
       "Spring",
       "Tapper",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)201",
@@ -557,7 +951,9 @@
     "namePt": "Café da manhã completo",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 350
   },
   {
     "id": "(O)223",
@@ -565,13 +961,17 @@
     "namePt": "Biscoitos",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 140
   },
   {
     "id": "(O)926",
     "nameEn": "Cookout Kit",
     "namePt": "Cozinha Portátil",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)334",
@@ -580,13 +980,17 @@
     "sources": [
       "Copper Ore",
       "Furnace"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)378",
     "nameEn": "Copper Ore",
     "namePt": "Minério de cobre",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)393",
@@ -595,7 +999,9 @@
     "sources": [
       "Foraging",
       "The Beach"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)270",
@@ -604,8 +1010,22 @@
     "sources": [
       "Crops",
       "Fall",
+      "Farming",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 50
+  },
+  {
+    "id": "(O)487",
+    "nameEn": "Corn Seeds",
+    "namePt": "Sementes de milho",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)717",
@@ -616,7 +1036,9 @@
       "Lava Crab",
       "Rock Crab",
       "The Mines"
-    ]
+    ],
+    "category": "fish",
+    "price": 100
   },
   {
     "id": "(O)732",
@@ -624,13 +1046,28 @@
     "namePt": "Bolinhos de caranguejo",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 275
   },
   {
     "id": "(O)710",
     "nameEn": "Crab Pot",
     "namePt": "Covo",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)282",
+    "nameEn": "Cranberries",
+    "namePt": "Oxicoco",
+    "sources": [
+      "Fall",
+      "Farming"
+    ],
+    "category": "crop",
+    "price": 75
   },
   {
     "id": "(O)612",
@@ -638,7 +1075,9 @@
     "namePt": "Doce de oxicoco",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 175
   },
   {
     "id": "(O)238",
@@ -646,7 +1085,20 @@
     "namePt": "Molho de oxicoco",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 120
+  },
+  {
+    "id": "(O)493",
+    "nameEn": "Cranberry Seeds",
+    "namePt": "Sementes de oxicoco",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)716",
@@ -654,7 +1106,21 @@
     "namePt": "Lagostim",
     "sources": [
       "Crab Pot"
-    ]
+    ],
+    "category": "fish",
+    "price": 75
+  },
+  {
+    "id": "(O)159",
+    "nameEn": "Crimsonfish",
+    "namePt": "Peixe-carmim",
+    "sources": [
+      "Fishing",
+      "Summer",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 1500
   },
   {
     "id": "(O)214",
@@ -662,7 +1128,9 @@
     "namePt": "Achigã Crocante",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 150
   },
   {
     "id": "(O)418",
@@ -671,7 +1139,9 @@
     "sources": [
       "Foraging",
       "Winter"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)414",
@@ -682,13 +1152,17 @@
       "Foraging",
       "The Mines",
       "Winter"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(BC)21",
     "nameEn": "Crystalarium",
     "namePt": "Cristalário",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)18",
@@ -699,7 +1173,9 @@
       "Foraging",
       "Pierre",
       "Spring"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)22",
@@ -710,7 +1186,17 @@
       "Foraging",
       "Pierre",
       "Spring"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)466",
+    "nameEn": "Deluxe Speed-Gro",
+    "namePt": null,
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)72",
@@ -719,7 +1205,9 @@
     "sources": [
       "Minerals",
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)107",
@@ -727,7 +1215,9 @@
     "namePt": "Ovo de Dinossauro",
     "sources": [
       "Artifacts"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)807",
@@ -735,7 +1225,9 @@
     "namePt": "Maionese de Dinossauro",
     "sources": [
       "Mayonnaise Machine"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)242",
@@ -743,7 +1235,21 @@
     "namePt": "Prato do mar",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 220
+  },
+  {
+    "id": "(O)704",
+    "nameEn": "Dorado",
+    "namePt": "Dourado",
+    "sources": [
+      "Cindersap Forest",
+      "Fishing",
+      "Summer"
+    ],
+    "category": "fish",
+    "price": 100
   },
   {
     "id": "(O)852",
@@ -753,13 +1259,17 @@
       "Foraging",
       "Monsters",
       "Volcano Dungeon"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)687",
     "nameEn": "Dressed Spinner",
     "namePt": "Isca artificial",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)169",
@@ -767,13 +1277,17 @@
     "namePt": "Madeira Flutuante",
     "sources": [
       "Trash"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)463",
     "nameEn": "Drum Block",
     "namePt": "Bloco de bateria",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)442",
@@ -781,7 +1295,9 @@
     "namePt": "Ovo de pata",
     "sources": [
       "Duck"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)444",
@@ -789,7 +1305,9 @@
     "namePt": "Pena de pato",
     "sources": [
       "Duck"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)307",
@@ -797,7 +1315,9 @@
     "namePt": "Maionese de Ovo de Pata",
     "sources": [
       "Mayonnaise Machine"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)122",
@@ -805,37 +1325,49 @@
     "namePt": "Dispositivo de anão",
     "sources": [
       "Artifacts"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)96",
     "nameEn": "Dwarf Scroll I",
     "namePt": "Pergaminho dos anões",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)97",
     "nameEn": "Dwarf Scroll II",
     "namePt": "Pergaminho dos anões II",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)98",
     "nameEn": "Dwarf Scroll III",
     "namePt": "Pergaminho dos anões III",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)99",
     "nameEn": "Dwarf Scroll IV",
     "namePt": "Pergaminho dos anões IV",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)121",
     "nameEn": "Dwarvish Helm",
     "namePt": "Elmo anão",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)Book_Bombs",
@@ -843,7 +1375,9 @@
     "namePt": "Manual de Segurança dos Anões",
     "sources": [
       "Books"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)86",
@@ -855,7 +1389,9 @@
       "Minerals",
       "Omni Geode",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)148",
@@ -863,8 +1399,20 @@
     "namePt": "Enguia",
     "sources": [
       "Fall",
-      "Spring"
-    ]
+      "Fishing",
+      "Spring",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 85
+  },
+  {
+    "id": "(O)176",
+    "nameEn": "Egg",
+    "namePt": "Ovo",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)272",
@@ -872,8 +1420,11 @@
     "namePt": "Berinjela",
     "sources": [
       "Crops",
-      "Fall"
-    ]
+      "Fall",
+      "Farming"
+    ],
+    "category": "crop",
+    "price": 60
   },
   {
     "id": "(O)231",
@@ -881,7 +1432,20 @@
     "namePt": "Parmesão com berinjela",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 200
+  },
+  {
+    "id": "(O)488",
+    "nameEn": "Eggplant Seeds",
+    "namePt": "Sementes de berinjela",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)60",
@@ -889,13 +1453,17 @@
     "namePt": "Esmeralda",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)349",
     "nameEn": "Energy Tonic",
     "namePt": null,
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)729",
@@ -903,13 +1471,17 @@
     "namePt": "Escargô",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 125
   },
   {
     "id": "(O)441",
     "nameEn": "Explosive Ammo",
     "namePt": "Munição explosiva",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)FairyBox",
@@ -917,27 +1489,47 @@
     "namePt": "Caixa de Fada",
     "sources": [
       "Trinkets"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)872",
     "nameEn": "Fairy Dust",
     "namePt": "Pó de Fada",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)595",
     "nameEn": "Fairy Rose",
     "namePt": "Rosa-de-fada",
     "sources": [
+      "Fall",
       "Farming"
-    ]
+    ],
+    "category": "crop",
+    "price": 290
+  },
+  {
+    "id": "(O)425",
+    "nameEn": "Fairy Seeds",
+    "namePt": "Sementes de fada",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)497",
     "nameEn": "Fall Seeds",
     "namePt": "Sementes de outono",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)240",
@@ -945,7 +1537,9 @@
     "namePt": "Almoço de fazendeiro",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 150
   },
   {
     "id": "(O)259",
@@ -957,7 +1551,9 @@
       "Secret Woods",
       "Skull Cavern",
       "Summer"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)649",
@@ -965,7 +1561,9 @@
     "namePt": "Risoto de samambaia",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 350
   },
   {
     "id": "(O)403",
@@ -973,7 +1571,9 @@
     "namePt": "Lanchinho",
     "sources": [
       "Crafting"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)82",
@@ -984,7 +1584,9 @@
       "Minerals",
       "Omni Geode",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)728",
@@ -992,7 +1594,9 @@
     "namePt": "Guisado de peixe",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 175
   },
   {
     "id": "(O)213",
@@ -1000,21 +1604,31 @@
     "namePt": "Taco de peixe",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 500
   },
   {
     "id": "(O)267",
     "nameEn": "Flounder",
     "namePt": "Linguado",
     "sources": [
-      "Fishing"
-    ]
+      "Fishing",
+      "Ginger Island",
+      "Spring",
+      "Summer",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 100
   },
   {
     "id": "(O)464",
     "nameEn": "Flute Block",
     "namePt": "Bloco de flauta",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)202",
@@ -1022,7 +1636,9 @@
     "namePt": "Lula frita",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 150
   },
   {
     "id": "(O)225",
@@ -1030,7 +1646,9 @@
     "namePt": "Enguia frita",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 120
   },
   {
     "id": "(O)194",
@@ -1038,7 +1656,9 @@
     "namePt": "Ovo frito",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 35
   },
   {
     "id": "(O)205",
@@ -1046,7 +1666,9 @@
     "namePt": "Cogumelo frito",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 200
   },
   {
     "id": "(O)FrogEgg",
@@ -1055,7 +1677,9 @@
     "sources": [
       "Monsters",
       "Trinkets"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)536",
@@ -1063,7 +1687,9 @@
     "namePt": "Geodo congelado",
     "sources": [
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)84",
@@ -1075,7 +1701,9 @@
       "Minerals",
       "Omni Geode",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)610",
@@ -1083,13 +1711,17 @@
     "namePt": "Salada de frutas",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 450
   },
   {
     "id": "(BC)13",
     "nameEn": "Furnace",
     "namePt": "Fornalha",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)248",
@@ -1099,16 +1731,31 @@
       "Crops",
       "Farming",
       "Spring"
-    ]
+    ],
+    "category": "crop",
+    "price": 60
+  },
+  {
+    "id": "(O)476",
+    "nameEn": "Garlic Seeds",
+    "namePt": "Sementes de alho",
+    "sources": [
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)156",
     "nameEn": "Ghostfish",
     "namePt": "Peixe-fantasma",
     "sources": [
+      "Fishing",
       "Ghost",
       "The Mines"
-    ]
+    ],
+    "category": "fish",
+    "price": 45
   },
   {
     "id": "(O)829",
@@ -1117,7 +1764,9 @@
     "sources": [
       "Foraging",
       "Ginger Island"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)903",
@@ -1125,7 +1774,32 @@
     "namePt": "Ginger Ale",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 200
+  },
+  {
+    "id": "(O)775",
+    "nameEn": "Glacierfish",
+    "namePt": "Peixe-gelo",
+    "sources": [
+      "Cindersap Forest",
+      "Fishing",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 1000
+  },
+  {
+    "id": "(O)902",
+    "nameEn": "Glacierfish Jr.",
+    "namePt": "Peixe-Gelo Jr.",
+    "sources": [
+      "Cindersap Forest",
+      "Fishing"
+    ],
+    "category": "fish",
+    "price": 1000
   },
   {
     "id": "(O)208",
@@ -1133,13 +1807,17 @@
     "namePt": "Inhames com cobertura",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 200
   },
   {
     "id": "(O)517",
     "nameEn": "Glow Ring",
     "namePt": "Anel brilhante",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)426",
@@ -1147,7 +1825,9 @@
     "namePt": "Queijo de cabra",
     "sources": [
       "Cheese Press"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)436",
@@ -1155,7 +1835,20 @@
     "namePt": "Leite de cabra",
     "sources": [
       "Goat"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)Goby",
+    "nameEn": "Goby",
+    "namePt": "Gobi",
+    "sources": [
+      "Cindersap Forest",
+      "Fishing"
+    ],
+    "category": "fish",
+    "price": 150
   },
   {
     "id": "(O)336",
@@ -1165,7 +1858,9 @@
       "Crafting",
       "Furnace",
       "Gold Ore"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)384",
@@ -1173,19 +1868,25 @@
     "namePt": "Minério de ouro",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)791",
     "nameEn": "Golden Coconut",
     "namePt": "Coco Dourado",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)373",
     "nameEn": "Golden Pumpkin",
     "namePt": "Abóbora dourada",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)398",
@@ -1196,19 +1897,36 @@
       "Farming",
       "Foraging",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 80
+  },
+  {
+    "id": "(O)301",
+    "nameEn": "Grape Starter",
+    "namePt": "Mudas de uva",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)297",
     "nameEn": "Grass Starter",
     "namePt": "Muda de Grama",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)153",
     "nameEn": "Green Algae",
     "namePt": "Algas Verdes",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)188",
@@ -1216,14 +1934,19 @@
     "namePt": "Vagem",
     "sources": [
       "Crops",
+      "Farming",
       "Spring"
-    ]
+    ],
+    "category": "crop",
+    "price": 40
   },
   {
     "id": "(O)413",
     "nameEn": "Green Slime Egg",
     "namePt": "Ovo de gosma",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)614",
@@ -1231,7 +1954,23 @@
     "namePt": "Chá Verde",
     "sources": [
       "Keg"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)708",
+    "nameEn": "Halibut",
+    "namePt": "Halibute",
+    "sources": [
+      "Fishing",
+      "Spring",
+      "Summer",
+      "The Beach",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 80
   },
   {
     "id": "(O)709",
@@ -1244,7 +1983,9 @@
       "Large Stump",
       "Mahogany Tree",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)210",
@@ -1252,7 +1993,9 @@
     "namePt": "Batata-palha",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 120
   },
   {
     "id": "(O)178",
@@ -1263,7 +2006,9 @@
       "Grass",
       "Marnie's Ranch",
       "Wheat"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)408",
@@ -1272,13 +2017,30 @@
     "sources": [
       "Fall",
       "Foraging"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(BC)104",
     "nameEn": "Heater",
     "namePt": "Aquecedor",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)147",
+    "nameEn": "Herring",
+    "namePt": "Arenque",
+    "sources": [
+      "Fishing",
+      "Spring",
+      "The Beach",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 30
   },
   {
     "id": "(O)283",
@@ -1287,7 +2049,9 @@
     "sources": [
       "Foraging",
       "Winter"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)340",
@@ -1296,7 +2060,9 @@
     "sources": [
       "Bee House",
       "Oasis"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)304",
@@ -1304,8 +2070,22 @@
     "namePt": "Lúpulo",
     "sources": [
       "Crops",
-      "Farming"
-    ]
+      "Farming",
+      "Summer"
+    ],
+    "category": "crop",
+    "price": 25
+  },
+  {
+    "id": "(O)302",
+    "nameEn": "Hops Starter",
+    "namePt": "Mudas de lúpulo",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)260",
@@ -1315,7 +2095,17 @@
       "Crops",
       "Farming",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 40
+  },
+  {
+    "id": "(O)918",
+    "nameEn": "Hyper Speed-Gro",
+    "namePt": "Hiper Solo Foliar",
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)233",
@@ -1325,7 +2115,20 @@
       "Cooking",
       "Ice Cream Stand",
       "Oasis"
-    ]
+    ],
+    "category": "cooking",
+    "price": 120
+  },
+  {
+    "id": "(O)161",
+    "nameEn": "Ice Pip",
+    "namePt": "Chione",
+    "sources": [
+      "Fishing",
+      "The Mines"
+    ],
+    "category": "fish",
+    "price": 500
   },
   {
     "id": "(O)337",
@@ -1333,7 +2136,9 @@
     "namePt": "Barra de irídio",
     "sources": [
       "Furnace"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)386",
@@ -1341,7 +2146,9 @@
     "namePt": "Minério de irídio",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)335",
@@ -1351,13 +2158,17 @@
       "Crafting",
       "Furnace",
       "Iron Ore"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)380",
     "nameEn": "Iron Ore",
     "namePt": "Minério de ferro",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)Book_Defense",
@@ -1365,13 +2176,17 @@
     "namePt": "Jack seja ágil, Jack seja parrudo",
     "sources": [
       "Books"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)746",
     "nameEn": "Jack-O-Lantern",
     "namePt": "Cabeça de abóbora",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)70",
@@ -1379,7 +2194,20 @@
     "namePt": "Jade",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)429",
+    "nameEn": "Jazz Seeds",
+    "namePt": "Sementes de Jasmim-azul",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)344",
@@ -1387,7 +2215,9 @@
     "namePt": null,
     "sources": [
       "Preserves Jar"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)167",
@@ -1399,13 +2229,39 @@
       "JojaMart",
       "Soda Machine",
       "The Stardrop Saloon"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)250",
+    "nameEn": "Kale",
+    "namePt": "Couve",
+    "sources": [
+      "Farming",
+      "Spring"
+    ],
+    "category": "crop",
+    "price": 110
+  },
+  {
+    "id": "(O)477",
+    "nameEn": "Kale Seeds",
+    "namePt": "Sementes de couve",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(BC)12",
     "nameEn": "Keg",
     "namePt": "Barril",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)182",
@@ -1413,7 +2269,9 @@
     "namePt": "Ovo Grande",
     "sources": [
       "Chicken"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)174",
@@ -1421,7 +2279,9 @@
     "namePt": "Ovo Grande",
     "sources": [
       "Chicken"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)438",
@@ -1429,7 +2289,9 @@
     "namePt": "Leite grande de cabra",
     "sources": [
       "Goat"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)186",
@@ -1437,21 +2299,32 @@
     "namePt": "Leite grande",
     "sources": [
       "Cow"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)136",
     "nameEn": "Largemouth Bass",
     "namePt": "Achigã",
-    "sources": []
+    "sources": [
+      "Fishing",
+      "The Mountain"
+    ],
+    "category": "fish",
+    "price": 100
   },
   {
     "id": "(O)162",
     "nameEn": "Lava Eel",
     "namePt": "Enguia de lava",
     "sources": [
-      "Fishing"
-    ]
+      "Fishing",
+      "The Mines",
+      "Volcano Dungeon"
+    ],
+    "category": "fish",
+    "price": 700
   },
   {
     "id": "(O)20",
@@ -1460,7 +2333,32 @@
     "sources": [
       "Foraging",
       "Spring"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)163",
+    "nameEn": "Legend",
+    "namePt": "Lenda",
+    "sources": [
+      "Fishing",
+      "Spring",
+      "The Mountain"
+    ],
+    "category": "fish",
+    "price": 5000
+  },
+  {
+    "id": "(O)900",
+    "nameEn": "Legend II",
+    "namePt": "Lenda II",
+    "sources": [
+      "Fishing",
+      "The Mountain"
+    ],
+    "category": "fish",
+    "price": 5000
   },
   {
     "id": "(O)554",
@@ -1468,7 +2366,9 @@
     "namePt": "Pedra de limão",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)773",
@@ -1476,21 +2376,42 @@
     "namePt": "Elixir da vida",
     "sources": [
       "Crafting"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(BC)9",
     "nameEn": "Lightning Rod",
     "namePt": "Para-raios",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)707",
     "nameEn": "Lingcod",
     "namePt": "Ófis",
     "sources": [
-      "Fishing"
-    ]
+      "Cindersap Forest",
+      "Fishing",
+      "Pelican Town",
+      "The Mountain",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 120
+  },
+  {
+    "id": "(O)837",
+    "nameEn": "Lionfish",
+    "namePt": "Peixe-Leão",
+    "sources": [
+      "Fishing",
+      "Ginger Island"
+    ],
+    "category": "fish",
+    "price": 100
   },
   {
     "id": "(O)715",
@@ -1498,7 +2419,9 @@
     "namePt": "Lagosta",
     "sources": [
       "Crab Pot"
-    ]
+    ],
+    "category": "fish",
+    "price": 120
   },
   {
     "id": "(O)730",
@@ -1506,13 +2429,25 @@
     "namePt": "Bisque de lagosta",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 205
+  },
+  {
+    "id": "(O)204",
+    "nameEn": "Lucky Lunch",
+    "namePt": "Almoço da sorte",
+    "sources": [],
+    "category": "cooking",
+    "price": 250
   },
   {
     "id": "(O)279",
     "nameEn": "Magic Rock Candy",
     "namePt": "Doce-Pedra Mágico",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)851",
@@ -1521,7 +2456,9 @@
     "sources": [
       "Foraging",
       "Volcano Dungeon"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)228",
@@ -1531,7 +2468,9 @@
       "Cooking",
       "The Queen of Sauce",
       "The Stardrop Saloon"
-    ]
+    ],
+    "category": "cooking",
+    "price": 220
   },
   {
     "id": "(O)834",
@@ -1539,7 +2478,9 @@
     "namePt": "Manga",
     "sources": [
       "Mango Tree"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)905",
@@ -1547,7 +2488,9 @@
     "namePt": "Arroz Doce de Manga",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 250
   },
   {
     "id": "(O)731",
@@ -1555,7 +2498,9 @@
     "namePt": "Pão de ácer",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 300
   },
   {
     "id": "(O)724",
@@ -1564,7 +2509,9 @@
     "sources": [
       "Maple Tree",
       "Tapper"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)306",
@@ -1572,7 +2519,9 @@
     "namePt": "Maionese",
     "sources": [
       "Mayonnaise Machine"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)459",
@@ -1580,7 +2529,9 @@
     "namePt": "Hidromel",
     "sources": [
       "Keg"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)254",
@@ -1590,7 +2541,47 @@
       "Crops",
       "Farming",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 250
+  },
+  {
+    "id": "(O)479",
+    "nameEn": "Melon Seeds",
+    "namePt": "Sementes de Melão",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
+  },
+  {
+    "id": "(O)269",
+    "nameEn": "Midnight Carp",
+    "namePt": "Carpa da meia-noite",
+    "sources": [
+      "Cindersap Forest",
+      "Fall",
+      "Fishing",
+      "Ginger Island",
+      "The Mountain",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 150
+  },
+  {
+    "id": "(O)798",
+    "nameEn": "Midnight Squid",
+    "namePt": "Lula da Meia-noite",
+    "sources": [
+      "Fishing",
+      "Night Market",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 100
   },
   {
     "id": "(O)184",
@@ -1598,7 +2589,9 @@
     "namePt": "Leite",
     "sources": [
       "Cow"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)243",
@@ -1606,7 +2599,9 @@
     "namePt": "Refeição de mineiro",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 200
   },
   {
     "id": "(O)SkillBook_3",
@@ -1614,7 +2609,9 @@
     "namePt": "Periódico Mensal de Mineração",
     "sources": [
       "Books"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)Book_Void",
@@ -1623,7 +2620,9 @@
     "sources": [
       "Bookseller",
       "Monsters"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)879",
@@ -1632,7 +2631,9 @@
     "sources": [
       "Bookseller",
       "Crafting"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)257",
@@ -1644,13 +2645,44 @@
       "Secret Woods",
       "Spring",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)Moss",
+    "nameEn": "Moss",
+    "namePt": "Musgo",
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)MossSoup",
+    "nameEn": "Moss Soup",
+    "namePt": "Sopa de Musgo",
+    "sources": [],
+    "category": "cooking",
+    "price": 80
+  },
+  {
+    "id": "(O)899",
+    "nameEn": "Ms. Angler",
+    "namePt": "Srta. Tamboril",
+    "sources": [
+      "Fishing",
+      "JojaMart"
+    ],
+    "category": "fish",
+    "price": 900
   },
   {
     "id": "(O)351",
     "nameEn": "Muscle Remedy",
     "namePt": null,
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)719",
@@ -1660,7 +2692,20 @@
       "Crab Pot",
       "Foraging",
       "The Beach"
-    ]
+    ],
+    "category": "fish",
+    "price": 30
+  },
+  {
+    "id": "(O)682",
+    "nameEn": "Mutant Carp",
+    "namePt": "Carpa mutante",
+    "sources": [
+      "Fishing",
+      "The Sewers"
+    ],
+    "category": "fish",
+    "price": 1000
   },
   {
     "id": "(O)392",
@@ -1673,7 +2718,9 @@
       "Nautilus Fossil",
       "The Beach",
       "Winter"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)725",
@@ -1683,7 +2730,9 @@
       "Haunted Skull",
       "Oak Tree",
       "Tapper"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)575",
@@ -1692,15 +2741,22 @@
     "sources": [
       "Magma Geode",
       "Omni Geode"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)149",
     "nameEn": "Octopus",
     "namePt": "Polvo",
     "sources": [
-      "Fishing"
-    ]
+      "Fishing",
+      "Ginger Island",
+      "Summer",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 150
   },
   {
     "id": "(O)247",
@@ -1708,13 +2764,17 @@
     "namePt": "Óleo",
     "sources": [
       "Oil Maker"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)772",
     "nameEn": "Oil of Garlic",
     "namePt": "Óleo de alho",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)195",
@@ -1722,7 +2782,9 @@
     "namePt": "Omelete",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 125
   },
   {
     "id": "(O)749",
@@ -1730,7 +2792,9 @@
     "namePt": "Omnigeodo",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)635",
@@ -1741,7 +2805,9 @@
       "Orange Tree",
       "Summer",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)289",
@@ -1749,7 +2815,9 @@
     "namePt": "Ovo de Avestruz",
     "sources": [
       "Ostrich"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)723",
@@ -1759,7 +2827,9 @@
       "Crab Pot",
       "Foraging",
       "The Beach"
-    ]
+    ],
+    "category": "fish",
+    "price": 40
   },
   {
     "id": "(O)303",
@@ -1767,7 +2837,9 @@
     "namePt": "Pale Ale",
     "sources": [
       "Keg"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)457",
@@ -1775,7 +2847,9 @@
     "namePt": "Caldo pálido",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 150
   },
   {
     "id": "(O)211",
@@ -1783,7 +2857,9 @@
     "namePt": "Panquecas",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 80
   },
   {
     "id": "(O)ParrotEgg",
@@ -1792,7 +2868,9 @@
     "sources": [
       "Trinkets",
       "monsters"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)24",
@@ -1802,7 +2880,20 @@
       "Crops",
       "Farming",
       "Spring"
-    ]
+    ],
+    "category": "crop",
+    "price": 35
+  },
+  {
+    "id": "(O)472",
+    "nameEn": "Parsnip Seeds",
+    "namePt": "Sementes de chirívia",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)199",
@@ -1810,7 +2901,9 @@
     "namePt": "Sopa de chirívia",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 120
   },
   {
     "id": "(O)636",
@@ -1820,13 +2913,17 @@
       "Peach Tree",
       "Summer",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)797",
     "nameEn": "Pearl",
     "namePt": "Pérola",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)215",
@@ -1834,7 +2931,34 @@
     "namePt": "Enroladinhos de pimenta",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 200
+  },
+  {
+    "id": "(O)482",
+    "nameEn": "Pepper Seeds",
+    "namePt": "Sementes de pimenta",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
+  },
+  {
+    "id": "(O)141",
+    "nameEn": "Perch",
+    "namePt": "Perca",
+    "sources": [
+      "Cindersap Forest",
+      "Fishing",
+      "Pelican Town",
+      "The Mountain",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 55
   },
   {
     "id": "(O)722",
@@ -1842,13 +2966,31 @@
     "namePt": "Caramujo",
     "sources": [
       "Crab Pot"
-    ]
+    ],
+    "category": "fish",
+    "price": 20
   },
   {
     "id": "(O)342",
     "nameEn": "Pickles",
     "namePt": "Geléias e Picles",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)144",
+    "nameEn": "Pike",
+    "namePt": "Lúcio",
+    "sources": [
+      "Cindersap Forest",
+      "Fishing",
+      "Pelican Town",
+      "Summer",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 100
   },
   {
     "id": "(O)873",
@@ -1856,7 +2998,9 @@
     "namePt": "Piña Colada",
     "sources": [
       "Ginger Island"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)726",
@@ -1865,7 +3009,33 @@
     "sources": [
       "Pine Tree",
       "Tapper"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)832",
+    "nameEn": "Pineapple",
+    "namePt": "Abacaxi",
+    "sources": [
+      "Fall",
+      "Farming",
+      "Spring",
+      "Summer",
+      "Winter"
+    ],
+    "category": "crop",
+    "price": 300
+  },
+  {
+    "id": "(O)833",
+    "nameEn": "Pineapple Seeds",
+    "namePt": "Sementes de Abacaxi",
+    "sources": [
+      "Island Trader"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)221",
@@ -1873,7 +3043,9 @@
     "namePt": "Bolo rosa",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 480
   },
   {
     "id": "(O)206",
@@ -1882,7 +3054,9 @@
     "sources": [
       "Cooking",
       "The Stardrop Saloon"
-    ]
+    ],
+    "category": "cooking",
+    "price": 300
   },
   {
     "id": "(O)604",
@@ -1890,7 +3064,9 @@
     "namePt": "Pudim de ameixa",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 260
   },
   {
     "id": "(O)906",
@@ -1898,7 +3074,9 @@
     "namePt": "Poi",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 400
   },
   {
     "id": "(O)637",
@@ -1908,7 +3086,9 @@
       "Fall",
       "Pomegranate Tree",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)376",
@@ -1918,7 +3098,20 @@
       "Crops",
       "Farming",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 140
+  },
+  {
+    "id": "(O)453",
+    "nameEn": "Poppy Seeds",
+    "namePt": "Sementes de papoula",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)651",
@@ -1926,7 +3119,9 @@
     "namePt": "Bolinho de papoula",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 250
   },
   {
     "id": "(O)192",
@@ -1934,14 +3129,49 @@
     "namePt": "Batata",
     "sources": [
       "Crops",
+      "Farming",
       "Spring"
-    ]
+    ],
+    "category": "crop",
+    "price": 80
+  },
+  {
+    "id": "(O)475",
+    "nameEn": "Potato Seeds",
+    "namePt": "Sementes de batata",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
+  },
+  {
+    "id": "(O)Powdermelon",
+    "nameEn": "Powdermelon",
+    "namePt": "Melão-Poeiro",
+    "sources": [
+      "Farming",
+      "Winter"
+    ],
+    "category": "crop",
+    "price": 60
+  },
+  {
+    "id": "(O)PowdermelonSeeds",
+    "nameEn": "Powdermelon Seeds",
+    "namePt": "Sementes de Melão-Poeiro",
+    "sources": [],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(BC)15",
     "nameEn": "Preserves Jar",
     "namePt": "Jarra de conserva",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)Book_PriceCatalogue",
@@ -1949,7 +3179,9 @@
     "namePt": "Catálogo de Preço",
     "sources": [
       "Bookseller"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)74",
@@ -1957,7 +3189,9 @@
     "namePt": "Fragmento prismático",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)128",
@@ -1965,8 +3199,13 @@
     "namePt": "Baiacu",
     "sources": [
       "Fish",
-      "Summer"
-    ]
+      "Fishing",
+      "Ginger Island",
+      "Summer",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 200
   },
   {
     "id": "(O)276",
@@ -1976,7 +3215,9 @@
       "Crops",
       "Fall",
       "Farming"
-    ]
+    ],
+    "category": "crop",
+    "price": 320
   },
   {
     "id": "(O)608",
@@ -1984,7 +3225,20 @@
     "namePt": "Torta de abóbora",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 385
+  },
+  {
+    "id": "(O)490",
+    "nameEn": "Pumpkin Seeds",
+    "namePt": "Sementes de abóbora",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)236",
@@ -1992,7 +3246,9 @@
     "namePt": "Sopa de abóbora",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 300
   },
   {
     "id": "(O)422",
@@ -2004,31 +3260,41 @@
       "Foraging",
       "The Cave",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)889",
     "nameEn": "Qi Fruit",
     "namePt": "Fruta Qi",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)917",
     "nameEn": "Qi Seasoning",
     "namePt": "Tempero Qi",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)369",
     "nameEn": "Quality Fertilizer",
     "namePt": "Fertilizante de qualidade",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)621",
     "nameEn": "Quality Sprinkler",
     "namePt": "Aspersor de qualidade",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)80",
@@ -2039,7 +3305,9 @@
       "Minerals",
       "Mining",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)446",
@@ -2050,7 +3318,9 @@
       "Rabbit",
       "Serpent",
       "Skull Cavern"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)910",
@@ -2058,7 +3328,20 @@
     "namePt": "Barra Radioativa",
     "sources": [
       "Furnace"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)901",
+    "nameEn": "Radioactive Carp",
+    "namePt": "Carpa Radioativa",
+    "sources": [
+      "Fishing",
+      "The Sewers"
+    ],
+    "category": "fish",
+    "price": 1000
   },
   {
     "id": "(O)909",
@@ -2066,19 +3349,47 @@
     "namePt": "Minério Radioativo",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)264",
     "nameEn": "Radish",
     "namePt": "Rabanete",
-    "sources": []
+    "sources": [
+      "Farming",
+      "Summer"
+    ],
+    "category": "crop",
+    "price": 90
+  },
+  {
+    "id": "(O)609",
+    "nameEn": "Radish Salad",
+    "namePt": "Salada de rabanete",
+    "sources": [],
+    "category": "cooking",
+    "price": 300
+  },
+  {
+    "id": "(O)484",
+    "nameEn": "Radish Seeds",
+    "namePt": "Sementes de rabanete",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)681",
     "nameEn": "Rain Totem",
     "namePt": "Totem de chuva",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)394",
@@ -2087,7 +3398,23 @@
     "sources": [
       "Foraging",
       "The Beach"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)138",
+    "nameEn": "Rainbow Trout",
+    "namePt": "Truta arco-íris",
+    "sources": [
+      "Cindersap Forest",
+      "Fishing",
+      "Pelican Town",
+      "Summer",
+      "The Mountain"
+    ],
+    "category": "fish",
+    "price": 65
   },
   {
     "id": "(O)Raisins",
@@ -2095,13 +3422,27 @@
     "namePt": "Passas",
     "sources": [
       "Dehydrator"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)347",
+    "nameEn": "Rare Seed",
+    "namePt": "Semente rara",
+    "sources": [
+      "Traveling Cart"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(BC)20",
     "nameEn": "Recycling Machine",
     "namePt": "Máquina de reciclagem",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)266",
@@ -2109,6 +3450,7 @@
     "namePt": "Repolho roxo",
     "sources": [
       "Crops",
+      "Farming",
       "Mummy",
       "Pierre's General Store",
       "Red Cabbage Seeds",
@@ -2116,7 +3458,32 @@
       "Slimes",
       "Summer",
       "Traveling Cart"
-    ]
+    ],
+    "category": "crop",
+    "price": 260
+  },
+  {
+    "id": "(O)485",
+    "nameEn": "Red Cabbage Seeds",
+    "namePt": "Sementes de repolho vermelho",
+    "sources": [
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
+  },
+  {
+    "id": "(O)146",
+    "nameEn": "Red Mullet",
+    "namePt": "Salmonete",
+    "sources": [
+      "Fishing",
+      "Summer",
+      "The Beach",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 75
   },
   {
     "id": "(O)420",
@@ -2132,7 +3499,9 @@
       "Tapper",
       "The Cave",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)230",
@@ -2140,7 +3509,9 @@
     "namePt": "Prato vermelho",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 400
   },
   {
     "id": "(O)150",
@@ -2148,8 +3519,12 @@
     "namePt": "Cioba",
     "sources": [
       "Fall",
-      "Summer"
-    ]
+      "Fishing",
+      "Summer",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 50
   },
   {
     "id": "(O)338",
@@ -2157,7 +3532,20 @@
     "namePt": "Quartzo refinado",
     "sources": [
       "Furnace"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)252",
+    "nameEn": "Rhubarb",
+    "namePt": "Ruibarbo",
+    "sources": [
+      "Farming",
+      "Spring"
+    ],
+    "category": "crop",
+    "price": 220
   },
   {
     "id": "(O)222",
@@ -2165,13 +3553,27 @@
     "namePt": "Torta de ruibarbo",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 400
+  },
+  {
+    "id": "(O)478",
+    "nameEn": "Rhubarb Seeds",
+    "namePt": "Sementes de ruibarbo",
+    "sources": [
+      "Oasis"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)423",
     "nameEn": "Rice",
     "namePt": "Arroz",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)232",
@@ -2179,7 +3581,19 @@
     "namePt": "Pudim de arroz",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 260
+  },
+  {
+    "id": "(O)273",
+    "nameEn": "Rice Shoot",
+    "namePt": "Broto de arroz",
+    "sources": [
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)607",
@@ -2187,13 +3601,17 @@
     "namePt": "Avelãs torradas",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 270
   },
   {
     "id": "(O)812",
     "nameEn": "Roe",
     "namePt": "Ovas",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)244",
@@ -2201,7 +3619,9 @@
     "namePt": "Prato de raízes",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 100
   },
   {
     "id": "(O)64",
@@ -2209,7 +3629,9 @@
     "namePt": "Rubi",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)196",
@@ -2218,7 +3640,22 @@
     "sources": [
       "Cooking",
       "The Stardrop Saloon"
-    ]
+    ],
+    "category": "cooking",
+    "price": 110
+  },
+  {
+    "id": "(O)139",
+    "nameEn": "Salmon",
+    "namePt": "Salmão",
+    "sources": [
+      "Cindersap Forest",
+      "Fall",
+      "Fishing",
+      "Pelican Town"
+    ],
+    "category": "fish",
+    "price": 75
   },
   {
     "id": "(O)212",
@@ -2226,7 +3663,9 @@
     "namePt": "Jantar de salmão",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 300
   },
   {
     "id": "(O)296",
@@ -2235,7 +3674,9 @@
     "sources": [
       "Foraging",
       "Spring"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)164",
@@ -2244,13 +3685,17 @@
     "sources": [
       "Fishing",
       "The Desert"
-    ]
+    ],
+    "category": "fish",
+    "price": 75
   },
   {
     "id": "(O)92",
     "nameEn": "Sap",
     "namePt": "Seiva",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)131",
@@ -2258,9 +3703,13 @@
     "namePt": "Sardinha",
     "sources": [
       "Fall",
+      "Fishing",
       "Spring",
+      "The Beach",
       "Winter"
-    ]
+    ],
+    "category": "fish",
+    "price": 40
   },
   {
     "id": "(O)227",
@@ -2268,15 +3717,33 @@
     "namePt": "Sashimi",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 75
+  },
+  {
+    "id": "(O)165",
+    "nameEn": "Scorpion Carp",
+    "namePt": "Carpa escorpiônica",
+    "sources": [
+      "Fishing",
+      "The Desert"
+    ],
+    "category": "fish",
+    "price": 150
   },
   {
     "id": "(O)154",
     "nameEn": "Sea Cucumber",
     "namePt": "Pepino-do-mar",
     "sources": [
-      "Fishing"
-    ]
+      "Fall",
+      "Fishing",
+      "The Beach",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 75
   },
   {
     "id": "(O)397",
@@ -2286,7 +3753,9 @@
       "Foraging",
       "The Beach",
       "wood"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)265",
@@ -2294,7 +3763,9 @@
     "namePt": "Pudim de espuma do mar",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 300
   },
   {
     "id": "(O)152",
@@ -2303,29 +3774,40 @@
     "sources": [
       "Fish",
       "Fishing"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)79",
     "nameEn": "Secret Note",
     "namePt": "Recados Secretos",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(BC)25",
     "nameEn": "Seed Maker",
     "namePt": "Gerador de sementes",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)706",
     "nameEn": "Shad",
     "namePt": "Alocine",
     "sources": [
+      "Cindersap Forest",
       "Fall",
+      "Fishing",
+      "Pelican Town",
       "Spring",
       "Summer"
-    ]
+    ],
+    "category": "fish",
+    "price": 60
   },
   {
     "id": "(O)720",
@@ -2333,7 +3815,17 @@
     "namePt": "Camarão",
     "sources": [
       "Crab Pot"
-    ]
+    ],
+    "category": "fish",
+    "price": 60
+  },
+  {
+    "id": "(O)733",
+    "nameEn": "Shrimp Cocktail",
+    "namePt": "Coquetel de Camarão",
+    "sources": [],
+    "category": "cooking",
+    "price": 160
   },
   {
     "id": "(O)766",
@@ -2343,13 +3835,42 @@
       "Krobus",
       "Slime Ball",
       "Slimes"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)796",
+    "nameEn": "Slimejack",
+    "namePt": "Salmão mutante",
+    "sources": [
+      "Fishing",
+      "Mutant Bug Lair"
+    ],
+    "category": "fish",
+    "price": 100
   },
   {
     "id": "(O)518",
     "nameEn": "Small Magnet Ring",
     "namePt": "Anel de Ímã Pequeno",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)137",
+    "nameEn": "Smallmouth Bass",
+    "namePt": "Achigã-pequeno",
+    "sources": [
+      "Cindersap Forest",
+      "Fall",
+      "Fishing",
+      "Pelican Town",
+      "Spring"
+    ],
+    "category": "fish",
+    "price": 50
   },
   {
     "id": "(O)721",
@@ -2357,7 +3878,9 @@
     "namePt": "Lesma",
     "sources": [
       "Crab Pot"
-    ]
+    ],
+    "category": "fish",
+    "price": 65
   },
   {
     "id": "(O)416",
@@ -2368,7 +3891,9 @@
       "Foraging",
       "Hoes",
       "Winter"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)768",
@@ -2386,7 +3911,20 @@
       "Squid Kid",
       "Sunfish",
       "The Mines"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)898",
+    "nameEn": "Son of Crimsonfish",
+    "namePt": "Filho do Peixe-Carmim",
+    "sources": [
+      "Fishing",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 1500
   },
   {
     "id": "(O)224",
@@ -2395,13 +3933,28 @@
     "sources": [
       "Cooking",
       "The Stardrop Saloon"
-    ]
+    ],
+    "category": "cooking",
+    "price": 120
+  },
+  {
+    "id": "(O)455",
+    "nameEn": "Spangle Seeds",
+    "namePt": "Sementes de Miçanga",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)465",
     "nameEn": "Speed-Gro",
     "namePt": "Solo Foliar",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)396",
@@ -2411,7 +3964,9 @@
       "Foraging",
       "Summer",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)226",
@@ -2419,7 +3974,21 @@
     "namePt": "Enguia picante",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 175
+  },
+  {
+    "id": "(O)799",
+    "nameEn": "Spook Fish",
+    "namePt": "Peixe Assustador",
+    "sources": [
+      "Fishing",
+      "Night Market",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 220
   },
   {
     "id": "(O)399",
@@ -2428,21 +3997,29 @@
     "sources": [
       "Foraging",
       "Spring"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)495",
     "nameEn": "Spring Seeds",
     "namePt": "Sementes de primavera",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)151",
     "nameEn": "Squid",
     "namePt": "Lula",
     "sources": [
-      "Fishing"
-    ]
+      "Fishing",
+      "The Beach",
+      "Winter"
+    ],
+    "category": "fish",
+    "price": 80
   },
   {
     "id": "(O)814",
@@ -2451,7 +4028,17 @@
     "sources": [
       "Fish Pond",
       "Squid Kid"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)921",
+    "nameEn": "Squid Ink Ravioli",
+    "namePt": "Ravioli de Tinta de Lula",
+    "sources": [],
+    "category": "cooking",
+    "price": 150
   },
   {
     "id": "(O)SkillBook_0",
@@ -2459,7 +4046,41 @@
     "namePt": "Almanaque do Vale do Orvalho",
     "sources": [
       "Bookseller"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)268",
+    "nameEn": "Starfruit",
+    "namePt": "Carambola",
+    "sources": [
+      "Farming",
+      "Summer"
+    ],
+    "category": "crop",
+    "price": 750
+  },
+  {
+    "id": "(O)486",
+    "nameEn": "Starfruit Seeds",
+    "namePt": "Sementes de carambola",
+    "sources": [
+      "Oasis"
+    ],
+    "category": "seed",
+    "price": null
+  },
+  {
+    "id": "(O)836",
+    "nameEn": "Stingray",
+    "namePt": "Arraia",
+    "sources": [
+      "Fishing",
+      "Ginger Island"
+    ],
+    "category": "fish",
+    "price": 180
   },
   {
     "id": "(O)606",
@@ -2467,7 +4088,9 @@
     "namePt": "Refogado",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 335
   },
   {
     "id": "(O)390",
@@ -2476,7 +4099,20 @@
     "sources": [
       "Carpenter's Shop",
       "Pickaxes"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)158",
+    "nameEn": "Stonefish",
+    "namePt": "Peixe-pedra",
+    "sources": [
+      "Fishing",
+      "The Mines"
+    ],
+    "category": "fish",
+    "price": 300
   },
   {
     "id": "(O)203",
@@ -2484,7 +4120,9 @@
     "namePt": "Pão estranho",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 225
   },
   {
     "id": "(O)126",
@@ -2492,7 +4130,9 @@
     "namePt": "Boneco estranho (verde)",
     "sources": [
       "Artifacts"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)400",
@@ -2501,7 +4141,19 @@
     "sources": [
       "Farming",
       "Spring"
-    ]
+    ],
+    "category": "crop",
+    "price": 120
+  },
+  {
+    "id": "(O)745",
+    "nameEn": "Strawberry Seeds",
+    "namePt": "Sementes de morango",
+    "sources": [
+      "Egg Festival"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)239",
@@ -2509,7 +4161,9 @@
     "namePt": "Recheio",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 165
   },
   {
     "id": "(O)698",
@@ -2518,8 +4172,11 @@
     "sources": [
       "Fishing",
       "Summer",
+      "The Mountain",
       "Winter"
-    ]
+    ],
+    "category": "fish",
+    "price": 200
   },
   {
     "id": "(O)245",
@@ -2528,13 +4185,17 @@
     "sources": [
       "Mill",
       "Pierre's General Store"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)496",
     "nameEn": "Summer Seeds",
     "namePt": "Sementes de verão",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)593",
@@ -2543,16 +4204,42 @@
     "sources": [
       "Farming",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 90
+  },
+  {
+    "id": "(O)SummerSquash",
+    "nameEn": "Summer Squash",
+    "namePt": "Abobrinha de Verão",
+    "sources": [
+      "Farming",
+      "Summer"
+    ],
+    "category": "crop",
+    "price": 45
+  },
+  {
+    "id": "(O)SummerSquashSeeds",
+    "nameEn": "Summer Squash Seeds",
+    "namePt": "Sementes de Abobrinha de Verão",
+    "sources": [],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)145",
     "nameEn": "Sunfish",
     "namePt": "Peixe-sol",
     "sources": [
+      "Cindersap Forest",
+      "Fishing",
+      "Pelican Town",
       "Spring",
       "Summer"
-    ]
+    ],
+    "category": "fish",
+    "price": 30
   },
   {
     "id": "(O)421",
@@ -2563,15 +4250,34 @@
       "Fall",
       "Farming",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 80
+  },
+  {
+    "id": "(O)431",
+    "nameEn": "Sunflower Seeds",
+    "namePt": "Sementes de Girassol",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)155",
     "nameEn": "Super Cucumber",
     "namePt": "Superpepino",
     "sources": [
-      "Fishing"
-    ]
+      "Fall",
+      "Fishing",
+      "Ginger Island",
+      "Summer",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 250
   },
   {
     "id": "(O)237",
@@ -2579,7 +4285,9 @@
     "namePt": "Superprato",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 220
   },
   {
     "id": "(O)241",
@@ -2587,13 +4295,20 @@
     "namePt": "Hambúrguer de Sobrevivência",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 180
   },
   {
     "id": "(O)417",
     "nameEn": "Sweet Gem Berry",
     "namePt": "Cereja de Joia Doce",
-    "sources": []
+    "sources": [
+      "Fall",
+      "Farming"
+    ],
+    "category": "crop",
+    "price": 3000
   },
   {
     "id": "(O)402",
@@ -2602,7 +4317,33 @@
     "sources": [
       "Foraging",
       "Summer"
-    ]
+    ],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)830",
+    "nameEn": "Taro Root",
+    "namePt": "Inhame-coco",
+    "sources": [
+      "Fall",
+      "Farming",
+      "Spring",
+      "Summer",
+      "Winter"
+    ],
+    "category": "crop",
+    "price": 100
+  },
+  {
+    "id": "(O)831",
+    "nameEn": "Taro Tuber",
+    "namePt": "Tubérculo de Inhame-coco",
+    "sources": [
+      "Island Trader"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)815",
@@ -2610,13 +4351,17 @@
     "namePt": "Folhas de Chá",
     "sources": [
       "Tea Bush"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)341",
     "nameEn": "Tea Set",
     "namePt": "Conjunto de chá",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)Book_Trash",
@@ -2624,18 +4369,24 @@
     "namePt": "O Bufê do Beco",
     "sources": [
       "Books"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)699",
     "nameEn": "Tiger Trout",
     "namePt": "Salmão híbrido",
     "sources": [
+      "Cindersap Forest",
       "Fall",
       "Fishing",
+      "Pelican Town",
       "Winter",
       "weather"
-    ]
+    ],
+    "category": "fish",
+    "price": 150
   },
   {
     "id": "(O)562",
@@ -2644,7 +4395,9 @@
     "sources": [
       "Magma Geode",
       "Omni Geode"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)701",
@@ -2652,8 +4405,13 @@
     "namePt": "Tilápia",
     "sources": [
       "Fall",
-      "Summer"
-    ]
+      "Fishing",
+      "Ginger Island",
+      "Summer",
+      "The Beach"
+    ],
+    "category": "fish",
+    "price": 75
   },
   {
     "id": "(O)218",
@@ -2661,7 +4419,9 @@
     "namePt": "Sopa Tom Kha",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 250
   },
   {
     "id": "(O)256",
@@ -2669,8 +4429,22 @@
     "namePt": "Tomate",
     "sources": [
       "Crops",
+      "Farming",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 60
+  },
+  {
+    "id": "(O)480",
+    "nameEn": "Tomato Seeds",
+    "namePt": "Sementes de Tomate",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)68",
@@ -2678,13 +4452,17 @@
     "namePt": "Topázio",
     "sources": [
       "Mining"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)93",
     "nameEn": "Torch",
     "namePt": "Tocha",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)229",
@@ -2692,7 +4470,9 @@
     "namePt": "Tortilha",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 50
   },
   {
     "id": "(O)166",
@@ -2704,7 +4484,9 @@
       "Fishing",
       "Secret Notes",
       "SquidFest"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)253",
@@ -2712,7 +4494,9 @@
     "namePt": "Café Expresso Triplo",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 450
   },
   {
     "id": "(O)907",
@@ -2720,7 +4504,9 @@
     "namePt": "Curry Tropical",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 500
   },
   {
     "id": "(O)219",
@@ -2728,7 +4514,9 @@
     "namePt": "Sopa de truta",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 100
   },
   {
     "id": "(O)430",
@@ -2737,7 +4525,9 @@
     "sources": [
       "Pig",
       "Truffle Crab"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)432",
@@ -2746,32 +4536,57 @@
     "sources": [
       "Oil Maker",
       "Truffle"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)591",
     "nameEn": "Tulip",
     "namePt": "Tulipa",
     "sources": [
-      "Farming"
-    ]
+      "Farming",
+      "Spring"
+    ],
+    "category": "crop",
+    "price": 30
+  },
+  {
+    "id": "(O)427",
+    "nameEn": "Tulip Bulb",
+    "namePt": "Bulbo de Tulipa",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)130",
     "nameEn": "Tuna",
     "namePt": "Atum",
     "sources": [
+      "Fishing",
+      "Ginger Island",
       "Summer",
+      "The Beach",
       "Winter"
-    ]
+    ],
+    "category": "fish",
+    "price": 100
   },
   {
     "id": "(O)271",
     "nameEn": "Unmilled Rice",
     "namePt": "Arroz não moído",
     "sources": [
-      "Crops"
-    ]
+      "Crops",
+      "Farming",
+      "Spring"
+    ],
+    "category": "crop",
+    "price": 30
   },
   {
     "id": "(O)200",
@@ -2779,13 +4594,17 @@
     "namePt": "Mexido de legumes",
     "sources": [
       "Cooking"
-    ]
+    ],
+    "category": "cooking",
+    "price": 120
   },
   {
     "id": "(O)419",
     "nameEn": "Vinegar",
     "namePt": "Vinagre",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)305",
@@ -2793,7 +4612,9 @@
     "namePt": "Ovo nulo",
     "sources": [
       "Void Chicken"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)769",
@@ -2809,7 +4630,9 @@
       "Skull Cavern",
       "The Mines",
       "Void Salmon"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)308",
@@ -2817,7 +4640,9 @@
     "namePt": "Maionese nula",
     "sources": [
       "Mayonnaise Machine"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)795",
@@ -2826,47 +4651,65 @@
     "sources": [
       "Fishing",
       "Witch's Swamp"
-    ]
+    ],
+    "category": "fish",
+    "price": 150
   },
   {
     "id": "(O)140",
     "nameEn": "Walleye",
     "namePt": "Picão-verde",
     "sources": [
+      "Cindersap Forest",
       "Fall",
+      "Fishing",
+      "Pelican Town",
       "Rain Totem",
+      "The Mountain",
       "Winter"
-    ]
+    ],
+    "category": "fish",
+    "price": 105
   },
   {
     "id": "(O)690",
     "nameEn": "Warp Totem Beach",
     "namePt": "Totem de teletransporte: Praia",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)261",
     "nameEn": "Warp Totem Desert",
     "namePt": "Totem de Teletransporte: Deserto",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)688",
     "nameEn": "Warp Totem Farm",
     "namePt": "Totem de teletransporte: Fazenda",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)886",
     "nameEn": "Warp Totem Island",
     "namePt": "Totem de Teletransporte: Ilha",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)689",
     "nameEn": "Warp Totem Mountains",
     "namePt": "Totem de teletransporte: Montanhas",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)262",
@@ -2875,20 +4718,38 @@
     "sources": [
       "Crops",
       "Fall",
+      "Farming",
       "Summer"
-    ]
+    ],
+    "category": "crop",
+    "price": 25
   },
   {
     "id": "(O)246",
     "nameEn": "Wheat Flour",
     "namePt": "Farinha de trigo",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
+  },
+  {
+    "id": "(O)483",
+    "nameEn": "Wheat Seeds",
+    "namePt": "Sementes de trigo",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   },
   {
     "id": "(O)157",
     "nameEn": "White Algae",
     "namePt": "Algas brancas",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)774",
@@ -2896,7 +4757,9 @@
     "namePt": "Isca selvagem",
     "sources": [
       "Crafting"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)16",
@@ -2905,7 +4768,9 @@
     "sources": [
       "Foraging",
       "Spring"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)406",
@@ -2915,7 +4780,9 @@
       "Fall",
       "Foraging",
       "The Cave"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)348",
@@ -2925,7 +4792,9 @@
       "Cask",
       "Ginger Island",
       "Keg"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)412",
@@ -2938,13 +4807,17 @@
       "Slimes",
       "The Mines",
       "Winter"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)498",
     "nameEn": "Winter Seeds",
     "namePt": "Sementes de inverno",
-    "sources": []
+    "sources": [],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)388",
@@ -2954,7 +4827,9 @@
       "Axes",
       "Carpenter's Shop",
       "Trees"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)SkillBook_2",
@@ -2962,7 +4837,9 @@
     "namePt": "Semanário do Lenhador",
     "sources": [
       "Bookseller"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)734",
@@ -2970,8 +4847,11 @@
     "namePt": "Madeirão",
     "sources": [
       "Farm Maps",
+      "Fishing",
       "Secret Woods"
-    ]
+    ],
+    "category": "fish",
+    "price": 75
   },
   {
     "id": "(O)Book_Woodcutting",
@@ -2979,7 +4859,9 @@
     "namePt": "O Segredo da Floresta",
     "sources": [
       "Bookseller"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)440",
@@ -2989,7 +4871,9 @@
       "Animals",
       "Rabbit",
       "Sheep"
-    ]
+    ],
+    "category": "other",
+    "price": null
   },
   {
     "id": "(O)280",
@@ -3001,6 +4885,19 @@
       "Fall",
       "Farming",
       "The Mines"
-    ]
+    ],
+    "category": "crop",
+    "price": 160
+  },
+  {
+    "id": "(O)492",
+    "nameEn": "Yam Seeds",
+    "namePt": "Sementes de inhame",
+    "sources": [
+      "JojaMart",
+      "Pierre's General Store"
+    ],
+    "category": "seed",
+    "price": null
   }
 ]

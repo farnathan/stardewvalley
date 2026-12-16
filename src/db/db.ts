@@ -72,6 +72,21 @@ export interface Note {
   createdAt: number;
 }
 
+/**
+ * Coleções: peixes pescados (por jogador) agora; museu, enviados e receitas na Fase 4.
+ * playerId 0 = da fazenda (o IndexedDB não aceita null em chave composta).
+ */
+export interface CollectionEntry {
+  farmId: number;
+  playerId: number;
+  kind: "fish" | "shipped" | "recipe" | "museum";
+  itemId: string;
+  quantity: number;
+}
+
+/** Dono "fazenda" nas coleções (ex.: museu). */
+export const FARM_OWNER = 0;
+
 export class CompanionDB extends Dexie {
   farms!: EntityTable<Farm, "id">;
   players!: EntityTable<Player, "id">;
@@ -79,6 +94,7 @@ export class CompanionDB extends Dexie {
   bundleProgress!: Table<BundleProgress, [number, string]>;
   friendships!: Table<Friendship, [number, number, string]>;
   notes!: EntityTable<Note, "id">;
+  collections!: Table<CollectionEntry, [number, number, string, string]>;
 
   constructor(name = "stardew-companion") {
     super(name);
@@ -94,10 +110,14 @@ export class CompanionDB extends Dexie {
       friendships: "[farmId+playerId+villagerId], farmId, playerId, [farmId+playerId]",
       notes: "++id, farmId, [farmId+day], playerId",
     });
+    // Fase 3: coleções (peixes pescados). Tabela nova, nada para migrar.
+    this.version(3).stores({
+      collections: "[farmId+playerId+kind+itemId], farmId, playerId, [farmId+playerId]",
+    });
   }
 }
 
 /** Versão atual do esquema (vai no backup). */
-export const SCHEMA_VERSION = 2;
+export const SCHEMA_VERSION = 3;
 
 export const db = new CompanionDB();

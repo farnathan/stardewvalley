@@ -2,8 +2,10 @@
 
 /** Campos de um {{Infobox ...}}. */
 export function infobox(text: string): Record<string, string> {
-  const start = text.indexOf("{{Infobox");
-  if (start === -1) return {};
+  // "{{Infobox ...}}" ou, nas páginas de pratos, "{{{{{1|Infobox cooking}}}"
+  const m = /\{\{(?:\{\{\{1\|)?Infobox/.exec(text);
+  if (!m) return {};
+  const start = m.index;
   const end = text.indexOf("\n}}", start);
   const fields: Record<string, string> = {};
   for (const line of text.slice(start, end).split("\n")) {

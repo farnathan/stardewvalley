@@ -1,0 +1,17 @@
+[
+  {
+    "id": "speedGro",
+    "itemId": "(O)465",
+    "speed": 10
+  },
+  {
+    "id": "deluxe",
+    "itemId": "(O)466",
+    "speed": 25
+  },
+  {
+    "id": "hyper",
+    "itemId": "(O)918",
+    "speed": 33
+  }
+]

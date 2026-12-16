@@ -13,11 +13,12 @@ import {
   setDate,
   setHearts,
   toggleBundleItem,
+  toggleCollected,
   toggleNote,
   undoGift,
 } from "../src/db/actions.ts";
 import { exportBackup, parseBackup, restoreBackup } from "../src/db/backup.ts";
-import { CompanionDB } from "../src/db/db.ts";
+import { CompanionDB, SCHEMA_VERSION } from "../src/db/db.ts";
 import { toIndex } from "../src/lib/calendar.ts";
 
 let db: CompanionDB;
@@ -96,6 +97,23 @@ describe("pacotes da fazenda", () => {
   });
 });
 
+describe("peixes pescados (por jogador)", () => {
+  it("marca para o jogador ativo; tocar de novo desmarca; o outro jogador não vê", async () => {
+    expect(await toggleCollected(farmId, me, "fish", "(O)128", db)).toBe(true);
+    expect(await db.collections.get([farmId, me, "fish", "(O)128"])).toBeTruthy();
+    expect(await db.collections.get([farmId, other, "fish", "(O)128"])).toBeUndefined();
+    expect(await toggleCollected(farmId, me, "fish", "(O)128", db)).toBe(false);
+    expect(await db.collections.count()).toBe(0);
+  });
+
+  it("vai no backup e some quando o jogador é removido", async () => {
+    await toggleCollected(farmId, other, "fish", "(O)128", db);
+    expect((await exportBackup(db)).data.collections).toHaveLength(1);
+    await removePlayer(other, db);
+    expect(await db.collections.count()).toBe(0);
+  });
+});
+
 describe("notas e exclusões", () => {
   it("notas do dia com responsável; remover o jogador deixa a nota sem responsável e apaga as amizades dele", async () => {
     const id = (await addNote(farmId, 12, "comprar 5 sementes de morango", other, db))!;
@@ -159,7 +177,7 @@ describe("backup", () => {
 });
 
 describe("migração do esquema", () => {
-  it("abrir a versão 2 sobre um banco da versão 1 mantém o progresso", async () => {
+  it("abrir a versão atual sobre um banco da versão 1 mantém o progresso", async () => {
     const name = `migration-${n++}`;
     const v1 = new Dexie(name);
     v1.version(1).stores({ farms: "++id", players: "++id, farmId", settings: "key" });
@@ -175,9 +193,10 @@ describe("migração do esquema", () => {
 
     const v2 = new CompanionDB(name);
     await v2.open();
-    expect(v2.verno).toBe(2);
+    expect(v2.verno).toBe(SCHEMA_VERSION);
     expect((await v2.farms.get(1))!).toMatchObject({ name: "Antiga", date: { year: 3, season: "fall", day: 20 } });
     expect((await v2.settings.get("app"))!.spoilerFree).toBe(false);
     expect(await v2.notes.count()).toBe(0);
+    expect(await v2.collections.count()).toBe(0);
   });
 });

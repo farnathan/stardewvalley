@@ -34,8 +34,8 @@ export default defineConfig({
       },
     }),
   ],
-  // os dados do jogo vão no bundle (~180 KB com gzip) e ficam no cache do service worker
-  build: { chunkSizeWarningLimit: 700 },
+  // os dados do jogo vão no bundle (~210 KB com gzip na Fase 3) e ficam no cache do service worker
+  build: { chunkSizeWarningLimit: 900 },
   test: {
     include: ["tests/**/*.test.ts"],
   },

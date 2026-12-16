@@ -1,0 +1,2270 @@
+[
+  {
+    "id": "pufferfish",
+    "itemId": "(O)128",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      },
+      {
+        "key": "Ginger Island Oceans",
+        "labelEn": "Ginger Island Oceans",
+        "labelPt": "Oceano da Ilha Gengibre",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "summer"
+    ],
+    "times": [
+      {
+        "start": 1200,
+        "end": 1600
+      }
+    ],
+    "weather": "sun",
+    "difficulty": 80,
+    "behaviorEn": "floater",
+    "behaviorPt": "flutuante",
+    "price": 200
+  },
+  {
+    "id": "anchovy",
+    "itemId": "(O)129",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 30,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 30
+  },
+  {
+    "id": "tuna",
+    "itemId": "(O)130",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      },
+      {
+        "key": "Ginger Island Oceans",
+        "labelEn": "Ginger Island Oceans",
+        "labelPt": "Oceano da Ilha Gengibre",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "summer",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "any",
+    "difficulty": 70,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 100
+  },
+  {
+    "id": "sardine",
+    "itemId": "(O)131",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "any",
+    "difficulty": 30,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 40
+  },
+  {
+    "id": "bream",
+    "itemId": "(O)132",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 1800,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 35,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 45
+  },
+  {
+    "id": "largemouth-bass",
+    "itemId": "(O)136",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "any",
+    "difficulty": 50,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 100
+  },
+  {
+    "id": "smallmouth-bass",
+    "itemId": "(O)137",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest Pond",
+        "labelEn": "Forest Pond",
+        "labelPt": "Lagoa — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 28,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 50
+  },
+  {
+    "id": "rainbow-trout",
+    "itemId": "(O)138",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "summer"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "sun",
+    "difficulty": 45,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 65
+  },
+  {
+    "id": "salmon",
+    "itemId": "(O)139",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Forest Waterfalls",
+        "labelEn": "Forest Waterfalls",
+        "labelPt": "Cachoeira da Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "any",
+    "difficulty": 50,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 75
+  },
+  {
+    "id": "walleye",
+    "itemId": "(O)140",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Forest Pond",
+        "labelEn": "Forest Pond",
+        "labelPt": "Lagoa — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 1200,
+        "end": 2600
+      }
+    ],
+    "weather": "rain",
+    "difficulty": 45,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 105
+  },
+  {
+    "id": "perch",
+    "itemId": "(O)141",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Forest Pond",
+        "labelEn": "Forest Pond",
+        "labelPt": "Lagoa — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 35,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 55
+  },
+  {
+    "id": "carp",
+    "itemId": "(O)142",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      },
+      {
+        "key": "Secret Woods",
+        "labelEn": "Secret Woods",
+        "labelPt": "Bosque Secreto",
+        "page": "Secret Woods"
+      },
+      {
+        "key": "Sewers",
+        "labelEn": "Sewers",
+        "labelPt": "Os Esgotos",
+        "page": "The Sewers"
+      },
+      {
+        "key": "Mutant Bug Lair",
+        "labelEn": "Mutant Bug Lair",
+        "labelPt": "Covil dos Insetos Mutantes",
+        "page": "Mutant Bug Lair"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 15,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 30
+  },
+  {
+    "id": "catfish",
+    "itemId": "(O)143",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Secret Woods",
+        "labelEn": "Secret Woods",
+        "labelPt": "Bosque Secreto",
+        "page": "Secret Woods"
+      },
+      {
+        "key": "Witch's Swamp",
+        "labelEn": "Witch's Swamp",
+        "labelPt": "Pântano da bruxa",
+        "page": "Witch's Swamp"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2400
+      }
+    ],
+    "weather": "rain",
+    "difficulty": 75,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 200
+  },
+  {
+    "id": "pike",
+    "itemId": "(O)144",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Forest Pond",
+        "labelEn": "Forest Pond",
+        "labelPt": "Lagoa — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "summer",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 60,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 100
+  },
+  {
+    "id": "sunfish",
+    "itemId": "(O)145",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "sun",
+    "difficulty": 30,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 30
+  },
+  {
+    "id": "red-mullet",
+    "itemId": "(O)146",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "summer",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "any",
+    "difficulty": 55,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 75
+  },
+  {
+    "id": "herring",
+    "itemId": "(O)147",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 25,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 30
+  },
+  {
+    "id": "eel",
+    "itemId": "(O)148",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 1600,
+        "end": 2600
+      }
+    ],
+    "weather": "rain",
+    "difficulty": 70,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 85
+  },
+  {
+    "id": "octopus",
+    "itemId": "(O)149",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      },
+      {
+        "key": "Ginger Island Oceans",
+        "labelEn": "Ginger Island Oceans",
+        "labelPt": "Oceano da Ilha Gengibre",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "summer"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1300
+      }
+    ],
+    "weather": "any",
+    "difficulty": 95,
+    "behaviorEn": "sinker",
+    "behaviorPt": "pesado",
+    "price": 150
+  },
+  {
+    "id": "red-snapper",
+    "itemId": "(O)150",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "rain",
+    "difficulty": 40,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 50
+  },
+  {
+    "id": "squid",
+    "itemId": "(O)151",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 1800,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 75,
+    "behaviorEn": "sinker",
+    "behaviorPt": "pesado",
+    "price": 80
+  },
+  {
+    "id": "sea-cucumber",
+    "itemId": "(O)154",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "any",
+    "difficulty": 40,
+    "behaviorEn": "sinker",
+    "behaviorPt": "pesado",
+    "price": 75
+  },
+  {
+    "id": "super-cucumber",
+    "itemId": "(O)155",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      },
+      {
+        "key": "Ginger Island Oceans",
+        "labelEn": "Ginger Island Oceans",
+        "labelPt": "Oceano da Ilha Gengibre",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 1800,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 80,
+    "behaviorEn": "sinker",
+    "behaviorPt": "pesado",
+    "price": 250
+  },
+  {
+    "id": "ghostfish",
+    "itemId": "(O)156",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Mines",
+        "labelEn": "Mines (Floors 20 & 60)",
+        "labelPt": "Mina",
+        "page": "The Mines"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 50,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 45
+  },
+  {
+    "id": "stonefish",
+    "itemId": "(O)158",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Mines",
+        "labelEn": "Mines (Floor 20)",
+        "labelPt": "Mina",
+        "page": "The Mines"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 65,
+    "behaviorEn": "sinker",
+    "behaviorPt": "pesado",
+    "price": 300
+  },
+  {
+    "id": "ice-pip",
+    "itemId": "(O)161",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Mines",
+        "labelEn": "Mines (Floor 60)",
+        "labelPt": "Mina",
+        "page": "The Mines"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 85,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 500
+  },
+  {
+    "id": "lava-eel",
+    "itemId": "(O)162",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Mines",
+        "labelEn": "Mines (Floor 100)",
+        "labelPt": "Mina",
+        "page": "The Mines"
+      },
+      {
+        "key": "Volcano Caldera",
+        "labelEn": "Volcano Caldera",
+        "labelPt": "Forja",
+        "page": "Volcano Dungeon"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 90,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 700
+  },
+  {
+    "id": "sandfish",
+    "itemId": "(O)164",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Desert",
+        "labelEn": "Desert",
+        "labelPt": "O Deserto",
+        "page": "The Desert"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2000
+      }
+    ],
+    "weather": "any",
+    "difficulty": 65,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 75
+  },
+  {
+    "id": "scorpion-carp",
+    "itemId": "(O)165",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Desert",
+        "labelEn": "Desert",
+        "labelPt": "O Deserto",
+        "page": "The Desert"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2000
+      }
+    ],
+    "weather": "any",
+    "difficulty": 90,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 150
+  },
+  {
+    "id": "flounder",
+    "itemId": "(O)267",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      },
+      {
+        "key": "Ginger Island Oceans",
+        "labelEn": "Ginger Island Oceans",
+        "labelPt": "Oceano da Ilha Gengibre",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2000
+      }
+    ],
+    "weather": "any",
+    "difficulty": 50,
+    "behaviorEn": "sinker",
+    "behaviorPt": "pesado",
+    "price": 100
+  },
+  {
+    "id": "midnight-carp",
+    "itemId": "(O)269",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Forest Pond",
+        "labelEn": "Forest Pond",
+        "labelPt": "Lagoa — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      },
+      {
+        "key": "Ginger Island Rivers",
+        "labelEn": "Ginger Island Rivers",
+        "labelPt": "Rios da Ilha Gengibre",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 2200,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 55,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 150
+  },
+  {
+    "id": "sturgeon",
+    "itemId": "(O)698",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "summer",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "any",
+    "difficulty": 78,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 200
+  },
+  {
+    "id": "tiger-trout",
+    "itemId": "(O)699",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "any",
+    "difficulty": 60,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 150
+  },
+  {
+    "id": "bullhead",
+    "itemId": "(O)700",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 46,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 75
+  },
+  {
+    "id": "tilapia",
+    "itemId": "(O)701",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      },
+      {
+        "key": "Ginger Island Rivers",
+        "labelEn": "Ginger Island Rivers",
+        "labelPt": "Rios da Ilha Gengibre",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1400
+      }
+    ],
+    "weather": "any",
+    "difficulty": 50,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 75
+  },
+  {
+    "id": "chub",
+    "itemId": "(O)702",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 35,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 50
+  },
+  {
+    "id": "dorado",
+    "itemId": "(O)704",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "summer"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1900
+      }
+    ],
+    "weather": "any",
+    "difficulty": 78,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 100
+  },
+  {
+    "id": "albacore",
+    "itemId": "(O)705",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1100
+      },
+      {
+        "start": 1800,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 60,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 75
+  },
+  {
+    "id": "shad",
+    "itemId": "(O)706",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 900,
+        "end": 2600
+      }
+    ],
+    "weather": "rain",
+    "difficulty": 45,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 60
+  },
+  {
+    "id": "lingcod",
+    "itemId": "(O)707",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Town River",
+        "labelEn": "Town River",
+        "labelPt": "Rio — Vila Pelicanos",
+        "page": "Pelican Town"
+      },
+      {
+        "key": "Forest River",
+        "labelEn": "Forest River",
+        "labelPt": "Rio — Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      },
+      {
+        "key": "Mountain Lake",
+        "labelEn": "Mountain Lake",
+        "labelPt": "Lago da Montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 85,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 120
+  },
+  {
+    "id": "halibut",
+    "itemId": "(O)708",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 1100
+      },
+      {
+        "start": 1900,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 50,
+    "behaviorEn": "sinker",
+    "behaviorPt": "pesado",
+    "price": 80
+  },
+  {
+    "id": "woodskip",
+    "itemId": "(O)734",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Secret Woods",
+        "labelEn": "Secret Woods",
+        "labelPt": "Bosque Secreto",
+        "page": "Secret Woods"
+      },
+      {
+        "key": "Forest Farm",
+        "labelEn": "Forest Farm",
+        "labelPt": null,
+        "page": "Farm Maps"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 50,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 75
+  },
+  {
+    "id": "void-salmon",
+    "itemId": "(O)795",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Witch's Swamp",
+        "labelEn": "Witch's Swamp",
+        "labelPt": "Pântano da bruxa",
+        "page": "Witch's Swamp"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 80,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 150
+  },
+  {
+    "id": "slimejack",
+    "itemId": "(O)796",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Mutant Bug Lair",
+        "labelEn": "Mutant Bug Lair",
+        "labelPt": "Covil dos Insetos Mutantes",
+        "page": "Mutant Bug Lair"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 55,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 100
+  },
+  {
+    "id": "stingray",
+    "itemId": "(O)836",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Pirate Cove",
+        "labelEn": "Pirate Cove (Ginger Island)",
+        "labelPt": "Caverna do Pirata",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 80,
+    "behaviorEn": "sinker",
+    "behaviorPt": "pesado",
+    "price": 180
+  },
+  {
+    "id": "lionfish",
+    "itemId": "(O)837",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ginger Island Oceans",
+        "labelEn": "Ginger Island Oceans",
+        "labelPt": "Oceano da Ilha Gengibre",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 50,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 100
+  },
+  {
+    "id": "blue-discus",
+    "itemId": "(O)838",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Ginger Island Rivers",
+        "labelEn": "Ginger Island Rivers",
+        "labelPt": "Rios da Ilha Gengibre",
+        "page": "Ginger Island"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 60,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 120
+  },
+  {
+    "id": "goby",
+    "itemId": "(O)Goby",
+    "kind": "pole",
+    "locations": [
+      {
+        "key": "Forest Waterfalls",
+        "labelEn": "Forest Waterfalls",
+        "labelPt": "Cachoeira da Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 55,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 150
+  },
+  {
+    "id": "midnight-squid",
+    "itemId": "(O)798",
+    "kind": "nightMarket",
+    "locations": [
+      {
+        "key": "Night Market",
+        "labelEn": "Night Market",
+        "labelPt": "Mercado Noturno",
+        "page": "Night Market"
+      }
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 1700,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 55,
+    "behaviorEn": "sinker",
+    "behaviorPt": "pesado",
+    "price": 100
+  },
+  {
+    "id": "spook-fish",
+    "itemId": "(O)799",
+    "kind": "nightMarket",
+    "locations": [
+      {
+        "key": "Night Market",
+        "labelEn": "Night Market",
+        "labelPt": "Mercado Noturno",
+        "page": "Night Market"
+      }
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 1700,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 60,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 220
+  },
+  {
+    "id": "blobfish",
+    "itemId": "(O)800",
+    "kind": "nightMarket",
+    "locations": [
+      {
+        "key": "Night Market",
+        "labelEn": "Night Market",
+        "labelPt": "Mercado Noturno",
+        "page": "Night Market"
+      }
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 1700,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 75,
+    "behaviorEn": "floater",
+    "behaviorPt": "flutuante",
+    "price": 500
+  },
+  {
+    "id": "crimsonfish",
+    "itemId": "(O)159",
+    "kind": "legendary",
+    "locations": [
+      {
+        "key": "East Pier on The Beach",
+        "labelEn": "East Pier on The Beach",
+        "labelPt": "Encontrado no pier leste na Praia",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "summer"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 95,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 1500
+  },
+  {
+    "id": "angler",
+    "itemId": "(O)160",
+    "kind": "legendary",
+    "locations": [
+      {
+        "key": "Near the waterfall north of JojaMart",
+        "labelEn": "Near the waterfall north of JojaMart",
+        "labelPt": "Ao norte do Mercado Joja na ponte de madeira",
+        "page": "JojaMart"
+      }
+    ],
+    "seasons": [
+      "fall"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 85,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 900
+  },
+  {
+    "id": "legend",
+    "itemId": "(O)163",
+    "kind": "legendary",
+    "locations": [
+      {
+        "key": "The Mountain Lake near the log",
+        "labelEn": "The Mountain Lake near the log",
+        "labelPt": "Encontrado no lago da montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "spring"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "rain",
+    "difficulty": 110,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 5000
+  },
+  {
+    "id": "glacierfish",
+    "itemId": "(O)775",
+    "kind": "legendary",
+    "locations": [
+      {
+        "key": "South end of Arrowhead Island in Cindersap Forest",
+        "labelEn": "South end of Arrowhead Island in Cindersap Forest",
+        "labelPt": "Ao sul da Ilha Cabeça de Flecha na Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 100,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 1000
+  },
+  {
+    "id": "mutant-carp",
+    "itemId": "(O)682",
+    "kind": "legendary",
+    "locations": [
+      {
+        "key": "The Sewers",
+        "labelEn": "The Sewers",
+        "labelPt": "Os Esgotos",
+        "page": "The Sewers"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 80,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 1000
+  },
+  {
+    "id": "son-of-crimsonfish",
+    "itemId": "(O)898",
+    "kind": "legendary2",
+    "locations": [
+      {
+        "key": "East Pier on The Beach",
+        "labelEn": "East Pier on The Beach",
+        "labelPt": "Encontrado no pier leste na Praia",
+        "page": "The Beach"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 95,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 1500
+  },
+  {
+    "id": "ms-angler",
+    "itemId": "(O)899",
+    "kind": "legendary2",
+    "locations": [
+      {
+        "key": "Near the waterfall north of JojaMart",
+        "labelEn": "Near the waterfall north of JojaMart",
+        "labelPt": "Ao norte do Mercado Joja na ponte de madeira",
+        "page": "JojaMart"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 85,
+    "behaviorEn": "smooth",
+    "behaviorPt": "suave",
+    "price": 900
+  },
+  {
+    "id": "legend-ii",
+    "itemId": "(O)900",
+    "kind": "legendary2",
+    "locations": [
+      {
+        "key": "The Mountain Lake near the log",
+        "labelEn": "The Mountain Lake near the log",
+        "labelPt": "Encontrado no lago da montanha",
+        "page": "The Mountain"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 110,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 5000
+  },
+  {
+    "id": "glacierfish-jr",
+    "itemId": "(O)902",
+    "kind": "legendary2",
+    "locations": [
+      {
+        "key": "South end of Arrowhead Island in Cindersap Forest",
+        "labelEn": "South end of Arrowhead Island in Cindersap Forest",
+        "labelPt": "Ao sul da Ilha Cabeça de Flecha na Floresta Cinzaseiva",
+        "page": "Cindersap Forest"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 100,
+    "behaviorEn": "mixed",
+    "behaviorPt": "misto",
+    "price": 1000
+  },
+  {
+    "id": "radioactive-carp",
+    "itemId": "(O)901",
+    "kind": "legendary2",
+    "locations": [
+      {
+        "key": "The Sewers",
+        "labelEn": "The Sewers",
+        "labelPt": "Os Esgotos",
+        "page": "The Sewers"
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": 80,
+    "behaviorEn": "dart",
+    "behaviorPt": "dardo",
+    "price": 1000
+  },
+  {
+    "id": "clam",
+    "itemId": "(O)372",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 50
+  },
+  {
+    "id": "lobster",
+    "itemId": "(O)715",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 120
+  },
+  {
+    "id": "crayfish",
+    "itemId": "(O)716",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Freshwater",
+        "labelEn": "Freshwater",
+        "labelPt": "Água doce",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 75
+  },
+  {
+    "id": "crab",
+    "itemId": "(O)717",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 100
+  },
+  {
+    "id": "cockle",
+    "itemId": "(O)718",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 50
+  },
+  {
+    "id": "mussel",
+    "itemId": "(O)719",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 30
+  },
+  {
+    "id": "shrimp",
+    "itemId": "(O)720",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 60
+  },
+  {
+    "id": "snail",
+    "itemId": "(O)721",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Freshwater",
+        "labelEn": "Freshwater",
+        "labelPt": "Água doce",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 65
+  },
+  {
+    "id": "periwinkle",
+    "itemId": "(O)722",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Freshwater",
+        "labelEn": "Freshwater",
+        "labelPt": "Água doce",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 20
+  },
+  {
+    "id": "oyster",
+    "itemId": "(O)723",
+    "kind": "crabPot",
+    "locations": [
+      {
+        "key": "Ocean",
+        "labelEn": "Ocean",
+        "labelPt": "Oceano",
+        "page": null
+      }
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "times": [
+      {
+        "start": 600,
+        "end": 2600
+      }
+    ],
+    "weather": "any",
+    "difficulty": null,
+    "behaviorEn": null,
+    "behaviorPt": null,
+    "price": 40
+  }
+]

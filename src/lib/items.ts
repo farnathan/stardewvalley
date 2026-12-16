@@ -14,3 +14,22 @@ export function isInSeason(item: Pick<Item, "sources">, season: Season): boolean
   const seasons = itemSeasons(item);
   return seasons.length ? seasons.includes(season) : null;
 }
+
+/**
+ * Quão fácil é conseguir o item na estação (menor = mais fácil):
+ * 0 da estação (plantação, coleta, pesca), 1 sem estação definida, 2 prato (precisa cozinhar), 3 fora da estação.
+ */
+export function easeRank(item: Pick<Item, "sources" | "category">, season: Season): number {
+  const inSeason = isInSeason(item, season);
+  if (inSeason === false) return 3;
+  if (item.category === "cooking") return 2;
+  return inSeason === true ? 0 : 1;
+}
+
+/** Ordena do mais fácil para o mais difícil, mantendo a ordem original nos empates. */
+export function sortByEase<T extends Pick<Item, "sources" | "category">>(list: readonly T[], season: Season): T[] {
+  return list
+    .map((item, i) => ({ item, i, rank: easeRank(item, season) }))
+    .sort((a, b) => a.rank - b.rank || a.i - b.i)
+    .map((x) => x.item);
+}

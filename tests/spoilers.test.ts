@@ -17,7 +17,7 @@ const ctx = (over: Partial<SpoilerContext> = {}): SpoilerContext => ({
   date: { year: 1, season: "spring", day: 1 },
   ...over,
 });
-const item = (sources: string[]): Item => ({ id: "(O)1", nameEn: "x", namePt: "x", sources });
+const item = (sources: string[]): Item => ({ id: "(O)1", nameEn: "x", namePt: "x", sources, category: "other", price: null });
 const villager = (id: string) => villagers.find((v) => v.id === id)!;
 
 describe("itens", () => {

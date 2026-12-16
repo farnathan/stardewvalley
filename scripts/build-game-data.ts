@@ -25,6 +25,10 @@ import {
   TASTES,
   type Bundle,
   type BundleItem,
+  type Crop,
+  type Fish,
+  type ItemCategory,
+  type Recipe,
   type Festival,
   type Room,
   type Taste,
@@ -32,6 +36,9 @@ import {
   type Villager,
 } from "../src/data/schema.ts";
 import { ptTitles, wikitext } from "./lib/wiki.ts";
+import { buildCrops, buildFertilizers } from "./sources/crops.ts";
+import { buildFish } from "./sources/fish.ts";
+import { buildRecipes } from "./sources/recipes.ts";
 import { allTables, plain, section, sections, season, SEASONS, slug, tables, to24h, type Season } from "./lib/wikitext.ts";
 
 const GAME_VERSION = "1.6";
@@ -161,6 +168,13 @@ function addSources(nameEn: string, cellText: string) {
   const key = nameEn.toLowerCase();
   if (!sourcesByName.has(key)) sourcesByName.set(key, new Set());
   for (const t of linkTargets(cellText)) sourcesByName.get(key)!.add(t);
+}
+
+/** Acrescenta páginas (títulos) como fonte de um item. */
+function addSourcePages(nameEn: string, pages: string[]) {
+  const key = nameEn.toLowerCase();
+  if (!sourcesByName.has(key)) sourcesByName.set(key, new Set());
+  for (const p of pages) if (p) sourcesByName.get(key)!.add(p);
 }
 
 function giftTable(body: string): { names: string[]; includesUniversal: boolean } {
@@ -545,6 +559,37 @@ function applyOverrides<T extends { id: string }>(list: T[], o: Record<string, P
   return list.map((x) => ({ ...x, ...(o[x.id] ?? {}) }));
 }
 
+// ---------------------------------------------------------------- peixes e receitas: rótulos
+
+/** Ingredientes genéricos das receitas. */
+const GENERIC_INGREDIENTS: Record<string, string> = { "Any Fish": "Qualquer peixe" };
+
+/** Tipos de água nos nomes dos locais de pesca ("Town River" = rio da cidade). */
+const WATER_PT: Record<string, string> = {
+  River: "Rio",
+  Rivers: "Rios",
+  Pond: "Lagoa",
+  Lake: "Lago",
+  Waterfalls: "Cachoeiras",
+  Oceans: "Oceano",
+  Freshwater: "Água doce",
+};
+
+/**
+ * Local sem rótulo na wiki em português: monta com o nome da página em português,
+ * ex.: "Town River" (página Pelican Town) -> "Rio — Vila Pelicanos".
+ */
+function composeLocationPt(l: { key: string; labelEn: string; page: string | null }, pt: Map<string, string>): string | null {
+  if (WATER_PT[l.key]) return WATER_PT[l.key];
+  const pagePt = l.page ? pt.get(l.page) : undefined;
+  const water = l.key.match(/\s(\w+)$/)?.[1];
+  if (pagePt && water && WATER_PT[water]) return `${WATER_PT[water]} — ${pagePt}`;
+  // o próprio local é a página ("Sewers" = "The Sewers"); "Forest Farm" (página Farm Maps) não é
+  const same = (x: string) => x.toLowerCase().replace(/^the\s+/, "");
+  if (pagePt && l.page && same(l.key) === same(l.page)) return pagePt;
+  return null;
+}
+
 // ---------------------------------------------------------------- main
 
 async function main() {
@@ -554,6 +599,111 @@ async function main() {
   const { festivals: festivalsRaw, birthdays } = await buildFestivals();
   const bundlesRaw = await buildBundles();
 
+  // ---- cultivos, peixes e receitas (Fase 3)
+  const category = new Map<string, ItemCategory>();
+  const price = new Map<string, number>();
+  const setCategory = (id: string, c: ItemCategory) => {
+    if (!category.has(id)) category.set(id, c);
+  };
+  const SEASON_PAGE: Record<string, string> = { spring: "Spring", summer: "Summer", fall: "Fall", winter: "Winter" };
+
+  const cropResult = await buildCrops();
+  cropResult.warnings.forEach(warn);
+  const cropsRaw: Crop[] = [];
+  for (const c of cropResult.crops) {
+    const harvestItemId = itemId(c.nameEn, `cultivo ${c.nameEn}`);
+    const seedItemId = itemId(c.seedNameEn, `semente de ${c.nameEn}`);
+    if (!harvestItemId || !seedItemId) continue;
+    setCategory(harvestItemId, "crop");
+    setCategory(seedItemId, "seed");
+    if (c.sellPrice) price.set(harvestItemId, c.sellPrice);
+    addSourcePages(c.nameEn, ["Farming", ...c.seasons.map((x) => SEASON_PAGE[x])]);
+    addSourcePages(c.seedNameEn, c.seedSources);
+    cropsRaw.push({
+      id: c.id,
+      harvestItemId,
+      seedItemId,
+      seasons: c.seasons,
+      stageDays: c.stageDays,
+      growthDays: c.growthDays as Crop["growthDays"],
+      regrowDays: c.regrowDays,
+      sellPrice: c.sellPrice,
+      seedPrice: c.seedPrice,
+      seedSources: c.seedSources,
+      harvestYield: c.harvestYield,
+      trellis: c.trellis,
+    });
+  }
+
+  const fertilizers = [];
+  for (const f of await buildFertilizers()) {
+    const id = itemId(f.nameEn, "fertilizantes");
+    if (id) fertilizers.push({ id: f.id, itemId: id, speed: f.speed });
+  }
+
+  const fishResult = await buildFish();
+  const fishRaw: (Fish & { namePtPage: string | null })[] = [];
+  for (const f of fishResult) {
+    const id = itemId(f.nameEn, `peixe ${f.nameEn}`);
+    if (!id) continue;
+    setCategory(id, "fish");
+    if (f.price) price.set(id, f.price);
+    addSourcePages(f.nameEn, [
+      f.kind === "crabPot" ? "Crab Pot" : "Fishing",
+      ...f.locations.map((l) => l.page ?? ""),
+      ...(f.seasons.length < 4 ? f.seasons.map((x) => SEASON_PAGE[x]) : []),
+    ]);
+    fishRaw.push({
+      id: slug(f.nameEn),
+      itemId: id,
+      kind: f.kind,
+      locations: f.locations,
+      seasons: f.seasons,
+      times: f.times,
+      weather: f.weather,
+      difficulty: f.difficulty,
+      behaviorEn: f.behaviorEn,
+      behaviorPt: f.behaviorPt,
+      price: f.price,
+      namePtPage: f.namePtPage,
+    });
+  }
+
+  const villagerIds = new Set(villagersRaw.map((v) => v.id));
+  const recipesRaw: Recipe[] = [];
+  for (const r of await buildRecipes()) {
+    const id = itemId(r.dishEn, `receita ${r.dishEn}`);
+    if (!id) continue;
+    setCategory(id, "cooking");
+    if (r.sellPrice) price.set(id, r.sellPrice);
+    const ingredients = r.ingredients.map((i) => ({
+      itemId: i.category ? null : itemId(i.nameEn, `ingrediente de ${r.dishEn}`),
+      labelEn: i.nameEn,
+      labelPt: i.category ? (GENERIC_INGREDIENTS[i.nameEn] ?? null) : null,
+      quantity: i.quantity,
+    }));
+    if (ingredients.some((i) => !i.itemId && !i.labelPt)) warn(`Receita ${r.dishEn}: ingrediente sem ID ou rótulo`);
+    const unlocks: Recipe["unlocks"] = [];
+    for (const u of r.unlocks) {
+      if (u.kind === "mail" || u.kind === "event") {
+        const villagerId = slug(u.villagerEn);
+        if (!villagerIds.has(villagerId)) warn(`Receita ${r.dishEn}: aldeão ${u.villagerEn} não existe`);
+        unlocks.push({ kind: u.kind, villagerId, hearts: u.hearts });
+      } else if (u.kind === "tv") {
+        const s = season(u.season);
+        if (s) unlocks.push({ kind: "tv", season: s, day: u.day, year: u.year });
+      } else if (u.kind === "skill") {
+        unlocks.push({ kind: "skill", skill: u.skill as "farming", level: u.level });
+      } else if (u.kind === "shop") {
+        unlocks.push({ kind: "shop", placeEn: u.placeEn, placePt: null, placePage: u.placePage, price: u.price });
+      } else if (u.kind === "other") {
+        warn(`Receita ${r.dishEn}: forma de aprender não reconhecida ("${u.textEn}")`);
+        unlocks.push(u);
+      } else unlocks.push(u);
+    }
+    recipesRaw.push({ id: r.id, itemId: id, type: "cooking", ingredients: ingredients.filter((i) => i.itemId || i.labelPt), unlocks });
+  }
+
   // nomes em português
   const pt = await ptTitles([
     ...villagersRaw.map((v) => v.nameEn),
@@ -562,7 +712,30 @@ async function main() {
     ...usedItems.values(),
     // título da página pode ser o do Template:Description ("Warp Totem: Desert")
     ...[...usedItems.keys()].map((id) => descriptionName.get(id) ?? ""),
+    // locais, lojas e fontes (para mostrar em português)
+    ...[...sourcesByName.values()].flatMap((x) => [...x]),
+    ...fishRaw.flatMap((f) => f.locations.map((l) => l.page ?? "")),
+    ...recipesRaw.flatMap((r) => r.unlocks.map((u) => (u.kind === "shop" ? (u.placePage ?? "") : ""))),
+    "Night Market",
   ]);
+  const pageNames = Object.fromEntries(
+    [...new Set([...sourcesByName.values()].flatMap((x) => [...x]).concat(fishRaw.flatMap((f) => f.locations.map((l) => l.page ?? ""))))]
+      .filter((t) => t && pt.has(t))
+      .sort()
+      .map((t) => [t, pt.get(t)!]),
+  );
+  const crops = cropsRaw;
+  const fishNamePt = new Map(fishRaw.map((f) => [f.itemId, f.namePtPage]));
+  const fish: Fish[] = fishRaw.map(({ namePtPage: _drop, ...f }) => ({
+    ...f,
+    locations: f.locations.map((l) => ({ ...l, labelPt: l.labelPt ?? composeLocationPt(l, pt) })),
+  }));
+  for (const f of fish)
+    for (const l of f.locations) if (!l.labelPt) warn(`Peixe ${f.id}: local "${l.labelEn}" sem nome em português`);
+  const recipes: Recipe[] = recipesRaw.map((r) => ({
+    ...r,
+    unlocks: r.unlocks.map((u) => (u.kind === "shop" ? { ...u, placePt: u.placePage ? (pt.get(u.placePage) ?? null) : null } : u)),
+  }));
   const villagers = applyOverrides(
     villagersRaw.map((v) => ({ ...v, namePt: pt.get(v.nameEn) ?? v.nameEn })),
     overrides.villagers,
@@ -585,8 +758,11 @@ async function main() {
     .map(([id, nameEn]) => ({
       id,
       nameEn,
-      namePt: overrides.itemNamesPt[id] ?? pt.get(nameEn) ?? pt.get(descriptionName.get(id) ?? "") ?? null,
+      namePt:
+        overrides.itemNamesPt[id] ?? pt.get(nameEn) ?? pt.get(descriptionName.get(id) ?? "") ?? fishNamePt.get(id) ?? null,
       sources: [...(sourcesByName.get(nameEn.toLowerCase()) ?? [])].sort(),
+      category: category.get(id) ?? ("other" as const),
+      price: price.get(id) ?? null,
     }))
     .sort((a, b) => a.nameEn.localeCompare(b.nameEn));
 
@@ -608,7 +784,7 @@ async function main() {
     source: "Stardew Valley Wiki (stardewvalleywiki.com, pt.stardewvalleywiki.com)",
     license: "CC BY-NC-SA 3.0",
   };
-  const files = { items, villagers, universalGifts, festivals, bundles, meta };
+  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, pageNames, meta };
 
   // validação: nada é gravado se algo não bater com o schema
   const errors: string[] = [];
@@ -631,7 +807,7 @@ async function main() {
   const byPt = new Map<string, string[]>();
   for (const i of items) if (i.namePt) byPt.set(i.namePt, [...(byPt.get(i.namePt) ?? []), `${i.id} ${i.nameEn}`]);
   const duplicatePt = [...byPt].filter(([, xs]) => xs.length > 1).map(([n, xs]) => `${n}: ${xs.join(", ")}`);
-  await writeReport({ items, villagers, festivals, bundles, errors, missingPt, duplicatePt });
+  await writeReport({ items, villagers, festivals, bundles, crops, fish, recipes, errors, missingPt, duplicatePt });
 
   if (errors.length) {
     console.error(`\n✗ ${errors.length} erro(s) de validação; nada foi gravado em src/data/${GAME_VERSION}/:\n`);
@@ -647,6 +823,11 @@ async function main() {
     universalGifts: "universal-gifts.json",
     festivals: "festivals.json",
     bundles: "bundles.json",
+    crops: "crops.json",
+    fertilizers: "fertilizers.json",
+    fish: "fish.json",
+    recipes: "recipes.json",
+    pageNames: "page-names.json",
     meta: "meta.json",
   };
   for (const [key, file] of Object.entries(names))
@@ -674,6 +855,9 @@ async function writeReport(d: {
   villagers: Villager[];
   festivals: Festival[];
   bundles: { rooms: Room[]; bundles: Bundle[] };
+  crops: Crop[];
+  fish: Fish[];
+  recipes: Recipe[];
   errors: string[];
   missingPt: string[];
   duplicatePt: string[];
@@ -695,6 +879,9 @@ Gerado por \`npm run data\` em ${new Date().toISOString()}.
 | Pacotes | ${d.bundles.bundles.length} |
 | Itens referenciados | ${d.items.length} |
 | Itens com nome em português | ${d.items.filter((i) => i.namePt).length} |
+| Cultivos | ${d.crops.length} |
+| Peixes | ${d.fish.length} |
+| Receitas de cozinha | ${d.recipes.length} |
 
 ## Erros de validação (zod)
 

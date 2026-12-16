@@ -1,0 +1,337 @@
+import { Link, useSearchParams } from "react-router-dom";
+import { Card } from "../../components/Card.tsx";
+import { formatTime } from "../../components/format.ts";
+import { itemName } from "../../components/ItemChip.tsx";
+import { SeasonChip } from "../../components/SeasonChip.tsx";
+import {
+  bundles,
+  cropByHarvestId,
+  crops,
+  fishByItemId,
+  items,
+  itemsById,
+  pagePt,
+  recipeByItemId,
+  recipes,
+  universalGifts,
+  villagers,
+  villagersById,
+} from "../../data/index.ts";
+import type { Item, RecipeUnlock } from "../../data/schema.ts";
+import { useAppState } from "../../db/AppState.tsx";
+import { bundleStatus, QUALITY_LABEL } from "../../lib/bundles.ts";
+import { SEASON_LABEL } from "../../lib/calendar.ts";
+import { growthDays } from "../../lib/crops.ts";
+import { WEATHER_NEED_LABEL } from "../../lib/fish.ts";
+import { itemSeasons } from "../../lib/items.ts";
+import { isFishVisible, isItemVisible, isVillagerVisible } from "../../lib/spoilers.ts";
+
+/** Sem acentos e minúsculo, para "cha" achar "Chá" e "parsnip" achar "Chirívia". */
+export const normalize = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+
+const CATEGORY_LABEL: Record<Item["category"], string> = {
+  fish: "Peixe",
+  crop: "Cultivo",
+  seed: "Semente",
+  cooking: "Prato",
+  other: "Item",
+};
+
+const SKILL_LABEL: Record<string, string> = {
+  farming: "Cultivo",
+  foraging: "Coleta",
+  fishing: "Pesca",
+  mining: "Mineração",
+  combat: "Combate",
+};
+
+/** Páginas que não ajudam como "onde conseguir" (as estações já aparecem como chips). */
+const SKIP_SOURCES = new Set(["Spring", "Summer", "Fall", "Winter", "Crops", "Cooking"]);
+
+export function SearchPage() {
+  const [params, setParams] = useSearchParams();
+  const q = params.get("q") ?? "";
+  const itemId = params.get("item");
+  const item = itemId ? itemsById.get(itemId) : undefined;
+
+  return (
+    <div className="space-y-4">
+      <h1 className="text-2xl font-bold text-leaf-dark">Buscar</h1>
+      <input
+        type="search"
+        autoFocus={!item}
+        aria-label="Buscar item, aldeão, peixe ou cultivo"
+        placeholder="Item, aldeão, peixe ou cultivo (pt ou inglês)"
+        className="min-h-12 w-full rounded-2xl bg-parchment px-4 text-lg text-bark ring-1 ring-soil/20 focus:outline-none focus:ring-2 focus:ring-leaf"
+        value={q}
+        onChange={(e) => setParams(e.target.value ? { q: e.target.value } : {}, { replace: true })}
+      />
+      {item ? <ItemDetail item={item} back={() => setParams(q ? { q } : {})} /> : <Results q={q} />}
+    </div>
+  );
+}
+
+function Results({ q }: { q: string }) {
+  const { spoilers } = useAppState();
+  const [params, setParams] = useSearchParams();
+  const term = normalize(q);
+  if (term.length < 2) return <p className="text-sm text-soil-light">Digite pelo menos 2 letras. Vale o nome em português ou em inglês.</p>;
+
+  const match = (...names: (string | null)[]) => names.some((n) => n && normalize(n).includes(term));
+  const found = items.filter((i) => match(i.namePt, i.nameEn) && isItemVisible(spoilers, i));
+  const fishFound = found.filter((i) => {
+    const f = fishByItemId.get(i.id);
+    return i.category === "fish" && (!f || isFishVisible(spoilers, f));
+  });
+  const groups: { title: string; list: Item[] }[] = [
+    { title: "Peixes", list: fishFound },
+    { title: "Cultivos", list: found.filter((i) => i.category === "crop") },
+    { title: "Itens", list: found.filter((i) => i.category !== "fish" && i.category !== "crop") },
+  ];
+  const people = villagers.filter((v) => isVillagerVisible(spoilers, v) && match(v.namePt, v.nameEn));
+  const open = (id: string) => setParams({ q: params.get("q") ?? "", item: id });
+
+  if (!people.length && groups.every((g) => !g.list.length)) return <p className="text-soil-light">Nada encontrado para “{q}”.</p>;
+  return (
+    <div className="space-y-4">
+      {people.length > 0 && (
+        <Card title="Aldeões">
+          <ul className="flex flex-wrap gap-2">
+            {people.map((v) => (
+              <li key={v.id}>
+                <Link to={`/aldeoes/${v.id}`} className="inline-flex min-h-10 items-center rounded-full bg-cream px-4 font-semibold text-bark ring-1 ring-soil/15">
+                  {v.namePt}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      )}
+      {groups
+        .filter((g) => g.list.length)
+        .map((g) => (
+          <Card key={g.title} title={`${g.title} (${g.list.length})`}>
+            <ul className="divide-y divide-soil/10">
+              {g.list.slice(0, 40).map((i) => (
+                <li key={i.id}>
+                  <button type="button" onClick={() => open(i.id)} className="flex min-h-12 w-full items-center justify-between gap-2 text-left">
+                    <span className="font-semibold text-bark">{itemName(i)}</span>
+                    {i.namePt && <span className="truncate text-xs text-soil-light">{i.nameEn}</span>}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </Card>
+        ))}
+    </div>
+  );
+}
+
+function unlockText(u: RecipeUnlock): string {
+  switch (u.kind) {
+    case "starter":
+      return "Já vem aprendida";
+    case "mail":
+      return `Carta de ${villagersById.get(u.villagerId)?.namePt ?? u.villagerId} com ${u.hearts}+ corações`;
+    case "event":
+      return `Evento de ${u.hearts} corações com ${villagersById.get(u.villagerId)?.namePt ?? u.villagerId}`;
+    case "tv":
+      return `${pagePt("The Queen of Sauce")} (TV): ${SEASON_LABEL[u.season]} ${u.day}, Ano ${u.year}`;
+    case "skill":
+      return `Nível ${u.level} de ${SKILL_LABEL[u.skill] ?? u.skill}`;
+    case "shop":
+      return `Comprar em ${u.placePt ?? u.placeEn} por ${u.price.toLocaleString("pt-BR")}g`;
+    case "other":
+      return u.textEn;
+  }
+}
+
+function ItemDetail({ item, back }: { item: Item; back: () => void }) {
+  const { spoilers, bundleProgress } = useAppState();
+  if (!isItemVisible(spoilers, item))
+    return (
+      <Card>
+        <p className="text-soil">Este item vem de uma área ainda não liberada (modo sem spoilers).</p>
+      </Card>
+    );
+  const fish = fishByItemId.get(item.id);
+  const crop = cropByHarvestId.get(item.id);
+  const seedOf = crops.find((c) => c.seedItemId === item.id && c.harvestItemId !== item.id);
+  const recipe = recipeByItemId.get(item.id);
+  const seasons = itemSeasons(item);
+  const shownPages = new Set([
+    ...(fish?.locations.map((l) => l.page ?? "") ?? []),
+    ...(crop ? ["Farming"] : []),
+    ...(seedOf?.seedSources ?? []),
+  ]);
+  const otherSources = item.sources.filter((s) => !SKIP_SOURCES.has(s) && !shownPages.has(s));
+  const visibleVillagers = villagers.filter((v) => isVillagerVisible(spoilers, v));
+  const loves = visibleVillagers.filter((v) => v.gifts.love.items.includes(item.id));
+  const likes = visibleVillagers.filter((v) => v.gifts.like.items.includes(item.id));
+  const universalLove = universalGifts.love.items.includes(item.id);
+  const inBundles = bundles.bundles.flatMap((b) =>
+    b.items.map((bi, index) => ({ b, bi, index })).filter((x) => x.bi.itemId === item.id),
+  );
+  const usedIn = recipes.filter((r) => r.ingredients.some((i) => i.itemId === item.id));
+  const wiki = item.namePt
+    ? `https://pt.stardewvalleywiki.com/${encodeURIComponent(item.namePt.replace(/ /g, "_"))}`
+    : `https://stardewvalleywiki.com/${encodeURIComponent(item.nameEn.replace(/ /g, "_"))}`;
+
+  return (
+    <div className="space-y-4">
+      <button type="button" onClick={back} className="py-1 text-sm font-semibold text-leaf">
+        ← Resultados
+      </button>
+      <header>
+        <h2 className="text-3xl font-extrabold text-bark">{itemName(item)}</h2>
+        <p className="text-sm text-soil-light">
+          {item.nameEn} · {CATEGORY_LABEL[item.category]}
+          {item.price !== null && ` · vende por ${item.price}g`}
+        </p>
+        {seasons.length > 0 && (
+          <div className="mt-2 flex flex-wrap gap-1">
+            {seasons.map((s) => (
+              <SeasonChip key={s} season={s} />
+            ))}
+          </div>
+        )}
+      </header>
+
+      <Card title="Onde conseguir">
+        <div className="space-y-2 text-soil">
+          {fish && isFishVisible(spoilers, fish) && (
+            <div>
+              <p className="font-semibold">Pesca: {fish.locations.map((l) => l.labelPt ?? l.labelEn).join(" · ")}</p>
+              <p className="text-sm">
+                {fish.seasons.length === 4 ? "Todas as estações" : fish.seasons.map((s) => SEASON_LABEL[s]).join(", ")} ·{" "}
+                {fish.times.map((t) => `${formatTime(t.start)}–${formatTime(t.end)}`).join(", ")} · {WEATHER_NEED_LABEL[fish.weather]}
+              </p>
+            </div>
+          )}
+          {crop && (
+            <p>
+              <span className="font-semibold">Plantar:</span> {itemName(itemsById.get(crop.seedItemId)!)} ({growthDays(crop)} dias
+              {crop.regrowDays ? `, rebrota a cada ${crop.regrowDays}` : ""}) · {crop.seasons.map((s) => SEASON_LABEL[s]).join(", ")}
+            </p>
+          )}
+          {seedOf && (
+            <p>
+              <span className="font-semibold">Semente de {itemName(itemsById.get(seedOf.harvestItemId)!)}</span>
+              {seedOf.seedSources.length > 0 && ` · ${[...new Set(seedOf.seedSources.map(pagePt))].join(", ")}`}
+              {seedOf.seedPrice && ` · ${seedOf.seedPrice}g`}
+            </p>
+          )}
+          {recipe && (
+            <div>
+              <p className="font-semibold">Cozinhar com:</p>
+              <ul className="ml-4 list-disc text-sm">
+                {recipe.ingredients.map((ing, i) => (
+                  <li key={i}>
+                    {ing.quantity}× {ing.itemId ? itemName(itemsById.get(ing.itemId)!) : (ing.labelPt ?? ing.labelEn)}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-1 text-sm">
+                <span className="font-semibold">Receita:</span> {recipe.unlocks.map(unlockText).join(" · ") || "—"}
+              </p>
+            </div>
+          )}
+          {otherSources.length > 0 && (
+            <ul className="flex flex-wrap gap-1.5">
+              {otherSources.map((s) => (
+                <li key={s} className="rounded-full bg-cream px-3 py-1 text-sm ring-1 ring-soil/15">
+                  {pagePt(s)}
+                </li>
+              ))}
+            </ul>
+          )}
+          {!fish && !crop && !seedOf && !recipe && otherSources.length === 0 && <p className="text-sm">A wiki não lista a origem aqui.</p>}
+        </div>
+      </Card>
+
+      {(loves.length > 0 || likes.length > 0 || universalLove) && (
+        <Card title="Presente">
+          {universalLove && <p className="mb-2 font-semibold text-berry">Todos amam (presente universal)</p>}
+          {loves.length > 0 && <PeopleLine label="Amam" people={loves} />}
+          {likes.length > 0 && <PeopleLine label="Gostam" people={likes} />}
+        </Card>
+      )}
+
+      {inBundles.length > 0 && (
+        <Card title="Pacotes">
+          <ul className="space-y-1.5">
+            {inBundles.map(({ b, bi, index }) => {
+              const done = (bundleProgress.get(b.id)?.delivered ?? []).includes(index);
+              const room = bundles.rooms.find((r) => r.id === b.roomId)!;
+              return (
+                <li key={`${b.id}-${index}`}>
+                  <Link to={`/pacotes?sala=${room.id}`} className="flex items-start justify-between gap-2">
+                    <span>
+                      <span className="font-semibold text-bark">{b.namePt ?? b.nameEn}</span>
+                      <span className="block text-xs text-soil-light">
+                        {room.namePt ?? room.nameEn} · {bi.quantity}×{bi.minQuality ? ` ${QUALITY_LABEL[bi.minQuality]}` : ""}
+                      </span>
+                    </span>
+                    <span className={`shrink-0 text-sm font-semibold ${done ? "text-leaf" : "text-soil-light"}`}>
+                      {done ? "✓ entregue" : bundleStatus(b, bundleProgress.get(b.id)).complete ? "pacote completo" : "falta"}
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </Card>
+      )}
+
+      {usedIn.length > 0 && (
+        <Card title={`Receitas que usam (${usedIn.length})`}>
+          <ItemLinks list={usedIn.map((r) => itemsById.get(r.itemId)!)} />
+        </Card>
+      )}
+
+      <a href={wiki} target="_blank" rel="noreferrer" className="inline-block text-sm font-semibold text-leaf underline">
+        Ver na Stardew Valley Wiki
+      </a>
+    </div>
+  );
+}
+
+function PeopleLine({ label, people }: { label: string; people: { id: string; namePt: string }[] }) {
+  return (
+    <p className="mb-1 text-soil">
+      <span className="font-semibold">{label}:</span>{" "}
+      {people.map((v, i) => (
+        <span key={v.id}>
+          {i > 0 && ", "}
+          <Link to={`/aldeoes/${v.id}`} className="underline underline-offset-2">
+            {v.namePt}
+          </Link>
+        </span>
+      ))}
+    </p>
+  );
+}
+
+function ItemLinks({ list }: { list: Item[] }) {
+  const [params, setParams] = useSearchParams();
+  return (
+    <ul className="flex flex-wrap gap-1.5">
+      {list.map((i) => (
+        <li key={i.id}>
+          <button
+            type="button"
+            onClick={() => setParams({ q: params.get("q") ?? "", item: i.id })}
+            className="min-h-10 rounded-full bg-cream px-3 text-sm font-semibold text-bark ring-1 ring-soil/15"
+          >
+            {itemName(i)}
+          </button>
+        </li>
+      ))}
+    </ul>
+  );
+}

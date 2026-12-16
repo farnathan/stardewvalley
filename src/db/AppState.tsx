@@ -6,7 +6,7 @@ import { useLiveQuery } from "dexie-react-hooks";
 import { createContext, useContext, useEffect, useMemo, type ReactNode } from "react";
 import type { SpoilerContext } from "../lib/spoilers.ts";
 import { ensureSetup } from "./actions.ts";
-import { db, type BundleProgress, type Farm, type Friendship, type Note, type Player, type Settings } from "./db.ts";
+import { db, FARM_OWNER, type BundleProgress, type CollectionEntry, type Farm, type Friendship, type Note, type Player, type Settings } from "./db.ts";
 
 export interface AppState {
   settings: Settings;
@@ -21,6 +21,8 @@ export interface AppState {
   friendships: ReadonlyMap<string, Friendship>;
   /** Notas da fazenda, em ordem de dia. */
   notes: Note[];
+  /** Coleções do jogador ativo e da fazenda: kind -> itemIds marcados. */
+  collected: ReadonlyMap<CollectionEntry["kind"], ReadonlySet<string>>;
 }
 
 const Ctx = createContext<AppState | null>(null);
@@ -45,12 +47,21 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     const friendships = activePlayer
       ? await db.friendships.where("[farmId+playerId]").equals([farm.id, activePlayer.id]).toArray()
       : [];
-    return { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships };
+    const collections = await db.collections
+      .where("[farmId+playerId]")
+      .anyOf([[farm.id, FARM_OWNER], ...(activePlayer ? [[farm.id, activePlayer.id]] : [])])
+      .toArray();
+    return { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections };
   });
 
   const value = useMemo<AppState | null>(() => {
     if (!state) return null;
-    const { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships } = state;
+    const { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections } = state;
+    const collected = new Map<CollectionEntry["kind"], Set<string>>();
+    for (const c of collections) {
+      if (!collected.has(c.kind)) collected.set(c.kind, new Set());
+      collected.get(c.kind)!.add(c.itemId);
+    }
     return {
       settings,
       farm,
@@ -61,6 +72,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       bundleProgress: new Map(bundleProgress.map((b) => [b.bundleId, b])),
       friendships: new Map(friendships.map((f) => [f.villagerId, f])),
       notes,
+      collected,
     };
   }, [state]);
 

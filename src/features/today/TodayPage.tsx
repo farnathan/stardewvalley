@@ -3,8 +3,10 @@ import { Card } from "../../components/Card.tsx";
 import { formatTimeRange } from "../../components/format.ts";
 import { HiddenNote, ItemList } from "../../components/ItemChip.tsx";
 import { SEASON_BG } from "../../components/SeasonChip.tsx";
-import { festivals, itemsById, villagers } from "../../data/index.ts";
-import type { Festival, Item, Villager } from "../../data/schema.ts";
+import { crops, festivals, itemsById, villagers } from "../../data/index.ts";
+import { itemName } from "../../components/ItemChip.tsx";
+import { lastPlantingDate } from "../../lib/crops.ts";
+import type { Crop, Festival, Item, Villager } from "../../data/schema.ts";
 import { GiftChips, GiftStatus, useGifting } from "../villagers/gifting.tsx";
 import { AddNote, NoteList, useDayNotes } from "../notes/Notes.tsx";
 import { setTomorrowForecast, shiftDay } from "../../db/actions.ts";
@@ -27,7 +29,7 @@ import {
   weekday,
   type GameDate,
 } from "../../lib/calendar.ts";
-import { filterItems, isFestivalVisible, isVillagerVisible, suggestedGifts, type SpoilerContext } from "../../lib/spoilers.ts";
+import { filterItems, isCropVisible, isFestivalVisible, isVillagerVisible, suggestedGifts, type SpoilerContext } from "../../lib/spoilers.ts";
 
 export function TodayPage() {
   const { farm, spoilers } = useAppState();
@@ -131,6 +133,8 @@ export function TodayPage() {
         />
       )}
 
+      <PlantingDeadlines />
+
       <NotesCard />
     </div>
   );
@@ -215,6 +219,33 @@ function FestivalCard({
       </p>
       <p className="text-soil-light">{festival.locationPt ?? festival.location}</p>
       {festival.passive && <p className="mt-1 text-xs text-soil-light">Lojas abertas e o tempo corre normalmente.</p>}
+    </Card>
+  );
+}
+
+/** Cultivos da estação cujo último dia para plantar (sem fertilizante) é hoje ou nos próximos 3 dias. */
+function PlantingDeadlines() {
+  const { farm, spoilers } = useAppState();
+  const today = toIndex(farm.date);
+  const soon = crops
+    .filter((c) => isCropVisible(spoilers, c) && c.seasons.includes(farm.date.season))
+    .map((c) => ({ crop: c, last: lastPlantingDate(c, farm.date) }))
+    .filter((x): x is { crop: Crop; last: GameDate } => x.last !== null && toIndex(x.last) >= today && toIndex(x.last) - today <= 3)
+    .sort((a, b) => toIndex(a.last) - toIndex(b.last));
+  if (!soon.length) return null;
+  return (
+    <Card title="Últimos dias para plantar" action={<Link to="/cultivos" className="text-sm font-semibold text-leaf">Cultivos →</Link>}>
+      <ul className="space-y-1">
+        {soon.map(({ crop, last }) => (
+          <li key={crop.id} className="flex justify-between gap-2">
+            <span className="font-semibold text-bark">{itemName(itemsById.get(crop.harvestItemId)!)}</span>
+            <span className={`shrink-0 text-sm ${toIndex(last) === today ? "font-bold text-berry" : "text-soil"}`}>
+              {toIndex(last) === today ? "hoje é o último dia" : `até ${formatDay(last)} (${relativeDays(toIndex(last) - today)})`}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-2 text-xs text-soil-light">Sem fertilizante. Com fertilizante o prazo estica; veja em Cultivos.</p>
     </Card>
   );
 }

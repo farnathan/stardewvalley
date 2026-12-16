@@ -1,6 +1,6 @@
 # Relatório dos dados do jogo (1.6)
 
-Gerado por `npm run data` em 2026-12-16T18:34:38.785Z.
+Gerado por `npm run data` em 2026-12-16T19:47:39.580Z.
 
 ## Contagens
 
@@ -12,8 +12,11 @@ Gerado por `npm run data` em 2026-12-16T18:34:38.785Z.
 | Festivais | 12 |
 | Salas do Centro Comunitário | 7 |
 | Pacotes | 31 |
-| Itens referenciados | 358 |
-| Itens com nome em português | 355 |
+| Itens referenciados | 457 |
+| Itens com nome em português | 449 |
+| Cultivos | 44 |
+| Peixes | 71 |
+| Receitas de cozinha | 81 |
 
 ## Erros de validação (zod)
 
@@ -41,6 +44,11 @@ Adicione em `overrides.json` → `itemIds` (nome em inglês → ID qualificado).
 
 Complete com o nome que aparece no seu Switch: itens em `itemNamesPt` (por ID), festivais, pacotes e salas pelo campo `namePt` em `festivals`, `bundles` e `rooms`.
 
+- item (O)Broccoli Broccoli
+- item (O)BroccoliSeeds Broccoli Seeds
+- item (O)Carrot Carrot
+- item (O)CarrotSeeds Carrot Seeds
+- item (O)466 Deluxe Speed-Gro
 - item (O)349 Energy Tonic
 - item (O)344 Jelly
 - item (O)351 Muscle Remedy
@@ -53,7 +61,8 @@ Geralmente a página em inglês redireciona para outro item. Corrija em `itemNam
 
 ## Avisos
 
-_nenhum_
+- Receita Banana Pudding: forma de aprender não reconhecida ("for Bone Fragment")
+- Peixe woodskip: local "Forest Farm" sem nome em português
 
 ## Presentes completados com os dados do jogo
 

@@ -1,0 +1,1424 @@
+[
+  {
+    "id": "blue-jazz",
+    "harvestItemId": "(O)597",
+    "seedItemId": "(O)429",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "growthDays": {
+      "0": 7,
+      "10": 6,
+      "20": 5,
+      "25": 5,
+      "33": 4,
+      "35": 4,
+      "43": 3
+    },
+    "regrowDays": null,
+    "sellPrice": 50,
+    "seedPrice": 30,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "carrot",
+    "harvestItemId": "(O)Carrot",
+    "seedItemId": "(O)CarrotSeeds",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1
+    ],
+    "growthDays": {
+      "0": 3,
+      "10": 2,
+      "20": 2,
+      "25": 2,
+      "33": 2,
+      "35": 1,
+      "43": 1
+    },
+    "regrowDays": null,
+    "sellPrice": 35,
+    "seedPrice": null,
+    "seedSources": [],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "cauliflower",
+    "harvestItemId": "(O)190",
+    "seedItemId": "(O)474",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      2,
+      4,
+      4,
+      1
+    ],
+    "growthDays": {
+      "0": 12,
+      "10": 10,
+      "20": 9,
+      "25": 9,
+      "33": 8,
+      "35": 7,
+      "43": 6
+    },
+    "regrowDays": null,
+    "sellPrice": 175,
+    "seedPrice": 80,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "coffee-bean",
+    "harvestItemId": "(O)433",
+    "seedItemId": "(O)433",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "stageDays": [
+      1,
+      2,
+      2,
+      3,
+      2
+    ],
+    "growthDays": {
+      "0": 10,
+      "10": 8,
+      "20": 7,
+      "25": 7,
+      "33": 6,
+      "35": 6,
+      "43": 5
+    },
+    "regrowDays": 2,
+    "sellPrice": 15,
+    "seedPrice": null,
+    "seedSources": [
+      "Traveling Cart",
+      "Dust Sprite"
+    ],
+    "harvestYield": 4,
+    "trellis": false
+  },
+  {
+    "id": "garlic",
+    "harvestItemId": "(O)248",
+    "seedItemId": "(O)476",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "growthDays": {
+      "0": 4,
+      "10": 3,
+      "20": 3,
+      "25": 3,
+      "33": 2,
+      "35": 2,
+      "43": 2
+    },
+    "regrowDays": null,
+    "sellPrice": 60,
+    "seedPrice": 40,
+    "seedSources": [
+      "Pierre's General Store"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "green-bean",
+    "harvestItemId": "(O)188",
+    "seedItemId": "(O)473",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1,
+      3,
+      4
+    ],
+    "growthDays": {
+      "0": 10,
+      "10": 8,
+      "20": 7,
+      "25": 7,
+      "33": 6,
+      "35": 6,
+      "43": 6
+    },
+    "regrowDays": 3,
+    "sellPrice": 40,
+    "seedPrice": 60,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": true
+  },
+  {
+    "id": "kale",
+    "harvestItemId": "(O)250",
+    "seedItemId": "(O)477",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "growthDays": {
+      "0": 6,
+      "10": 5,
+      "20": 4,
+      "25": 4,
+      "33": 4,
+      "35": 3,
+      "43": 3
+    },
+    "regrowDays": null,
+    "sellPrice": 110,
+    "seedPrice": 70,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "parsnip",
+    "harvestItemId": "(O)24",
+    "seedItemId": "(O)472",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "growthDays": {
+      "0": 4,
+      "10": 3,
+      "20": 3,
+      "25": 3,
+      "33": 2,
+      "35": 2,
+      "43": 2
+    },
+    "regrowDays": null,
+    "sellPrice": 35,
+    "seedPrice": 20,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "potato",
+    "harvestItemId": "(O)192",
+    "seedItemId": "(O)475",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "growthDays": {
+      "0": 6,
+      "10": 5,
+      "20": 4,
+      "25": 4,
+      "33": 4,
+      "35": 3,
+      "43": 3
+    },
+    "regrowDays": null,
+    "sellPrice": 80,
+    "seedPrice": 50,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "rhubarb",
+    "harvestItemId": "(O)252",
+    "seedItemId": "(O)478",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "growthDays": {
+      "0": 13,
+      "10": 11,
+      "20": 10,
+      "25": 9,
+      "33": 8,
+      "35": 8,
+      "43": 7
+    },
+    "regrowDays": null,
+    "sellPrice": 220,
+    "seedPrice": 100,
+    "seedSources": [
+      "Oasis"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "strawberry",
+    "harvestItemId": "(O)400",
+    "seedItemId": "(O)745",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "growthDays": {
+      "0": 8,
+      "10": 7,
+      "20": 6,
+      "25": 6,
+      "33": 5,
+      "35": 5,
+      "43": 4
+    },
+    "regrowDays": 4,
+    "sellPrice": 120,
+    "seedPrice": 100,
+    "seedSources": [
+      "Egg Festival"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "tulip",
+    "harvestItemId": "(O)591",
+    "seedItemId": "(O)427",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "growthDays": {
+      "0": 6,
+      "10": 5,
+      "20": 4,
+      "25": 4,
+      "33": 4,
+      "35": 3,
+      "43": 3
+    },
+    "regrowDays": null,
+    "sellPrice": 30,
+    "seedPrice": 20,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "unmilled-rice",
+    "harvestItemId": "(O)271",
+    "seedItemId": "(O)273",
+    "seasons": [
+      "spring"
+    ],
+    "stageDays": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "growthDays": {
+      "0": 8,
+      "10": 7,
+      "20": 6,
+      "25": 6,
+      "33": 5,
+      "35": 5,
+      "43": 4
+    },
+    "regrowDays": null,
+    "sellPrice": 30,
+    "seedPrice": 40,
+    "seedSources": [
+      "Pierre's General Store"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "blueberry",
+    "harvestItemId": "(O)258",
+    "seedItemId": "(O)481",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      1,
+      3,
+      3,
+      4,
+      2
+    ],
+    "growthDays": {
+      "0": 13,
+      "10": 11,
+      "20": 10,
+      "25": 9,
+      "33": 8,
+      "35": 8,
+      "43": 7
+    },
+    "regrowDays": 4,
+    "sellPrice": 50,
+    "seedPrice": 80,
+    "seedSources": [
+      "Pierre's General Store"
+    ],
+    "harvestYield": 3,
+    "trellis": false
+  },
+  {
+    "id": "corn",
+    "harvestItemId": "(O)270",
+    "seedItemId": "(O)487",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "stageDays": [
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "growthDays": {
+      "0": 14,
+      "10": 12,
+      "20": 11,
+      "25": 10,
+      "33": 9,
+      "35": 9,
+      "43": 7
+    },
+    "regrowDays": 4,
+    "sellPrice": 50,
+    "seedPrice": 150,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "hops",
+    "harvestItemId": "(O)304",
+    "seedItemId": "(O)302",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      1,
+      1,
+      2,
+      3,
+      4
+    ],
+    "growthDays": {
+      "0": 11,
+      "10": 9,
+      "20": 8,
+      "25": 8,
+      "33": 7,
+      "35": 7,
+      "43": 7
+    },
+    "regrowDays": 1,
+    "sellPrice": 25,
+    "seedPrice": 60,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": true
+  },
+  {
+    "id": "hot-pepper",
+    "harvestItemId": "(O)260",
+    "seedItemId": "(O)482",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "growthDays": {
+      "0": 5,
+      "10": 4,
+      "20": 3,
+      "25": 3,
+      "33": 3,
+      "35": 3,
+      "43": 2
+    },
+    "regrowDays": 3,
+    "sellPrice": 40,
+    "seedPrice": 40,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "melon",
+    "harvestItemId": "(O)254",
+    "seedItemId": "(O)479",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      1,
+      2,
+      3,
+      3,
+      3
+    ],
+    "growthDays": {
+      "0": 12,
+      "10": 10,
+      "20": 9,
+      "25": 9,
+      "33": 8,
+      "35": 7,
+      "43": 6
+    },
+    "regrowDays": null,
+    "sellPrice": 250,
+    "seedPrice": 80,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "poppy",
+    "harvestItemId": "(O)376",
+    "seedItemId": "(O)453",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "growthDays": {
+      "0": 7,
+      "10": 6,
+      "20": 5,
+      "25": 5,
+      "33": 4,
+      "35": 4,
+      "43": 3
+    },
+    "regrowDays": null,
+    "sellPrice": 140,
+    "seedPrice": 100,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "radish",
+    "harvestItemId": "(O)264",
+    "seedItemId": "(O)484",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "growthDays": {
+      "0": 6,
+      "10": 5,
+      "20": 4,
+      "25": 4,
+      "33": 4,
+      "35": 3,
+      "43": 3
+    },
+    "regrowDays": null,
+    "sellPrice": 90,
+    "seedPrice": 40,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "red-cabbage",
+    "harvestItemId": "(O)266",
+    "seedItemId": "(O)485",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "growthDays": {
+      "0": 9,
+      "10": 8,
+      "20": 7,
+      "25": 6,
+      "33": 6,
+      "35": 5,
+      "43": 5
+    },
+    "regrowDays": null,
+    "sellPrice": 260,
+    "seedPrice": 100,
+    "seedSources": [
+      "Pierre's General Store"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "starfruit",
+    "harvestItemId": "(O)268",
+    "seedItemId": "(O)486",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      2,
+      3,
+      2,
+      3,
+      3
+    ],
+    "growthDays": {
+      "0": 13,
+      "10": 11,
+      "20": 10,
+      "25": 9,
+      "33": 8,
+      "35": 8,
+      "43": 7
+    },
+    "regrowDays": null,
+    "sellPrice": 750,
+    "seedPrice": 400,
+    "seedSources": [
+      "Oasis"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "summer-spangle",
+    "harvestItemId": "(O)593",
+    "seedItemId": "(O)455",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      1,
+      2,
+      3,
+      2
+    ],
+    "growthDays": {
+      "0": 8,
+      "10": 7,
+      "20": 6,
+      "25": 6,
+      "33": 5,
+      "35": 5,
+      "43": 4
+    },
+    "regrowDays": null,
+    "sellPrice": 90,
+    "seedPrice": 50,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "summer-squash",
+    "harvestItemId": "(O)SummerSquash",
+    "seedItemId": "(O)SummerSquashSeeds",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "growthDays": {
+      "0": 6,
+      "10": 5,
+      "20": 4,
+      "25": 4,
+      "33": 4,
+      "35": 3,
+      "43": 3
+    },
+    "regrowDays": 3,
+    "sellPrice": 45,
+    "seedPrice": null,
+    "seedSources": [],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "sunflower",
+    "harvestItemId": "(O)421",
+    "seedItemId": "(O)431",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      2,
+      3,
+      2
+    ],
+    "growthDays": {
+      "0": 8,
+      "10": 7,
+      "20": 6,
+      "25": 6,
+      "33": 5,
+      "35": 5,
+      "43": 4
+    },
+    "regrowDays": null,
+    "sellPrice": 80,
+    "seedPrice": 200,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "tomato",
+    "harvestItemId": "(O)256",
+    "seedItemId": "(O)480",
+    "seasons": [
+      "summer"
+    ],
+    "stageDays": [
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "growthDays": {
+      "0": 11,
+      "10": 9,
+      "20": 8,
+      "25": 8,
+      "33": 7,
+      "35": 7,
+      "43": 6
+    },
+    "regrowDays": 4,
+    "sellPrice": 60,
+    "seedPrice": 50,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "wheat",
+    "harvestItemId": "(O)262",
+    "seedItemId": "(O)483",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "growthDays": {
+      "0": 4,
+      "10": 3,
+      "20": 3,
+      "25": 3,
+      "33": 2,
+      "35": 2,
+      "43": 2
+    },
+    "regrowDays": null,
+    "sellPrice": 25,
+    "seedPrice": 10,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "amaranth",
+    "harvestItemId": "(O)300",
+    "seedItemId": "(O)299",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "growthDays": {
+      "0": 7,
+      "10": 6,
+      "20": 5,
+      "25": 5,
+      "33": 4,
+      "35": 4,
+      "43": 3
+    },
+    "regrowDays": null,
+    "sellPrice": 150,
+    "seedPrice": 70,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "artichoke",
+    "harvestItemId": "(O)274",
+    "seedItemId": "(O)489",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      2,
+      2,
+      1,
+      2,
+      1
+    ],
+    "growthDays": {
+      "0": 8,
+      "10": 7,
+      "20": 6,
+      "25": 6,
+      "33": 5,
+      "35": 5,
+      "43": 4
+    },
+    "regrowDays": null,
+    "sellPrice": 160,
+    "seedPrice": 30,
+    "seedSources": [
+      "Pierre's General Store"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "beet",
+    "harvestItemId": "(O)284",
+    "seedItemId": "(O)494",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "growthDays": {
+      "0": 6,
+      "10": 5,
+      "20": 4,
+      "25": 4,
+      "33": 4,
+      "35": 3,
+      "43": 3
+    },
+    "regrowDays": null,
+    "sellPrice": 100,
+    "seedPrice": 20,
+    "seedSources": [
+      "Oasis"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "bok-choy",
+    "harvestItemId": "(O)278",
+    "seedItemId": "(O)491",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "growthDays": {
+      "0": 4,
+      "10": 3,
+      "20": 3,
+      "25": 3,
+      "33": 2,
+      "35": 2,
+      "43": 2
+    },
+    "regrowDays": null,
+    "sellPrice": 80,
+    "seedPrice": 50,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "broccoli",
+    "harvestItemId": "(O)Broccoli",
+    "seedItemId": "(O)BroccoliSeeds",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "growthDays": {
+      "0": 8,
+      "10": 7,
+      "20": 6,
+      "25": 6,
+      "33": 5,
+      "35": 5,
+      "43": 4
+    },
+    "regrowDays": 4,
+    "sellPrice": 70,
+    "seedPrice": null,
+    "seedSources": [],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "cranberries",
+    "harvestItemId": "(O)282",
+    "seedItemId": "(O)493",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      2,
+      1,
+      1,
+      2
+    ],
+    "growthDays": {
+      "0": 7,
+      "10": 6,
+      "20": 5,
+      "25": 5,
+      "33": 4,
+      "35": 4,
+      "43": 3
+    },
+    "regrowDays": 5,
+    "sellPrice": 75,
+    "seedPrice": 240,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 2,
+    "trellis": false
+  },
+  {
+    "id": "eggplant",
+    "harvestItemId": "(O)272",
+    "seedItemId": "(O)488",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "growthDays": {
+      "0": 5,
+      "10": 4,
+      "20": 3,
+      "25": 3,
+      "33": 3,
+      "35": 3,
+      "43": 2
+    },
+    "regrowDays": 5,
+    "sellPrice": 60,
+    "seedPrice": 20,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "fairy-rose",
+    "harvestItemId": "(O)595",
+    "seedItemId": "(O)425",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      4,
+      4,
+      3
+    ],
+    "growthDays": {
+      "0": 12,
+      "10": 10,
+      "20": 9,
+      "25": 9,
+      "33": 8,
+      "35": 7,
+      "43": 6
+    },
+    "regrowDays": null,
+    "sellPrice": 290,
+    "seedPrice": 200,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "grape",
+    "harvestItemId": "(O)398",
+    "seedItemId": "(O)301",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      1,
+      2,
+      3,
+      3
+    ],
+    "growthDays": {
+      "0": 10,
+      "10": 8,
+      "20": 7,
+      "25": 7,
+      "33": 6,
+      "35": 6,
+      "43": 6
+    },
+    "regrowDays": 3,
+    "sellPrice": 80,
+    "seedPrice": 60,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": true
+  },
+  {
+    "id": "pumpkin",
+    "harvestItemId": "(O)276",
+    "seedItemId": "(O)490",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      2,
+      3,
+      4,
+      3
+    ],
+    "growthDays": {
+      "0": 13,
+      "10": 11,
+      "20": 10,
+      "25": 9,
+      "33": 8,
+      "35": 8,
+      "43": 7
+    },
+    "regrowDays": null,
+    "sellPrice": 320,
+    "seedPrice": 100,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "yam",
+    "harvestItemId": "(O)280",
+    "seedItemId": "(O)492",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      1,
+      3,
+      3,
+      3
+    ],
+    "growthDays": {
+      "0": 10,
+      "10": 9,
+      "20": 7,
+      "25": 7,
+      "33": 6,
+      "35": 6,
+      "43": 5
+    },
+    "regrowDays": null,
+    "sellPrice": 160,
+    "seedPrice": 60,
+    "seedSources": [
+      "Pierre's General Store",
+      "JojaMart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "powdermelon",
+    "harvestItemId": "(O)Powdermelon",
+    "seedItemId": "(O)PowdermelonSeeds",
+    "seasons": [
+      "winter"
+    ],
+    "stageDays": [
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "growthDays": {
+      "0": 7,
+      "10": 6,
+      "20": 5,
+      "25": 5,
+      "33": 4,
+      "35": 4,
+      "43": 3
+    },
+    "regrowDays": null,
+    "sellPrice": 60,
+    "seedPrice": null,
+    "seedSources": [],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "ancient-fruit",
+    "harvestItemId": "(O)454",
+    "seedItemId": "(O)499",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "stageDays": [
+      2,
+      7,
+      7,
+      7,
+      5
+    ],
+    "growthDays": {
+      "0": 28,
+      "10": 25,
+      "20": 22,
+      "25": 21,
+      "33": 18,
+      "35": 18,
+      "43": 15
+    },
+    "regrowDays": 7,
+    "sellPrice": 550,
+    "seedPrice": null,
+    "seedSources": [
+      "Ancient Seed"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "cactus-fruit",
+    "harvestItemId": "(O)90",
+    "seedItemId": "(O)802",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "stageDays": [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "growthDays": {
+      "0": 12,
+      "10": 10,
+      "20": 9,
+      "25": 9,
+      "33": 8,
+      "35": 7,
+      "43": 6
+    },
+    "regrowDays": 3,
+    "sellPrice": 75,
+    "seedPrice": 150,
+    "seedSources": [
+      "Oasis"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "pineapple",
+    "harvestItemId": "(O)832",
+    "seedItemId": "(O)833",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "stageDays": [
+      1,
+      3,
+      3,
+      4,
+      3
+    ],
+    "growthDays": {
+      "0": 14,
+      "10": 12,
+      "20": 11,
+      "25": 10,
+      "33": 9,
+      "35": 9,
+      "43": 7
+    },
+    "regrowDays": 7,
+    "sellPrice": 300,
+    "seedPrice": null,
+    "seedSources": [
+      "Island Trader"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "taro-root",
+    "harvestItemId": "(O)830",
+    "seedItemId": "(O)831",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "stageDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "growthDays": {
+      "0": 10,
+      "10": 9,
+      "20": 8,
+      "25": 7,
+      "33": 6,
+      "35": 6,
+      "43": 5
+    },
+    "regrowDays": null,
+    "sellPrice": 100,
+    "seedPrice": null,
+    "seedSources": [
+      "Island Trader"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  },
+  {
+    "id": "sweet-gem-berry",
+    "harvestItemId": "(O)417",
+    "seedItemId": "(O)347",
+    "seasons": [
+      "fall"
+    ],
+    "stageDays": [
+      2,
+      4,
+      6,
+      6,
+      6
+    ],
+    "growthDays": {
+      "0": 24,
+      "10": 21,
+      "20": 19,
+      "25": 18,
+      "33": 16,
+      "35": 15,
+      "43": 13
+    },
+    "regrowDays": null,
+    "sellPrice": 3000,
+    "seedPrice": null,
+    "seedSources": [
+      "Traveling Cart"
+    ],
+    "harvestYield": 1,
+    "trellis": false
+  }
+]

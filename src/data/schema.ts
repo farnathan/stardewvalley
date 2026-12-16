@@ -19,6 +19,9 @@ export const Item = z.object({
   namePt: z.string().min(1).nullable(),
   /** Páginas da wiki citadas como fonte (ex.: "The Mines", "Fishing"); usadas pelo modo sem spoilers. */
   sources: z.array(z.string()),
+  category: z.enum(["fish", "crop", "seed", "cooking", "other"]),
+  /** Preço base de venda, quando conhecido. */
+  price: z.number().int().nonnegative().nullable(),
 });
 
 export const Taste = z.enum(["love", "like", "neutral", "dislike", "hate"]);
@@ -104,6 +107,88 @@ export const Room = z.object({
 
 export const BundlesFile = z.object({ rooms: z.array(Room), bundles: z.array(Bundle) });
 
+/** Aumentos de velocidade de crescimento que a wiki tabela (fertilizante e Agricultor). */
+export const SPEED_STEPS = ["0", "10", "20", "25", "33", "35", "43"] as const;
+
+export const Crop = z.object({
+  id: z.string().min(1),
+  harvestItemId: ItemId,
+  seedItemId: ItemId,
+  seasons: z.array(Season).min(1),
+  stageDays: z.array(z.number().int().nonnegative()),
+  /** Dias até a colheita por aumento de velocidade: "0" (nada), "10" (Speed-Gro ou Agricultor)... */
+  growthDays: z.object(Object.fromEntries(SPEED_STEPS.map((k) => [k, z.number().int().positive()])) as Record<
+    (typeof SPEED_STEPS)[number],
+    z.ZodNumber
+  >),
+  regrowDays: z.number().int().positive().nullable(),
+  sellPrice: z.number().int().positive().nullable(),
+  seedPrice: z.number().int().positive().nullable(),
+  /** Páginas onde se compra ou acha a semente ("Pierre's General Store", "Oasis"...). */
+  seedSources: z.array(z.string()),
+  harvestYield: z.number().int().positive(),
+  trellis: z.boolean(),
+});
+
+/** Fertilizantes de velocidade e quanto aceleram (%), da wiki. */
+export const Fertilizer = z.object({
+  id: z.enum(["speedGro", "deluxe", "hyper"]),
+  itemId: ItemId,
+  speed: z.number().int().positive(),
+});
+
+export const FishLocation = z.object({
+  key: z.string().min(1),
+  labelEn: z.string().min(1),
+  labelPt: z.string().min(1).nullable(),
+  page: z.string().nullable(),
+});
+
+export const Fish = z.object({
+  id: z.string().min(1),
+  itemId: ItemId,
+  kind: z.enum(["pole", "nightMarket", "legendary", "legendary2", "crabPot"]),
+  locations: z.array(FishLocation).min(1),
+  seasons: z.array(Season).min(1),
+  times: z.array(z.object({ start: GameTime, end: GameTime })).min(1),
+  weather: z.enum(["sun", "rain", "any"]),
+  difficulty: z.number().int().positive().nullable(),
+  behaviorEn: z.string().nullable(),
+  behaviorPt: z.string().nullable(),
+  price: z.number().int().positive().nullable(),
+});
+
+export const RecipeUnlock = z.discriminatedUnion("kind", [
+  z.object({ kind: z.literal("starter") }),
+  z.object({ kind: z.literal("mail"), villagerId: z.string(), hearts: z.number().int() }),
+  z.object({ kind: z.literal("event"), villagerId: z.string(), hearts: z.number().int() }),
+  z.object({ kind: z.literal("tv"), season: Season, day: Day, year: z.number().int().min(1) }),
+  z.object({ kind: z.literal("skill"), skill: z.enum(["farming", "foraging", "fishing", "mining", "combat"]), level: z.number().int() }),
+  z.object({ kind: z.literal("shop"), placeEn: z.string(), placePt: z.string().nullable(), placePage: z.string().nullable(), price: z.number().int() }),
+  z.object({ kind: z.literal("other"), textEn: z.string() }),
+]);
+
+export const Recipe = z.object({
+  id: z.string().min(1),
+  itemId: ItemId,
+  type: z.literal("cooking"),
+  ingredients: z
+    .array(
+      z.object({
+        /** null em ingredientes genéricos ("Qualquer peixe"). */
+        itemId: ItemId.nullable(),
+        labelPt: z.string().nullable(),
+        labelEn: z.string(),
+        quantity: z.number().int().positive(),
+      }),
+    )
+    .min(1),
+  unlocks: z.array(RecipeUnlock),
+});
+
+/** Título de página da wiki em inglês -> título em português (locais, lojas, fontes). */
+export const PageNames = z.record(z.string(), z.string());
+
 export const Meta = z.object({
   gameVersion: z.string(),
   language: z.literal("pt-BR"),
@@ -118,6 +203,11 @@ export const GameData = {
   universalGifts: UniversalGifts,
   festivals: z.array(Festival),
   bundles: BundlesFile,
+  crops: z.array(Crop),
+  fertilizers: z.array(Fertilizer).length(3),
+  fish: z.array(Fish),
+  recipes: z.array(Recipe),
+  pageNames: PageNames,
   meta: Meta,
 };
 
@@ -133,3 +223,10 @@ export type BundleItem = z.infer<typeof BundleItem>;
 export type Room = z.infer<typeof Room>;
 export type BundlesFile = z.infer<typeof BundlesFile>;
 export type Meta = z.infer<typeof Meta>;
+export type Crop = z.infer<typeof Crop>;
+export type Fertilizer = z.infer<typeof Fertilizer>;
+export type Fish = z.infer<typeof Fish>;
+export type FishLocation = z.infer<typeof FishLocation>;
+export type Recipe = z.infer<typeof Recipe>;
+export type RecipeUnlock = z.infer<typeof RecipeUnlock>;
+export type ItemCategory = Item["category"];

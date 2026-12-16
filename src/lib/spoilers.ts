@@ -4,8 +4,9 @@
  * Com o modo ligado, só aparece o que pertence a áreas que a fazenda marcou como
  * liberadas e ao ano em que vocês estão. Toda essa decisão fica neste arquivo.
  */
-import type { Festival, Item, ItemId, Villager } from "../data/schema.ts";
+import type { Crop, Festival, Fish, Item, ItemId, Villager } from "../data/schema.ts";
 import type { GameDate } from "./calendar.ts";
+import { sortByEase } from "./items.ts";
 
 export type Area = "mines" | "skullCavern" | "desert" | "sewers" | "island";
 
@@ -56,6 +57,8 @@ const AREA_BY_SOURCE: Record<string, Area> = {
   "Ginger Island": "island",
   "Volcano Dungeon": "island",
   "Mango Tree": "island",
+  "Island Trader": "island",
+  "Mutant Bug Lair": "sewers",
 };
 
 /** Aldeões que só aparecem depois de uma área liberada ou a partir de um ano. */
@@ -128,14 +131,17 @@ export function filterItems(
   return { visible, hidden };
 }
 
-/** Até `max` presentes amados do aldeão, sem itens de áreas não liberadas. */
+/**
+ * Até `max` presentes amados do aldeão, sem itens de áreas não liberadas,
+ * dos mais fáceis de conseguir na estação para os mais difíceis.
+ */
 export function suggestedGifts(
   ctx: SpoilerContext,
   v: Villager,
   itemsById: ReadonlyMap<string, Item>,
   max = 3,
 ): Item[] {
-  return filterItems(ctx, v.gifts.love.items, itemsById).visible.slice(0, max);
+  return sortByEase(filterItems(ctx, v.gifts.love.items, itemsById).visible, ctx.date.season).slice(0, max);
 }
 
 /**
@@ -145,4 +151,19 @@ export function suggestedGifts(
 export function isRoomVisible(ctx: SpoilerContext, roomId: string, communityCenterDone: boolean): boolean {
   if (!ctx.enabled) return true;
   return roomId !== "abandoned-jojamart" || communityCenterDone;
+}
+
+/** Cultivo aparece se dá para conseguir a semente fora das áreas fechadas (ex.: Carambola vem do Oásis, no deserto). */
+export function isCropVisible(ctx: SpoilerContext, crop: Pick<Crop, "seedSources">): boolean {
+  return isItemVisible(ctx, { sources: crop.seedSources });
+}
+
+/**
+ * Peixe aparece se algum local dele está liberado. Os lendários II (missão do Sr. Qi)
+ * só aparecem com a ilha liberada.
+ */
+export function isFishVisible(ctx: SpoilerContext, fish: Pick<Fish, "kind" | "locations">): boolean {
+  if (!ctx.enabled) return true;
+  if (fish.kind === "legendary2" && !ctx.unlockedAreas.includes("island")) return false;
+  return isItemVisible(ctx, { sources: fish.locations.map((l) => l.page ?? "").filter(Boolean) });
 }

@@ -1,0 +1,2431 @@
+[
+  {
+    "id": "fried-egg",
+    "itemId": "(O)194",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)176",
+        "labelEn": "Egg",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "starter"
+      }
+    ]
+  },
+  {
+    "id": "omelet",
+    "itemId": "(O)195",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)176",
+        "labelEn": "Egg",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "spring",
+        "day": 28,
+        "year": 1
+      },
+      {
+        "kind": "shop",
+        "placeEn": "Stardrop Saloon",
+        "placePt": "Saloon Fruta Estrelar",
+        "placePage": "The Stardrop Saloon",
+        "price": 100
+      }
+    ]
+  },
+  {
+    "id": "salad",
+    "itemId": "(O)196",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)20",
+        "labelEn": "Leek",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)22",
+        "labelEn": "Dandelion",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)419",
+        "labelEn": "Vinegar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "emily",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "cheese-cauliflower",
+    "itemId": "(O)197",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)190",
+        "labelEn": "Cauliflower",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)424",
+        "labelEn": "Cheese",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "pam",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "baked-fish",
+    "itemId": "(O)198",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)145",
+        "labelEn": "Sunfish",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)132",
+        "labelEn": "Bream",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "summer",
+        "day": 7,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "parsnip-soup",
+    "itemId": "(O)199",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)24",
+        "labelEn": "Parsnip",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)419",
+        "labelEn": "Vinegar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "caroline",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "vegetable-medley",
+    "itemId": "(O)200",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)256",
+        "labelEn": "Tomato",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)284",
+        "labelEn": "Beet",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "caroline",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "complete-breakfast",
+    "itemId": "(O)201",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)194",
+        "labelEn": "Fried Egg",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)210",
+        "labelEn": "Hashbrowns",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)211",
+        "labelEn": "Pancakes",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "spring",
+        "day": 21,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "fried-calamari",
+    "itemId": "(O)202",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)151",
+        "labelEn": "Squid",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "jodi",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "strange-bun",
+    "itemId": "(O)203",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)722",
+        "labelEn": "Periwinkle",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)308",
+        "labelEn": "Void Mayonnaise",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "shane",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "lucky-lunch",
+    "itemId": "(O)204",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)154",
+        "labelEn": "Sea Cucumber",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)229",
+        "labelEn": "Tortilla",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)597",
+        "labelEn": "Blue Jazz",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "spring",
+        "day": 28,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "fried-mushroom",
+    "itemId": "(O)205",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)404",
+        "labelEn": "Common Mushroom",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)257",
+        "labelEn": "Morel",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "demetrius",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "pizza",
+    "itemId": "(O)206",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)256",
+        "labelEn": "Tomato",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)424",
+        "labelEn": "Cheese",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "spring",
+        "day": 7,
+        "year": 2
+      },
+      {
+        "kind": "shop",
+        "placeEn": "Stardrop Saloon",
+        "placePt": "Saloon Fruta Estrelar",
+        "placePage": "The Stardrop Saloon",
+        "price": 150
+      }
+    ]
+  },
+  {
+    "id": "bean-hotpot",
+    "itemId": "(O)207",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)188",
+        "labelEn": "Green Bean",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "clint",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "glazed-yams",
+    "itemId": "(O)208",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)280",
+        "labelEn": "Yam",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "fall",
+        "day": 21,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "carp-surprise",
+    "itemId": "(O)209",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)142",
+        "labelEn": "Carp",
+        "labelPt": null,
+        "quantity": 4
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "summer",
+        "day": 7,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "hashbrowns",
+    "itemId": "(O)210",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)192",
+        "labelEn": "Potato",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "spring",
+        "day": 14,
+        "year": 2
+      },
+      {
+        "kind": "shop",
+        "placeEn": "Stardrop Saloon",
+        "placePt": "Saloon Fruta Estrelar",
+        "placePage": "The Stardrop Saloon",
+        "price": 50
+      }
+    ]
+  },
+  {
+    "id": "pancakes",
+    "itemId": "(O)211",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)176",
+        "labelEn": "Egg",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "summer",
+        "day": 14,
+        "year": 1
+      },
+      {
+        "kind": "shop",
+        "placeEn": "Stardrop Saloon",
+        "placePt": "Saloon Fruta Estrelar",
+        "placePage": "The Stardrop Saloon",
+        "price": 100
+      }
+    ]
+  },
+  {
+    "id": "salmon-dinner",
+    "itemId": "(O)212",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)139",
+        "labelEn": "Salmon",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)300",
+        "labelEn": "Amaranth",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)250",
+        "labelEn": "Kale",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "gus",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "fish-taco",
+    "itemId": "(O)213",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)130",
+        "labelEn": "Tuna",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)229",
+        "labelEn": "Tortilla",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)266",
+        "labelEn": "Red Cabbage",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)306",
+        "labelEn": "Mayonnaise",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "linus",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "crispy-bass",
+    "itemId": "(O)214",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)136",
+        "labelEn": "Largemouth Bass",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "kent",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "pepper-poppers",
+    "itemId": "(O)215",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)260",
+        "labelEn": "Hot Pepper",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)424",
+        "labelEn": "Cheese",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "shane",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "bread",
+    "itemId": "(O)216",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "summer",
+        "day": 28,
+        "year": 1
+      },
+      {
+        "kind": "shop",
+        "placeEn": "Stardrop Saloon",
+        "placePt": "Saloon Fruta Estrelar",
+        "placePage": "The Stardrop Saloon",
+        "price": 100
+      }
+    ]
+  },
+  {
+    "id": "tom-kha-soup",
+    "itemId": "(O)218",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)88",
+        "labelEn": "Coconut",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)720",
+        "labelEn": "Shrimp",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)404",
+        "labelEn": "Common Mushroom",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "sandy",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "trout-soup",
+    "itemId": "(O)219",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)138",
+        "labelEn": "Rainbow Trout",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)153",
+        "labelEn": "Green Algae",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "fall",
+        "day": 14,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "chocolate-cake",
+    "itemId": "(O)220",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)176",
+        "labelEn": "Egg",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "winter",
+        "day": 14,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "pink-cake",
+    "itemId": "(O)221",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)254",
+        "labelEn": "Melon",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)176",
+        "labelEn": "Egg",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "summer",
+        "day": 21,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "rhubarb-pie",
+    "itemId": "(O)222",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)252",
+        "labelEn": "Rhubarb",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "marnie",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "cookie",
+    "itemId": "(O)223",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)176",
+        "labelEn": "Egg",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "event",
+        "villagerId": "evelyn",
+        "hearts": 4
+      }
+    ]
+  },
+  {
+    "id": "spaghetti",
+    "itemId": "(O)224",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)256",
+        "labelEn": "Tomato",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "lewis",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "fried-eel",
+    "itemId": "(O)225",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)148",
+        "labelEn": "Eel",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "george",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "spicy-eel",
+    "itemId": "(O)226",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)148",
+        "labelEn": "Eel",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)260",
+        "labelEn": "Hot Pepper",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "george",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "sashimi",
+    "itemId": "(O)227",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": null,
+        "labelEn": "Any Fish",
+        "labelPt": "Qualquer peixe",
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "linus",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "maki-roll",
+    "itemId": "(O)228",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)152",
+        "labelEn": "Seaweed",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)423",
+        "labelEn": "Rice",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": null,
+        "labelEn": "Any Fish",
+        "labelPt": "Qualquer peixe",
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "summer",
+        "day": 21,
+        "year": 1
+      },
+      {
+        "kind": "shop",
+        "placeEn": "Stardrop Saloon",
+        "placePt": "Saloon Fruta Estrelar",
+        "placePage": "The Stardrop Saloon",
+        "price": 300
+      }
+    ]
+  },
+  {
+    "id": "tortilla",
+    "itemId": "(O)229",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)270",
+        "labelEn": "Corn",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "fall",
+        "day": 7,
+        "year": 1
+      },
+      {
+        "kind": "shop",
+        "placeEn": "Stardrop Saloon",
+        "placePt": "Saloon Fruta Estrelar",
+        "placePage": "The Stardrop Saloon",
+        "price": 100
+      }
+    ]
+  },
+  {
+    "id": "red-plate",
+    "itemId": "(O)230",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)266",
+        "labelEn": "Red Cabbage",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)264",
+        "labelEn": "Radish",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "emily",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "eggplant-parmesan",
+    "itemId": "(O)231",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)272",
+        "labelEn": "Eggplant",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)256",
+        "labelEn": "Tomato",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "lewis",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "rice-pudding",
+    "itemId": "(O)232",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)423",
+        "labelEn": "Rice",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "evelyn",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "ice-cream",
+    "itemId": "(O)233",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "jodi",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "blueberry-tart",
+    "itemId": "(O)234",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)258",
+        "labelEn": "Blueberry",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)176",
+        "labelEn": "Egg",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "pierre",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "autumn-bounty",
+    "itemId": "(O)235",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)280",
+        "labelEn": "Yam",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)276",
+        "labelEn": "Pumpkin",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "demetrius",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "pumpkin-soup",
+    "itemId": "(O)236",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)276",
+        "labelEn": "Pumpkin",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "robin",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "super-meal",
+    "itemId": "(O)237",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)278",
+        "labelEn": "Bok Choy",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)282",
+        "labelEn": "Cranberries",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)274",
+        "labelEn": "Artichoke",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "kent",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "cranberry-sauce",
+    "itemId": "(O)238",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)282",
+        "labelEn": "Cranberries",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "gus",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "stuffing",
+    "itemId": "(O)239",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)216",
+        "labelEn": "Bread",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)282",
+        "labelEn": "Cranberries",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)408",
+        "labelEn": "Hazelnut",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "pam",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "farmer-lunch",
+    "itemId": "(O)240",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)195",
+        "labelEn": "Omelet",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)24",
+        "labelEn": "Parsnip",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "farming",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": "survival-burger",
+    "itemId": "(O)241",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)216",
+        "labelEn": "Bread",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)78",
+        "labelEn": "Cave Carrot",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)272",
+        "labelEn": "Eggplant",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 8
+      }
+    ]
+  },
+  {
+    "id": "dish-o-the-sea",
+    "itemId": "(O)242",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)131",
+        "labelEn": "Sardine",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)210",
+        "labelEn": "Hashbrowns",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": "miner-treat",
+    "itemId": "(O)243",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)78",
+        "labelEn": "Cave Carrot",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "mining",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": "roots-platter",
+    "itemId": "(O)244",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)78",
+        "labelEn": "Cave Carrot",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)412",
+        "labelEn": "Winter Root",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": "triple-shot-espresso",
+    "itemId": "(O)253",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)395",
+        "labelEn": "Coffee",
+        "labelPt": null,
+        "quantity": 3
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Stardrop Saloon",
+        "placePt": "Saloon Fruta Estrelar",
+        "placePage": "The Stardrop Saloon",
+        "price": 5000
+      }
+    ]
+  },
+  {
+    "id": "seafoam-pudding",
+    "itemId": "(O)265",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)267",
+        "labelEn": "Flounder",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)269",
+        "labelEn": "Midnight Carp",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)814",
+        "labelEn": "Squid Ink",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "fishing",
+        "level": 9
+      }
+    ]
+  },
+  {
+    "id": "algae-soup",
+    "itemId": "(O)456",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)153",
+        "labelEn": "Green Algae",
+        "labelPt": null,
+        "quantity": 4
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "clint",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "pale-broth",
+    "itemId": "(O)457",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)157",
+        "labelEn": "White Algae",
+        "labelPt": null,
+        "quantity": 2
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "marnie",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "plum-pudding",
+    "itemId": "(O)604",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)406",
+        "labelEn": "Wild Plum",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "winter",
+        "day": 7,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "artichoke-dip",
+    "itemId": "(O)605",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)274",
+        "labelEn": "Artichoke",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "fall",
+        "day": 28,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "stir-fry",
+    "itemId": "(O)606",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)78",
+        "labelEn": "Cave Carrot",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)404",
+        "labelEn": "Common Mushroom",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)250",
+        "labelEn": "Kale",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "spring",
+        "day": 7,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "roasted-hazelnuts",
+    "itemId": "(O)607",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)408",
+        "labelEn": "Hazelnut",
+        "labelPt": null,
+        "quantity": 3
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "summer",
+        "day": 28,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "pumpkin-pie",
+    "itemId": "(O)608",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)276",
+        "labelEn": "Pumpkin",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "winter",
+        "day": 21,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "radish-salad",
+    "itemId": "(O)609",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)419",
+        "labelEn": "Vinegar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)264",
+        "labelEn": "Radish",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "spring",
+        "day": 21,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "fruit-salad",
+    "itemId": "(O)610",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)258",
+        "labelEn": "Blueberry",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)254",
+        "labelEn": "Melon",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)634",
+        "labelEn": "Apricot",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "fall",
+        "day": 7,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "blackberry-cobbler",
+    "itemId": "(O)611",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)410",
+        "labelEn": "Blackberry",
+        "labelPt": null,
+        "quantity": 2
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "fall",
+        "day": 14,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "cranberry-candy",
+    "itemId": "(O)612",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)282",
+        "labelEn": "Cranberries",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)613",
+        "labelEn": "Apple",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "winter",
+        "day": 28,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "bruschetta",
+    "itemId": "(O)618",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)216",
+        "labelEn": "Bread",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)256",
+        "labelEn": "Tomato",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "winter",
+        "day": 21,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "coleslaw",
+    "itemId": "(O)648",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)266",
+        "labelEn": "Red Cabbage",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)419",
+        "labelEn": "Vinegar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)306",
+        "labelEn": "Mayonnaise",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "spring",
+        "day": 14,
+        "year": 1
+      }
+    ]
+  },
+  {
+    "id": "fiddlehead-risotto",
+    "itemId": "(O)649",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)259",
+        "labelEn": "Fiddlehead Fern",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)248",
+        "labelEn": "Garlic",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "fall",
+        "day": 28,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "poppyseed-muffin",
+    "itemId": "(O)651",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)376",
+        "labelEn": "Poppy",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "winter",
+        "day": 7,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "chowder",
+    "itemId": "(O)727",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)372",
+        "labelEn": "Clam",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "willy",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "fish-stew",
+    "itemId": "(O)728",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)716",
+        "labelEn": "Crayfish",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)719",
+        "labelEn": "Mussel",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)722",
+        "labelEn": "Periwinkle",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)256",
+        "labelEn": "Tomato",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "willy",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "escargot",
+    "itemId": "(O)729",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)721",
+        "labelEn": "Snail",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)248",
+        "labelEn": "Garlic",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "willy",
+        "hearts": 5
+      }
+    ]
+  },
+  {
+    "id": "lobster-bisque",
+    "itemId": "(O)730",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)715",
+        "labelEn": "Lobster",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "willy",
+        "hearts": 9
+      }
+    ]
+  },
+  {
+    "id": "maple-bar",
+    "itemId": "(O)731",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)724",
+        "labelEn": "Maple Syrup",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "summer",
+        "day": 14,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "crab-cakes",
+    "itemId": "(O)732",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)717",
+        "labelEn": "Crab",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)176",
+        "labelEn": "Egg",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)247",
+        "labelEn": "Oil",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "fall",
+        "day": 21,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "shrimp-cocktail",
+    "itemId": "(O)733",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)256",
+        "labelEn": "Tomato",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)720",
+        "labelEn": "Shrimp",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)16",
+        "labelEn": "Wild Horseradish",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "tv",
+        "season": "winter",
+        "day": 28,
+        "year": 2
+      }
+    ]
+  },
+  {
+    "id": "ginger-ale",
+    "itemId": "(O)903",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)829",
+        "labelEn": "Ginger",
+        "labelPt": null,
+        "quantity": 3
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Dwarf Shop in Volcano Dungeon",
+        "placePt": "Caverna do Vulcão",
+        "placePage": "Volcano Dungeon",
+        "price": 1000
+      }
+    ]
+  },
+  {
+    "id": "banana-pudding",
+    "itemId": "(O)904",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)91",
+        "labelEn": "Banana",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)184",
+        "labelEn": "Milk",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)245",
+        "labelEn": "Sugar",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "other",
+        "textEn": "for Bone Fragment"
+      }
+    ]
+  },
+  {
+    "id": "mango-sticky-rice",
+    "itemId": "(O)905",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)834",
+        "labelEn": "Mango",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)88",
+        "labelEn": "Coconut",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)423",
+        "labelEn": "Rice",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "leo",
+        "hearts": 7
+      }
+    ]
+  },
+  {
+    "id": "poi",
+    "itemId": "(O)906",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)830",
+        "labelEn": "Taro Root",
+        "labelPt": null,
+        "quantity": 4
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "mail",
+        "villagerId": "leo",
+        "hearts": 3
+      }
+    ]
+  },
+  {
+    "id": "tropical-curry",
+    "itemId": "(O)907",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)88",
+        "labelEn": "Coconut",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)832",
+        "labelEn": "Pineapple",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)260",
+        "labelEn": "Hot Pepper",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "shop",
+        "placeEn": "Ginger Island Resort",
+        "placePt": "Ilha Gengibre",
+        "placePage": "Ginger Island",
+        "price": 2000
+      }
+    ]
+  },
+  {
+    "id": "squid-ink-ravioli",
+    "itemId": "(O)921",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)814",
+        "labelEn": "Squid Ink",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)246",
+        "labelEn": "Wheat Flour",
+        "labelPt": null,
+        "quantity": 1
+      },
+      {
+        "itemId": "(O)256",
+        "labelEn": "Tomato",
+        "labelPt": null,
+        "quantity": 1
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "combat",
+        "level": 9
+      }
+    ]
+  },
+  {
+    "id": "moss-soup",
+    "itemId": "(O)MossSoup",
+    "type": "cooking",
+    "ingredients": [
+      {
+        "itemId": "(O)Moss",
+        "labelEn": "Moss",
+        "labelPt": null,
+        "quantity": 20
+      }
+    ],
+    "unlocks": [
+      {
+        "kind": "skill",
+        "skill": "foraging",
+        "level": 3
+      }
+    ]
+  }
+]
