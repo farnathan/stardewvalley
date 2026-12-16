@@ -108,6 +108,11 @@ describe("casamento", () => {
     await setSpouse(farmId, me, abigail, db);
     expect(await setSpouse(farmId, other, abigail, db)).toEqual({ ok: false, reason: "taken", byPlayerId: me });
     expect(await setSpouse(farmId, other, lewis, db)).toEqual({ ok: false, reason: "notMarriageable" });
+    // Krobus não é casável, mas pode ser colega de quarto (wiki, Krobus)
+    const krobus = villagers.find((v) => v.id === "krobus")!;
+    expect(await setSpouse(farmId, other, krobus, db)).toEqual({ ok: true });
+    await setHearts(farmId, other, krobus, 14, db);
+    expect((await db.friendships.get([farmId, other, "krobus"]))!.hearts).toBe(14);
     await setHearts(farmId, me, abigail, 13, db);
     await setSpouse(farmId, me, null, db);
     expect((await db.players.get(me))!.spouseId).toBeNull();

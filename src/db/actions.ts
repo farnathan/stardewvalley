@@ -12,7 +12,7 @@ import {
 import type { Bundle, Villager } from "../data/schema.ts";
 import { bundleStatus, fillBundle, toggleDelivered } from "../lib/bundles.ts";
 import { MAX_PLAYERS, PLAYER_COLORS, progressOwner, type Tracked } from "../lib/coop.ts";
-import { clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
+import { canLiveWith, clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
 import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type Player, type Settings } from "./db.ts";
 
@@ -435,7 +435,7 @@ export async function setSpouse(
   db: CompanionDB = defaultDb,
 ): Promise<{ ok: true } | { ok: false; reason: "taken" | "notMarriageable"; byPlayerId?: number }> {
   const playerId = progressOwner("friendships", activePlayerId)!;
-  if (villager && !villager.marriageable) return { ok: false, reason: "notMarriageable" };
+  if (villager && !canLiveWith(villager)) return { ok: false, reason: "notMarriageable" };
   return db.transaction("rw", db.players, db.friendships, async () => {
     if (villager) {
       const taken = (await db.players.where("farmId").equals(farmId).toArray()).find((p) => p.id !== playerId && p.spouseId === villager.id);
