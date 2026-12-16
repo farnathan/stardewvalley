@@ -72,8 +72,10 @@ export function TodayPage() {
           </button>
           <div className="min-w-0 flex-1 text-center">
             <p className="text-sm font-semibold text-soil-light">{WEEKDAYS[weekday(date)]}</p>
-            <p className="text-3xl font-extrabold leading-tight text-bark" data-testid="game-date">
-              {formatDay(date)}
+            {/* estação menor e dia grande: "Primavera" cabe em 375 px ao lado dos botões */}
+            <p className="flex flex-col items-center leading-tight text-bark" data-testid="game-date" aria-label={formatDay(date)}>
+              <span className="text-xl font-bold">{SEASON_LABEL[date.season]}</span>{" "}
+              <span className="text-4xl font-extrabold">{date.day}</span>
             </p>
             <p className="text-sm font-semibold text-soil-light">Ano {date.year}</p>
           </div>
@@ -241,7 +243,7 @@ function NotesCard() {
   const { dayNotes, overdue } = useDayNotes(today);
   return (
     <Card title="Notas do dia">
-      {dayNotes.length > 0 && <NoteList notes={dayNotes} />}
+      {dayNotes.length > 0 && <NoteList notes={dayNotes} day={today} />}
       {overdue.length > 0 && (
         <div className="mt-2">
           <p className="text-xs font-semibold uppercase tracking-wide text-berry">Pendentes de dias anteriores</p>

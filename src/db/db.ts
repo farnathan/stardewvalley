@@ -42,6 +42,8 @@ export interface Settings {
   activePlayerId: number | null;
   /** Mostrar imagens do jogo (da wiki). Ausente = ligado. Campo opcional: não muda o esquema. */
   showImages?: boolean;
+  /** Tema: segue o aparelho (padrão), claro ou escuro. Campo opcional. */
+  theme?: "auto" | "light" | "dark";
 }
 
 /** Pacote do Centro Comunitário (da fazenda). */
@@ -76,6 +78,10 @@ export interface Note {
   playerId: number | null;
   done: boolean;
   createdAt: number;
+  /** Repetição (campo opcional): todo dia ou toda semana, a partir de `day`. */
+  repeat?: "daily" | "weekly" | null;
+  /** Dias (toIndex) em que a nota repetida foi feita. */
+  doneOn?: number[];
 }
 
 /**

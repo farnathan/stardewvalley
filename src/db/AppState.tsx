@@ -102,6 +102,12 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     };
   }, [state]);
 
+  // tema escolhido em Configurações (padrão: segue o aparelho)
+  const theme = value?.settings.theme ?? "auto";
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
+
   if (error) return <DatabaseErrorScreen error={error} />;
   if (!value) {
     return (

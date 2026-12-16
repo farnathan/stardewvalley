@@ -41,6 +41,7 @@ const SettingsRow = z.object({
   activeFarmId: Id.nullable(),
   activePlayerId: Id.nullable(),
   showImages: z.boolean().optional(),
+  theme: z.enum(["auto", "light", "dark"]).optional(),
 });
 const BundleProgressRow = z.object({
   farmId: Id,
@@ -64,6 +65,8 @@ const NoteRow = z.object({
   playerId: Id.nullable(),
   done: z.boolean(),
   createdAt: z.number(),
+  repeat: z.enum(["daily", "weekly"]).nullable().optional(),
+  doneOn: z.array(z.number().int().min(0)).optional(),
 });
 
 const CollectionRow = z.object({
@@ -174,6 +177,7 @@ export async function restoreBackup(backup: Backup, db: CompanionDB = defaultDb)
       language: "pt-BR",
       spoilerFree: s?.spoilerFree ?? true,
       ...(s?.showImages !== undefined ? { showImages: s.showImages } : {}),
+      ...(s?.theme !== undefined ? { theme: s.theme } : {}),
       activeFarmId: farmId,
       activePlayerId:
         s?.activePlayerId && players.some((p) => p.id === s.activePlayerId)

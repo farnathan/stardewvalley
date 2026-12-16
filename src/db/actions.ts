@@ -12,6 +12,7 @@ import {
 import type { Bundle, Villager } from "../data/schema.ts";
 import { bundleStatus, fillBundle, toggleDelivered } from "../lib/bundles.ts";
 import { MAX_PLAYERS, PLAYER_COLORS, progressOwner, type Tracked } from "../lib/coop.ts";
+import { toggledDone, type Repeat } from "../lib/notes.ts";
 import { canLiveWith, clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
 import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type Player, type Settings } from "./db.ts";
@@ -219,6 +220,10 @@ export async function setSpoilerFree(on: boolean, db: CompanionDB = defaultDb): 
   await db.settings.update("app", { spoilerFree: on });
 }
 
+export async function setTheme(theme: "auto" | "light" | "dark", db: CompanionDB = defaultDb): Promise<void> {
+  await db.settings.update("app", { theme });
+}
+
 export async function setShowImages(on: boolean, db: CompanionDB = defaultDb): Promise<void> {
   await db.settings.update("app", { showImages: on });
 }
@@ -332,18 +337,26 @@ export async function addNote(
   text: string,
   playerId: number | null,
   db: CompanionDB = defaultDb,
+  repeat: Repeat | null = null,
 ): Promise<number | null> {
   const t = text.trim();
   if (!t) return null;
-  return db.notes.add({ farmId, day, text: t.slice(0, 200), playerId, done: false, createdAt: Date.now() } as Parameters<
-    typeof db.notes.add
-  >[0]);
+  return db.notes.add({
+    farmId,
+    day,
+    text: t.slice(0, 200),
+    playerId,
+    done: false,
+    createdAt: Date.now(),
+    ...(repeat ? { repeat, doneOn: [] } : {}),
+  } as Parameters<typeof db.notes.add>[0]);
 }
 
-export async function toggleNote(noteId: number, db: CompanionDB = defaultDb): Promise<void> {
+/** Marca/desmarca a nota; nas repetidas, só a ocorrência do dia `day`. */
+export async function toggleNote(noteId: number, db: CompanionDB = defaultDb, day?: number): Promise<void> {
   await db.transaction("rw", db.notes, async () => {
     const n = await db.notes.get(noteId);
-    if (n) await db.notes.update(noteId, { done: !n.done });
+    if (n) await db.notes.update(noteId, toggledDone(n, day ?? n.day));
   });
 }
 

@@ -13,6 +13,7 @@ import {
   setDate,
   setMe,
   setShowImages,
+  setTheme,
   setSpoilerFree,
   toggleArea,
   updatePlayer,
@@ -133,6 +134,33 @@ export function ConfigPage() {
             );
           })}
         </ul>
+      </Card>
+
+      <Card title="Aparência">
+        <div role="radiogroup" aria-label="Tema" className="grid grid-cols-3 gap-2">
+          {(
+            [
+              ["auto", "Automático"],
+              ["light", "Claro"],
+              ["dark", "Escuro"],
+            ] as const
+          ).map(([id, label]) => {
+            const on = (settings.theme ?? "auto") === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                role="radio"
+                aria-checked={on}
+                onClick={() => void setTheme(id)}
+                className={`min-h-11 rounded-xl text-sm font-semibold ring-1 ${on ? "bg-leaf text-cream ring-leaf" : "bg-cream text-soil ring-soil/20"}`}
+              >
+                {label}
+              </button>
+            );
+          })}
+        </div>
+        <p className="mt-2 text-xs text-soil-light">Automático segue o modo escuro do celular.</p>
       </Card>
 
       <Card title="Imagens do jogo">
