@@ -1,0 +1,182 @@
+[
+  {
+    "id": "egg-festival",
+    "nameEn": "Egg Festival",
+    "namePt": "Festival do Ovo",
+    "season": "spring",
+    "startDay": 13,
+    "endDay": 13,
+    "passive": false,
+    "location": "Pelican Town",
+    "locationPt": "Vila Pelicanos",
+    "time": {
+      "start": 900,
+      "end": 1400
+    }
+  },
+  {
+    "id": "desert-festival",
+    "nameEn": "Desert Festival",
+    "namePt": "Festival do Deserto",
+    "season": "spring",
+    "startDay": 15,
+    "endDay": 17,
+    "passive": true,
+    "location": "Desert",
+    "locationPt": "O Deserto",
+    "time": {
+      "start": 1000,
+      "end": 2600
+    }
+  },
+  {
+    "id": "flower-dance",
+    "nameEn": "Flower Dance",
+    "namePt": "Dança das Flores",
+    "season": "spring",
+    "startDay": 24,
+    "endDay": 24,
+    "passive": false,
+    "location": "Cindersap Forest",
+    "locationPt": "Floresta Cinzaseiva",
+    "time": {
+      "start": 900,
+      "end": 1400
+    }
+  },
+  {
+    "id": "luau",
+    "nameEn": "Luau",
+    "namePt": "Luau",
+    "season": "summer",
+    "startDay": 11,
+    "endDay": 11,
+    "passive": false,
+    "location": "Beach",
+    "locationPt": "A Praia",
+    "time": {
+      "start": 900,
+      "end": 1400
+    }
+  },
+  {
+    "id": "trout-derby",
+    "nameEn": "Trout Derby",
+    "namePt": "Competição de Truta",
+    "season": "summer",
+    "startDay": 20,
+    "endDay": 21,
+    "passive": true,
+    "location": "Cindersap Forest",
+    "locationPt": "Floresta Cinzaseiva",
+    "time": {
+      "start": 610,
+      "end": 2600
+    }
+  },
+  {
+    "id": "dance-of-the-moonlight-jellies",
+    "nameEn": "Dance of the Moonlight Jellies",
+    "namePt": "Dança das Medusas-da-Lua",
+    "season": "summer",
+    "startDay": 28,
+    "endDay": 28,
+    "passive": false,
+    "location": "Beach",
+    "locationPt": "A Praia",
+    "time": {
+      "start": 2200,
+      "end": 2400
+    }
+  },
+  {
+    "id": "stardew-valley-fair",
+    "nameEn": "Stardew Valley Fair",
+    "namePt": "Feira do Vale do Orvalho",
+    "season": "fall",
+    "startDay": 16,
+    "endDay": 16,
+    "passive": false,
+    "location": "Pelican Town",
+    "locationPt": "Vila Pelicanos",
+    "time": {
+      "start": 900,
+      "end": 1500
+    }
+  },
+  {
+    "id": "spirit-eve",
+    "nameEn": "Spirit's Eve",
+    "namePt": "Véspera dos Espíritos",
+    "season": "fall",
+    "startDay": 27,
+    "endDay": 27,
+    "passive": false,
+    "location": "Pelican Town",
+    "locationPt": "Vila Pelicanos",
+    "time": {
+      "start": 2200,
+      "end": 2350
+    }
+  },
+  {
+    "id": "festival-of-ice",
+    "nameEn": "Festival of Ice",
+    "namePt": "Festival do Gelo",
+    "season": "winter",
+    "startDay": 8,
+    "endDay": 8,
+    "passive": false,
+    "location": "Cindersap Forest",
+    "locationPt": "Floresta Cinzaseiva",
+    "time": {
+      "start": 900,
+      "end": 1400
+    }
+  },
+  {
+    "id": "squidfest",
+    "nameEn": "SquidFest",
+    "namePt": "Festival da Lula",
+    "season": "winter",
+    "startDay": 12,
+    "endDay": 13,
+    "passive": true,
+    "location": "Beach",
+    "locationPt": "A Praia",
+    "time": {
+      "start": 610,
+      "end": 2600
+    }
+  },
+  {
+    "id": "night-market",
+    "nameEn": "Night Market",
+    "namePt": "Mercado Noturno",
+    "season": "winter",
+    "startDay": 15,
+    "endDay": 17,
+    "passive": true,
+    "location": "Beach",
+    "locationPt": "A Praia",
+    "time": {
+      "start": 1700,
+      "end": 2600
+    }
+  },
+  {
+    "id": "feast-of-the-winter-star",
+    "nameEn": "Feast of the Winter Star",
+    "namePt": "Festival da Estrela Invernal",
+    "season": "winter",
+    "startDay": 25,
+    "endDay": 25,
+    "passive": false,
+    "location": "Pelican Town",
+    "locationPt": "Vila Pelicanos",
+    "time": {
+      "start": 900,
+      "end": 1400
+    }
+  }
+]

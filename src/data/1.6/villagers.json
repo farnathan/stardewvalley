@@ -1,0 +1,2383 @@
+[
+  {
+    "id": "alex",
+    "nameEn": "Alex",
+    "namePt": "Alex",
+    "birthday": {
+      "season": "summer",
+      "day": 13
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)201",
+          "(O)Book_Defense",
+          "(O)212"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)107",
+          "(O)403",
+          "(O)ParrotEgg"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)FrogEgg",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)296",
+          "(O)16",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)283",
+          "(O)80"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "elliott",
+    "nameEn": "Elliott",
+    "namePt": "Elliott",
+    "birthday": {
+      "season": "fall",
+      "day": 5
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)732",
+          "(O)444",
+          "(O)715",
+          "(O)637",
+          "(O)814",
+          "(O)218"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)149",
+          "(O)151",
+          "(O)727",
+          "(O)728",
+          "(O)60",
+          "(O)82",
+          "(O)84",
+          "(O)346",
+          "(O)348"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)394",
+          "(O)397"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)206",
+          "(O)422",
+          "(O)416",
+          "(O)16",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)300",
+          "(O)80",
+          "(O)296",
+          "(O)154",
+          "(O)155"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "harvey",
+    "nameEn": "Harvey",
+    "namePt": "Harvey",
+    "birthday": {
+      "season": "winter",
+      "day": 14
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)395",
+          "(O)237",
+          "(O)432",
+          "(O)348",
+          "(O)342"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)442",
+          "(O)444",
+          "(O)829",
+          "(O)436",
+          "(O)408",
+          "(O)283",
+          "(O)438",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)80",
+          "(O)416",
+          "(O)399",
+          "(O)16",
+          "(O)412",
+          "(O)402",
+          "(O)614",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)186",
+          "(O)184"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)234",
+          "(O)216",
+          "(O)424",
+          "(O)220",
+          "(O)223",
+          "(O)238",
+          "(O)205",
+          "(O)208",
+          "(O)426",
+          "(O)210",
+          "(O)233",
+          "(O)211",
+          "(O)221",
+          "(O)206",
+          "(O)222",
+          "(O)232",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)393",
+          "(O)392",
+          "(O)394",
+          "(O)296",
+          "(O)396",
+          "(O)245",
+          "(O)397"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "sam",
+    "nameEn": "Sam",
+    "namePt": "Sam",
+    "birthday": {
+      "season": "summer",
+      "day": 17
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)90",
+          "(O)731",
+          "(O)206",
+          "(O)562"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)167",
+          "(O)210",
+          "(O)213",
+          "(O)220",
+          "(O)223",
+          "(O)224",
+          "(O)228",
+          "(O)232",
+          "(O)233",
+          "(O)239"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)80",
+          "(O)296",
+          "(O)152",
+          "(O)416",
+          "(O)16",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)881",
+          "(O)848",
+          "(O)382",
+          "(O)334",
+          "(O)307",
+          "(O)336",
+          "(O)384",
+          "(O)337",
+          "(O)386",
+          "(O)335",
+          "(O)306",
+          "(O)338",
+          "(O)342"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "sebastian",
+    "nameEn": "Sebastian",
+    "namePt": "Sebastian",
+    "birthday": {
+      "season": "winter",
+      "day": 10
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)FrogEgg",
+          "(O)84",
+          "(O)575",
+          "(O)236",
+          "(O)227",
+          "(O)305"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)SkillBook_4",
+          "(O)267",
+          "(O)Book_Void",
+          "(O)80",
+          "(O)614",
+          "(O)276"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)296",
+          "(O)416",
+          "(O)16",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)330",
+          "(O)201",
+          "(O)240",
+          "(O)195",
+          "(O)873",
+          "(O)459"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "shane",
+    "nameEn": "Shane",
+    "namePt": "Shane",
+    "birthday": {
+      "season": "spring",
+      "day": 20
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)346",
+          "(O)260",
+          "(O)215",
+          "(O)206"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)303"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)203"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)152",
+          "(O)416",
+          "(O)16",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)80",
+          "(O)342"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "abigail",
+    "nameEn": "Abigail",
+    "namePt": "Abigail",
+    "birthday": {
+      "season": "fall",
+      "day": 13
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)66",
+          "(O)904",
+          "(O)611",
+          "(O)220",
+          "(O)Book_Void",
+          "(O)128",
+          "(O)276",
+          "(O)226"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)109",
+          "(O)BasiliskPaw",
+          "(O)119",
+          "(O)SkillBook_4",
+          "(O)80"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)245",
+          "(O)16",
+          "(O)246"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)330",
+          "(O)283"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "emily",
+    "nameEn": "Emily",
+    "namePt": "Emily",
+    "birthday": {
+      "season": "spring",
+      "day": 27
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)66",
+          "(O)62",
+          "(O)428",
+          "(O)60",
+          "(O)70",
+          "(O)ParrotEgg",
+          "(O)64",
+          "(O)241",
+          "(O)68",
+          "(O)440"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)18",
+          "(O)80",
+          "(O)82",
+          "(O)84",
+          "(O)86",
+          "(O)196",
+          "(O)200",
+          "(O)207",
+          "(O)230",
+          "(O)235",
+          "(O)402",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)16",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)225",
+          "(O)233",
+          "(O)232",
+          "(O)296",
+          "(O)226",
+          "(O)78"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)213",
+          "(O)283",
+          "(O)228",
+          "(O)212",
+          "(O)227"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "haley",
+    "nameEn": "Haley",
+    "namePt": "Haley",
+    "birthday": {
+      "season": "spring",
+      "day": 14
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)88",
+          "(O)610",
+          "(O)221",
+          "(O)421"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)18",
+          "(O)60",
+          "(O)62",
+          "(O)64",
+          "(O)70",
+          "(O)222",
+          "(O)223",
+          "(O)232",
+          "(O)233",
+          "(O)234",
+          "(O)402",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)80",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)330",
+          "(O)74",
+          "(O)16"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "leah",
+    "nameEn": "Leah",
+    "namePt": "Leah",
+    "birthday": {
+      "season": "winter",
+      "day": 23
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)426",
+          "(O)651",
+          "(O)196",
+          "(O)606",
+          "(O)430",
+          "(O)200",
+          "(O)348"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)169",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)399",
+          "(O)16",
+          "(O)412",
+          "(O)402",
+          "(O)406",
+          "(O)418",
+          "(O)86"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)209",
+          "(O)223",
+          "(O)194",
+          "(O)233",
+          "(O)221",
+          "(O)232",
+          "(O)152",
+          "(O)241",
+          "(O)229",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)216",
+          "(O)210",
+          "(O)211",
+          "(O)206",
+          "(O)305"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "maru",
+    "nameEn": "Maru",
+    "namePt": "Maru",
+    "birthday": {
+      "season": "summer",
+      "day": 10
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)787",
+          "(O)190",
+          "(O)197",
+          "(O)72",
+          "(O)122",
+          "(O)336",
+          "(O)337",
+          "(O)243",
+          "(O)215",
+          "(O)910",
+          "(O)222",
+          "(O)400"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)281",
+          "(O)334",
+          "(O)335",
+          "(O)851",
+          "(O)257",
+          "(O)725",
+          "(O)726",
+          "(O)422",
+          "(O)80",
+          "(O)909",
+          "(O)62",
+          "(O)64",
+          "(O)66",
+          "(O)68",
+          "(O)70"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)16",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)410",
+          "(O)404",
+          "(O)414",
+          "(O)724",
+          "(O)296",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)283",
+          "(O)340",
+          "(O)416",
+          "(O)430",
+          "(O)342"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "penny",
+    "nameEn": "Penny",
+    "namePt": "Penny",
+    "birthday": {
+      "season": "fall",
+      "day": 2
+    },
+    "marriageable": true,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)72",
+          "(O)60",
+          "(O)254",
+          "(O)376",
+          "(O)651",
+          "(O)230",
+          "(O)244",
+          "(O)164",
+          "(O)218"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)22",
+          "(O)20"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)829",
+          "(O)408",
+          "(O)851",
+          "(O)257",
+          "(O)416",
+          "(O)16",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)456",
+          "(O)444",
+          "(O)457",
+          "(O)422",
+          "(O)80",
+          "(O)420",
+          "(O)296",
+          "(O)440",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)346",
+          "(O)398",
+          "(O)283",
+          "(O)304",
+          "(O)459",
+          "(O)303",
+          "(O)873",
+          "(O)446",
+          "(O)348"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "caroline",
+    "nameEn": "Caroline",
+    "namePt": "Caroline",
+    "birthday": {
+      "season": "winter",
+      "day": 7
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)213",
+          "(O)614",
+          "(O)593",
+          "(O)907"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)18",
+          "(O)815",
+          "(O)16",
+          "(O)402",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)300",
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)307",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)306",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)80",
+          "(O)296"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "clint",
+    "nameEn": "Clint",
+    "namePt": "Clint",
+    "birthday": {
+      "season": "winter",
+      "day": 26
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)66",
+          "(O)62",
+          "(O)605",
+          "(O)60",
+          "(O)649",
+          "(O)336",
+          "(O)337",
+          "(O)70",
+          "(O)749",
+          "(O)64",
+          "(O)68"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)334",
+          "(O)335",
+          "(O)SkillBook_3"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)382",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)384",
+          "(O)408",
+          "(O)386",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)338",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)80",
+          "(O)296",
+          "(O)16"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)283"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "demetrius",
+    "nameEn": "Demetrius",
+    "namePt": "Demetrius",
+    "birthday": {
+      "season": "summer",
+      "day": 19
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)207",
+          "(O)233",
+          "(O)232",
+          "(O)400"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)107",
+          "(O)422"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)416",
+          "(O)16",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)80",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)283"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "dwarf",
+    "nameEn": "Dwarf",
+    "namePt": "Anão",
+    "birthday": {
+      "season": "summer",
+      "day": 22
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)66",
+          "(O)62",
+          "(O)60",
+          "(O)70",
+          "(O)162",
+          "(O)554",
+          "(O)749",
+          "(O)64",
+          "(O)68"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)78",
+          "(O)80",
+          "(O)82",
+          "(O)84",
+          "(O)86",
+          "(O)96",
+          "(O)97",
+          "(O)98",
+          "(O)99",
+          "(O)121",
+          "(O)122"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)768",
+          "(O)769"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)296",
+          "(O)416",
+          "(O)16",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "evelyn",
+    "nameEn": "Evelyn",
+    "namePt": "Evelyn",
+    "birthday": {
+      "season": "winter",
+      "day": 20
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)284",
+          "(O)220",
+          "(O)72",
+          "(O)595",
+          "(O)Raisins",
+          "(O)239",
+          "(O)591"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)170",
+          "(O)372",
+          "(O)718",
+          "(O)393",
+          "(O)18",
+          "(O)719",
+          "(O)392",
+          "(O)723",
+          "(O)397",
+          "(O)402",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)80",
+          "(O)16"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)330",
+          "(O)225",
+          "(O)248",
+          "(O)283",
+          "(O)228",
+          "(O)296",
+          "(O)227",
+          "(O)396",
+          "(O)226",
+          "(O)219"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "george",
+    "nameEn": "George",
+    "namePt": "George",
+    "birthday": {
+      "season": "fall",
+      "day": 24
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)205",
+          "(O)20"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)18",
+          "(O)195",
+          "(O)199",
+          "(O)200",
+          "(O)214",
+          "(O)219",
+          "(O)223",
+          "(O)231",
+          "(O)233"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)829",
+          "(O)408",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)296",
+          "(O)16"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)330",
+          "(O)22",
+          "(O)283",
+          "(O)80"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "gus",
+    "nameEn": "Gus",
+    "namePt": "Gus",
+    "birthday": {
+      "season": "summer",
+      "day": 8
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)72",
+          "(O)729",
+          "(O)213",
+          "(O)635",
+          "(O)907"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)18",
+          "(O)430",
+          "(O)348",
+          "(O)303"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)296",
+          "(O)16",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)648",
+          "(O)283",
+          "(O)80",
+          "(O)167"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "jas",
+    "nameEn": "Jas",
+    "namePt": "Jas",
+    "birthday": {
+      "season": "summer",
+      "day": 4
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)103",
+          "(O)FairyBox",
+          "(O)595",
+          "(O)221",
+          "(O)604",
+          "(O)126"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)88",
+          "(O)18",
+          "(O)60",
+          "(O)64",
+          "(O)70",
+          "(O)232",
+          "(O)233",
+          "(O)234",
+          "(O)222",
+          "(O)223",
+          "(O)340",
+          "(O)344",
+          "(O)402",
+          "(O)418",
+          "(O)903"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)80",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)330",
+          "(O)873",
+          "(O)253",
+          "(O)16",
+          "(O)395",
+          "(O)459"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "jodi",
+    "nameEn": "Jodi",
+    "namePt": "Jodi",
+    "birthday": {
+      "season": "fall",
+      "day": 11
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)220",
+          "(O)214",
+          "(O)72",
+          "(O)231",
+          "(O)225",
+          "(O)211",
+          "(O)222",
+          "(O)200"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)402",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)248",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)80",
+          "(O)416",
+          "(O)16",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)18",
+          "(O)22",
+          "(O)396"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "kent",
+    "nameEn": "Kent",
+    "namePt": "Kent",
+    "birthday": {
+      "season": "spring",
+      "day": 4
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)649",
+          "(O)607"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)18",
+          "(O)Book_Bombs",
+          "(O)402",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)16",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)873",
+          "(O)80",
+          "(O)416",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)456",
+          "(O)283",
+          "(O)227",
+          "(O)229"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "krobus",
+    "nameEn": "Krobus",
+    "namePt": "Krobus",
+    "birthday": {
+      "season": "winter",
+      "day": 1
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)72",
+          "(O)337",
+          "(O)Book_Void",
+          "(O)879",
+          "(O)276",
+          "(O)305",
+          "(O)308",
+          "(O)16"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)336",
+          "(O)80",
+          "(O)265",
+          "(O)203",
+          "(O)66",
+          "(O)340"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)773",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)296",
+          "(O)416",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "leo",
+    "nameEn": "Leo",
+    "namePt": "Leo",
+    "birthday": {
+      "season": "summer",
+      "day": 26
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)444",
+          "(O)834",
+          "(O)289",
+          "(O)ParrotEgg",
+          "(O)906"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)852",
+          "(O)905",
+          "(O)392",
+          "(O)80",
+          "(O)397",
+          "(O)396",
+          "(O)394"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)395"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)773",
+          "(O)851",
+          "(O)422",
+          "(O)296",
+          "(O)416",
+          "(O)16",
+          "(O)412",
+          "(O)330",
+          "(O)342"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)346",
+          "(O)283",
+          "(O)304",
+          "(O)459",
+          "(O)257",
+          "(O)247",
+          "(O)303",
+          "(O)873",
+          "(O)253",
+          "(O)271",
+          "(O)348",
+          "(O)167"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "lewis",
+    "nameEn": "Lewis",
+    "namePt": "Lewis",
+    "birthday": {
+      "season": "spring",
+      "day": 7
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)235",
+          "(O)208",
+          "(O)614",
+          "(O)260",
+          "(O)200"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)258",
+          "(O)90",
+          "(O)88",
+          "(O)24",
+          "(O)192",
+          "(O)264",
+          "(O)272",
+          "(O)274",
+          "(O)278"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)296",
+          "(O)16",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)283",
+          "(O)80"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "linus",
+    "nameEn": "Linus",
+    "namePt": "Linus",
+    "birthday": {
+      "season": "winter",
+      "day": 3
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)234",
+          "(O)90",
+          "(O)88",
+          "(O)242",
+          "(O)Book_Trash",
+          "(O)280"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)399",
+          "(O)16",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)774",
+          "(O)142"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)166",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "marnie",
+    "nameEn": "Marnie",
+    "namePt": "Marnie",
+    "birthday": {
+      "season": "fall",
+      "day": 18
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)72",
+          "(O)240",
+          "(O)221",
+          "(O)608"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)SkillBook_0",
+          "(O)80",
+          "(O)402",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)296",
+          "(O)152",
+          "(O)16"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)330",
+          "(O)283"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "pam",
+    "nameEn": "Pam",
+    "namePt": "Pam",
+    "birthday": {
+      "season": "spring",
+      "day": 18
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)346",
+          "(O)90",
+          "(O)208",
+          "(O)459",
+          "(O)303",
+          "(O)24",
+          "(O)199",
+          "(O)873"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)18",
+          "(O)227",
+          "(O)228",
+          "(O)231",
+          "(O)232",
+          "(O)233",
+          "(O)234",
+          "(O)235",
+          "(O)236",
+          "(O)238",
+          "(O)402",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)167",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)80",
+          "(O)16",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)283",
+          "(O)149",
+          "(O)151"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "pierre",
+    "nameEn": "Pierre",
+    "namePt": "Pierre",
+    "birthday": {
+      "season": "spring",
+      "day": 26
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)202",
+          "(O)Book_PriceCatalogue"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)18",
+          "(O)22",
+          "(O)402",
+          "(O)418",
+          "(O)259",
+          "(O)227"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)296",
+          "(O)422",
+          "(O)416",
+          "(O)16",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)270",
+          "(O)248",
+          "(O)199",
+          "(O)229",
+          "(O)167"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "robin",
+    "nameEn": "Robin",
+    "namePt": "Robin",
+    "birthday": {
+      "season": "fall",
+      "day": 21
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)426",
+          "(O)636",
+          "(O)224",
+          "(O)Book_Woodcutting"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)709",
+          "(O)80",
+          "(O)SkillBook_2",
+          "(O)424"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)16",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)283"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "sandy",
+    "nameEn": "Sandy",
+    "namePt": "Sandy",
+    "birthday": {
+      "season": "fall",
+      "day": 15
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)418",
+          "(O)18",
+          "(O)905",
+          "(O)402"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)436",
+          "(O)438",
+          "(O)80",
+          "(O)440",
+          "(O)88",
+          "(O)428"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)186",
+          "(O)20",
+          "(O)851",
+          "(O)184",
+          "(O)257",
+          "(O)422",
+          "(O)416",
+          "(O)16",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)283"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "vincent",
+    "nameEn": "Vincent",
+    "namePt": "Vincent",
+    "birthday": {
+      "season": "spring",
+      "day": 10
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)612",
+          "(O)FrogEgg",
+          "(O)903",
+          "(O)398",
+          "(O)221",
+          "(O)721"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)88",
+          "(O)18",
+          "(O)60",
+          "(O)64",
+          "(O)70",
+          "(O)232",
+          "(O)233",
+          "(O)234",
+          "(O)222",
+          "(O)223",
+          "(O)340",
+          "(O)344",
+          "(O)402",
+          "(O)418"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)80",
+          "(O)416",
+          "(O)412"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [
+          "(O)330",
+          "(O)873",
+          "(O)253",
+          "(O)16",
+          "(O)395",
+          "(O)459"
+        ],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "willy",
+    "nameEn": "Willy",
+    "namePt": "Willy",
+    "birthday": {
+      "season": "summer",
+      "day": 24
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)143",
+          "(O)72",
+          "(O)336",
+          "(O)337",
+          "(O)459",
+          "(O)149",
+          "(O)276",
+          "(O)154",
+          "(O)698"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)SkillBook_1",
+          "(O)198",
+          "(O)209",
+          "(O)727",
+          "(O)732",
+          "(O)214",
+          "(O)729",
+          "(O)728",
+          "(O)213",
+          "(O)202",
+          "(O)225",
+          "(O)707",
+          "(O)730",
+          "(O)80",
+          "(O)212",
+          "(O)265",
+          "(O)699",
+          "(O)219",
+          "(O)66",
+          "(O)340",
+          "(O)395"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [
+          "(O)242",
+          "(O)228",
+          "(O)227"
+        ],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)773",
+          "(O)851",
+          "(O)257",
+          "(O)422",
+          "(O)296",
+          "(O)416",
+          "(O)16",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [],
+        "includesUniversal": true
+      }
+    }
+  },
+  {
+    "id": "wizard",
+    "nameEn": "Wizard",
+    "namePt": "Feiticeiro",
+    "birthday": {
+      "season": "winter",
+      "day": 17
+    },
+    "marriageable": false,
+    "gifts": {
+      "love": {
+        "items": [
+          "(O)Book_Mystery",
+          "(O)422",
+          "(O)768",
+          "(O)155",
+          "(O)769"
+        ],
+        "includesUniversal": true
+      },
+      "like": {
+        "items": [
+          "(O)337",
+          "(O)80",
+          "(O)72",
+          "(O)82",
+          "(O)84"
+        ],
+        "includesUniversal": true
+      },
+      "neutral": {
+        "items": [],
+        "includesUniversal": true
+      },
+      "dislike": {
+        "items": [
+          "(O)281",
+          "(O)404",
+          "(O)18",
+          "(O)22",
+          "(O)829",
+          "(O)408",
+          "(O)283",
+          "(O)20",
+          "(O)851",
+          "(O)257",
+          "(O)296",
+          "(O)766",
+          "(O)416",
+          "(O)16",
+          "(O)412",
+          "(O)330"
+        ],
+        "includesUniversal": true
+      },
+      "hate": {
+        "items": [],
+        "includesUniversal": true
+      }
+    }
+  }
+]

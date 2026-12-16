@@ -1,0 +1,1792 @@
+[
+  {
+    "id": "(O)456",
+    "nameEn": "Algae Soup",
+    "namePt": "Sopa de alga"
+  },
+  {
+    "id": "(O)300",
+    "nameEn": "Amaranth",
+    "namePt": "Amaranto"
+  },
+  {
+    "id": "(O)66",
+    "nameEn": "Amethyst",
+    "namePt": "Ametista"
+  },
+  {
+    "id": "(O)103",
+    "nameEn": "Ancient Doll",
+    "namePt": "Boneco antigo"
+  },
+  {
+    "id": "(O)454",
+    "nameEn": "Ancient Fruit",
+    "namePt": "Fruta antiga"
+  },
+  {
+    "id": "(O)109",
+    "nameEn": "Ancient Sword",
+    "namePt": "Espada antiga"
+  },
+  {
+    "id": "(O)613",
+    "nameEn": "Apple",
+    "namePt": "Maçã"
+  },
+  {
+    "id": "(O)634",
+    "nameEn": "Apricot",
+    "namePt": "Damasco"
+  },
+  {
+    "id": "(O)62",
+    "nameEn": "Aquamarine",
+    "namePt": "Água-marinha"
+  },
+  {
+    "id": "(O)274",
+    "nameEn": "Artichoke",
+    "namePt": "Alcachofra"
+  },
+  {
+    "id": "(O)605",
+    "nameEn": "Artichoke Dip",
+    "namePt": "Molho de alcachofra"
+  },
+  {
+    "id": "(O)275",
+    "nameEn": "Artifact Trove",
+    "namePt": "Tesouro de Artefato"
+  },
+  {
+    "id": "(O)235",
+    "nameEn": "Autumn's Bounty",
+    "namePt": "Prato de outono"
+  },
+  {
+    "id": "(O)SkillBook_1",
+    "nameEn": "Bait And Bobber",
+    "namePt": "Isca e o Anzol"
+  },
+  {
+    "id": "(O)198",
+    "nameEn": "Baked Fish",
+    "namePt": "Peixe Assado"
+  },
+  {
+    "id": "(O)904",
+    "nameEn": "Banana Pudding",
+    "namePt": "Pudim de Banana"
+  },
+  {
+    "id": "(O)BasiliskPaw",
+    "nameEn": "Basilisk Paw",
+    "namePt": "Pata de Basilisco"
+  },
+  {
+    "id": "(O)767",
+    "nameEn": "Bat Wing",
+    "namePt": "Asa de morcego"
+  },
+  {
+    "id": "(O)787",
+    "nameEn": "Battery Pack",
+    "namePt": "Conjunto de pilhas"
+  },
+  {
+    "id": "(O)207",
+    "nameEn": "Bean Hotpot",
+    "namePt": "Sopa de Vagens"
+  },
+  {
+    "id": "(BC)10",
+    "nameEn": "Bee House",
+    "namePt": "Apiário"
+  },
+  {
+    "id": "(O)346",
+    "nameEn": "Beer",
+    "namePt": "Cerveja"
+  },
+  {
+    "id": "(O)284",
+    "nameEn": "Beet",
+    "namePt": "Beterraba"
+  },
+  {
+    "id": "(O)410",
+    "nameEn": "Blackberry",
+    "namePt": "Amora"
+  },
+  {
+    "id": "(O)611",
+    "nameEn": "Blackberry Cobbler",
+    "namePt": "Torta de Amoras"
+  },
+  {
+    "id": "(O)258",
+    "nameEn": "Blueberry",
+    "namePt": "Mirtilo"
+  },
+  {
+    "id": "(O)234",
+    "nameEn": "Blueberry Tart",
+    "namePt": "Torta de Mirtilo"
+  },
+  {
+    "id": "(O)278",
+    "nameEn": "Bok Choy",
+    "namePt": "Acelga Chinesa"
+  },
+  {
+    "id": "(O)119",
+    "nameEn": "Bone Flute",
+    "namePt": "Flauta de ossos"
+  },
+  {
+    "id": "(O)881",
+    "nameEn": "Bone Fragment",
+    "namePt": "Fragmento de Osso"
+  },
+  {
+    "id": "(O)Book_Mystery",
+    "nameEn": "Book of Mysteries",
+    "namePt": "Livro de Mistérios"
+  },
+  {
+    "id": "(O)458",
+    "nameEn": "Bouquet",
+    "namePt": "Buquê"
+  },
+  {
+    "id": "(O)216",
+    "nameEn": "Bread",
+    "namePt": "Pão"
+  },
+  {
+    "id": "(O)132",
+    "nameEn": "Bream",
+    "namePt": "Brema"
+  },
+  {
+    "id": "(O)170",
+    "nameEn": "Broken Glasses",
+    "namePt": "Óculos quebrados"
+  },
+  {
+    "id": "(O)874",
+    "nameEn": "Bug Steak",
+    "namePt": "Filé de Inseto"
+  },
+  {
+    "id": "(O)700",
+    "nameEn": "Bullhead",
+    "namePt": "Peixe-gato-cabeçudo"
+  },
+  {
+    "id": "(O)90",
+    "nameEn": "Cactus Fruit",
+    "namePt": "Fruto do cacto"
+  },
+  {
+    "id": "(O)142",
+    "nameEn": "Carp",
+    "namePt": "Carpa"
+  },
+  {
+    "id": "(O)209",
+    "nameEn": "Carp Surprise",
+    "namePt": "Carpa-surpresa"
+  },
+  {
+    "id": "(O)143",
+    "nameEn": "Catfish",
+    "namePt": "Bagre"
+  },
+  {
+    "id": "(O)190",
+    "nameEn": "Cauliflower",
+    "namePt": "Couve-flor"
+  },
+  {
+    "id": "(O)78",
+    "nameEn": "Cave Carrot",
+    "namePt": "Cenoura subterrânea"
+  },
+  {
+    "id": "(O)445",
+    "nameEn": "Caviar",
+    "namePt": "Caviar"
+  },
+  {
+    "id": "(O)281",
+    "nameEn": "Chanterelle",
+    "namePt": "Cantarelo"
+  },
+  {
+    "id": "(BC)114",
+    "nameEn": "Charcoal Kiln",
+    "namePt": "Carvoaria"
+  },
+  {
+    "id": "(O)424",
+    "nameEn": "Cheese",
+    "namePt": "Queijo"
+  },
+  {
+    "id": "(O)197",
+    "nameEn": "Cheese Cauliflower",
+    "namePt": "Couve-flor com queijo"
+  },
+  {
+    "id": "(BC)16",
+    "nameEn": "Cheese Press",
+    "namePt": "Prensa de queijo"
+  },
+  {
+    "id": "(O)638",
+    "nameEn": "Cherry",
+    "namePt": "Cereja"
+  },
+  {
+    "id": "(O)220",
+    "nameEn": "Chocolate Cake",
+    "namePt": "Bolo de chocolate"
+  },
+  {
+    "id": "(O)727",
+    "nameEn": "Chowder",
+    "namePt": "Sopa de peixe"
+  },
+  {
+    "id": "(O)702",
+    "nameEn": "Chub",
+    "namePt": "Esquálio"
+  },
+  {
+    "id": "(O)848",
+    "nameEn": "Cinder Shard",
+    "namePt": "Fragmento de Brasa"
+  },
+  {
+    "id": "(O)372",
+    "nameEn": "Clam",
+    "namePt": "Concha"
+  },
+  {
+    "id": "(O)330",
+    "nameEn": "Clay",
+    "namePt": "Argila"
+  },
+  {
+    "id": "(O)428",
+    "nameEn": "Cloth",
+    "namePt": "Tecido"
+  },
+  {
+    "id": "(O)382",
+    "nameEn": "Coal",
+    "namePt": "Carvão"
+  },
+  {
+    "id": "(O)718",
+    "nameEn": "Cockle",
+    "namePt": "Berbigão"
+  },
+  {
+    "id": "(O)88",
+    "nameEn": "Coconut",
+    "namePt": "Coco"
+  },
+  {
+    "id": "(O)395",
+    "nameEn": "Coffee",
+    "namePt": "Café"
+  },
+  {
+    "id": "(O)648",
+    "nameEn": "Coleslaw",
+    "namePt": "Salada de repolho"
+  },
+  {
+    "id": "(O)SkillBook_4",
+    "nameEn": "Combat Quarterly",
+    "namePt": "Periódico Trimestral de Combate"
+  },
+  {
+    "id": "(O)404",
+    "nameEn": "Common Mushroom",
+    "namePt": "Cogumelo comum"
+  },
+  {
+    "id": "(O)201",
+    "nameEn": "Complete Breakfast",
+    "namePt": "Café da manhã completo"
+  },
+  {
+    "id": "(O)223",
+    "nameEn": "Cookie",
+    "namePt": "Biscoitos"
+  },
+  {
+    "id": "(O)926",
+    "nameEn": "Cookout Kit",
+    "namePt": "Cozinha Portátil"
+  },
+  {
+    "id": "(O)334",
+    "nameEn": "Copper Bar",
+    "namePt": "Barra de cobre"
+  },
+  {
+    "id": "(O)378",
+    "nameEn": "Copper Ore",
+    "namePt": "Minério de cobre"
+  },
+  {
+    "id": "(O)393",
+    "nameEn": "Coral",
+    "namePt": "Coral"
+  },
+  {
+    "id": "(O)270",
+    "nameEn": "Corn",
+    "namePt": "Milho"
+  },
+  {
+    "id": "(O)717",
+    "nameEn": "Crab",
+    "namePt": "Caranguejo"
+  },
+  {
+    "id": "(O)732",
+    "nameEn": "Crab Cakes",
+    "namePt": "Bolinhos de caranguejo"
+  },
+  {
+    "id": "(O)710",
+    "nameEn": "Crab Pot",
+    "namePt": "Covo"
+  },
+  {
+    "id": "(O)612",
+    "nameEn": "Cranberry Candy",
+    "namePt": "Doce de oxicoco"
+  },
+  {
+    "id": "(O)238",
+    "nameEn": "Cranberry Sauce",
+    "namePt": "Molho de oxicoco"
+  },
+  {
+    "id": "(O)716",
+    "nameEn": "Crayfish",
+    "namePt": "Lagostim"
+  },
+  {
+    "id": "(O)214",
+    "nameEn": "Crispy Bass",
+    "namePt": "Achigã Crocante"
+  },
+  {
+    "id": "(O)418",
+    "nameEn": "Crocus",
+    "namePt": "Flor de açafrão"
+  },
+  {
+    "id": "(O)414",
+    "nameEn": "Crystal Fruit",
+    "namePt": "Fruta de cristal"
+  },
+  {
+    "id": "(BC)21",
+    "nameEn": "Crystalarium",
+    "namePt": "Cristalário"
+  },
+  {
+    "id": "(O)18",
+    "nameEn": "Daffodil",
+    "namePt": "Narciso"
+  },
+  {
+    "id": "(O)22",
+    "nameEn": "Dandelion",
+    "namePt": "Dente-de-leão"
+  },
+  {
+    "id": "(O)72",
+    "nameEn": "Diamond",
+    "namePt": "Diamante"
+  },
+  {
+    "id": "(O)107",
+    "nameEn": "Dinosaur Egg",
+    "namePt": "Ovo de Dinossauro"
+  },
+  {
+    "id": "(O)807",
+    "nameEn": "Dinosaur Mayonnaise",
+    "namePt": "Maionese de Dinossauro"
+  },
+  {
+    "id": "(O)242",
+    "nameEn": "Dish O' The Sea",
+    "namePt": "Prato do mar"
+  },
+  {
+    "id": "(O)852",
+    "nameEn": "Dragon Tooth",
+    "namePt": "Dente de Dragão"
+  },
+  {
+    "id": "(O)687",
+    "nameEn": "Dressed Spinner",
+    "namePt": "Isca artificial"
+  },
+  {
+    "id": "(O)169",
+    "nameEn": "Driftwood",
+    "namePt": "Madeira Flutuante"
+  },
+  {
+    "id": "(O)463",
+    "nameEn": "Drum Block",
+    "namePt": "Bloco de bateria"
+  },
+  {
+    "id": "(O)442",
+    "nameEn": "Duck Egg",
+    "namePt": "Ovo de pata"
+  },
+  {
+    "id": "(O)444",
+    "nameEn": "Duck Feather",
+    "namePt": "Pena de pato"
+  },
+  {
+    "id": "(O)307",
+    "nameEn": "Duck Mayonnaise",
+    "namePt": "Maionese de Ovo de Pata"
+  },
+  {
+    "id": "(O)122",
+    "nameEn": "Dwarf Gadget",
+    "namePt": "Dispositivo de anão"
+  },
+  {
+    "id": "(O)96",
+    "nameEn": "Dwarf Scroll I",
+    "namePt": "Pergaminho dos anões"
+  },
+  {
+    "id": "(O)97",
+    "nameEn": "Dwarf Scroll II",
+    "namePt": "Pergaminho dos anões II"
+  },
+  {
+    "id": "(O)98",
+    "nameEn": "Dwarf Scroll III",
+    "namePt": "Pergaminho dos anões III"
+  },
+  {
+    "id": "(O)99",
+    "nameEn": "Dwarf Scroll IV",
+    "namePt": "Pergaminho dos anões IV"
+  },
+  {
+    "id": "(O)121",
+    "nameEn": "Dwarvish Helm",
+    "namePt": "Elmo anão"
+  },
+  {
+    "id": "(O)Book_Bombs",
+    "nameEn": "Dwarvish Safety Manual",
+    "namePt": "Manual de Segurança dos Anões"
+  },
+  {
+    "id": "(O)86",
+    "nameEn": "Earth Crystal",
+    "namePt": "Cristal de terra"
+  },
+  {
+    "id": "(O)148",
+    "nameEn": "Eel",
+    "namePt": "Enguia"
+  },
+  {
+    "id": "(O)272",
+    "nameEn": "Eggplant",
+    "namePt": "Berinjela"
+  },
+  {
+    "id": "(O)231",
+    "nameEn": "Eggplant Parmesan",
+    "namePt": "Parmesão com berinjela"
+  },
+  {
+    "id": "(O)60",
+    "nameEn": "Emerald",
+    "namePt": "Esmeralda"
+  },
+  {
+    "id": "(O)349",
+    "nameEn": "Energy Tonic",
+    "namePt": null
+  },
+  {
+    "id": "(O)729",
+    "nameEn": "Escargot",
+    "namePt": "Escargô"
+  },
+  {
+    "id": "(O)441",
+    "nameEn": "Explosive Ammo",
+    "namePt": "Munição explosiva"
+  },
+  {
+    "id": "(O)FairyBox",
+    "nameEn": "Fairy Box",
+    "namePt": "Caixa de Fada"
+  },
+  {
+    "id": "(O)872",
+    "nameEn": "Fairy Dust",
+    "namePt": "Pó de Fada"
+  },
+  {
+    "id": "(O)595",
+    "nameEn": "Fairy Rose",
+    "namePt": "Rosa-de-fada"
+  },
+  {
+    "id": "(O)497",
+    "nameEn": "Fall Seeds",
+    "namePt": "Sementes de outono"
+  },
+  {
+    "id": "(O)240",
+    "nameEn": "Farmer's Lunch",
+    "namePt": "Almoço de fazendeiro"
+  },
+  {
+    "id": "(O)259",
+    "nameEn": "Fiddlehead Fern",
+    "namePt": "Broto de samambaia"
+  },
+  {
+    "id": "(O)649",
+    "nameEn": "Fiddlehead Risotto",
+    "namePt": "Risoto de samambaia"
+  },
+  {
+    "id": "(O)403",
+    "nameEn": "Field Snack",
+    "namePt": "Lanchinho"
+  },
+  {
+    "id": "(O)82",
+    "nameEn": "Fire Quartz",
+    "namePt": "Quartzo de fogo"
+  },
+  {
+    "id": "(O)728",
+    "nameEn": "Fish Stew",
+    "namePt": "Guisado de peixe"
+  },
+  {
+    "id": "(O)213",
+    "nameEn": "Fish Taco",
+    "namePt": "Taco de peixe"
+  },
+  {
+    "id": "(O)267",
+    "nameEn": "Flounder",
+    "namePt": "Linguado"
+  },
+  {
+    "id": "(O)464",
+    "nameEn": "Flute Block",
+    "namePt": "Bloco de flauta"
+  },
+  {
+    "id": "(O)202",
+    "nameEn": "Fried Calamari",
+    "namePt": "Lula frita"
+  },
+  {
+    "id": "(O)225",
+    "nameEn": "Fried Eel",
+    "namePt": "Enguia frita"
+  },
+  {
+    "id": "(O)194",
+    "nameEn": "Fried Egg",
+    "namePt": "Ovo frito"
+  },
+  {
+    "id": "(O)205",
+    "nameEn": "Fried Mushroom",
+    "namePt": "Cogumelo frito"
+  },
+  {
+    "id": "(O)FrogEgg",
+    "nameEn": "Frog Egg",
+    "namePt": "Ovo de Sapo"
+  },
+  {
+    "id": "(O)536",
+    "nameEn": "Frozen Geode",
+    "namePt": "Geodo congelado"
+  },
+  {
+    "id": "(O)84",
+    "nameEn": "Frozen Tear",
+    "namePt": "Lágrima congelada"
+  },
+  {
+    "id": "(O)610",
+    "nameEn": "Fruit Salad",
+    "namePt": "Salada de frutas"
+  },
+  {
+    "id": "(BC)13",
+    "nameEn": "Furnace",
+    "namePt": "Fornalha"
+  },
+  {
+    "id": "(O)248",
+    "nameEn": "Garlic",
+    "namePt": "Alho"
+  },
+  {
+    "id": "(O)156",
+    "nameEn": "Ghostfish",
+    "namePt": "Peixe-fantasma"
+  },
+  {
+    "id": "(O)829",
+    "nameEn": "Ginger",
+    "namePt": "Gengibre"
+  },
+  {
+    "id": "(O)903",
+    "nameEn": "Ginger Ale",
+    "namePt": "Ginger Ale"
+  },
+  {
+    "id": "(O)208",
+    "nameEn": "Glazed Yams",
+    "namePt": "Inhames com cobertura"
+  },
+  {
+    "id": "(O)517",
+    "nameEn": "Glow Ring",
+    "namePt": "Anel brilhante"
+  },
+  {
+    "id": "(O)426",
+    "nameEn": "Goat Cheese",
+    "namePt": "Queijo de cabra"
+  },
+  {
+    "id": "(O)436",
+    "nameEn": "Goat Milk",
+    "namePt": "Leite de cabra"
+  },
+  {
+    "id": "(O)336",
+    "nameEn": "Gold Bar",
+    "namePt": "Barra de ouro"
+  },
+  {
+    "id": "(O)384",
+    "nameEn": "Gold Ore",
+    "namePt": "Minério de ouro"
+  },
+  {
+    "id": "(O)791",
+    "nameEn": "Golden Coconut",
+    "namePt": "Coco Dourado"
+  },
+  {
+    "id": "(O)373",
+    "nameEn": "Golden Pumpkin",
+    "namePt": "Abóbora dourada"
+  },
+  {
+    "id": "(O)398",
+    "nameEn": "Grape",
+    "namePt": "Uva"
+  },
+  {
+    "id": "(O)297",
+    "nameEn": "Grass Starter",
+    "namePt": "Muda de Grama"
+  },
+  {
+    "id": "(O)153",
+    "nameEn": "Green Algae",
+    "namePt": "Algas Verdes"
+  },
+  {
+    "id": "(O)188",
+    "nameEn": "Green Bean",
+    "namePt": "Vagem"
+  },
+  {
+    "id": "(O)413",
+    "nameEn": "Green Slime Egg",
+    "namePt": "Ovo de gosma"
+  },
+  {
+    "id": "(O)614",
+    "nameEn": "Green Tea",
+    "namePt": "Chá Verde"
+  },
+  {
+    "id": "(O)709",
+    "nameEn": "Hardwood",
+    "namePt": "Madeira de lei"
+  },
+  {
+    "id": "(O)210",
+    "nameEn": "Hashbrowns",
+    "namePt": "Batata-palha"
+  },
+  {
+    "id": "(O)178",
+    "nameEn": "Hay",
+    "namePt": "Palha"
+  },
+  {
+    "id": "(O)408",
+    "nameEn": "Hazelnut",
+    "namePt": "Avelã"
+  },
+  {
+    "id": "(BC)104",
+    "nameEn": "Heater",
+    "namePt": "Aquecedor"
+  },
+  {
+    "id": "(O)283",
+    "nameEn": "Holly",
+    "namePt": "Azevinho"
+  },
+  {
+    "id": "(O)340",
+    "nameEn": "Honey",
+    "namePt": "Mel"
+  },
+  {
+    "id": "(O)304",
+    "nameEn": "Hops",
+    "namePt": "Lúpulo"
+  },
+  {
+    "id": "(O)260",
+    "nameEn": "Hot Pepper",
+    "namePt": "Pimenta Picante"
+  },
+  {
+    "id": "(O)233",
+    "nameEn": "Ice Cream",
+    "namePt": "Sorvete"
+  },
+  {
+    "id": "(O)337",
+    "nameEn": "Iridium Bar",
+    "namePt": "Barra de irídio"
+  },
+  {
+    "id": "(O)386",
+    "nameEn": "Iridium Ore",
+    "namePt": "Minério de irídio"
+  },
+  {
+    "id": "(O)335",
+    "nameEn": "Iron Bar",
+    "namePt": "Barra de ferro"
+  },
+  {
+    "id": "(O)380",
+    "nameEn": "Iron Ore",
+    "namePt": "Minério de ferro"
+  },
+  {
+    "id": "(O)Book_Defense",
+    "nameEn": "Jack Be Nimble, Jack Be Thick",
+    "namePt": "Jack seja ágil, Jack seja parrudo"
+  },
+  {
+    "id": "(O)746",
+    "nameEn": "Jack-O-Lantern",
+    "namePt": "Cabeça de abóbora"
+  },
+  {
+    "id": "(O)70",
+    "nameEn": "Jade",
+    "namePt": "Jade"
+  },
+  {
+    "id": "(O)344",
+    "nameEn": "Jelly",
+    "namePt": null
+  },
+  {
+    "id": "(O)167",
+    "nameEn": "Joja Cola",
+    "namePt": "Joja-Cola"
+  },
+  {
+    "id": "(BC)12",
+    "nameEn": "Keg",
+    "namePt": "Barril"
+  },
+  {
+    "id": "(O)182",
+    "nameEn": "Large Brown Egg",
+    "namePt": "Ovo Grande"
+  },
+  {
+    "id": "(O)174",
+    "nameEn": "Large Egg",
+    "namePt": "Ovo Grande"
+  },
+  {
+    "id": "(O)438",
+    "nameEn": "Large Goat Milk",
+    "namePt": "Leite grande de cabra"
+  },
+  {
+    "id": "(O)186",
+    "nameEn": "Large Milk",
+    "namePt": "Leite grande"
+  },
+  {
+    "id": "(O)136",
+    "nameEn": "Largemouth Bass",
+    "namePt": "Achigã"
+  },
+  {
+    "id": "(O)162",
+    "nameEn": "Lava Eel",
+    "namePt": "Enguia de lava"
+  },
+  {
+    "id": "(O)20",
+    "nameEn": "Leek",
+    "namePt": "Alho-poró"
+  },
+  {
+    "id": "(O)554",
+    "nameEn": "Lemon Stone",
+    "namePt": "Pedra de limão"
+  },
+  {
+    "id": "(O)773",
+    "nameEn": "Life Elixir",
+    "namePt": "Elixir da vida"
+  },
+  {
+    "id": "(BC)9",
+    "nameEn": "Lightning Rod",
+    "namePt": "Para-raios"
+  },
+  {
+    "id": "(O)707",
+    "nameEn": "Lingcod",
+    "namePt": "Ófis"
+  },
+  {
+    "id": "(O)715",
+    "nameEn": "Lobster",
+    "namePt": "Lagosta"
+  },
+  {
+    "id": "(O)730",
+    "nameEn": "Lobster Bisque",
+    "namePt": "Bisque de lagosta"
+  },
+  {
+    "id": "(O)279",
+    "nameEn": "Magic Rock Candy",
+    "namePt": "Doce-Pedra Mágico"
+  },
+  {
+    "id": "(O)851",
+    "nameEn": "Magma Cap",
+    "namePt": "Cogumelo de Magma"
+  },
+  {
+    "id": "(O)228",
+    "nameEn": "Maki Roll",
+    "namePt": "Rolinhos de arroz"
+  },
+  {
+    "id": "(O)834",
+    "nameEn": "Mango",
+    "namePt": "Manga"
+  },
+  {
+    "id": "(O)905",
+    "nameEn": "Mango Sticky Rice",
+    "namePt": "Arroz Doce de Manga"
+  },
+  {
+    "id": "(O)731",
+    "nameEn": "Maple Bar",
+    "namePt": "Pão de ácer"
+  },
+  {
+    "id": "(O)724",
+    "nameEn": "Maple Syrup",
+    "namePt": "Xarope de ácer"
+  },
+  {
+    "id": "(O)306",
+    "nameEn": "Mayonnaise",
+    "namePt": "Maionese"
+  },
+  {
+    "id": "(O)459",
+    "nameEn": "Mead",
+    "namePt": "Hidromel"
+  },
+  {
+    "id": "(O)254",
+    "nameEn": "Melon",
+    "namePt": "Melão"
+  },
+  {
+    "id": "(O)184",
+    "nameEn": "Milk",
+    "namePt": "Leite"
+  },
+  {
+    "id": "(O)243",
+    "nameEn": "Miner's Treat",
+    "namePt": "Refeição de mineiro"
+  },
+  {
+    "id": "(O)SkillBook_3",
+    "nameEn": "Mining Monthly",
+    "namePt": "Periódico Mensal de Mineração"
+  },
+  {
+    "id": "(O)Book_Void",
+    "nameEn": "Monster Compendium",
+    "namePt": "Compêndio de Monstros"
+  },
+  {
+    "id": "(O)879",
+    "nameEn": "Monster Musk",
+    "namePt": "Almíscar de Monstro"
+  },
+  {
+    "id": "(O)257",
+    "nameEn": "Morel",
+    "namePt": "Morel"
+  },
+  {
+    "id": "(O)351",
+    "nameEn": "Muscle Remedy",
+    "namePt": null
+  },
+  {
+    "id": "(O)719",
+    "nameEn": "Mussel",
+    "namePt": "Mexilhão"
+  },
+  {
+    "id": "(O)392",
+    "nameEn": "Nautilus Shell",
+    "namePt": "Concha de náutilo"
+  },
+  {
+    "id": "(O)725",
+    "nameEn": "Oak Resin",
+    "namePt": "Resina de carvalho"
+  },
+  {
+    "id": "(O)575",
+    "nameEn": "Obsidian",
+    "namePt": "Obsidiana"
+  },
+  {
+    "id": "(O)149",
+    "nameEn": "Octopus",
+    "namePt": "Polvo"
+  },
+  {
+    "id": "(O)247",
+    "nameEn": "Oil",
+    "namePt": "Óleo"
+  },
+  {
+    "id": "(O)772",
+    "nameEn": "Oil of Garlic",
+    "namePt": "Óleo de alho"
+  },
+  {
+    "id": "(O)195",
+    "nameEn": "Omelet",
+    "namePt": "Omelete"
+  },
+  {
+    "id": "(O)749",
+    "nameEn": "Omni Geode",
+    "namePt": "Omnigeodo"
+  },
+  {
+    "id": "(O)635",
+    "nameEn": "Orange",
+    "namePt": "Laranja"
+  },
+  {
+    "id": "(O)289",
+    "nameEn": "Ostrich Egg",
+    "namePt": "Ovo de Avestruz"
+  },
+  {
+    "id": "(O)723",
+    "nameEn": "Oyster",
+    "namePt": "Ostra"
+  },
+  {
+    "id": "(O)303",
+    "nameEn": "Pale Ale",
+    "namePt": "Pale Ale"
+  },
+  {
+    "id": "(O)457",
+    "nameEn": "Pale Broth",
+    "namePt": "Caldo pálido"
+  },
+  {
+    "id": "(O)211",
+    "nameEn": "Pancakes",
+    "namePt": "Panquecas"
+  },
+  {
+    "id": "(O)ParrotEgg",
+    "nameEn": "Parrot Egg",
+    "namePt": "Ovo de Papagaio"
+  },
+  {
+    "id": "(O)24",
+    "nameEn": "Parsnip",
+    "namePt": "Chirívia"
+  },
+  {
+    "id": "(O)199",
+    "nameEn": "Parsnip Soup",
+    "namePt": "Sopa de chirívia"
+  },
+  {
+    "id": "(O)636",
+    "nameEn": "Peach",
+    "namePt": "Pêssego"
+  },
+  {
+    "id": "(O)797",
+    "nameEn": "Pearl",
+    "namePt": "Pérola"
+  },
+  {
+    "id": "(O)215",
+    "nameEn": "Pepper Poppers",
+    "namePt": "Enroladinhos de pimenta"
+  },
+  {
+    "id": "(O)722",
+    "nameEn": "Periwinkle",
+    "namePt": "Caramujo"
+  },
+  {
+    "id": "(O)342",
+    "nameEn": "Pickles",
+    "namePt": "Geléias e Picles"
+  },
+  {
+    "id": "(O)873",
+    "nameEn": "Piña Colada",
+    "namePt": "Piña Colada"
+  },
+  {
+    "id": "(O)726",
+    "nameEn": "Pine Tar",
+    "namePt": "Alcatrão de pinho"
+  },
+  {
+    "id": "(O)221",
+    "nameEn": "Pink Cake",
+    "namePt": "Bolo rosa"
+  },
+  {
+    "id": "(O)206",
+    "nameEn": "Pizza",
+    "namePt": "Pizza"
+  },
+  {
+    "id": "(O)604",
+    "nameEn": "Plum Pudding",
+    "namePt": "Pudim de ameixa"
+  },
+  {
+    "id": "(O)906",
+    "nameEn": "Poi",
+    "namePt": "Poi"
+  },
+  {
+    "id": "(O)637",
+    "nameEn": "Pomegranate",
+    "namePt": "Romã"
+  },
+  {
+    "id": "(O)376",
+    "nameEn": "Poppy",
+    "namePt": "Papoula"
+  },
+  {
+    "id": "(O)651",
+    "nameEn": "Poppyseed Muffin",
+    "namePt": "Bolinho de papoula"
+  },
+  {
+    "id": "(O)192",
+    "nameEn": "Potato",
+    "namePt": "Batata"
+  },
+  {
+    "id": "(BC)15",
+    "nameEn": "Preserves Jar",
+    "namePt": "Jarra de conserva"
+  },
+  {
+    "id": "(O)Book_PriceCatalogue",
+    "nameEn": "Price Catalogue",
+    "namePt": "Catálogo de Preço"
+  },
+  {
+    "id": "(O)74",
+    "nameEn": "Prismatic Shard",
+    "namePt": "Fragmento prismático"
+  },
+  {
+    "id": "(O)128",
+    "nameEn": "Pufferfish",
+    "namePt": "Baiacu"
+  },
+  {
+    "id": "(O)276",
+    "nameEn": "Pumpkin",
+    "namePt": "Abóbora"
+  },
+  {
+    "id": "(O)608",
+    "nameEn": "Pumpkin Pie",
+    "namePt": "Torta de abóbora"
+  },
+  {
+    "id": "(O)236",
+    "nameEn": "Pumpkin Soup",
+    "namePt": "Sopa de abóbora"
+  },
+  {
+    "id": "(O)422",
+    "nameEn": "Purple Mushroom",
+    "namePt": "Cogumelo roxo"
+  },
+  {
+    "id": "(O)889",
+    "nameEn": "Qi Fruit",
+    "namePt": "Fruta Qi"
+  },
+  {
+    "id": "(O)917",
+    "nameEn": "Qi Seasoning",
+    "namePt": "Tempero Qi"
+  },
+  {
+    "id": "(O)369",
+    "nameEn": "Quality Fertilizer",
+    "namePt": "Fertilizante de qualidade"
+  },
+  {
+    "id": "(O)621",
+    "nameEn": "Quality Sprinkler",
+    "namePt": "Aspersor de qualidade"
+  },
+  {
+    "id": "(O)80",
+    "nameEn": "Quartz",
+    "namePt": "Quartzo"
+  },
+  {
+    "id": "(O)446",
+    "nameEn": "Rabbit's Foot",
+    "namePt": "Pé de coelho"
+  },
+  {
+    "id": "(O)910",
+    "nameEn": "Radioactive Bar",
+    "namePt": "Barra Radioativa"
+  },
+  {
+    "id": "(O)909",
+    "nameEn": "Radioactive Ore",
+    "namePt": "Minério Radioativo"
+  },
+  {
+    "id": "(O)264",
+    "nameEn": "Radish",
+    "namePt": "Rabanete"
+  },
+  {
+    "id": "(O)681",
+    "nameEn": "Rain Totem",
+    "namePt": "Totem de chuva"
+  },
+  {
+    "id": "(O)394",
+    "nameEn": "Rainbow Shell",
+    "namePt": "Concha arco-íris"
+  },
+  {
+    "id": "(O)Raisins",
+    "nameEn": "Raisins",
+    "namePt": "Passas"
+  },
+  {
+    "id": "(BC)20",
+    "nameEn": "Recycling Machine",
+    "namePt": "Máquina de reciclagem"
+  },
+  {
+    "id": "(O)266",
+    "nameEn": "Red Cabbage",
+    "namePt": "Repolho roxo"
+  },
+  {
+    "id": "(O)420",
+    "nameEn": "Red Mushroom",
+    "namePt": "Cogumelo vermelho"
+  },
+  {
+    "id": "(O)230",
+    "nameEn": "Red Plate",
+    "namePt": "Prato vermelho"
+  },
+  {
+    "id": "(O)150",
+    "nameEn": "Red Snapper",
+    "namePt": "Cioba"
+  },
+  {
+    "id": "(O)338",
+    "nameEn": "Refined Quartz",
+    "namePt": "Quartzo refinado"
+  },
+  {
+    "id": "(O)222",
+    "nameEn": "Rhubarb Pie",
+    "namePt": "Torta de ruibarbo"
+  },
+  {
+    "id": "(O)423",
+    "nameEn": "Rice",
+    "namePt": "Arroz"
+  },
+  {
+    "id": "(O)232",
+    "nameEn": "Rice Pudding",
+    "namePt": "Pudim de arroz"
+  },
+  {
+    "id": "(O)607",
+    "nameEn": "Roasted Hazelnuts",
+    "namePt": "Avelãs torradas"
+  },
+  {
+    "id": "(O)812",
+    "nameEn": "Roe",
+    "namePt": "Ovas"
+  },
+  {
+    "id": "(O)244",
+    "nameEn": "Roots Platter",
+    "namePt": "Prato de raízes"
+  },
+  {
+    "id": "(O)64",
+    "nameEn": "Ruby",
+    "namePt": "Rubi"
+  },
+  {
+    "id": "(O)196",
+    "nameEn": "Salad",
+    "namePt": "Salada"
+  },
+  {
+    "id": "(O)212",
+    "nameEn": "Salmon Dinner",
+    "namePt": "Jantar de salmão"
+  },
+  {
+    "id": "(O)296",
+    "nameEn": "Salmonberry",
+    "namePt": "Amora-silvestre"
+  },
+  {
+    "id": "(O)164",
+    "nameEn": "Sandfish",
+    "namePt": "Areinha"
+  },
+  {
+    "id": "(O)92",
+    "nameEn": "Sap",
+    "namePt": "Seiva"
+  },
+  {
+    "id": "(O)131",
+    "nameEn": "Sardine",
+    "namePt": "Sardinha"
+  },
+  {
+    "id": "(O)227",
+    "nameEn": "Sashimi",
+    "namePt": "Sashimi"
+  },
+  {
+    "id": "(O)154",
+    "nameEn": "Sea Cucumber",
+    "namePt": "Pepino-do-mar"
+  },
+  {
+    "id": "(O)397",
+    "nameEn": "Sea Urchin",
+    "namePt": "Ouriço-do-mar"
+  },
+  {
+    "id": "(O)265",
+    "nameEn": "Seafoam Pudding",
+    "namePt": "Pudim de espuma do mar"
+  },
+  {
+    "id": "(O)152",
+    "nameEn": "Seaweed",
+    "namePt": "Algas marinhas"
+  },
+  {
+    "id": "(O)79",
+    "nameEn": "Secret Note",
+    "namePt": "Recados Secretos"
+  },
+  {
+    "id": "(BC)25",
+    "nameEn": "Seed Maker",
+    "namePt": "Gerador de sementes"
+  },
+  {
+    "id": "(O)706",
+    "nameEn": "Shad",
+    "namePt": "Alocine"
+  },
+  {
+    "id": "(O)720",
+    "nameEn": "Shrimp",
+    "namePt": "Camarão"
+  },
+  {
+    "id": "(O)766",
+    "nameEn": "Slime",
+    "namePt": "Gosma"
+  },
+  {
+    "id": "(O)518",
+    "nameEn": "Small Magnet Ring",
+    "namePt": "Anel de Ímã Pequeno"
+  },
+  {
+    "id": "(O)721",
+    "nameEn": "Snail",
+    "namePt": "Lesma"
+  },
+  {
+    "id": "(O)416",
+    "nameEn": "Snow Yam",
+    "namePt": "Inhame de neve"
+  },
+  {
+    "id": "(O)768",
+    "nameEn": "Solar Essence",
+    "namePt": "Essência solar"
+  },
+  {
+    "id": "(O)224",
+    "nameEn": "Spaghetti",
+    "namePt": "Espaguete"
+  },
+  {
+    "id": "(O)465",
+    "nameEn": "Speed-Gro",
+    "namePt": "Solo Foliar"
+  },
+  {
+    "id": "(O)396",
+    "nameEn": "Spice Berry",
+    "namePt": "Café de jardim"
+  },
+  {
+    "id": "(O)226",
+    "nameEn": "Spicy Eel",
+    "namePt": "Enguia picante"
+  },
+  {
+    "id": "(O)399",
+    "nameEn": "Spring Onion",
+    "namePt": "Cebolinha"
+  },
+  {
+    "id": "(O)495",
+    "nameEn": "Spring Seeds",
+    "namePt": "Sementes de primavera"
+  },
+  {
+    "id": "(O)151",
+    "nameEn": "Squid",
+    "namePt": "Lula"
+  },
+  {
+    "id": "(O)814",
+    "nameEn": "Squid Ink",
+    "namePt": "Tinta de Lula"
+  },
+  {
+    "id": "(O)SkillBook_0",
+    "nameEn": "Stardew Valley Almanac",
+    "namePt": "Almanaque do Vale do Orvalho"
+  },
+  {
+    "id": "(O)606",
+    "nameEn": "Stir Fry",
+    "namePt": "Refogado"
+  },
+  {
+    "id": "(O)390",
+    "nameEn": "Stone",
+    "namePt": "Pedra"
+  },
+  {
+    "id": "(O)203",
+    "nameEn": "Strange Bun",
+    "namePt": "Pão estranho"
+  },
+  {
+    "id": "(O)126",
+    "nameEn": "Strange Doll (green)",
+    "namePt": "Boneco estranho (verde)"
+  },
+  {
+    "id": "(O)400",
+    "nameEn": "Strawberry",
+    "namePt": "Morango"
+  },
+  {
+    "id": "(O)239",
+    "nameEn": "Stuffing",
+    "namePt": "Recheio"
+  },
+  {
+    "id": "(O)698",
+    "nameEn": "Sturgeon",
+    "namePt": "Esturjão"
+  },
+  {
+    "id": "(O)245",
+    "nameEn": "Sugar",
+    "namePt": "Açúcar"
+  },
+  {
+    "id": "(O)496",
+    "nameEn": "Summer Seeds",
+    "namePt": "Sementes de verão"
+  },
+  {
+    "id": "(O)593",
+    "nameEn": "Summer Spangle",
+    "namePt": "Flor-Miçanga"
+  },
+  {
+    "id": "(O)145",
+    "nameEn": "Sunfish",
+    "namePt": "Peixe-sol"
+  },
+  {
+    "id": "(O)421",
+    "nameEn": "Sunflower",
+    "namePt": "Girassol"
+  },
+  {
+    "id": "(O)155",
+    "nameEn": "Super Cucumber",
+    "namePt": "Superpepino"
+  },
+  {
+    "id": "(O)237",
+    "nameEn": "Super Meal",
+    "namePt": "Superprato"
+  },
+  {
+    "id": "(O)241",
+    "nameEn": "Survival Burger",
+    "namePt": "Hambúrguer de Sobrevivência"
+  },
+  {
+    "id": "(O)417",
+    "nameEn": "Sweet Gem Berry",
+    "namePt": "Cereja de Joia Doce"
+  },
+  {
+    "id": "(O)402",
+    "nameEn": "Sweet Pea",
+    "namePt": "Ervilha-de-cheiro"
+  },
+  {
+    "id": "(O)815",
+    "nameEn": "Tea Leaves",
+    "namePt": "Folhas de Chá"
+  },
+  {
+    "id": "(O)341",
+    "nameEn": "Tea Set",
+    "namePt": "Conjunto de chá"
+  },
+  {
+    "id": "(O)Book_Trash",
+    "nameEn": "The Alleyway Buffet",
+    "namePt": "O Bufê do Beco"
+  },
+  {
+    "id": "(O)699",
+    "nameEn": "Tiger Trout",
+    "namePt": "Salmão híbrido"
+  },
+  {
+    "id": "(O)562",
+    "nameEn": "Tigerseye",
+    "namePt": "Olho de tigre"
+  },
+  {
+    "id": "(O)701",
+    "nameEn": "Tilapia",
+    "namePt": "Tilápia"
+  },
+  {
+    "id": "(O)218",
+    "nameEn": "Tom Kha Soup",
+    "namePt": "Sopa Tom Kha"
+  },
+  {
+    "id": "(O)256",
+    "nameEn": "Tomato",
+    "namePt": "Tomate"
+  },
+  {
+    "id": "(O)68",
+    "nameEn": "Topaz",
+    "namePt": "Topázio"
+  },
+  {
+    "id": "(O)93",
+    "nameEn": "Torch",
+    "namePt": "Tocha"
+  },
+  {
+    "id": "(O)229",
+    "nameEn": "Tortilla",
+    "namePt": "Tortilha"
+  },
+  {
+    "id": "(O)166",
+    "nameEn": "Treasure Chest",
+    "namePt": "Baú do tesouro"
+  },
+  {
+    "id": "(O)253",
+    "nameEn": "Triple Shot Espresso",
+    "namePt": "Café Expresso Triplo"
+  },
+  {
+    "id": "(O)907",
+    "nameEn": "Tropical Curry",
+    "namePt": "Curry Tropical"
+  },
+  {
+    "id": "(O)219",
+    "nameEn": "Trout Soup",
+    "namePt": "Sopa de truta"
+  },
+  {
+    "id": "(O)430",
+    "nameEn": "Truffle",
+    "namePt": "Trufa"
+  },
+  {
+    "id": "(O)432",
+    "nameEn": "Truffle Oil",
+    "namePt": "Óleo de trufas"
+  },
+  {
+    "id": "(O)591",
+    "nameEn": "Tulip",
+    "namePt": "Tulipa"
+  },
+  {
+    "id": "(O)130",
+    "nameEn": "Tuna",
+    "namePt": "Atum"
+  },
+  {
+    "id": "(O)271",
+    "nameEn": "Unmilled Rice",
+    "namePt": "Arroz não moído"
+  },
+  {
+    "id": "(O)200",
+    "nameEn": "Vegetable Medley",
+    "namePt": "Mexido de legumes"
+  },
+  {
+    "id": "(O)419",
+    "nameEn": "Vinegar",
+    "namePt": "Vinagre"
+  },
+  {
+    "id": "(O)305",
+    "nameEn": "Void Egg",
+    "namePt": "Ovo nulo"
+  },
+  {
+    "id": "(O)769",
+    "nameEn": "Void Essence",
+    "namePt": "Essência nula"
+  },
+  {
+    "id": "(O)308",
+    "nameEn": "Void Mayonnaise",
+    "namePt": "Maionese nula"
+  },
+  {
+    "id": "(O)795",
+    "nameEn": "Void Salmon",
+    "namePt": "Salmão nulo"
+  },
+  {
+    "id": "(O)140",
+    "nameEn": "Walleye",
+    "namePt": "Picão-verde"
+  },
+  {
+    "id": "(O)690",
+    "nameEn": "Warp Totem Beach",
+    "namePt": "Totem de teletransporte: Praia"
+  },
+  {
+    "id": "(O)261",
+    "nameEn": "Warp Totem Desert",
+    "namePt": "Totem de Teletransporte: Deserto"
+  },
+  {
+    "id": "(O)688",
+    "nameEn": "Warp Totem Farm",
+    "namePt": "Totem de teletransporte: Fazenda"
+  },
+  {
+    "id": "(O)886",
+    "nameEn": "Warp Totem Island",
+    "namePt": "Totem de Teletransporte: Ilha"
+  },
+  {
+    "id": "(O)689",
+    "nameEn": "Warp Totem Mountains",
+    "namePt": "Totem de teletransporte: Montanhas"
+  },
+  {
+    "id": "(O)262",
+    "nameEn": "Wheat",
+    "namePt": "Trigo"
+  },
+  {
+    "id": "(O)246",
+    "nameEn": "Wheat Flour",
+    "namePt": "Farinha de trigo"
+  },
+  {
+    "id": "(O)157",
+    "nameEn": "White Algae",
+    "namePt": "Algas brancas"
+  },
+  {
+    "id": "(O)774",
+    "nameEn": "Wild Bait",
+    "namePt": "Isca selvagem"
+  },
+  {
+    "id": "(O)16",
+    "nameEn": "Wild Horseradish",
+    "namePt": "Raiz-forte"
+  },
+  {
+    "id": "(O)406",
+    "nameEn": "Wild Plum",
+    "namePt": "Ameixa selvagem"
+  },
+  {
+    "id": "(O)348",
+    "nameEn": "Wine",
+    "namePt": "Vinho"
+  },
+  {
+    "id": "(O)412",
+    "nameEn": "Winter Root",
+    "namePt": "Raiz de inverno"
+  },
+  {
+    "id": "(O)498",
+    "nameEn": "Winter Seeds",
+    "namePt": "Sementes de inverno"
+  },
+  {
+    "id": "(O)388",
+    "nameEn": "Wood",
+    "namePt": "Madeira"
+  },
+  {
+    "id": "(O)SkillBook_2",
+    "nameEn": "Woodcutter's Weekly",
+    "namePt": "Semanário do Lenhador"
+  },
+  {
+    "id": "(O)734",
+    "nameEn": "Woodskip",
+    "namePt": "Madeirão"
+  },
+  {
+    "id": "(O)Book_Woodcutting",
+    "nameEn": "Woody's Secret",
+    "namePt": "O Segredo da Floresta"
+  },
+  {
+    "id": "(O)440",
+    "nameEn": "Wool",
+    "namePt": "Lã"
+  },
+  {
+    "id": "(O)280",
+    "nameEn": "Yam",
+    "namePt": "Inhame"
+  }
+]

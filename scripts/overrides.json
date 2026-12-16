@@ -1,0 +1,22 @@
+{
+  "_leia": "Correções à mão dos dados da wiki. itemIds: nome em inglês -> ID qualificado. itemNamesPt: ID -> nome como aparece no Switch. villagers/festivals/bundles/rooms: ID -> campos que substituem os gerados.",
+  "itemIds": {
+    "_nota": "Máquinas (BC) não têm ID na wiki; IDs do jogo 1.6 (Data/BigCraftables). Conferir se algo parecer errado.",
+    "Lightning Rod": "(BC)9",
+    "Bee House": "(BC)10",
+    "Keg": "(BC)12",
+    "Furnace": "(BC)13",
+    "Preserves Jar": "(BC)15",
+    "Cheese Press": "(BC)16",
+    "Recycling Machine": "(BC)20",
+    "Crystalarium": "(BC)21",
+    "Seed Maker": "(BC)25",
+    "Heater": "(BC)104",
+    "Charcoal Kiln": "(BC)114"
+  },
+  "itemNamesPt": {},
+  "villagers": {},
+  "festivals": {},
+  "bundles": {},
+  "rooms": {}
+}

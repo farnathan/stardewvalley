@@ -1,0 +1,1441 @@
+{
+  "rooms": [
+    {
+      "id": "crafts-room",
+      "nameEn": "Crafts Room",
+      "namePt": "Sala de Artesanato",
+      "rewardEn": "Bridge Repair",
+      "rewardPt": "Reparo da ponte",
+      "bundleIds": [
+        "spring-foraging",
+        "summer-foraging",
+        "fall-foraging",
+        "winter-foraging",
+        "construction",
+        "exotic-foraging"
+      ]
+    },
+    {
+      "id": "pantry",
+      "nameEn": "Pantry",
+      "namePt": "Copa",
+      "rewardEn": "Greenhouse",
+      "rewardPt": "Estufa",
+      "bundleIds": [
+        "spring-crops",
+        "summer-crops",
+        "fall-crops",
+        "quality-crops",
+        "animal",
+        "artisan"
+      ]
+    },
+    {
+      "id": "fish-tank",
+      "nameEn": "Fish Tank",
+      "namePt": "Aquário",
+      "rewardEn": "Glittering Boulder Removed",
+      "rewardPt": "Remoção da pedra brilhante",
+      "bundleIds": [
+        "river-fish",
+        "lake-fish",
+        "ocean-fish",
+        "night-fishing",
+        "crab-pot",
+        "specialty-fish"
+      ]
+    },
+    {
+      "id": "boiler-room",
+      "nameEn": "Boiler Room",
+      "namePt": "Sala da Caldeira",
+      "rewardEn": "Minecarts Repaired",
+      "rewardPt": "Carrinhos reparados",
+      "bundleIds": [
+        "blacksmith",
+        "geologist",
+        "adventurer"
+      ]
+    },
+    {
+      "id": "bulletin-board",
+      "nameEn": "Bulletin Board",
+      "namePt": "Mural de Recados",
+      "rewardEn": "Friendship ♡",
+      "rewardPt": "Amizade ♡",
+      "bundleIds": [
+        "chef",
+        "dye",
+        "field-research",
+        "fodder",
+        "enchanter"
+      ]
+    },
+    {
+      "id": "vault",
+      "nameEn": "Vault",
+      "namePt": "Cofre",
+      "rewardEn": "Bus Repair",
+      "rewardPt": "Reparo de ônibus",
+      "bundleIds": [
+        "vault-2500",
+        "vault-5000",
+        "vault-10000",
+        "vault-25000"
+      ]
+    },
+    {
+      "id": "abandoned-jojamart",
+      "nameEn": "Abandoned JojaMart",
+      "namePt": "Mercado Joja abandonado",
+      "rewardEn": "Movie Theater",
+      "rewardPt": "Cinema",
+      "bundleIds": [
+        "the-missing"
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "id": "spring-foraging",
+      "roomId": "crafts-room",
+      "nameEn": "Spring Foraging Bundle",
+      "namePt": "Conjunto Recursos de Primavera",
+      "items": [
+        {
+          "itemId": "(O)16",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Spring Foraging",
+          "sourcePt": "Colete durante a Primavera."
+        },
+        {
+          "itemId": "(O)18",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Spring Foraging, buy from Pierre at Flower Dance",
+          "sourcePt": "Colete durante a Primavera, compre do Pierre durante a Dança das Flores."
+        },
+        {
+          "itemId": "(O)20",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Spring Foraging",
+          "sourcePt": "Colete durante a Primavera."
+        },
+        {
+          "itemId": "(O)22",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Spring Foraging, buy from Pierre at Flower Dance",
+          "sourcePt": "Colete durante a Primavera, compre do Pierre durante a Dança das Flores."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)495",
+        "quantity": 30
+      }
+    },
+    {
+      "id": "summer-foraging",
+      "roomId": "crafts-room",
+      "nameEn": "Summer Foraging Bundle",
+      "namePt": "Conjunto Recursos de Verão",
+      "items": [
+        {
+          "itemId": "(O)398",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Foraging, Fall Farming",
+          "sourcePt": "Colete durante o Verão, cultive durante o verão"
+        },
+        {
+          "itemId": "(O)396",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Foraging, The Farm Cave (fruit bat option)",
+          "sourcePt": "Colete durante o Verão, A Caverna da Fazenda (opção de Morcegos de Fruta)"
+        },
+        {
+          "itemId": "(O)402",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Foraging",
+          "sourcePt": "Colete durante o Verão."
+        }
+      ],
+      "slots": 3,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)496",
+        "quantity": 30
+      }
+    },
+    {
+      "id": "fall-foraging",
+      "roomId": "crafts-room",
+      "nameEn": "Fall Foraging Bundle",
+      "namePt": "Conjunto Recursos de Outono",
+      "items": [
+        {
+          "itemId": "(O)404",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Fall Foraging, Spring & Fall Foraging in the Secret Woods, The Farm Cave (mushroom option), Tapping a Mushroom Tree",
+          "sourcePt": "Colete durante o Outono, colete durante o Outono e a Primavera no Bosque Secreto, na Caverna da Fazenda (opção de Cogumelos), extraia de uma Árvore de Cogumelo."
+        },
+        {
+          "itemId": "(O)406",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Fall Foraging, The Farm Cave (fruit bat option)",
+          "sourcePt": "Colete durante o Outono."
+        },
+        {
+          "itemId": "(O)408",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Fall Foraging",
+          "sourcePt": "Colete durante o Outono."
+        },
+        {
+          "itemId": "(O)410",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Fall Foraging, The Farm Cave (fruit bat option)",
+          "sourcePt": "Colete durante o Outono, na Caverna da Fazenda (opção de Morcegos de Fruta)"
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)497",
+        "quantity": 30
+      }
+    },
+    {
+      "id": "winter-foraging",
+      "roomId": "crafts-room",
+      "nameEn": "Winter Foraging Bundle",
+      "namePt": "Conjunto Recursos de Inverno",
+      "items": [
+        {
+          "itemId": "(O)412",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Tilling soil or Artifact Spots in Winter, dropped by Blue Slimes on floors 41-79 of The Mines",
+          "sourcePt": "Arando o solo ou Pontos de artefatos durante o Inverno, deixado por Gosmas Azuis nos andares 41-79 da mina."
+        },
+        {
+          "itemId": "(O)414",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Winter Foraging, dropped by Dust Sprites on floors 41-79 of The Mines",
+          "sourcePt": "Colete durante o Inverno, deixado por Espíritos da Poeira nos andares 41-79 da mina."
+        },
+        {
+          "itemId": "(O)416",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Tilling soil or Artifact Spots in Winter",
+          "sourcePt": "Arando o solo ou Pontos de Artefatos durante o Inverno."
+        },
+        {
+          "itemId": "(O)418",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Winter Foraging",
+          "sourcePt": "Colete durante o Inverno."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)498",
+        "quantity": 30
+      }
+    },
+    {
+      "id": "construction",
+      "roomId": "crafts-room",
+      "nameEn": "Construction Bundle",
+      "namePt": "Conjunto Construção",
+      "items": [
+        {
+          "itemId": "(O)388",
+          "quantity": 99,
+          "minQuality": 0,
+          "sourceEn": "Chopping Trees or branches with an Axe, Carpenter's Shop",
+          "sourcePt": "Corte Árvores ou galhos com um Machado."
+        },
+        {
+          "itemId": "(O)388",
+          "quantity": 99,
+          "minQuality": 0,
+          "sourceEn": "Chopping Trees or branches with an Axe, Carpenter's Shop",
+          "sourcePt": "Corte Árvores ou galhos com um Machado."
+        },
+        {
+          "itemId": "(O)390",
+          "quantity": 99,
+          "minQuality": 0,
+          "sourceEn": "Smashing stones with a Pickaxe, Carpenter's Shop",
+          "sourcePt": "Quebre pedras com uma Picareta."
+        },
+        {
+          "itemId": "(O)709",
+          "quantity": 10,
+          "minQuality": 0,
+          "sourceEn": "Chopping Large Stumps or Large Logs with an upgraded Axe, smashing crates in The Mines, chopping Mahogany Trees",
+          "sourcePt": "Corte Tocos Grandes ou Troncos Grandes com um Machado melhorado, quebre caixas nas Minas."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(BC)114",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "exotic-foraging",
+      "roomId": "crafts-room",
+      "nameEn": "Exotic Foraging Bundle",
+      "namePt": "Conjunto Recursos Exóticos",
+      "items": [
+        {
+          "itemId": "(O)88",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Desert Foraging, Oasis, shaking a Palm Tree in the Desert and on Ginger Island",
+          "sourcePt": "Colete no Deserto."
+        },
+        {
+          "itemId": "(O)90",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Desert Foraging, Oasis",
+          "sourcePt": "Colete no Deserto."
+        },
+        {
+          "itemId": "(O)78",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "The Mines, either smashing boxes or tilling soil",
+          "sourcePt": "Obtenha nas Minas, tanto quebrando caixas quanto arando o solo."
+        },
+        {
+          "itemId": "(O)420",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Foraging in The Mines, Summer or Fall Foraging in the Secret Woods, The Farm Cave (mushroom option), Tapping a Mushroom Tree, Forest Farm Map in Fall",
+          "sourcePt": "Colete nas Minas, colete durante o Outono e o Verão no Bosque Secreto, na Caverna da Fazenda (opção de Cogumelos), Extraia de uma Árvore de Cogumelo."
+        },
+        {
+          "itemId": "(O)422",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "The Mines, The Farm Cave (mushroom option), Forest Farm Map Foraging in Fall",
+          "sourcePt": "Obtenha nas Minas, na Caverna da Fazenda (opção de Cogumelos), no mapa da Fazenda na Floresta Colete no Outono."
+        },
+        {
+          "itemId": "(O)724",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Tapped Maple Tree",
+          "sourcePt": "Extraia de um Ácer."
+        },
+        {
+          "itemId": "(O)725",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Tapped Oak Tree, Haunted Skull",
+          "sourcePt": "Extraia de um Carvalho."
+        },
+        {
+          "itemId": "(O)726",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Tapped Pine Tree",
+          "sourcePt": "Extraia de um Pinheiro."
+        },
+        {
+          "itemId": "(O)257",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Foraging in the Secret Woods or Forest Farm Map in Spring, The Farm Cave (mushroom option)",
+          "sourcePt": "Colete no Bosque Secreto durante a Primavera, na Caverna da Fazenda (opção de Cogumelos)"
+        }
+      ],
+      "slots": 5,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)235",
+        "quantity": 5
+      }
+    },
+    {
+      "id": "spring-crops",
+      "roomId": "pantry",
+      "nameEn": "Spring Crops Bundle",
+      "namePt": "Conjunto Plantações de Primavera",
+      "items": [
+        {
+          "itemId": "(O)24",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Spring Crops",
+          "sourcePt": "Plantações de Primavera."
+        },
+        {
+          "itemId": "(O)188",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Spring Crops",
+          "sourcePt": "Plantações de Primavera."
+        },
+        {
+          "itemId": "(O)190",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Spring Crops",
+          "sourcePt": "Plantações de Primavera."
+        },
+        {
+          "itemId": "(O)192",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Spring Crops",
+          "sourcePt": "Plantações de Primavera."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)465",
+        "quantity": 20
+      }
+    },
+    {
+      "id": "summer-crops",
+      "roomId": "pantry",
+      "nameEn": "Summer Crops Bundle",
+      "namePt": "Conjunto Plantações de Verão",
+      "items": [
+        {
+          "itemId": "(O)256",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Crops",
+          "sourcePt": "Plantações de Verão."
+        },
+        {
+          "itemId": "(O)260",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Crops",
+          "sourcePt": "Plantações de Verão."
+        },
+        {
+          "itemId": "(O)258",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Crops",
+          "sourcePt": "Plantações de Verão."
+        },
+        {
+          "itemId": "(O)254",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Crops",
+          "sourcePt": "Plantações de Verão."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)621",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "fall-crops",
+      "roomId": "pantry",
+      "nameEn": "Fall Crops Bundle",
+      "namePt": "Conjunto Plantações de Outono",
+      "items": [
+        {
+          "itemId": "(O)270",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer / Fall Crops",
+          "sourcePt": "Plantações de Outono / Verão."
+        },
+        {
+          "itemId": "(O)272",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Fall Crops",
+          "sourcePt": "Plantações de Outono."
+        },
+        {
+          "itemId": "(O)276",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Fall Crops",
+          "sourcePt": "Plantações de Outono."
+        },
+        {
+          "itemId": "(O)280",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Fall Crops, dropped by Duggies on floors 6-29 of The Mines (3%)",
+          "sourcePt": "Plantações de Outono."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(BC)10",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "quality-crops",
+      "roomId": "pantry",
+      "nameEn": "Quality Crops Bundle",
+      "namePt": "Conjunto Plantações de Qualidade",
+      "items": [
+        {
+          "itemId": "(O)24",
+          "quantity": 5,
+          "minQuality": 2,
+          "sourceEn": "Gold quality Spring Crops",
+          "sourcePt": "Plantações de Primavera de Qualidade Dourada."
+        },
+        {
+          "itemId": "(O)254",
+          "quantity": 5,
+          "minQuality": 2,
+          "sourceEn": "Gold quality Summer Crops",
+          "sourcePt": "Plantações de Verão de Qualidade Dourada."
+        },
+        {
+          "itemId": "(O)276",
+          "quantity": 5,
+          "minQuality": 2,
+          "sourceEn": "Gold quality Fall Crops",
+          "sourcePt": "Plantações de Outono de Qualidade Dourada."
+        },
+        {
+          "itemId": "(O)270",
+          "quantity": 5,
+          "minQuality": 2,
+          "sourceEn": "Gold quality Summer / Fall Crops",
+          "sourcePt": "Plantações de Verão / Outono de Qualidade Dourada."
+        }
+      ],
+      "slots": 3,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(BC)15",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "animal",
+      "roomId": "pantry",
+      "nameEn": "Animal Bundle",
+      "namePt": "Conjunto Animal",
+      "items": [
+        {
+          "itemId": "(O)186",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Cows",
+          "sourcePt": null
+        },
+        {
+          "itemId": "(O)182",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Brown Chickens",
+          "sourcePt": "Galinhas"
+        },
+        {
+          "itemId": "(O)174",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "White Chickens",
+          "sourcePt": "Galinhas"
+        },
+        {
+          "itemId": "(O)438",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Goats",
+          "sourcePt": null
+        },
+        {
+          "itemId": "(O)440",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Sheep, Rabbits",
+          "sourcePt": "Ovelha, Coelhos"
+        },
+        {
+          "itemId": "(O)442",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Ducks",
+          "sourcePt": "Patos"
+        }
+      ],
+      "slots": 5,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(BC)16",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "artisan",
+      "roomId": "pantry",
+      "nameEn": "Artisan Bundle",
+      "namePt": "Conjunto Artesão",
+      "items": [
+        {
+          "itemId": "(O)432",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Made from Truffles using an Oil Maker",
+          "sourcePt": "Feito a partir de Trufas usando um Gerador de Óleo"
+        },
+        {
+          "itemId": "(O)428",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Loom, Recycling a Soggy Newspaper, Desert Trader, dropped by Mummies in Skull Cavern",
+          "sourcePt": "Tear, Reciclando um Jornal Ensopado"
+        },
+        {
+          "itemId": "(O)426",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Cheese Press",
+          "sourcePt": "Prensa de Queijo"
+        },
+        {
+          "itemId": "(O)424",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Cheese Press, Desert Trader",
+          "sourcePt": "Prensa de Queijo"
+        },
+        {
+          "itemId": "(O)340",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Bee House, Oasis",
+          "sourcePt": "Apiário"
+        },
+        {
+          "itemId": "(O)344",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Preserves Jar",
+          "sourcePt": "Jarra de Conserva"
+        },
+        {
+          "itemId": "(O)613",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Apple Trees during Fall, The Farm Cave (fruit bat option)",
+          "sourcePt": "Obtida pelas Macieiras no Outono, na Caverna da Fazenda (opção de Morcegos de Fruta)"
+        },
+        {
+          "itemId": "(O)634",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Apricot Trees during Spring, The Farm Cave (fruit bat option)",
+          "sourcePt": "Obtidas pelos Damasqueiros na Primavera, na Caverna da Fazenda (opção de Morcegos de Fruta)"
+        },
+        {
+          "itemId": "(O)635",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Orange Trees during Summer, The Farm Cave (fruit bat option)",
+          "sourcePt": "Obtida pelas Laranjeiras no Verão, na Caverna da Fazenda (opção de Morcegos de Fruta)"
+        },
+        {
+          "itemId": "(O)636",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Peach Trees during Summer, The Farm Cave (fruit bat option)",
+          "sourcePt": "Obtido pelos Pessegueiros no Verão, na Caverna da Fazenda (opção de Morcegos de Fruta)"
+        },
+        {
+          "itemId": "(O)637",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Pomegranate Trees during Fall, The Farm Cave (fruit bat option)",
+          "sourcePt": "Obtida pelas Romãzeiras no Outono, na Caverna da Fazenda (opção de Morcegos de Fruta)"
+        },
+        {
+          "itemId": "(O)638",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Cherry Trees during Spring, The Farm Cave (fruit bat option)",
+          "sourcePt": "Obtido pelas Cerejeiras na Primavera, na Caverna da Fazenda (opção de Morcegos de Fruta)"
+        }
+      ],
+      "slots": 6,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(BC)12",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "river-fish",
+      "roomId": "fish-tank",
+      "nameEn": "River Fish Bundle",
+      "namePt": "Conjunto Peixes de Rio",
+      "items": [
+        {
+          "itemId": "(O)145",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in Rivers, 6am – 7pm, Spring and Summer during sunny weather",
+          "sourcePt": "Encontrado em Rios, 6:00 – 19:00, Primavera e Verão."
+        },
+        {
+          "itemId": "(O)143",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in Rivers and Secret Woods, 6am – midnight, Spring and Fall. Only when raining Can be found in Summer during rain in the Secret Woods and Witch's Swamp, Winter with a Rain Totem",
+          "sourcePt": "Encontrado em Rios, Qualquer hora, Primavera e Outono; Lago do Bosque Secreto no Verão. Somente em clima chuvoso."
+        },
+        {
+          "itemId": "(O)706",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in Rivers, 9am – 2am, Spring, Summer, and Fall. Only when raining",
+          "sourcePt": "Encontrado em Rios, Qualquer hora, Primavera, Verão e Outono. Somente em clima chuvoso."
+        },
+        {
+          "itemId": "(O)699",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in Rivers, 6am – 7pm, Fall and Winter. Can be found in any weather",
+          "sourcePt": "Encontrado em Rios, 6:00 – 19:00, Outono e Inverno."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": null
+    },
+    {
+      "id": "lake-fish",
+      "roomId": "fish-tank",
+      "nameEn": "Lake Fish Bundle",
+      "namePt": "Conjunto Peixes de Lago",
+      "items": [
+        {
+          "itemId": "(O)136",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Mountain Lake, 6am – 7pm, All Seasons",
+          "sourcePt": "Encontrado em Lagos, 6:00 – 19:00, Todas as Estações."
+        },
+        {
+          "itemId": "(O)142",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Mountain Lake, Anytime, during Spring, Summer, or Fall Found in Secret Woods or Sewer, Anytime, All Seasons",
+          "sourcePt": "Encontrado em Lagos, Qualquer hora, Primavera, Verão, e Outono."
+        },
+        {
+          "itemId": "(O)700",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Mountain Lake, Anytime, All Seasons",
+          "sourcePt": "Encontrado em Lagos, Qualquer hora, Todas as Estações."
+        },
+        {
+          "itemId": "(O)698",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Mountain Lake, 6am – 7pm, Summer and Winter",
+          "sourcePt": "Encontrado em Lagos, 6:00 – 19:00 , Verão e Inverno."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)687",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "ocean-fish",
+      "roomId": "fish-tank",
+      "nameEn": "Ocean Fish Bundle",
+      "namePt": "Conjunto Peixes de Oceano",
+      "items": [
+        {
+          "itemId": "(O)131",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Ocean, 6am – 7pm, Spring, Fall, and Winter",
+          "sourcePt": "Encontrado no Oceano, 6:00 – 19:00, Primavera, Outono e Inverno."
+        },
+        {
+          "itemId": "(O)130",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Ocean, 6am – 7pm, Summer and Winter",
+          "sourcePt": "Encontrado no Oceano, 6:00 – 19:00, Verão e Inverno."
+        },
+        {
+          "itemId": "(O)150",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Ocean, 6am – 7pm, Summer and Fall. Only when raining",
+          "sourcePt": "Encontrado no Oceano, 6:00 – 19:00, Verão e Outono. Apenas em clima chuvoso."
+        },
+        {
+          "itemId": "(O)701",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Ocean, 6am – 2pm, Summer and Fall",
+          "sourcePt": "Encontrado no Oceano, 6:00 – 14:00, Verão e Outono."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)690",
+        "quantity": 5
+      }
+    },
+    {
+      "id": "night-fishing",
+      "roomId": "fish-tank",
+      "nameEn": "Night Fishing Bundle",
+      "namePt": "Conjunto Pesca Noturna",
+      "items": [
+        {
+          "itemId": "(O)140",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in Rivers, the Mountain Lake, and Cindersap Forest Pond, 12pm – 2am, Fall (Winter with Rain Totem.) Only when raining",
+          "sourcePt": "Encontrando em Rios, 12:00 – 2:00, Outono. Apenas em clima chuvoso."
+        },
+        {
+          "itemId": "(O)132",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in Rivers, 6pm – 2am, All Seasons",
+          "sourcePt": "Encontrado em Rios, 18:00 – 2:00, Todas as Estações."
+        },
+        {
+          "itemId": "(O)148",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Ocean, 4pm – 2am, Spring or Fall. Only when raining",
+          "sourcePt": "Encontrado no Oceano, 16:00 – 2:00, Primavera e Outono. Apenas em clima chuvoso."
+        }
+      ],
+      "slots": 3,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)517",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "crab-pot",
+      "roomId": "fish-tank",
+      "nameEn": "Crab Pot Bundle",
+      "namePt": "Conjunto Covo",
+      "items": [
+        {
+          "itemId": "(O)715",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (ocean)",
+          "sourcePt": "Pego em Covos no Oceano."
+        },
+        {
+          "itemId": "(O)716",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (freshwater)",
+          "sourcePt": "Pego em Covos nos Rios."
+        },
+        {
+          "itemId": "(O)717",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (ocean), drops from Rock Crabs or Lava Crabs in The Mines",
+          "sourcePt": "Pego em Covos no Oceano; deixado por Caranguejo-pedra nas Minas."
+        },
+        {
+          "itemId": "(O)718",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (ocean), Beach Foraging",
+          "sourcePt": "Pego em Covos no Oceano, colete na Praia."
+        },
+        {
+          "itemId": "(O)719",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (ocean), Beach Foraging",
+          "sourcePt": "Pego em Covos no Oceano, colete na Praia."
+        },
+        {
+          "itemId": "(O)720",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (ocean)",
+          "sourcePt": "Pego em Covos no Oceano."
+        },
+        {
+          "itemId": "(O)721",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (freshwater)",
+          "sourcePt": "Pego em Covos nos Rios."
+        },
+        {
+          "itemId": "(O)722",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (freshwater)",
+          "sourcePt": "Pego em Covos nos Rios."
+        },
+        {
+          "itemId": "(O)723",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (ocean), Beach Foraging",
+          "sourcePt": "Pego em Covos no Oceano, colete na Praia."
+        },
+        {
+          "itemId": "(O)372",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Caught in Crab Pots (ocean), Beach Foraging",
+          "sourcePt": "Pego em Covos no Oceano, colete na Praia."
+        }
+      ],
+      "slots": 5,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)710",
+        "quantity": 3
+      }
+    },
+    {
+      "id": "specialty-fish",
+      "roomId": "fish-tank",
+      "nameEn": "Specialty Fish Bundle",
+      "namePt": "Conjunto Peixes Especializados",
+      "items": [
+        {
+          "itemId": "(O)128",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Ocean, 12pm – 4pm, Summer during sunny weather",
+          "sourcePt": "Encontrado no Oceano, 12:00 – 16:00, Verão."
+        },
+        {
+          "itemId": "(O)156",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in ponds in The Mines floors 20 and 60, Anytime, All Seasons. May also be dropped by Ghosts",
+          "sourcePt": "Encontrado nos lagos nas Minas, Qualquer hora, Todas as Estações. Também pode ser deixado por Fantasmas."
+        },
+        {
+          "itemId": "(O)164",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the pond in The Desert, 6am – 8pm, All Seasons",
+          "sourcePt": "Encontrado nos lagos do Deserto Calico, 6:00 – 22:00, Todas as Estações."
+        },
+        {
+          "itemId": "(O)734",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Found in the Secret Woods and the Forest Farm, Anytime, All Seasons",
+          "sourcePt": "Encontrado no Bosque Secreto, Qualquer hora, Todas as Estações."
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)242",
+        "quantity": 5
+      }
+    },
+    {
+      "id": "blacksmith",
+      "roomId": "boiler-room",
+      "nameEn": "Blacksmith's Bundle",
+      "namePt": "Conjunto de Ferreiro",
+      "items": [
+        {
+          "itemId": "(O)334",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Smelting Copper Ore in the Furnace",
+          "sourcePt": "Derretendo Minérios de cobre numa Fornalha."
+        },
+        {
+          "itemId": "(O)335",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Smelting Iron Ore in the Furnace, Crafting the \"Transmute (Fe)\" recipe",
+          "sourcePt": "Derretendo Minérios de ferro numa Fornalha; Criando com a receita \"Transmutar (Fe)\"."
+        },
+        {
+          "itemId": "(O)336",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Smelting Gold Ore in the Furnace, Crafting the \"Transmute (Au)\" recipe",
+          "sourcePt": "Derretendo Minérios de ouro numa Fornalha; Criando com a receita \"Transmutar (Au)\"."
+        }
+      ],
+      "slots": 3,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(BC)13",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "geologist",
+      "roomId": "boiler-room",
+      "nameEn": "Geologist's Bundle",
+      "namePt": "Conjunto de Geólogo",
+      "items": [
+        {
+          "itemId": "(O)80",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Foraging on all floors of The Mines",
+          "sourcePt": "Colete em todos os andares das Minas."
+        },
+        {
+          "itemId": "(O)86",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Foraging on floors 1-39 of The Mines, Geodes, Omni Geodes, drop from Duggies in the Mines (floors 6-29)",
+          "sourcePt": "Colete nos andares 1-39 das Minas, Geodos, deixado por Cavadores nas Minas (andares 1-29)"
+        },
+        {
+          "itemId": "(O)84",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Foraging on floors 41-79 of The Mines, Frozen Geodes, Omni Geodes, drop from Dust Sprites in the Mines (floors 41-79)",
+          "sourcePt": "Colete nos andares 40-79 das Minas, Geodos congelados, deixado por Espíritos da Poeira (andares 40-80)"
+        },
+        {
+          "itemId": "(O)82",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Foraging on floors 81-119 of The Mines, Magma Geodes, Omni Geodes",
+          "sourcePt": "Colete nos andares 80-120 das Minas, Geodos de Magma, Omnigeodo"
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)749",
+        "quantity": 5
+      }
+    },
+    {
+      "id": "adventurer",
+      "roomId": "boiler-room",
+      "nameEn": "Adventurer's Bundle",
+      "namePt": "Conjunto de Aventureiro",
+      "items": [
+        {
+          "itemId": "(O)766",
+          "quantity": 99,
+          "minQuality": 0,
+          "sourceEn": "Dropped by Slimes",
+          "sourcePt": "Deixada por Gosmas."
+        },
+        {
+          "itemId": "(O)767",
+          "quantity": 10,
+          "minQuality": 0,
+          "sourceEn": "Dropped by Bats in The Mines or the Skull Cavern",
+          "sourcePt": "Deixadas por Morcegos nas Minas."
+        },
+        {
+          "itemId": "(O)768",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Dropped by Ghosts, Squid Kids, or Metal Heads in The Mines, dropped by Mummies or Iridium Bats in the Skull Cavern; produced by Sunfish in Fish Ponds; buy from Krobus",
+          "sourcePt": "Deixada por Fantasmas, Faces ou Cabeças de metal nas Minas, deixada por Múmias na Caverna da Caveira."
+        },
+        {
+          "itemId": "(O)769",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Dropped by Shadow Brutes or Shadow Shamans in The Mines or Serpents in the Skull Cavern; produced by Void Salmon in Fish Ponds; buy from Krobus",
+          "sourcePt": "Deixada por Brutos das sombras nas Minas ou Serpentes na Caverna da Caveira."
+        }
+      ],
+      "slots": 2,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)518",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "chef",
+      "roomId": "bulletin-board",
+      "nameEn": "Chef's Bundle",
+      "namePt": "Conjunto de Cozinheiro",
+      "items": [
+        {
+          "itemId": "(O)724",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Tapped Maple Tree",
+          "sourcePt": "Extraia de um Ácer."
+        },
+        {
+          "itemId": "(O)259",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Foraging in the Secret Woods, Foraging on Prehistoric Floors at the Skull Cavern, Cutting down Green Rain Trees",
+          "sourcePt": "Colete durante o Verão no Bosque Secreto."
+        },
+        {
+          "itemId": "(O)430",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Pigs",
+          "sourcePt": "Porcos"
+        },
+        {
+          "itemId": "(O)376",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Crops",
+          "sourcePt": "Plantações de Verão."
+        },
+        {
+          "itemId": "(O)228",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Cooking (recipe sources: The Queen of Sauce, The Saloon)",
+          "sourcePt": "Culinária (receita necessária)"
+        },
+        {
+          "itemId": "(O)194",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Cooking",
+          "sourcePt": "Culinária"
+        }
+      ],
+      "slots": 6,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)221",
+        "quantity": 3
+      }
+    },
+    {
+      "id": "dye",
+      "roomId": "bulletin-board",
+      "nameEn": "Dye Bundle",
+      "namePt": "Conjunto Tinta",
+      "items": [
+        {
+          "itemId": "(O)420",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Foraging in The Mines, Summer or Fall Foraging in the Secret Woods, The Farm Cave (mushroom option), Tapping a Mushroom Tree",
+          "sourcePt": "Colete nas Minas, colete durante o Outono e o Verão no Bosque Secreto, na Caverna da Fazenda (opção de Cogumelos), Extraia de uma Árvore de Cogumelo."
+        },
+        {
+          "itemId": "(O)397",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Beach Foraging, after using 300 wood to fix the bridge to the right side of The Beach or any side of the beach during crab mating season; foraging in the Beach Farm",
+          "sourcePt": "Colete na Praia, após usar 300 madeiras para consertar a ponte até o lado direito da praia."
+        },
+        {
+          "itemId": "(O)421",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer / Fall Crops",
+          "sourcePt": "Plantações de Verão / Outono."
+        },
+        {
+          "itemId": "(O)444",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Ducks",
+          "sourcePt": "Patos"
+        },
+        {
+          "itemId": "(O)62",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Aquamarine Nodes, boxes in The Mines, Fishing Treasure Chests",
+          "sourcePt": "Nós de Águamarinha e caixas na Mina."
+        },
+        {
+          "itemId": "(O)266",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Summer Crops (Red Cabbage Seeds are available at Pierre's General Store in year 2+, at the Traveling Cart, or dropped by Serpents, Mummies, and Purple Slimes)",
+          "sourcePt": "Plantações de Verão. (Sementes de Repolho Roxo estão disponíveis no Armazém do Pierre a partir do ano 2)"
+        }
+      ],
+      "slots": 6,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(BC)25",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "field-research",
+      "roomId": "bulletin-board",
+      "nameEn": "Field Research Bundle",
+      "namePt": "Conjunto Pesquisa de campo",
+      "items": [
+        {
+          "itemId": "(O)422",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "The Mines, The Farm Cave (mushroom option), Forest Farm Map Foraging in Fall",
+          "sourcePt": "Obtenha nas Minas, na Caverna da Fazenda (opção de Cogumelos), no mapa da Fazenda na Floresta Colete no Outono."
+        },
+        {
+          "itemId": "(O)392",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Winter Beach Foraging, Beach Farm Map Foraging during any season, Random gift from Demetrius (Note: NOT the Nautilus Fossil artifact)",
+          "sourcePt": "Colete na Praia durante o Inverno."
+        },
+        {
+          "itemId": "(O)702",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Can be found in the mountain lake and river during all seasons, any time",
+          "sourcePt": "Pode ser encontrado no rio e no lago da montanha em todas as estações."
+        },
+        {
+          "itemId": "(O)536",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "The Mines floors 41-79",
+          "sourcePt": "As Minas Andares 40-79"
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(BC)20",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "fodder",
+      "roomId": "bulletin-board",
+      "nameEn": "Fodder Bundle",
+      "namePt": "Conjunto Forragem",
+      "items": [
+        {
+          "itemId": "(O)262",
+          "quantity": 10,
+          "minQuality": 0,
+          "sourceEn": "Summer / Fall Crops",
+          "sourcePt": "Plantações de Verão / Outono."
+        },
+        {
+          "itemId": "(O)178",
+          "quantity": 10,
+          "minQuality": 0,
+          "sourceEn": "Purchase at Marnie's Ranch or Desert Trader, or harvest from Grass or Wheat.",
+          "sourcePt": "Comprada no Rancho da Marnie, corte grama com uma Foice, após comprar um Silo"
+        },
+        {
+          "itemId": "(O)613",
+          "quantity": 3,
+          "minQuality": 0,
+          "sourceEn": "Apple Trees during Fall, The Farm Cave (fruit bat option)",
+          "sourcePt": "Obtida de Macieiras durante o Outono."
+        }
+      ],
+      "slots": 3,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(BC)104",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "enchanter",
+      "roomId": "bulletin-board",
+      "nameEn": "Enchanter's Bundle",
+      "namePt": "Conjunto de Encantador",
+      "items": [
+        {
+          "itemId": "(O)725",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Tapped Oak Tree",
+          "sourcePt": "Extraia de um Carvalho."
+        },
+        {
+          "itemId": "(O)348",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Keg",
+          "sourcePt": "Barril"
+        },
+        {
+          "itemId": "(O)446",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Rabbits, Serpent drop in Skull Cavern (0.8%), Cat (1.7%)",
+          "sourcePt": "Coelhos, deixado por Serpentes na Caverna da Caveira."
+        },
+        {
+          "itemId": "(O)637",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Pomegranate Trees during Fall, The Farm Cave (fruit bat option)",
+          "sourcePt": "Obtida pelas Romãzeiras no Outono, na Caverna da Fazenda (opção de Morcegos de Fruta)"
+        }
+      ],
+      "slots": 4,
+      "goldCost": null,
+      "reward": {
+        "itemId": "(O)336",
+        "quantity": 5
+      }
+    },
+    {
+      "id": "vault-2500",
+      "roomId": "vault",
+      "nameEn": "2,500 Bundle",
+      "namePt": "Conjunto 2.500 ouros",
+      "items": [],
+      "slots": 1,
+      "goldCost": 2500,
+      "reward": {
+        "itemId": "(O)220",
+        "quantity": 3
+      }
+    },
+    {
+      "id": "vault-5000",
+      "roomId": "vault",
+      "nameEn": "5,000 Bundle",
+      "namePt": "Conjunto 5.000 ouros",
+      "items": [],
+      "slots": 1,
+      "goldCost": 5000,
+      "reward": {
+        "itemId": "(O)369",
+        "quantity": 30
+      }
+    },
+    {
+      "id": "vault-10000",
+      "roomId": "vault",
+      "nameEn": "10,000 Bundle",
+      "namePt": "Conjunto 10.000 ouros",
+      "items": [],
+      "slots": 1,
+      "goldCost": 10000,
+      "reward": {
+        "itemId": "(BC)9",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "vault-25000",
+      "roomId": "vault",
+      "nameEn": "25,000 Bundle",
+      "namePt": "Conjunto 25.000 ouros",
+      "items": [],
+      "slots": 1,
+      "goldCost": 25000,
+      "reward": {
+        "itemId": "(BC)21",
+        "quantity": 1
+      }
+    },
+    {
+      "id": "the-missing",
+      "roomId": "abandoned-jojamart",
+      "nameEn": "The Missing Bundle",
+      "namePt": "Conjunto A Desaparecida",
+      "items": [
+        {
+          "itemId": "(O)348",
+          "quantity": 1,
+          "minQuality": 1,
+          "sourceEn": "Cask, Ginger Island resort",
+          "sourcePt": "Barril de Madeira"
+        },
+        {
+          "itemId": "(O)807",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Mayonnaise Machine",
+          "sourcePt": "Máquina de Maionese"
+        },
+        {
+          "itemId": "(O)74",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Mining",
+          "sourcePt": "Minas e Caverna da Caveira"
+        },
+        {
+          "itemId": "(O)454",
+          "quantity": 5,
+          "minQuality": 2,
+          "sourceEn": "Crops",
+          "sourcePt": "Plantação"
+        },
+        {
+          "itemId": "(O)795",
+          "quantity": 1,
+          "minQuality": 2,
+          "sourceEn": "Fishing in the Witch's Swamp",
+          "sourcePt": "Pescado no Pântano da bruxa"
+        },
+        {
+          "itemId": "(O)445",
+          "quantity": 1,
+          "minQuality": 0,
+          "sourceEn": "Preserves Jar product from Sturgeon roe",
+          "sourcePt": "Jarra de Conserva"
+        }
+      ],
+      "slots": 5,
+      "goldCost": null,
+      "reward": null
+    }
+  ]
+}

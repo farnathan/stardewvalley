@@ -1,0 +1,145 @@
+{
+  "love": {
+    "items": [
+      "(O)373",
+      "(O)279",
+      "(O)797",
+      "(O)74",
+      "(O)446"
+    ],
+    "groups": []
+  },
+  "like": {
+    "items": [
+      "(O)773",
+      "(O)724",
+      "(O)873",
+      "(O)394",
+      "(O)166"
+    ],
+    "groups": [
+      "All Artisan Goods (Except for Oil, which is universally disliked; and Void Mayonnaise, which is universally hated, except by Krobus who loves Void Mayonnaise.)",
+      "All Cooking (Except for Fried Egg and Bread, which are universally neutral; and Strange Bun and Seafoam Pudding, which are universally hated.)",
+      "All Flowers (Except for Poppy, which is universally hated, except by Penny who loves Poppies.)",
+      "All Foraged Minerals (Except Quartz, which varies by villager.)",
+      "All Fruit Tree Fruits (Except Banana & Mango, which follow villager-specific preferences for non-Fruit-Tree fruit.)",
+      "All Gems (Except Prismatic Shard, which is universally loved.)",
+      "All Vegetables (including Fiddlehead Fern, but excluding Hops, Tea Leaves, and Wheat, which are universally neutral, and Unmilled Rice, which is universally disliked.)"
+    ]
+  },
+  "neutral": {
+    "items": [
+      "(O)216",
+      "(O)393",
+      "(O)444",
+      "(O)194",
+      "(O)304",
+      "(O)392",
+      "(O)812",
+      "(O)814",
+      "(O)417",
+      "(O)815",
+      "(O)430",
+      "(O)262",
+      "(O)440"
+    ],
+    "groups": [
+      "All Books (Except the Price Catalogue, which is disliked.)"
+    ]
+  },
+  "dislike": {
+    "items": [
+      "(O)78",
+      "(O)169",
+      "(O)403",
+      "(O)746",
+      "(O)725",
+      "(O)247",
+      "(O)726",
+      "(O)Book_PriceCatalogue",
+      "(O)889",
+      "(O)423",
+      "(O)768",
+      "(O)399",
+      "(O)341",
+      "(O)271",
+      "(O)419",
+      "(O)305",
+      "(O)769",
+      "(O)246"
+    ],
+    "groups": [
+      "All Building Materials -- Battery Packs, Clay, Fiber, Hardwood, Moss, Stone, and Wood",
+      "All Artifacts",
+      "All Bombs",
+      "All Crafted Floors &amp; Paths",
+      "All Fences",
+      "All Fertilizer",
+      "All Fish (except for Carp and Snails, which are universally hated)",
+      "All Geode Minerals",
+      "All Geodes",
+      "All Seeds including Fruit Tree Saplings, Tea Saplings, and Tree seeds",
+      "All Sprinklers",
+      "All Tackle",
+      "All Trinkets",
+      "Fireworks -- Red, Green, and Purple",
+      "Misc. Mined/Metal Goods -- Bone Fragment, Cinder Shard, Coal, Copper Bars, Gold Bars, Gold Ore, Iridium Bars, Iridium Ore, Iron Bars, and Refined Quartz"
+    ]
+  },
+  "hate": {
+    "items": [
+      "(O)275",
+      "(O)458",
+      "(O)874",
+      "(O)142",
+      "(O)926",
+      "(O)378",
+      "(O)710",
+      "(O)852",
+      "(O)463",
+      "(O)349",
+      "(O)126",
+      "(O)441",
+      "(O)872",
+      "(O)464",
+      "(O)791",
+      "(O)297",
+      "(O)153",
+      "(O)178",
+      "(O)380",
+      "(O)879",
+      "(O)351",
+      "(O)772",
+      "(O)376",
+      "(O)917",
+      "(O)910",
+      "(O)909",
+      "(O)681",
+      "(O)420",
+      "(O)92",
+      "(O)397",
+      "(O)265",
+      "(O)152",
+      "(O)79",
+      "(O)413",
+      "(O)721",
+      "(O)203",
+      "(O)245",
+      "(O)93",
+      "(O)308",
+      "(O)690",
+      "(O)261",
+      "(O)688",
+      "(O)886",
+      "(O)689",
+      "(O)157"
+    ],
+    "groups": [
+      "All Bait",
+      "All Fossils",
+      "All Monster Loot (except Solar Essence and Void Essence, which are disliked)",
+      "All Trash (except Driftwood, which is disliked)",
+      "Journal ScrapJournal Scrap}}"
+    ]
+  }
+}

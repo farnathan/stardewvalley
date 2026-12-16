@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/*
+ * Tema "fazenda": todas as cores do site ficam aqui.
+ * Estações com cores fixas: primavera verde, verão amarelo, outono laranja, inverno azul.
+ */
+@theme {
+  --font-sans: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --color-cream: #f6eedc;
+  --color-parchment: #fbf6ea;
+  --color-soil: #5b3a24;
+  --color-soil-light: #8a5a3b;
+  --color-bark: #3b2a1e;
+  --color-leaf: #3f6b3a;
+  --color-leaf-dark: #2c4d29;
+  --color-leaf-light: #a7c957;
+  --color-wheat: #e9c46a;
+  --color-berry: #b5446e;
+
+  --color-spring: #4f9d48;
+  --color-spring-soft: #dcefd4;
+  --color-summer: #d9a400;
+  --color-summer-soft: #fbefc4;
+  --color-fall: #c8642b;
+  --color-fall-soft: #f6dcc8;
+  --color-winter: #3d7fb6;
+  --color-winter-soft: #d6e7f5;
+}
+
+@layer base {
+  html {
+    /* texto grande para ler de relance com o jogo aberto */
+    font-size: 17px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-cream text-bark antialiased;
+    min-height: 100dvh;
+  }
+  button,
+  a {
+    touch-action: manipulation;
+  }
+}
