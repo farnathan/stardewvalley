@@ -257,3 +257,14 @@ describe("migração do esquema", () => {
     expect(await v2.collections.count()).toBe(0);
   });
 });
+
+describe("hora do jogo", () => {
+  it("marca a hora e zera ao mudar de dia; recusa hora inválida", async () => {
+    const { setGameTime, shiftDay } = await import("../src/db/actions.ts");
+    await setGameTime(farmId, 1400, db);
+    expect((await db.farms.get(farmId))!.time).toBe(1400);
+    await shiftDay(farmId, 1, db);
+    expect((await db.farms.get(farmId))!.time).toBeNull();
+    await expect(setGameTime(farmId, 500, db)).rejects.toThrow();
+  });
+});

@@ -111,7 +111,8 @@ export async function shiftDay(farmId: number, delta: number, db: CompanionDB = 
     const farm = await db.farms.get(farmId);
     if (!farm) return null;
     const date = addDays(farm.date, delta);
-    await db.farms.update(farmId, { date, forecasts: pruneForecasts(farm.forecasts, date) });
+    // a hora marcada vale só para o dia em que foi marcada
+    await db.farms.update(farmId, { date, forecasts: pruneForecasts(farm.forecasts, date), time: null });
     return date;
   });
 }
@@ -125,6 +126,12 @@ export async function setDate(farmId: number, change: Partial<GameDate>, db: Com
     if (!isValidDate(date)) throw new Error("Data inválida");
     await db.farms.update(farmId, { date });
   });
+}
+
+/** Hora do jogo agora (HHMM), ou null para "não sei / qualquer hora". */
+export async function setGameTime(farmId: number, time: number | null, db: CompanionDB = defaultDb): Promise<void> {
+  if (time !== null && (!Number.isInteger(time) || time < 600 || time > 2600)) throw new Error("Hora inválida");
+  await db.farms.update(farmId, { time });
 }
 
 /** Toque no clima de amanhã; tocar de novo no mesmo clima apaga. */

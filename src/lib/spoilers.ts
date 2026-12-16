@@ -140,8 +140,11 @@ export function suggestedGifts(
   v: Villager,
   itemsById: ReadonlyMap<string, Item>,
   max = 3,
+  /** Itens que ainda faltam nos pacotes: vão para o fim, para não serem dados de presente. */
+  keepForBundles: ReadonlySet<string> = new Set(),
 ): Item[] {
-  return sortByEase(filterItems(ctx, v.gifts.love.items, itemsById).visible, ctx.date.season).slice(0, max);
+  const sorted = sortByEase(filterItems(ctx, v.gifts.love.items, itemsById).visible, ctx.date.season);
+  return [...sorted.filter((i) => !keepForBundles.has(i.id)), ...sorted.filter((i) => keepForBundles.has(i.id))].slice(0, max);
 }
 
 /**

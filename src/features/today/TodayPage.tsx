@@ -1,10 +1,11 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Card } from "../../components/Card.tsx";
-import { formatTimeRange } from "../../components/format.ts";
+import { formatTime, formatTimeRange } from "../../components/format.ts";
 import { HiddenNote, ItemList } from "../../components/ItemChip.tsx";
 import { SEASON_BG } from "../../components/SeasonChip.tsx";
-import { crops, festivals, fish, itemsById, villagers } from "../../data/index.ts";
+import { bundles as bundlesData, crops, festivals, fish, itemsById, villagers } from "../../data/index.ts";
+import { pendingBundleItems } from "../../lib/bundles.ts";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { lastPlantingDate } from "../../lib/crops.ts";
@@ -14,7 +15,7 @@ import type { Crop, Festival, Item, Villager } from "../../data/schema.ts";
 import { GiftChips, GiftStatus, useGifting } from "../villagers/gifting.tsx";
 import { AddNote, NoteList, useDayNotes } from "../notes/Notes.tsx";
 import { BackupReminder } from "../backup/BackupReminder.tsx";
-import { setTomorrowForecast, shiftDay } from "../../db/actions.ts";
+import { setGameTime, setTomorrowForecast, shiftDay } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import {
   birthdaysOn,
@@ -85,6 +86,27 @@ export function TodayPage() {
             +1 dia
           </button>
         </div>
+        <label className="flex items-center justify-center gap-2 border-t border-soil/10 px-4 py-2 text-sm text-soil">
+          Hora no jogo
+          <select
+            aria-label="Hora no jogo"
+            className="min-h-10 rounded-lg bg-cream px-2 ring-1 ring-soil/20"
+            value={farm.time ?? ""}
+            onChange={(e) => void setGameTime(farm.id, e.target.value ? Number(e.target.value) : null)}
+          >
+            <option value="">não marcada</option>
+            {Array.from({ length: 20 }, (_, i) => (6 + i) * 100).map((h) => (
+              <option key={h} value={h}>
+                {formatTime(h)}
+              </option>
+            ))}
+          </select>
+          {farm.time != null && (
+            <Link to="/peixes" className="font-semibold text-leaf underline">
+              peixes agora
+            </Link>
+          )}
+        </label>
         {todayWeather && (
           <p className="border-t border-soil/10 px-4 py-2 text-center text-sm text-soil">
             Hoje: {WEATHER_EMOJI[todayWeather]} {WEATHER_LABEL[todayWeather]}
@@ -153,7 +175,9 @@ export function TodayPage() {
 }
 
 function BirthdayCard({ villager, spoilers, heading }: { villager: Villager; spoilers: SpoilerContext; heading: string }) {
-  const gifts = suggestedGifts(spoilers, villager, itemsById, 3);
+  const { bundleProgress } = useAppState();
+  const keep = pendingBundleItems(bundlesData, bundleProgress);
+  const gifts = suggestedGifts(spoilers, villager, itemsById, 3, keep);
   const { hidden } = filterItems(spoilers, villager.gifts.love.items, itemsById);
   const isToday = heading === "Aniversário hoje";
   return (

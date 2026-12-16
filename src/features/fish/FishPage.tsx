@@ -23,7 +23,8 @@ export function FishPage() {
   const recorded = weatherOn(farm.forecasts, farm.date);
   const [now, setNow] = useState(true);
   const [weather, setWeather] = useState<Weather | null>(recorded);
-  const [time, setTime] = useState<number | null>(null);
+  // começa na hora marcada no Hoje, se houver
+  const [time, setTime] = useState<number | null>(farm.time ?? null);
   const [location, setLocation] = useState<string | null>(null);
   const [missingOnly, setMissingOnly] = useState(false);
 

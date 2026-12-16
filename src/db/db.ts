@@ -18,6 +18,8 @@ export interface Farm {
   forecasts: Forecasts;
   unlockedAreas: Area[];
   createdAt: number;
+  /** Hora do jogo marcada no Hoje (HHMM, 600–2600), ou null. Zera ao mudar de dia. Campo opcional. */
+  time?: number | null;
 }
 
 export interface Player {

@@ -23,6 +23,7 @@ const FarmRow = z.object({
   forecasts: z.record(z.string(), Weather),
   unlockedAreas: z.array(Area),
   createdAt: z.number(),
+  time: z.number().int().min(600).max(2600).nullable().optional(),
 });
 const PlayerRow = z.object({
   id: Id,

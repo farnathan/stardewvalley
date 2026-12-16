@@ -64,4 +64,16 @@ export function communityCenterComplete(file: BundlesFile, progress: ReadonlyMap
     .every((r) => roomStatus(r, file, progress).complete);
 }
 
+/** Itens que ainda faltam entregar em pacotes não concluídos (para não virarem presente). */
+export function pendingBundleItems(file: BundlesFile, progress: ReadonlyMap<string, BundleProgressLike>): Set<string> {
+  const out = new Set<string>();
+  for (const b of file.bundles) {
+    const p = progress.get(b.id);
+    if (bundleStatus(b, p).complete) continue;
+    const delivered = new Set(p?.delivered ?? []);
+    b.items.forEach((bi, i) => !delivered.has(i) && out.add(bi.itemId));
+  }
+  return out;
+}
+
 export const QUALITY_LABEL: Record<number, string> = { 1: "prata", 2: "ouro", 4: "irídio" };

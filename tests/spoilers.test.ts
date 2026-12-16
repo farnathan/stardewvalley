@@ -92,3 +92,15 @@ describe("aldeões e festivais", () => {
     expect(festivals.some((f) => f.id === "desert-festival")).toBe(true);
   });
 });
+
+describe("presentes x pacotes", () => {
+  it("item que ainda falta num pacote vai para o fim da sugestão", () => {
+    const abigail = villager("abigail");
+    const ctxFall = ctx({ date: { year: 1, season: "fall", day: 13 }, unlockedAreas: ["mines"] });
+    const normal = suggestedGifts(ctxFall, abigail, itemsById, 8);
+    const first = normal[0];
+    const kept = suggestedGifts(ctxFall, abigail, itemsById, 8, new Set([first.id]));
+    expect(kept.at(-1)!.id).toBe(first.id);
+    expect(kept.length).toBe(normal.length);
+  });
+});
