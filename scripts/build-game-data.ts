@@ -149,6 +149,20 @@ async function villagerNames(): Promise<{ name: string; marriageable: boolean }[
 }
 
 /** Itens da tabela de um gosto na página do aldeão. */
+/** Páginas citadas como fonte de cada item (nome em inglês, minúsculo -> títulos), para o modo sem spoilers. */
+const sourcesByName = new Map<string, Set<string>>();
+
+/** "[[Ginger Island#Beach Resort|Ginger Island]] [[Fishing]]" -> ["Ginger Island", "Fishing"] */
+function linkTargets(s: string): string[] {
+  return [...s.matchAll(/\[\[(?!File:)([^\]|#]+)/gi)].map((m) => m[1].trim()).filter(Boolean);
+}
+
+function addSources(nameEn: string, cellText: string) {
+  const key = nameEn.toLowerCase();
+  if (!sourcesByName.has(key)) sourcesByName.set(key, new Set());
+  for (const t of linkTargets(cellText)) sourcesByName.get(key)!.add(t);
+}
+
 function giftTable(body: string): { names: string[]; includesUniversal: boolean } {
   const names: string[] = [];
   let includesUniversal = false;
@@ -157,7 +171,11 @@ function giftTable(body: string): { names: string[]; includesUniversal: boolean 
       if (row.some((c) => /All \[\[Friendship#Universal/i.test(c))) includesUniversal = true;
       const i = row.findIndex((c) => /^\[\[File:/.test(c));
       const link = i >= 0 ? row[i + 1]?.match(/^\[\[([^\]|]+)/) : null;
-      if (link) names.push(link[1].trim());
+      if (link) {
+        names.push(link[1].trim());
+        // colunas: Imagem, Nome, Descrição, Fonte[, Ingredientes]
+        addSources(link[1].trim(), row[i + 3] ?? "");
+      }
     }
   }
   return { names, includesUniversal };
@@ -414,18 +432,21 @@ function bundleTables(text: string): RawBundle[] {
 }
 
 /** Uma linha de item: nome, quantidade, qualidade mínima e de onde vem. */
-function bundleRow(row: string[]): { nameEn: string; quantity: number; minQuality: 0 | 1 | 2 | 4; source: string } | null {
+function bundleRow(row: string[], collectSources = true): { nameEn: string; quantity: number; minQuality: 0 | 1 | 2 | 4; source: string } | null {
   const idx = row.findIndex((c) => /\{\{(Name|Quality)\|/.test(c) && !/Reward/.test(c));
   if (idx < 0 || row.some((c) => /Reward:/.test(c))) return null;
   const cell = row[idx];
-  const source = plain(row.slice(idx + 1).join(" "));
+  const sourceRaw = row.slice(idx + 1).join(" ");
+  const source = plain(sourceRaw);
   const q = cell.match(/\{\{Quality\|[^}]+\}\}/);
   if (q) {
     const [name, quality] = templateArgs(q[0]);
     const count = plain(cell).match(/\((\d+)\)/);
+    if (collectSources) addSources(name, sourceRaw);
     return { nameEn: name, quantity: count ? Number(count[1]) : 1, minQuality: QUALITY[quality.toLowerCase()] ?? 0, source };
   }
   const [name, qty] = templateArgs(cell.match(/\{\{Name\|[^}]+\}\}/)![0]);
+  if (collectSources) addSources(name, sourceRaw);
   return { nameEn: name, quantity: /^\d+$/.test(qty ?? "") ? Number(qty) : 1, minQuality: 0, source };
 }
 
@@ -470,7 +491,7 @@ async function buildBundles() {
       }
       const ptSources = new Map<string, string>();
       for (const row of pt?.rows ?? []) {
-        const r = bundleRow(row);
+        const r = bundleRow(row, false);
         if (r) ptSources.set(r.nameEn.toLowerCase(), r.source);
       }
 
@@ -561,7 +582,12 @@ async function main() {
     bundles: applyOverrides(bundlesRaw.bundles, overrides.bundles, "bundles"),
   };
   const items = [...usedItems.entries()]
-    .map(([id, nameEn]) => ({ id, nameEn, namePt: overrides.itemNamesPt[id] ?? pt.get(nameEn) ?? pt.get(descriptionName.get(id) ?? "") ?? null }))
+    .map(([id, nameEn]) => ({
+      id,
+      nameEn,
+      namePt: overrides.itemNamesPt[id] ?? pt.get(nameEn) ?? pt.get(descriptionName.get(id) ?? "") ?? null,
+      sources: [...(sourcesByName.get(nameEn.toLowerCase()) ?? [])].sort(),
+    }))
     .sort((a, b) => a.nameEn.localeCompare(b.nameEn));
 
   // conferências

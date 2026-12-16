@@ -17,6 +17,8 @@ export const Item = z.object({
   id: ItemId,
   nameEn: z.string().min(1),
   namePt: z.string().min(1).nullable(),
+  /** Páginas da wiki citadas como fonte (ex.: "The Mines", "Fishing"); usadas pelo modo sem spoilers. */
+  sources: z.array(z.string()),
 });
 
 export const Taste = z.enum(["love", "like", "neutral", "dislike", "hate"]);

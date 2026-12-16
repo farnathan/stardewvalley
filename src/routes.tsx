@@ -1,7 +1,11 @@
 import { createBrowserRouter } from "react-router-dom";
 import { Layout } from "./components/Layout.tsx";
 import { PlaceholderPage } from "./components/PlaceholderPage.tsx";
+import { CalendarPage } from "./features/calendar/CalendarPage.tsx";
+import { ConfigPage } from "./features/config/ConfigPage.tsx";
 import { TodayPage } from "./features/today/TodayPage.tsx";
+import { VillagerPage } from "./features/villagers/VillagerPage.tsx";
+import { VillagersPage } from "./features/villagers/VillagersPage.tsx";
 
 /** Uma rota por módulo (docs/PROJETO.md, "Telas e navegação"). */
 export const router = createBrowserRouter(
@@ -14,15 +18,9 @@ export const router = createBrowserRouter(
           path: "/pacotes",
           element: <PlaceholderPage title="Pacotes" phase={2}>Salas em abas, cada pacote com barra de progresso.</PlaceholderPage>,
         },
-        {
-          path: "/aldeoes",
-          element: <PlaceholderPage title="Aldeões" phase={1}>Aniversários e presentes; corações na Fase 2.</PlaceholderPage>,
-        },
-        { path: "/aldeoes/:id", element: <PlaceholderPage title="Aldeão" phase={1} /> },
-        {
-          path: "/calendario",
-          element: <PlaceholderPage title="Calendário" phase={1}>28 dias por estação com aniversários e festivais.</PlaceholderPage>,
-        },
+        { path: "/aldeoes", element: <VillagersPage /> },
+        { path: "/aldeoes/:id", element: <VillagerPage /> },
+        { path: "/calendario", element: <CalendarPage /> },
         {
           path: "/buscar",
           element: <PlaceholderPage title="Buscar" phase={3}>Onde conseguir, quem ama, quais pacotes usam.</PlaceholderPage>,
@@ -31,10 +29,7 @@ export const router = createBrowserRouter(
         { path: "/peixes", element: <PlaceholderPage title="Peixes" phase={3} /> },
         { path: "/colecoes", element: <PlaceholderPage title="Coleções" phase={4} /> },
         { path: "/perfeicao", element: <PlaceholderPage title="Perfeição" phase={4} /> },
-        {
-          path: "/config",
-          element: <PlaceholderPage title="Configurações" phase={1}>Fazenda, jogadores, áreas liberadas e modo sem spoilers.</PlaceholderPage>,
-        },
+        { path: "/config", element: <ConfigPage /> },
         { path: "*", element: <PlaceholderPage title="Página não encontrada" phase={0} /> },
       ],
     },

@@ -1,35 +1,185 @@
-import { SeasonChip } from "../../components/SeasonChip.tsx";
-import { bundles, festivals, items, meta, villagers } from "../../data/index.ts";
+import { Link } from "react-router-dom";
+import { Card } from "../../components/Card.tsx";
+import { formatTimeRange } from "../../components/format.ts";
+import { HiddenNote, ItemList } from "../../components/ItemChip.tsx";
+import { SEASON_BG } from "../../components/SeasonChip.tsx";
+import { festivals, itemsById, villagers } from "../../data/index.ts";
+import type { Festival, Villager } from "../../data/schema.ts";
+import { setTomorrowForecast, shiftDay } from "../../db/actions.ts";
+import { useAppState } from "../../db/AppState.tsx";
+import {
+  birthdaysOn,
+  festivalsOn,
+  formatDay,
+  nextDay,
+  relativeDays,
+  SEASON_LABEL,
+  upcomingBirthdays,
+  upcomingFestivals,
+  WEATHER_BY_SEASON,
+  WEATHER_EMOJI,
+  WEATHER_LABEL,
+  weatherOn,
+  WEEKDAYS,
+  weekday,
+  type GameDate,
+} from "../../lib/calendar.ts";
+import { filterItems, isFestivalVisible, isVillagerVisible, suggestedGifts, type SpoilerContext } from "../../lib/spoilers.ts";
 
-/** Painel Hoje. Na Fase 0 só confirma que os dados do jogo carregaram. */
 export function TodayPage() {
+  const { farm, spoilers } = useAppState();
+  const date = farm.date;
+  const tomorrow = nextDay(date);
+  const visibleVillagers = villagers.filter((v) => isVillagerVisible(spoilers, v));
+  const visibleFestivals = festivals.filter((f) => isFestivalVisible(spoilers, f));
+
+  const todayBirthdays = birthdaysOn(date, visibleVillagers);
+  const nextBirthday = todayBirthdays.length ? null : upcomingBirthdays(date, visibleVillagers, 1)[0];
+  const todayFestivals = festivalsOn(date, visibleFestivals);
+  const nextFestival = todayFestivals.length ? null : upcomingFestivals(date, visibleFestivals, 1, false)[0];
+
+  const todayWeather = weatherOn(farm.forecasts, date);
+  const tomorrowWeather = weatherOn(farm.forecasts, tomorrow);
+
   return (
-    <section className="space-y-4">
-      <h1 className="text-2xl font-bold text-leaf-dark">Hoje</h1>
-      <div className="flex flex-wrap gap-2">
-        <SeasonChip season="spring" />
-        <SeasonChip season="summer" />
-        <SeasonChip season="fall" />
-        <SeasonChip season="winter" />
-      </div>
-      <div className="rounded-2xl border-2 border-dashed border-soil-light/40 bg-parchment p-5 text-soil">
-        <p className="font-semibold">O painel do dia chega na Fase 1.</p>
-        <p className="mt-2 text-sm text-soil-light">
-          Data do jogo, clima de amanhã, aniversário com presentes sugeridos, festival e notas.
-        </p>
-      </div>
-      <div className="rounded-2xl bg-parchment p-5 shadow-sm">
-        <h2 className="font-bold text-soil">Dados do jogo carregados</h2>
-        <ul className="mt-2 grid grid-cols-2 gap-2 text-sm">
-          <li>{villagers.length} aldeões</li>
-          <li>{festivals.length} festivais</li>
-          <li>{bundles.bundles.length} pacotes</li>
-          <li>{items.length} itens</li>
-        </ul>
-        <p className="mt-2 text-xs text-soil-light">
-          Versão {meta.gameVersion} · gerado em {new Date(meta.generatedAt).toLocaleDateString("pt-BR")}
-        </p>
-      </div>
-    </section>
+    <div className="space-y-4">
+      {/* Data do jogo */}
+      <section className="overflow-hidden rounded-2xl bg-parchment shadow-sm ring-1 ring-soil/10">
+        <div className={`h-2 ${SEASON_BG[date.season]}`} aria-hidden />
+        <div className="flex items-center gap-2 p-4">
+          <button
+            type="button"
+            onClick={() => void shiftDay(farm.id, -1)}
+            className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-cream text-xl font-bold text-soil ring-1 ring-soil/15 active:scale-95 disabled:opacity-40"
+            disabled={date.year === 1 && date.season === "spring" && date.day === 1}
+            aria-label="Voltar um dia"
+          >
+            −1
+          </button>
+          <div className="min-w-0 flex-1 text-center">
+            <p className="text-sm font-semibold text-soil-light">{WEEKDAYS[weekday(date)]}</p>
+            <p className="text-3xl font-extrabold leading-tight text-bark" data-testid="game-date">
+              {formatDay(date)}
+            </p>
+            <p className="text-sm font-semibold text-soil-light">Ano {date.year}</p>
+          </div>
+          <button
+            type="button"
+            onClick={() => void shiftDay(farm.id, 1)}
+            className="flex h-14 shrink-0 items-center justify-center rounded-2xl bg-leaf px-4 text-lg font-bold text-cream shadow active:scale-95"
+            aria-label="Avançar um dia"
+          >
+            +1 dia
+          </button>
+        </div>
+        {todayWeather && (
+          <p className="border-t border-soil/10 px-4 py-2 text-center text-sm text-soil">
+            Hoje: {WEATHER_EMOJI[todayWeather]} {WEATHER_LABEL[todayWeather]}
+          </p>
+        )}
+      </section>
+
+      {/* Clima de amanhã: a previsão da TV, em um toque */}
+      <Card title="Clima de amanhã (previsão da TV)">
+        <div role="radiogroup" aria-label="Clima de amanhã" className="flex flex-wrap gap-2">
+          {WEATHER_BY_SEASON[tomorrow.season].map((w) => {
+            const on = tomorrowWeather === w;
+            return (
+              <button
+                key={w}
+                type="button"
+                role="radio"
+                aria-checked={on}
+                onClick={() => void setTomorrowForecast(farm.id, on ? null : w)}
+                className={`flex min-h-12 items-center gap-1.5 rounded-xl px-3 font-semibold ring-1 transition active:scale-95 ${
+                  on ? "bg-leaf text-cream ring-leaf" : "bg-cream text-soil ring-soil/15"
+                }`}
+              >
+                <span aria-hidden>{WEATHER_EMOJI[w]}</span>
+                {WEATHER_LABEL[w]}
+              </button>
+            );
+          })}
+        </div>
+      </Card>
+
+      {/* Aniversário */}
+      {todayBirthdays.map((v) => (
+        <BirthdayCard key={v.id} villager={v} spoilers={spoilers} heading="Aniversário hoje" />
+      ))}
+      {nextBirthday && (
+        <BirthdayCard
+          villager={nextBirthday.item}
+          spoilers={spoilers}
+          heading={`Próximo aniversário · ${formatDay(nextBirthday.date)}, ${relativeDays(nextBirthday.inDays)}`}
+        />
+      )}
+
+      {/* Festival */}
+      {todayFestivals.map((f) => (
+        <FestivalCard key={f.id} festival={f} heading="Festival hoje" date={date} />
+      ))}
+      {nextFestival && (
+        <FestivalCard
+          festival={nextFestival.item}
+          date={nextFestival.date}
+          heading={`Próximo festival · ${relativeDays(nextFestival.inDays)}`}
+          highlight={nextFestival.inDays === 1}
+        />
+      )}
+    </div>
+  );
+}
+
+function BirthdayCard({ villager, spoilers, heading }: { villager: Villager; spoilers: SpoilerContext; heading: string }) {
+  const gifts = suggestedGifts(spoilers, villager, itemsById, 3);
+  const { hidden } = filterItems(spoilers, villager.gifts.love.items, itemsById);
+  const isToday = heading === "Aniversário hoje";
+  return (
+    <Card title={heading} className={isToday ? "ring-2 ring-berry/50" : ""}>
+      <Link to={`/aldeoes/${villager.id}`} className="text-2xl font-extrabold text-bark underline-offset-4 hover:underline">
+        {isToday && <span aria-hidden>🎂 </span>}
+        {villager.namePt}
+      </Link>
+      <p className="mb-2 mt-1 text-sm text-soil-light">
+        Presentes amados{isToday ? " (no aniversário valem 8×)" : ""}:
+      </p>
+      {gifts.length ? (
+        <ItemList items={gifts} tone="love" />
+      ) : (
+        <p className="text-sm text-soil">Nenhum amado liberado ainda. Veja os apreciados na página do aldeão.</p>
+      )}
+      {hidden > 0 && gifts.length < 3 && <HiddenNote count={hidden} />}
+    </Card>
+  );
+}
+
+function FestivalCard({
+  festival,
+  heading,
+  date,
+  highlight = false,
+}: {
+  festival: Festival;
+  heading: string;
+  date: GameDate;
+  highlight?: boolean;
+}) {
+  const multiDay = festival.startDay !== festival.endDay;
+  return (
+    <Card title={heading} className={highlight ? "ring-2 ring-wheat" : ""}>
+      <p className="text-xl font-extrabold text-bark">
+        <span aria-hidden>🎪 </span>
+        {festival.namePt ?? festival.nameEn}
+      </p>
+      <p className="mt-1 text-soil">
+        {multiDay
+          ? `${SEASON_LABEL[festival.season]} ${festival.startDay} a ${festival.endDay}`
+          : formatDay(date)}{" "}
+        · {formatTimeRange(festival.time)}
+      </p>
+      <p className="text-soil-light">{festival.locationPt ?? festival.location}</p>
+      {festival.passive && <p className="mt-1 text-xs text-soil-light">Lojas abertas e o tempo corre normalmente.</p>}
+    </Card>
   );
 }

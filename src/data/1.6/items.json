@@ -2,1791 +2,3005 @@
   {
     "id": "(O)456",
     "nameEn": "Algae Soup",
-    "namePt": "Sopa de alga"
+    "namePt": "Sopa de alga",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)300",
     "nameEn": "Amaranth",
-    "namePt": "Amaranto"
+    "namePt": "Amaranto",
+    "sources": [
+      "Crops",
+      "Fall",
+      "Farming"
+    ]
   },
   {
     "id": "(O)66",
     "nameEn": "Amethyst",
-    "namePt": "Ametista"
+    "namePt": "Ametista",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)103",
     "nameEn": "Ancient Doll",
-    "namePt": "Boneco antigo"
+    "namePt": "Boneco antigo",
+    "sources": [
+      "Artifacts"
+    ]
   },
   {
     "id": "(O)454",
     "nameEn": "Ancient Fruit",
-    "namePt": "Fruta antiga"
+    "namePt": "Fruta antiga",
+    "sources": [
+      "Crops"
+    ]
   },
   {
     "id": "(O)109",
     "nameEn": "Ancient Sword",
-    "namePt": "Espada antiga"
+    "namePt": "Espada antiga",
+    "sources": [
+      "Artifacts"
+    ]
   },
   {
     "id": "(O)613",
     "nameEn": "Apple",
-    "namePt": "Maçã"
+    "namePt": "Maçã",
+    "sources": [
+      "Apple Tree",
+      "Fall",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)634",
     "nameEn": "Apricot",
-    "namePt": "Damasco"
+    "namePt": "Damasco",
+    "sources": [
+      "Apricot Tree",
+      "Spring",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)62",
     "nameEn": "Aquamarine",
-    "namePt": "Água-marinha"
+    "namePt": "Água-marinha",
+    "sources": [
+      "Fishing",
+      "Mining",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)274",
     "nameEn": "Artichoke",
-    "namePt": "Alcachofra"
+    "namePt": "Alcachofra",
+    "sources": []
   },
   {
     "id": "(O)605",
     "nameEn": "Artichoke Dip",
-    "namePt": "Molho de alcachofra"
+    "namePt": "Molho de alcachofra",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)275",
     "nameEn": "Artifact Trove",
-    "namePt": "Tesouro de Artefato"
+    "namePt": "Tesouro de Artefato",
+    "sources": []
   },
   {
     "id": "(O)235",
     "nameEn": "Autumn's Bounty",
-    "namePt": "Prato de outono"
+    "namePt": "Prato de outono",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)SkillBook_1",
     "nameEn": "Bait And Bobber",
-    "namePt": "Isca e o Anzol"
+    "namePt": "Isca e o Anzol",
+    "sources": [
+      "Books"
+    ]
   },
   {
     "id": "(O)198",
     "nameEn": "Baked Fish",
-    "namePt": "Peixe Assado"
+    "namePt": "Peixe Assado",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)904",
     "nameEn": "Banana Pudding",
-    "namePt": "Pudim de Banana"
+    "namePt": "Pudim de Banana",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)BasiliskPaw",
     "nameEn": "Basilisk Paw",
-    "namePt": "Pata de Basilisco"
+    "namePt": "Pata de Basilisco",
+    "sources": [
+      "Trinkets"
+    ]
   },
   {
     "id": "(O)767",
     "nameEn": "Bat Wing",
-    "namePt": "Asa de morcego"
+    "namePt": "Asa de morcego",
+    "sources": [
+      "Bats",
+      "Skull Cavern",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)787",
     "nameEn": "Battery Pack",
-    "namePt": "Conjunto de pilhas"
+    "namePt": "Conjunto de pilhas",
+    "sources": [
+      "Lightning Rod",
+      "Solar Panel"
+    ]
   },
   {
     "id": "(O)207",
     "nameEn": "Bean Hotpot",
-    "namePt": "Sopa de Vagens"
+    "namePt": "Sopa de Vagens",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(BC)10",
     "nameEn": "Bee House",
-    "namePt": "Apiário"
+    "namePt": "Apiário",
+    "sources": []
   },
   {
     "id": "(O)346",
     "nameEn": "Beer",
-    "namePt": "Cerveja"
+    "namePt": "Cerveja",
+    "sources": [
+      "Keg",
+      "The Stardrop Saloon"
+    ]
   },
   {
     "id": "(O)284",
     "nameEn": "Beet",
-    "namePt": "Beterraba"
+    "namePt": "Beterraba",
+    "sources": [
+      "Farming"
+    ]
   },
   {
     "id": "(O)410",
     "nameEn": "Blackberry",
-    "namePt": "Amora"
+    "namePt": "Amora",
+    "sources": [
+      "Fall",
+      "Foraging",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)611",
     "nameEn": "Blackberry Cobbler",
-    "namePt": "Torta de Amoras"
+    "namePt": "Torta de Amoras",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)258",
     "nameEn": "Blueberry",
-    "namePt": "Mirtilo"
+    "namePt": "Mirtilo",
+    "sources": [
+      "Crops",
+      "Farming",
+      "Summer"
+    ]
   },
   {
     "id": "(O)234",
     "nameEn": "Blueberry Tart",
-    "namePt": "Torta de Mirtilo"
+    "namePt": "Torta de Mirtilo",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)278",
     "nameEn": "Bok Choy",
-    "namePt": "Acelga Chinesa"
+    "namePt": "Acelga Chinesa",
+    "sources": []
   },
   {
     "id": "(O)119",
     "nameEn": "Bone Flute",
-    "namePt": "Flauta de ossos"
+    "namePt": "Flauta de ossos",
+    "sources": [
+      "Artifacts"
+    ]
   },
   {
     "id": "(O)881",
     "nameEn": "Bone Fragment",
-    "namePt": "Fragmento de Osso"
+    "namePt": "Fragmento de Osso",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)Book_Mystery",
     "nameEn": "Book of Mysteries",
-    "namePt": "Livro de Mistérios"
+    "namePt": "Livro de Mistérios",
+    "sources": [
+      "Mystery Box"
+    ]
   },
   {
     "id": "(O)458",
     "nameEn": "Bouquet",
-    "namePt": "Buquê"
+    "namePt": "Buquê",
+    "sources": []
   },
   {
     "id": "(O)216",
     "nameEn": "Bread",
-    "namePt": "Pão"
+    "namePt": "Pão",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)132",
     "nameEn": "Bream",
-    "namePt": "Brema"
+    "namePt": "Brema",
+    "sources": []
   },
   {
     "id": "(O)170",
     "nameEn": "Broken Glasses",
-    "namePt": "Óculos quebrados"
+    "namePt": "Óculos quebrados",
+    "sources": [
+      "Garbage Can",
+      "Trash"
+    ]
   },
   {
     "id": "(O)874",
     "nameEn": "Bug Steak",
-    "namePt": "Filé de Inseto"
+    "namePt": "Filé de Inseto",
+    "sources": []
   },
   {
     "id": "(O)700",
     "nameEn": "Bullhead",
-    "namePt": "Peixe-gato-cabeçudo"
+    "namePt": "Peixe-gato-cabeçudo",
+    "sources": []
   },
   {
     "id": "(O)90",
     "nameEn": "Cactus Fruit",
-    "namePt": "Fruto do cacto"
+    "namePt": "Fruto do cacto",
+    "sources": [
+      "Foraging",
+      "Oasis",
+      "The Desert"
+    ]
   },
   {
     "id": "(O)142",
     "nameEn": "Carp",
-    "namePt": "Carpa"
+    "namePt": "Carpa",
+    "sources": [
+      "Fall",
+      "Secret Woods",
+      "Spring",
+      "Summer",
+      "The Sewers"
+    ]
   },
   {
     "id": "(O)209",
     "nameEn": "Carp Surprise",
-    "namePt": "Carpa-surpresa"
+    "namePt": "Carpa-surpresa",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)143",
     "nameEn": "Catfish",
-    "namePt": "Bagre"
+    "namePt": "Bagre",
+    "sources": [
+      "Fall",
+      "Fishing",
+      "Rain Totem",
+      "Secret Woods",
+      "Spring",
+      "Summer",
+      "Winter",
+      "Witch's Swamp"
+    ]
   },
   {
     "id": "(O)190",
     "nameEn": "Cauliflower",
-    "namePt": "Couve-flor"
+    "namePt": "Couve-flor",
+    "sources": [
+      "Crops",
+      "Farming",
+      "Spring"
+    ]
   },
   {
     "id": "(O)78",
     "nameEn": "Cave Carrot",
-    "namePt": "Cenoura subterrânea"
+    "namePt": "Cenoura subterrânea",
+    "sources": [
+      "Hoes",
+      "Mining",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)445",
     "nameEn": "Caviar",
-    "namePt": "Caviar"
+    "namePt": "Caviar",
+    "sources": [
+      "Preserves Jar",
+      "Sturgeon",
+      "roe"
+    ]
   },
   {
     "id": "(O)281",
     "nameEn": "Chanterelle",
-    "namePt": "Cantarelo"
+    "namePt": "Cantarelo",
+    "sources": [
+      "Fall",
+      "Foraging"
+    ]
   },
   {
     "id": "(BC)114",
     "nameEn": "Charcoal Kiln",
-    "namePt": "Carvoaria"
+    "namePt": "Carvoaria",
+    "sources": []
   },
   {
     "id": "(O)424",
     "nameEn": "Cheese",
-    "namePt": "Queijo"
+    "namePt": "Queijo",
+    "sources": [
+      "Cheese Press",
+      "Desert Trader"
+    ]
   },
   {
     "id": "(O)197",
     "nameEn": "Cheese Cauliflower",
-    "namePt": "Couve-flor com queijo"
+    "namePt": "Couve-flor com queijo",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(BC)16",
     "nameEn": "Cheese Press",
-    "namePt": "Prensa de queijo"
+    "namePt": "Prensa de queijo",
+    "sources": []
   },
   {
     "id": "(O)638",
     "nameEn": "Cherry",
-    "namePt": "Cereja"
+    "namePt": "Cereja",
+    "sources": [
+      "Cherry Tree",
+      "Spring",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)220",
     "nameEn": "Chocolate Cake",
-    "namePt": "Bolo de chocolate"
+    "namePt": "Bolo de chocolate",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)727",
     "nameEn": "Chowder",
-    "namePt": "Sopa de peixe"
+    "namePt": "Sopa de peixe",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)702",
     "nameEn": "Chub",
-    "namePt": "Esquálio"
+    "namePt": "Esquálio",
+    "sources": []
   },
   {
     "id": "(O)848",
     "nameEn": "Cinder Shard",
-    "namePt": "Fragmento de Brasa"
+    "namePt": "Fragmento de Brasa",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)372",
     "nameEn": "Clam",
-    "namePt": "Concha"
+    "namePt": "Concha",
+    "sources": [
+      "Crab Pot",
+      "Foraging",
+      "The Beach"
+    ]
   },
   {
     "id": "(O)330",
     "nameEn": "Clay",
-    "namePt": "Argila"
+    "namePt": "Argila",
+    "sources": [
+      "Hoes"
+    ]
   },
   {
     "id": "(O)428",
     "nameEn": "Cloth",
-    "namePt": "Tecido"
+    "namePt": "Tecido",
+    "sources": [
+      "Desert Trader",
+      "Loom",
+      "Mummy",
+      "Recycling Machine",
+      "Skull Cavern",
+      "Soggy Newspaper"
+    ]
   },
   {
     "id": "(O)382",
     "nameEn": "Coal",
-    "namePt": "Carvão"
+    "namePt": "Carvão",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)718",
     "nameEn": "Cockle",
-    "namePt": "Berbigão"
+    "namePt": "Berbigão",
+    "sources": [
+      "Crab Pot",
+      "Foraging",
+      "The Beach"
+    ]
   },
   {
     "id": "(O)88",
     "nameEn": "Coconut",
-    "namePt": "Coco"
+    "namePt": "Coco",
+    "sources": [
+      "Foraging",
+      "Ginger Island",
+      "Oasis",
+      "Palm Tree",
+      "The Desert",
+      "the Desert"
+    ]
   },
   {
     "id": "(O)395",
     "nameEn": "Coffee",
-    "namePt": "Café"
+    "namePt": "Café",
+    "sources": [
+      "Keg",
+      "The Stardrop Saloon"
+    ]
   },
   {
     "id": "(O)648",
     "nameEn": "Coleslaw",
-    "namePt": "Salada de repolho"
+    "namePt": "Salada de repolho",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)SkillBook_4",
     "nameEn": "Combat Quarterly",
-    "namePt": "Periódico Trimestral de Combate"
+    "namePt": "Periódico Trimestral de Combate",
+    "sources": [
+      "Books",
+      "Bookseller"
+    ]
   },
   {
     "id": "(O)404",
     "nameEn": "Common Mushroom",
-    "namePt": "Cogumelo comum"
+    "namePt": "Cogumelo comum",
+    "sources": [
+      "Fall",
+      "Foraging",
+      "Mushroom Tree",
+      "Secret Woods",
+      "Spring",
+      "Tapper",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)201",
     "nameEn": "Complete Breakfast",
-    "namePt": "Café da manhã completo"
+    "namePt": "Café da manhã completo",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)223",
     "nameEn": "Cookie",
-    "namePt": "Biscoitos"
+    "namePt": "Biscoitos",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)926",
     "nameEn": "Cookout Kit",
-    "namePt": "Cozinha Portátil"
+    "namePt": "Cozinha Portátil",
+    "sources": []
   },
   {
     "id": "(O)334",
     "nameEn": "Copper Bar",
-    "namePt": "Barra de cobre"
+    "namePt": "Barra de cobre",
+    "sources": [
+      "Copper Ore",
+      "Furnace"
+    ]
   },
   {
     "id": "(O)378",
     "nameEn": "Copper Ore",
-    "namePt": "Minério de cobre"
+    "namePt": "Minério de cobre",
+    "sources": []
   },
   {
     "id": "(O)393",
     "nameEn": "Coral",
-    "namePt": "Coral"
+    "namePt": "Coral",
+    "sources": [
+      "Foraging",
+      "The Beach"
+    ]
   },
   {
     "id": "(O)270",
     "nameEn": "Corn",
-    "namePt": "Milho"
+    "namePt": "Milho",
+    "sources": [
+      "Crops",
+      "Fall",
+      "Summer"
+    ]
   },
   {
     "id": "(O)717",
     "nameEn": "Crab",
-    "namePt": "Caranguejo"
+    "namePt": "Caranguejo",
+    "sources": [
+      "Crab Pot",
+      "Lava Crab",
+      "Rock Crab",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)732",
     "nameEn": "Crab Cakes",
-    "namePt": "Bolinhos de caranguejo"
+    "namePt": "Bolinhos de caranguejo",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)710",
     "nameEn": "Crab Pot",
-    "namePt": "Covo"
+    "namePt": "Covo",
+    "sources": []
   },
   {
     "id": "(O)612",
     "nameEn": "Cranberry Candy",
-    "namePt": "Doce de oxicoco"
+    "namePt": "Doce de oxicoco",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)238",
     "nameEn": "Cranberry Sauce",
-    "namePt": "Molho de oxicoco"
+    "namePt": "Molho de oxicoco",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)716",
     "nameEn": "Crayfish",
-    "namePt": "Lagostim"
+    "namePt": "Lagostim",
+    "sources": [
+      "Crab Pot"
+    ]
   },
   {
     "id": "(O)214",
     "nameEn": "Crispy Bass",
-    "namePt": "Achigã Crocante"
+    "namePt": "Achigã Crocante",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)418",
     "nameEn": "Crocus",
-    "namePt": "Flor de açafrão"
+    "namePt": "Flor de açafrão",
+    "sources": [
+      "Foraging",
+      "Winter"
+    ]
   },
   {
     "id": "(O)414",
     "nameEn": "Crystal Fruit",
-    "namePt": "Fruta de cristal"
+    "namePt": "Fruta de cristal",
+    "sources": [
+      "Dust Sprite",
+      "Foraging",
+      "The Mines",
+      "Winter"
+    ]
   },
   {
     "id": "(BC)21",
     "nameEn": "Crystalarium",
-    "namePt": "Cristalário"
+    "namePt": "Cristalário",
+    "sources": []
   },
   {
     "id": "(O)18",
     "nameEn": "Daffodil",
-    "namePt": "Narciso"
+    "namePt": "Narciso",
+    "sources": [
+      "Flower Dance",
+      "Foraging",
+      "Pierre",
+      "Spring"
+    ]
   },
   {
     "id": "(O)22",
     "nameEn": "Dandelion",
-    "namePt": "Dente-de-leão"
+    "namePt": "Dente-de-leão",
+    "sources": [
+      "Flower Dance",
+      "Foraging",
+      "Pierre",
+      "Spring"
+    ]
   },
   {
     "id": "(O)72",
     "nameEn": "Diamond",
-    "namePt": "Diamante"
+    "namePt": "Diamante",
+    "sources": [
+      "Minerals",
+      "Mining"
+    ]
   },
   {
     "id": "(O)107",
     "nameEn": "Dinosaur Egg",
-    "namePt": "Ovo de Dinossauro"
+    "namePt": "Ovo de Dinossauro",
+    "sources": [
+      "Artifacts"
+    ]
   },
   {
     "id": "(O)807",
     "nameEn": "Dinosaur Mayonnaise",
-    "namePt": "Maionese de Dinossauro"
+    "namePt": "Maionese de Dinossauro",
+    "sources": [
+      "Mayonnaise Machine"
+    ]
   },
   {
     "id": "(O)242",
     "nameEn": "Dish O' The Sea",
-    "namePt": "Prato do mar"
+    "namePt": "Prato do mar",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)852",
     "nameEn": "Dragon Tooth",
-    "namePt": "Dente de Dragão"
+    "namePt": "Dente de Dragão",
+    "sources": [
+      "Foraging",
+      "Monsters",
+      "Volcano Dungeon"
+    ]
   },
   {
     "id": "(O)687",
     "nameEn": "Dressed Spinner",
-    "namePt": "Isca artificial"
+    "namePt": "Isca artificial",
+    "sources": []
   },
   {
     "id": "(O)169",
     "nameEn": "Driftwood",
-    "namePt": "Madeira Flutuante"
+    "namePt": "Madeira Flutuante",
+    "sources": [
+      "Trash"
+    ]
   },
   {
     "id": "(O)463",
     "nameEn": "Drum Block",
-    "namePt": "Bloco de bateria"
+    "namePt": "Bloco de bateria",
+    "sources": []
   },
   {
     "id": "(O)442",
     "nameEn": "Duck Egg",
-    "namePt": "Ovo de pata"
+    "namePt": "Ovo de pata",
+    "sources": [
+      "Duck"
+    ]
   },
   {
     "id": "(O)444",
     "nameEn": "Duck Feather",
-    "namePt": "Pena de pato"
+    "namePt": "Pena de pato",
+    "sources": [
+      "Duck"
+    ]
   },
   {
     "id": "(O)307",
     "nameEn": "Duck Mayonnaise",
-    "namePt": "Maionese de Ovo de Pata"
+    "namePt": "Maionese de Ovo de Pata",
+    "sources": [
+      "Mayonnaise Machine"
+    ]
   },
   {
     "id": "(O)122",
     "nameEn": "Dwarf Gadget",
-    "namePt": "Dispositivo de anão"
+    "namePt": "Dispositivo de anão",
+    "sources": [
+      "Artifacts"
+    ]
   },
   {
     "id": "(O)96",
     "nameEn": "Dwarf Scroll I",
-    "namePt": "Pergaminho dos anões"
+    "namePt": "Pergaminho dos anões",
+    "sources": []
   },
   {
     "id": "(O)97",
     "nameEn": "Dwarf Scroll II",
-    "namePt": "Pergaminho dos anões II"
+    "namePt": "Pergaminho dos anões II",
+    "sources": []
   },
   {
     "id": "(O)98",
     "nameEn": "Dwarf Scroll III",
-    "namePt": "Pergaminho dos anões III"
+    "namePt": "Pergaminho dos anões III",
+    "sources": []
   },
   {
     "id": "(O)99",
     "nameEn": "Dwarf Scroll IV",
-    "namePt": "Pergaminho dos anões IV"
+    "namePt": "Pergaminho dos anões IV",
+    "sources": []
   },
   {
     "id": "(O)121",
     "nameEn": "Dwarvish Helm",
-    "namePt": "Elmo anão"
+    "namePt": "Elmo anão",
+    "sources": []
   },
   {
     "id": "(O)Book_Bombs",
     "nameEn": "Dwarvish Safety Manual",
-    "namePt": "Manual de Segurança dos Anões"
+    "namePt": "Manual de Segurança dos Anões",
+    "sources": [
+      "Books"
+    ]
   },
   {
     "id": "(O)86",
     "nameEn": "Earth Crystal",
-    "namePt": "Cristal de terra"
+    "namePt": "Cristal de terra",
+    "sources": [
+      "Duggy",
+      "Geode",
+      "Minerals",
+      "Omni Geode",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)148",
     "nameEn": "Eel",
-    "namePt": "Enguia"
+    "namePt": "Enguia",
+    "sources": [
+      "Fall",
+      "Spring"
+    ]
   },
   {
     "id": "(O)272",
     "nameEn": "Eggplant",
-    "namePt": "Berinjela"
+    "namePt": "Berinjela",
+    "sources": [
+      "Crops",
+      "Fall"
+    ]
   },
   {
     "id": "(O)231",
     "nameEn": "Eggplant Parmesan",
-    "namePt": "Parmesão com berinjela"
+    "namePt": "Parmesão com berinjela",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)60",
     "nameEn": "Emerald",
-    "namePt": "Esmeralda"
+    "namePt": "Esmeralda",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)349",
     "nameEn": "Energy Tonic",
-    "namePt": null
+    "namePt": null,
+    "sources": []
   },
   {
     "id": "(O)729",
     "nameEn": "Escargot",
-    "namePt": "Escargô"
+    "namePt": "Escargô",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)441",
     "nameEn": "Explosive Ammo",
-    "namePt": "Munição explosiva"
+    "namePt": "Munição explosiva",
+    "sources": []
   },
   {
     "id": "(O)FairyBox",
     "nameEn": "Fairy Box",
-    "namePt": "Caixa de Fada"
+    "namePt": "Caixa de Fada",
+    "sources": [
+      "Trinkets"
+    ]
   },
   {
     "id": "(O)872",
     "nameEn": "Fairy Dust",
-    "namePt": "Pó de Fada"
+    "namePt": "Pó de Fada",
+    "sources": []
   },
   {
     "id": "(O)595",
     "nameEn": "Fairy Rose",
-    "namePt": "Rosa-de-fada"
+    "namePt": "Rosa-de-fada",
+    "sources": [
+      "Farming"
+    ]
   },
   {
     "id": "(O)497",
     "nameEn": "Fall Seeds",
-    "namePt": "Sementes de outono"
+    "namePt": "Sementes de outono",
+    "sources": []
   },
   {
     "id": "(O)240",
     "nameEn": "Farmer's Lunch",
-    "namePt": "Almoço de fazendeiro"
+    "namePt": "Almoço de fazendeiro",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)259",
     "nameEn": "Fiddlehead Fern",
-    "namePt": "Broto de samambaia"
+    "namePt": "Broto de samambaia",
+    "sources": [
+      "Foraging",
+      "Green Rain Trees",
+      "Secret Woods",
+      "Skull Cavern",
+      "Summer"
+    ]
   },
   {
     "id": "(O)649",
     "nameEn": "Fiddlehead Risotto",
-    "namePt": "Risoto de samambaia"
+    "namePt": "Risoto de samambaia",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)403",
     "nameEn": "Field Snack",
-    "namePt": "Lanchinho"
+    "namePt": "Lanchinho",
+    "sources": [
+      "Crafting"
+    ]
   },
   {
     "id": "(O)82",
     "nameEn": "Fire Quartz",
-    "namePt": "Quartzo de fogo"
+    "namePt": "Quartzo de fogo",
+    "sources": [
+      "Magma Geode",
+      "Minerals",
+      "Omni Geode",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)728",
     "nameEn": "Fish Stew",
-    "namePt": "Guisado de peixe"
+    "namePt": "Guisado de peixe",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)213",
     "nameEn": "Fish Taco",
-    "namePt": "Taco de peixe"
+    "namePt": "Taco de peixe",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)267",
     "nameEn": "Flounder",
-    "namePt": "Linguado"
+    "namePt": "Linguado",
+    "sources": [
+      "Fishing"
+    ]
   },
   {
     "id": "(O)464",
     "nameEn": "Flute Block",
-    "namePt": "Bloco de flauta"
+    "namePt": "Bloco de flauta",
+    "sources": []
   },
   {
     "id": "(O)202",
     "nameEn": "Fried Calamari",
-    "namePt": "Lula frita"
+    "namePt": "Lula frita",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)225",
     "nameEn": "Fried Eel",
-    "namePt": "Enguia frita"
+    "namePt": "Enguia frita",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)194",
     "nameEn": "Fried Egg",
-    "namePt": "Ovo frito"
+    "namePt": "Ovo frito",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)205",
     "nameEn": "Fried Mushroom",
-    "namePt": "Cogumelo frito"
+    "namePt": "Cogumelo frito",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)FrogEgg",
     "nameEn": "Frog Egg",
-    "namePt": "Ovo de Sapo"
+    "namePt": "Ovo de Sapo",
+    "sources": [
+      "Monsters",
+      "Trinkets"
+    ]
   },
   {
     "id": "(O)536",
     "nameEn": "Frozen Geode",
-    "namePt": "Geodo congelado"
+    "namePt": "Geodo congelado",
+    "sources": [
+      "The Mines"
+    ]
   },
   {
     "id": "(O)84",
     "nameEn": "Frozen Tear",
-    "namePt": "Lágrima congelada"
+    "namePt": "Lágrima congelada",
+    "sources": [
+      "Dust Sprite",
+      "Frozen Geode",
+      "Minerals",
+      "Omni Geode",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)610",
     "nameEn": "Fruit Salad",
-    "namePt": "Salada de frutas"
+    "namePt": "Salada de frutas",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(BC)13",
     "nameEn": "Furnace",
-    "namePt": "Fornalha"
+    "namePt": "Fornalha",
+    "sources": []
   },
   {
     "id": "(O)248",
     "nameEn": "Garlic",
-    "namePt": "Alho"
+    "namePt": "Alho",
+    "sources": [
+      "Crops",
+      "Farming",
+      "Spring"
+    ]
   },
   {
     "id": "(O)156",
     "nameEn": "Ghostfish",
-    "namePt": "Peixe-fantasma"
+    "namePt": "Peixe-fantasma",
+    "sources": [
+      "Ghost",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)829",
     "nameEn": "Ginger",
-    "namePt": "Gengibre"
+    "namePt": "Gengibre",
+    "sources": [
+      "Foraging",
+      "Ginger Island"
+    ]
   },
   {
     "id": "(O)903",
     "nameEn": "Ginger Ale",
-    "namePt": "Ginger Ale"
+    "namePt": "Ginger Ale",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)208",
     "nameEn": "Glazed Yams",
-    "namePt": "Inhames com cobertura"
+    "namePt": "Inhames com cobertura",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)517",
     "nameEn": "Glow Ring",
-    "namePt": "Anel brilhante"
+    "namePt": "Anel brilhante",
+    "sources": []
   },
   {
     "id": "(O)426",
     "nameEn": "Goat Cheese",
-    "namePt": "Queijo de cabra"
+    "namePt": "Queijo de cabra",
+    "sources": [
+      "Cheese Press"
+    ]
   },
   {
     "id": "(O)436",
     "nameEn": "Goat Milk",
-    "namePt": "Leite de cabra"
+    "namePt": "Leite de cabra",
+    "sources": [
+      "Goat"
+    ]
   },
   {
     "id": "(O)336",
     "nameEn": "Gold Bar",
-    "namePt": "Barra de ouro"
+    "namePt": "Barra de ouro",
+    "sources": [
+      "Crafting",
+      "Furnace",
+      "Gold Ore"
+    ]
   },
   {
     "id": "(O)384",
     "nameEn": "Gold Ore",
-    "namePt": "Minério de ouro"
+    "namePt": "Minério de ouro",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)791",
     "nameEn": "Golden Coconut",
-    "namePt": "Coco Dourado"
+    "namePt": "Coco Dourado",
+    "sources": []
   },
   {
     "id": "(O)373",
     "nameEn": "Golden Pumpkin",
-    "namePt": "Abóbora dourada"
+    "namePt": "Abóbora dourada",
+    "sources": []
   },
   {
     "id": "(O)398",
     "nameEn": "Grape",
-    "namePt": "Uva"
+    "namePt": "Uva",
+    "sources": [
+      "Fall",
+      "Farming",
+      "Foraging",
+      "Summer"
+    ]
   },
   {
     "id": "(O)297",
     "nameEn": "Grass Starter",
-    "namePt": "Muda de Grama"
+    "namePt": "Muda de Grama",
+    "sources": []
   },
   {
     "id": "(O)153",
     "nameEn": "Green Algae",
-    "namePt": "Algas Verdes"
+    "namePt": "Algas Verdes",
+    "sources": []
   },
   {
     "id": "(O)188",
     "nameEn": "Green Bean",
-    "namePt": "Vagem"
+    "namePt": "Vagem",
+    "sources": [
+      "Crops",
+      "Spring"
+    ]
   },
   {
     "id": "(O)413",
     "nameEn": "Green Slime Egg",
-    "namePt": "Ovo de gosma"
+    "namePt": "Ovo de gosma",
+    "sources": []
   },
   {
     "id": "(O)614",
     "nameEn": "Green Tea",
-    "namePt": "Chá Verde"
+    "namePt": "Chá Verde",
+    "sources": [
+      "Keg"
+    ]
   },
   {
     "id": "(O)709",
     "nameEn": "Hardwood",
-    "namePt": "Madeira de lei"
+    "namePt": "Madeira de lei",
+    "sources": [
+      "Axes",
+      "Foraging",
+      "Large Log",
+      "Large Stump",
+      "Mahogany Tree",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)210",
     "nameEn": "Hashbrowns",
-    "namePt": "Batata-palha"
+    "namePt": "Batata-palha",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)178",
     "nameEn": "Hay",
-    "namePt": "Palha"
+    "namePt": "Palha",
+    "sources": [
+      "Desert Trader",
+      "Grass",
+      "Marnie's Ranch",
+      "Wheat"
+    ]
   },
   {
     "id": "(O)408",
     "nameEn": "Hazelnut",
-    "namePt": "Avelã"
+    "namePt": "Avelã",
+    "sources": [
+      "Fall",
+      "Foraging"
+    ]
   },
   {
     "id": "(BC)104",
     "nameEn": "Heater",
-    "namePt": "Aquecedor"
+    "namePt": "Aquecedor",
+    "sources": []
   },
   {
     "id": "(O)283",
     "nameEn": "Holly",
-    "namePt": "Azevinho"
+    "namePt": "Azevinho",
+    "sources": [
+      "Foraging",
+      "Winter"
+    ]
   },
   {
     "id": "(O)340",
     "nameEn": "Honey",
-    "namePt": "Mel"
+    "namePt": "Mel",
+    "sources": [
+      "Bee House",
+      "Oasis"
+    ]
   },
   {
     "id": "(O)304",
     "nameEn": "Hops",
-    "namePt": "Lúpulo"
+    "namePt": "Lúpulo",
+    "sources": [
+      "Crops",
+      "Farming"
+    ]
   },
   {
     "id": "(O)260",
     "nameEn": "Hot Pepper",
-    "namePt": "Pimenta Picante"
+    "namePt": "Pimenta Picante",
+    "sources": [
+      "Crops",
+      "Farming",
+      "Summer"
+    ]
   },
   {
     "id": "(O)233",
     "nameEn": "Ice Cream",
-    "namePt": "Sorvete"
+    "namePt": "Sorvete",
+    "sources": [
+      "Cooking",
+      "Ice Cream Stand",
+      "Oasis"
+    ]
   },
   {
     "id": "(O)337",
     "nameEn": "Iridium Bar",
-    "namePt": "Barra de irídio"
+    "namePt": "Barra de irídio",
+    "sources": [
+      "Furnace"
+    ]
   },
   {
     "id": "(O)386",
     "nameEn": "Iridium Ore",
-    "namePt": "Minério de irídio"
+    "namePt": "Minério de irídio",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)335",
     "nameEn": "Iron Bar",
-    "namePt": "Barra de ferro"
+    "namePt": "Barra de ferro",
+    "sources": [
+      "Crafting",
+      "Furnace",
+      "Iron Ore"
+    ]
   },
   {
     "id": "(O)380",
     "nameEn": "Iron Ore",
-    "namePt": "Minério de ferro"
+    "namePt": "Minério de ferro",
+    "sources": []
   },
   {
     "id": "(O)Book_Defense",
     "nameEn": "Jack Be Nimble, Jack Be Thick",
-    "namePt": "Jack seja ágil, Jack seja parrudo"
+    "namePt": "Jack seja ágil, Jack seja parrudo",
+    "sources": [
+      "Books"
+    ]
   },
   {
     "id": "(O)746",
     "nameEn": "Jack-O-Lantern",
-    "namePt": "Cabeça de abóbora"
+    "namePt": "Cabeça de abóbora",
+    "sources": []
   },
   {
     "id": "(O)70",
     "nameEn": "Jade",
-    "namePt": "Jade"
+    "namePt": "Jade",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)344",
     "nameEn": "Jelly",
-    "namePt": null
+    "namePt": null,
+    "sources": [
+      "Preserves Jar"
+    ]
   },
   {
     "id": "(O)167",
     "nameEn": "Joja Cola",
-    "namePt": "Joja-Cola"
+    "namePt": "Joja-Cola",
+    "sources": [
+      "Fishing",
+      "Garbage Can",
+      "JojaMart",
+      "Soda Machine",
+      "The Stardrop Saloon"
+    ]
   },
   {
     "id": "(BC)12",
     "nameEn": "Keg",
-    "namePt": "Barril"
+    "namePt": "Barril",
+    "sources": []
   },
   {
     "id": "(O)182",
     "nameEn": "Large Brown Egg",
-    "namePt": "Ovo Grande"
+    "namePt": "Ovo Grande",
+    "sources": [
+      "Chicken"
+    ]
   },
   {
     "id": "(O)174",
     "nameEn": "Large Egg",
-    "namePt": "Ovo Grande"
+    "namePt": "Ovo Grande",
+    "sources": [
+      "Chicken"
+    ]
   },
   {
     "id": "(O)438",
     "nameEn": "Large Goat Milk",
-    "namePt": "Leite grande de cabra"
+    "namePt": "Leite grande de cabra",
+    "sources": [
+      "Goat"
+    ]
   },
   {
     "id": "(O)186",
     "nameEn": "Large Milk",
-    "namePt": "Leite grande"
+    "namePt": "Leite grande",
+    "sources": [
+      "Cow"
+    ]
   },
   {
     "id": "(O)136",
     "nameEn": "Largemouth Bass",
-    "namePt": "Achigã"
+    "namePt": "Achigã",
+    "sources": []
   },
   {
     "id": "(O)162",
     "nameEn": "Lava Eel",
-    "namePt": "Enguia de lava"
+    "namePt": "Enguia de lava",
+    "sources": [
+      "Fishing"
+    ]
   },
   {
     "id": "(O)20",
     "nameEn": "Leek",
-    "namePt": "Alho-poró"
+    "namePt": "Alho-poró",
+    "sources": [
+      "Foraging",
+      "Spring"
+    ]
   },
   {
     "id": "(O)554",
     "nameEn": "Lemon Stone",
-    "namePt": "Pedra de limão"
+    "namePt": "Pedra de limão",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)773",
     "nameEn": "Life Elixir",
-    "namePt": "Elixir da vida"
+    "namePt": "Elixir da vida",
+    "sources": [
+      "Crafting"
+    ]
   },
   {
     "id": "(BC)9",
     "nameEn": "Lightning Rod",
-    "namePt": "Para-raios"
+    "namePt": "Para-raios",
+    "sources": []
   },
   {
     "id": "(O)707",
     "nameEn": "Lingcod",
-    "namePt": "Ófis"
+    "namePt": "Ófis",
+    "sources": [
+      "Fishing"
+    ]
   },
   {
     "id": "(O)715",
     "nameEn": "Lobster",
-    "namePt": "Lagosta"
+    "namePt": "Lagosta",
+    "sources": [
+      "Crab Pot"
+    ]
   },
   {
     "id": "(O)730",
     "nameEn": "Lobster Bisque",
-    "namePt": "Bisque de lagosta"
+    "namePt": "Bisque de lagosta",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)279",
     "nameEn": "Magic Rock Candy",
-    "namePt": "Doce-Pedra Mágico"
+    "namePt": "Doce-Pedra Mágico",
+    "sources": []
   },
   {
     "id": "(O)851",
     "nameEn": "Magma Cap",
-    "namePt": "Cogumelo de Magma"
+    "namePt": "Cogumelo de Magma",
+    "sources": [
+      "Foraging",
+      "Volcano Dungeon"
+    ]
   },
   {
     "id": "(O)228",
     "nameEn": "Maki Roll",
-    "namePt": "Rolinhos de arroz"
+    "namePt": "Rolinhos de arroz",
+    "sources": [
+      "Cooking",
+      "The Queen of Sauce",
+      "The Stardrop Saloon"
+    ]
   },
   {
     "id": "(O)834",
     "nameEn": "Mango",
-    "namePt": "Manga"
+    "namePt": "Manga",
+    "sources": [
+      "Mango Tree"
+    ]
   },
   {
     "id": "(O)905",
     "nameEn": "Mango Sticky Rice",
-    "namePt": "Arroz Doce de Manga"
+    "namePt": "Arroz Doce de Manga",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)731",
     "nameEn": "Maple Bar",
-    "namePt": "Pão de ácer"
+    "namePt": "Pão de ácer",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)724",
     "nameEn": "Maple Syrup",
-    "namePt": "Xarope de ácer"
+    "namePt": "Xarope de ácer",
+    "sources": [
+      "Maple Tree",
+      "Tapper"
+    ]
   },
   {
     "id": "(O)306",
     "nameEn": "Mayonnaise",
-    "namePt": "Maionese"
+    "namePt": "Maionese",
+    "sources": [
+      "Mayonnaise Machine"
+    ]
   },
   {
     "id": "(O)459",
     "nameEn": "Mead",
-    "namePt": "Hidromel"
+    "namePt": "Hidromel",
+    "sources": [
+      "Keg"
+    ]
   },
   {
     "id": "(O)254",
     "nameEn": "Melon",
-    "namePt": "Melão"
+    "namePt": "Melão",
+    "sources": [
+      "Crops",
+      "Farming",
+      "Summer"
+    ]
   },
   {
     "id": "(O)184",
     "nameEn": "Milk",
-    "namePt": "Leite"
+    "namePt": "Leite",
+    "sources": [
+      "Cow"
+    ]
   },
   {
     "id": "(O)243",
     "nameEn": "Miner's Treat",
-    "namePt": "Refeição de mineiro"
+    "namePt": "Refeição de mineiro",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)SkillBook_3",
     "nameEn": "Mining Monthly",
-    "namePt": "Periódico Mensal de Mineração"
+    "namePt": "Periódico Mensal de Mineração",
+    "sources": [
+      "Books"
+    ]
   },
   {
     "id": "(O)Book_Void",
     "nameEn": "Monster Compendium",
-    "namePt": "Compêndio de Monstros"
+    "namePt": "Compêndio de Monstros",
+    "sources": [
+      "Bookseller",
+      "Monsters"
+    ]
   },
   {
     "id": "(O)879",
     "nameEn": "Monster Musk",
-    "namePt": "Almíscar de Monstro"
+    "namePt": "Almíscar de Monstro",
+    "sources": [
+      "Bookseller",
+      "Crafting"
+    ]
   },
   {
     "id": "(O)257",
     "nameEn": "Morel",
-    "namePt": "Morel"
+    "namePt": "Morel",
+    "sources": [
+      "Farm Maps",
+      "Foraging",
+      "Secret Woods",
+      "Spring",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)351",
     "nameEn": "Muscle Remedy",
-    "namePt": null
+    "namePt": null,
+    "sources": []
   },
   {
     "id": "(O)719",
     "nameEn": "Mussel",
-    "namePt": "Mexilhão"
+    "namePt": "Mexilhão",
+    "sources": [
+      "Crab Pot",
+      "Foraging",
+      "The Beach"
+    ]
   },
   {
     "id": "(O)392",
     "nameEn": "Nautilus Shell",
-    "namePt": "Concha de náutilo"
+    "namePt": "Concha de náutilo",
+    "sources": [
+      "Demetrius",
+      "Farm Maps",
+      "Foraging",
+      "Nautilus Fossil",
+      "The Beach",
+      "Winter"
+    ]
   },
   {
     "id": "(O)725",
     "nameEn": "Oak Resin",
-    "namePt": "Resina de carvalho"
+    "namePt": "Resina de carvalho",
+    "sources": [
+      "Haunted Skull",
+      "Oak Tree",
+      "Tapper"
+    ]
   },
   {
     "id": "(O)575",
     "nameEn": "Obsidian",
-    "namePt": "Obsidiana"
+    "namePt": "Obsidiana",
+    "sources": [
+      "Magma Geode",
+      "Omni Geode"
+    ]
   },
   {
     "id": "(O)149",
     "nameEn": "Octopus",
-    "namePt": "Polvo"
+    "namePt": "Polvo",
+    "sources": [
+      "Fishing"
+    ]
   },
   {
     "id": "(O)247",
     "nameEn": "Oil",
-    "namePt": "Óleo"
+    "namePt": "Óleo",
+    "sources": [
+      "Oil Maker"
+    ]
   },
   {
     "id": "(O)772",
     "nameEn": "Oil of Garlic",
-    "namePt": "Óleo de alho"
+    "namePt": "Óleo de alho",
+    "sources": []
   },
   {
     "id": "(O)195",
     "nameEn": "Omelet",
-    "namePt": "Omelete"
+    "namePt": "Omelete",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)749",
     "nameEn": "Omni Geode",
-    "namePt": "Omnigeodo"
+    "namePt": "Omnigeodo",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)635",
     "nameEn": "Orange",
-    "namePt": "Laranja"
+    "namePt": "Laranja",
+    "sources": [
+      "Fruit Trees",
+      "Orange Tree",
+      "Summer",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)289",
     "nameEn": "Ostrich Egg",
-    "namePt": "Ovo de Avestruz"
+    "namePt": "Ovo de Avestruz",
+    "sources": [
+      "Ostrich"
+    ]
   },
   {
     "id": "(O)723",
     "nameEn": "Oyster",
-    "namePt": "Ostra"
+    "namePt": "Ostra",
+    "sources": [
+      "Crab Pot",
+      "Foraging",
+      "The Beach"
+    ]
   },
   {
     "id": "(O)303",
     "nameEn": "Pale Ale",
-    "namePt": "Pale Ale"
+    "namePt": "Pale Ale",
+    "sources": [
+      "Keg"
+    ]
   },
   {
     "id": "(O)457",
     "nameEn": "Pale Broth",
-    "namePt": "Caldo pálido"
+    "namePt": "Caldo pálido",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)211",
     "nameEn": "Pancakes",
-    "namePt": "Panquecas"
+    "namePt": "Panquecas",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)ParrotEgg",
     "nameEn": "Parrot Egg",
-    "namePt": "Ovo de Papagaio"
+    "namePt": "Ovo de Papagaio",
+    "sources": [
+      "Trinkets",
+      "monsters"
+    ]
   },
   {
     "id": "(O)24",
     "nameEn": "Parsnip",
-    "namePt": "Chirívia"
+    "namePt": "Chirívia",
+    "sources": [
+      "Crops",
+      "Farming",
+      "Spring"
+    ]
   },
   {
     "id": "(O)199",
     "nameEn": "Parsnip Soup",
-    "namePt": "Sopa de chirívia"
+    "namePt": "Sopa de chirívia",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)636",
     "nameEn": "Peach",
-    "namePt": "Pêssego"
+    "namePt": "Pêssego",
+    "sources": [
+      "Peach Tree",
+      "Summer",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)797",
     "nameEn": "Pearl",
-    "namePt": "Pérola"
+    "namePt": "Pérola",
+    "sources": []
   },
   {
     "id": "(O)215",
     "nameEn": "Pepper Poppers",
-    "namePt": "Enroladinhos de pimenta"
+    "namePt": "Enroladinhos de pimenta",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)722",
     "nameEn": "Periwinkle",
-    "namePt": "Caramujo"
+    "namePt": "Caramujo",
+    "sources": [
+      "Crab Pot"
+    ]
   },
   {
     "id": "(O)342",
     "nameEn": "Pickles",
-    "namePt": "Geléias e Picles"
+    "namePt": "Geléias e Picles",
+    "sources": []
   },
   {
     "id": "(O)873",
     "nameEn": "Piña Colada",
-    "namePt": "Piña Colada"
+    "namePt": "Piña Colada",
+    "sources": [
+      "Ginger Island"
+    ]
   },
   {
     "id": "(O)726",
     "nameEn": "Pine Tar",
-    "namePt": "Alcatrão de pinho"
+    "namePt": "Alcatrão de pinho",
+    "sources": [
+      "Pine Tree",
+      "Tapper"
+    ]
   },
   {
     "id": "(O)221",
     "nameEn": "Pink Cake",
-    "namePt": "Bolo rosa"
+    "namePt": "Bolo rosa",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)206",
     "nameEn": "Pizza",
-    "namePt": "Pizza"
+    "namePt": "Pizza",
+    "sources": [
+      "Cooking",
+      "The Stardrop Saloon"
+    ]
   },
   {
     "id": "(O)604",
     "nameEn": "Plum Pudding",
-    "namePt": "Pudim de ameixa"
+    "namePt": "Pudim de ameixa",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)906",
     "nameEn": "Poi",
-    "namePt": "Poi"
+    "namePt": "Poi",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)637",
     "nameEn": "Pomegranate",
-    "namePt": "Romã"
+    "namePt": "Romã",
+    "sources": [
+      "Fall",
+      "Pomegranate Tree",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)376",
     "nameEn": "Poppy",
-    "namePt": "Papoula"
+    "namePt": "Papoula",
+    "sources": [
+      "Crops",
+      "Farming",
+      "Summer"
+    ]
   },
   {
     "id": "(O)651",
     "nameEn": "Poppyseed Muffin",
-    "namePt": "Bolinho de papoula"
+    "namePt": "Bolinho de papoula",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)192",
     "nameEn": "Potato",
-    "namePt": "Batata"
+    "namePt": "Batata",
+    "sources": [
+      "Crops",
+      "Spring"
+    ]
   },
   {
     "id": "(BC)15",
     "nameEn": "Preserves Jar",
-    "namePt": "Jarra de conserva"
+    "namePt": "Jarra de conserva",
+    "sources": []
   },
   {
     "id": "(O)Book_PriceCatalogue",
     "nameEn": "Price Catalogue",
-    "namePt": "Catálogo de Preço"
+    "namePt": "Catálogo de Preço",
+    "sources": [
+      "Bookseller"
+    ]
   },
   {
     "id": "(O)74",
     "nameEn": "Prismatic Shard",
-    "namePt": "Fragmento prismático"
+    "namePt": "Fragmento prismático",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)128",
     "nameEn": "Pufferfish",
-    "namePt": "Baiacu"
+    "namePt": "Baiacu",
+    "sources": [
+      "Fish",
+      "Summer"
+    ]
   },
   {
     "id": "(O)276",
     "nameEn": "Pumpkin",
-    "namePt": "Abóbora"
+    "namePt": "Abóbora",
+    "sources": [
+      "Crops",
+      "Fall",
+      "Farming"
+    ]
   },
   {
     "id": "(O)608",
     "nameEn": "Pumpkin Pie",
-    "namePt": "Torta de abóbora"
+    "namePt": "Torta de abóbora",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)236",
     "nameEn": "Pumpkin Soup",
-    "namePt": "Sopa de abóbora"
+    "namePt": "Sopa de abóbora",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)422",
     "nameEn": "Purple Mushroom",
-    "namePt": "Cogumelo roxo"
+    "namePt": "Cogumelo roxo",
+    "sources": [
+      "Fall",
+      "Farm Maps",
+      "Foraging",
+      "The Cave",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)889",
     "nameEn": "Qi Fruit",
-    "namePt": "Fruta Qi"
+    "namePt": "Fruta Qi",
+    "sources": []
   },
   {
     "id": "(O)917",
     "nameEn": "Qi Seasoning",
-    "namePt": "Tempero Qi"
+    "namePt": "Tempero Qi",
+    "sources": []
   },
   {
     "id": "(O)369",
     "nameEn": "Quality Fertilizer",
-    "namePt": "Fertilizante de qualidade"
+    "namePt": "Fertilizante de qualidade",
+    "sources": []
   },
   {
     "id": "(O)621",
     "nameEn": "Quality Sprinkler",
-    "namePt": "Aspersor de qualidade"
+    "namePt": "Aspersor de qualidade",
+    "sources": []
   },
   {
     "id": "(O)80",
     "nameEn": "Quartz",
-    "namePt": "Quartzo"
+    "namePt": "Quartzo",
+    "sources": [
+      "Foraging",
+      "Minerals",
+      "Mining",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)446",
     "nameEn": "Rabbit's Foot",
-    "namePt": "Pé de coelho"
+    "namePt": "Pé de coelho",
+    "sources": [
+      "Animals",
+      "Rabbit",
+      "Serpent",
+      "Skull Cavern"
+    ]
   },
   {
     "id": "(O)910",
     "nameEn": "Radioactive Bar",
-    "namePt": "Barra Radioativa"
+    "namePt": "Barra Radioativa",
+    "sources": [
+      "Furnace"
+    ]
   },
   {
     "id": "(O)909",
     "nameEn": "Radioactive Ore",
-    "namePt": "Minério Radioativo"
+    "namePt": "Minério Radioativo",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)264",
     "nameEn": "Radish",
-    "namePt": "Rabanete"
+    "namePt": "Rabanete",
+    "sources": []
   },
   {
     "id": "(O)681",
     "nameEn": "Rain Totem",
-    "namePt": "Totem de chuva"
+    "namePt": "Totem de chuva",
+    "sources": []
   },
   {
     "id": "(O)394",
     "nameEn": "Rainbow Shell",
-    "namePt": "Concha arco-íris"
+    "namePt": "Concha arco-íris",
+    "sources": [
+      "Foraging",
+      "The Beach"
+    ]
   },
   {
     "id": "(O)Raisins",
     "nameEn": "Raisins",
-    "namePt": "Passas"
+    "namePt": "Passas",
+    "sources": [
+      "Dehydrator"
+    ]
   },
   {
     "id": "(BC)20",
     "nameEn": "Recycling Machine",
-    "namePt": "Máquina de reciclagem"
+    "namePt": "Máquina de reciclagem",
+    "sources": []
   },
   {
     "id": "(O)266",
     "nameEn": "Red Cabbage",
-    "namePt": "Repolho roxo"
+    "namePt": "Repolho roxo",
+    "sources": [
+      "Crops",
+      "Mummy",
+      "Pierre's General Store",
+      "Red Cabbage Seeds",
+      "Serpent",
+      "Slimes",
+      "Summer",
+      "Traveling Cart"
+    ]
   },
   {
     "id": "(O)420",
     "nameEn": "Red Mushroom",
-    "namePt": "Cogumelo vermelho"
+    "namePt": "Cogumelo vermelho",
+    "sources": [
+      "Fall",
+      "Farm Maps",
+      "Foraging",
+      "Mushroom Tree",
+      "Secret Woods",
+      "Summer",
+      "Tapper",
+      "The Cave",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)230",
     "nameEn": "Red Plate",
-    "namePt": "Prato vermelho"
+    "namePt": "Prato vermelho",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)150",
     "nameEn": "Red Snapper",
-    "namePt": "Cioba"
+    "namePt": "Cioba",
+    "sources": [
+      "Fall",
+      "Summer"
+    ]
   },
   {
     "id": "(O)338",
     "nameEn": "Refined Quartz",
-    "namePt": "Quartzo refinado"
+    "namePt": "Quartzo refinado",
+    "sources": [
+      "Furnace"
+    ]
   },
   {
     "id": "(O)222",
     "nameEn": "Rhubarb Pie",
-    "namePt": "Torta de ruibarbo"
+    "namePt": "Torta de ruibarbo",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)423",
     "nameEn": "Rice",
-    "namePt": "Arroz"
+    "namePt": "Arroz",
+    "sources": []
   },
   {
     "id": "(O)232",
     "nameEn": "Rice Pudding",
-    "namePt": "Pudim de arroz"
+    "namePt": "Pudim de arroz",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)607",
     "nameEn": "Roasted Hazelnuts",
-    "namePt": "Avelãs torradas"
+    "namePt": "Avelãs torradas",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)812",
     "nameEn": "Roe",
-    "namePt": "Ovas"
+    "namePt": "Ovas",
+    "sources": []
   },
   {
     "id": "(O)244",
     "nameEn": "Roots Platter",
-    "namePt": "Prato de raízes"
+    "namePt": "Prato de raízes",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)64",
     "nameEn": "Ruby",
-    "namePt": "Rubi"
+    "namePt": "Rubi",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)196",
     "nameEn": "Salad",
-    "namePt": "Salada"
+    "namePt": "Salada",
+    "sources": [
+      "Cooking",
+      "The Stardrop Saloon"
+    ]
   },
   {
     "id": "(O)212",
     "nameEn": "Salmon Dinner",
-    "namePt": "Jantar de salmão"
+    "namePt": "Jantar de salmão",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)296",
     "nameEn": "Salmonberry",
-    "namePt": "Amora-silvestre"
+    "namePt": "Amora-silvestre",
+    "sources": [
+      "Foraging",
+      "Spring"
+    ]
   },
   {
     "id": "(O)164",
     "nameEn": "Sandfish",
-    "namePt": "Areinha"
+    "namePt": "Areinha",
+    "sources": [
+      "Fishing",
+      "The Desert"
+    ]
   },
   {
     "id": "(O)92",
     "nameEn": "Sap",
-    "namePt": "Seiva"
+    "namePt": "Seiva",
+    "sources": []
   },
   {
     "id": "(O)131",
     "nameEn": "Sardine",
-    "namePt": "Sardinha"
+    "namePt": "Sardinha",
+    "sources": [
+      "Fall",
+      "Spring",
+      "Winter"
+    ]
   },
   {
     "id": "(O)227",
     "nameEn": "Sashimi",
-    "namePt": "Sashimi"
+    "namePt": "Sashimi",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)154",
     "nameEn": "Sea Cucumber",
-    "namePt": "Pepino-do-mar"
+    "namePt": "Pepino-do-mar",
+    "sources": [
+      "Fishing"
+    ]
   },
   {
     "id": "(O)397",
     "nameEn": "Sea Urchin",
-    "namePt": "Ouriço-do-mar"
+    "namePt": "Ouriço-do-mar",
+    "sources": [
+      "Foraging",
+      "The Beach",
+      "wood"
+    ]
   },
   {
     "id": "(O)265",
     "nameEn": "Seafoam Pudding",
-    "namePt": "Pudim de espuma do mar"
+    "namePt": "Pudim de espuma do mar",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)152",
     "nameEn": "Seaweed",
-    "namePt": "Algas marinhas"
+    "namePt": "Algas marinhas",
+    "sources": [
+      "Fish",
+      "Fishing"
+    ]
   },
   {
     "id": "(O)79",
     "nameEn": "Secret Note",
-    "namePt": "Recados Secretos"
+    "namePt": "Recados Secretos",
+    "sources": []
   },
   {
     "id": "(BC)25",
     "nameEn": "Seed Maker",
-    "namePt": "Gerador de sementes"
+    "namePt": "Gerador de sementes",
+    "sources": []
   },
   {
     "id": "(O)706",
     "nameEn": "Shad",
-    "namePt": "Alocine"
+    "namePt": "Alocine",
+    "sources": [
+      "Fall",
+      "Spring",
+      "Summer"
+    ]
   },
   {
     "id": "(O)720",
     "nameEn": "Shrimp",
-    "namePt": "Camarão"
+    "namePt": "Camarão",
+    "sources": [
+      "Crab Pot"
+    ]
   },
   {
     "id": "(O)766",
     "nameEn": "Slime",
-    "namePt": "Gosma"
+    "namePt": "Gosma",
+    "sources": [
+      "Krobus",
+      "Slime Ball",
+      "Slimes"
+    ]
   },
   {
     "id": "(O)518",
     "nameEn": "Small Magnet Ring",
-    "namePt": "Anel de Ímã Pequeno"
+    "namePt": "Anel de Ímã Pequeno",
+    "sources": []
   },
   {
     "id": "(O)721",
     "nameEn": "Snail",
-    "namePt": "Lesma"
+    "namePt": "Lesma",
+    "sources": [
+      "Crab Pot"
+    ]
   },
   {
     "id": "(O)416",
     "nameEn": "Snow Yam",
-    "namePt": "Inhame de neve"
+    "namePt": "Inhame de neve",
+    "sources": [
+      "Artifact Spot",
+      "Foraging",
+      "Hoes",
+      "Winter"
+    ]
   },
   {
     "id": "(O)768",
     "nameEn": "Solar Essence",
-    "namePt": "Essência solar"
+    "namePt": "Essência solar",
+    "sources": [
+      "Bats",
+      "Fish Pond",
+      "Ghost",
+      "Krobus",
+      "Metal Head",
+      "Monster Loot",
+      "Mummy",
+      "Skull Cavern",
+      "Squid Kid",
+      "Sunfish",
+      "The Mines"
+    ]
   },
   {
     "id": "(O)224",
     "nameEn": "Spaghetti",
-    "namePt": "Espaguete"
+    "namePt": "Espaguete",
+    "sources": [
+      "Cooking",
+      "The Stardrop Saloon"
+    ]
   },
   {
     "id": "(O)465",
     "nameEn": "Speed-Gro",
-    "namePt": "Solo Foliar"
+    "namePt": "Solo Foliar",
+    "sources": []
   },
   {
     "id": "(O)396",
     "nameEn": "Spice Berry",
-    "namePt": "Café de jardim"
+    "namePt": "Café de jardim",
+    "sources": [
+      "Foraging",
+      "Summer",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)226",
     "nameEn": "Spicy Eel",
-    "namePt": "Enguia picante"
+    "namePt": "Enguia picante",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)399",
     "nameEn": "Spring Onion",
-    "namePt": "Cebolinha"
+    "namePt": "Cebolinha",
+    "sources": [
+      "Foraging",
+      "Spring"
+    ]
   },
   {
     "id": "(O)495",
     "nameEn": "Spring Seeds",
-    "namePt": "Sementes de primavera"
+    "namePt": "Sementes de primavera",
+    "sources": []
   },
   {
     "id": "(O)151",
     "nameEn": "Squid",
-    "namePt": "Lula"
+    "namePt": "Lula",
+    "sources": [
+      "Fishing"
+    ]
   },
   {
     "id": "(O)814",
     "nameEn": "Squid Ink",
-    "namePt": "Tinta de Lula"
+    "namePt": "Tinta de Lula",
+    "sources": [
+      "Fish Pond",
+      "Squid Kid"
+    ]
   },
   {
     "id": "(O)SkillBook_0",
     "nameEn": "Stardew Valley Almanac",
-    "namePt": "Almanaque do Vale do Orvalho"
+    "namePt": "Almanaque do Vale do Orvalho",
+    "sources": [
+      "Bookseller"
+    ]
   },
   {
     "id": "(O)606",
     "nameEn": "Stir Fry",
-    "namePt": "Refogado"
+    "namePt": "Refogado",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)390",
     "nameEn": "Stone",
-    "namePt": "Pedra"
+    "namePt": "Pedra",
+    "sources": [
+      "Carpenter's Shop",
+      "Pickaxes"
+    ]
   },
   {
     "id": "(O)203",
     "nameEn": "Strange Bun",
-    "namePt": "Pão estranho"
+    "namePt": "Pão estranho",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)126",
     "nameEn": "Strange Doll (green)",
-    "namePt": "Boneco estranho (verde)"
+    "namePt": "Boneco estranho (verde)",
+    "sources": [
+      "Artifacts"
+    ]
   },
   {
     "id": "(O)400",
     "nameEn": "Strawberry",
-    "namePt": "Morango"
+    "namePt": "Morango",
+    "sources": [
+      "Farming",
+      "Spring"
+    ]
   },
   {
     "id": "(O)239",
     "nameEn": "Stuffing",
-    "namePt": "Recheio"
+    "namePt": "Recheio",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)698",
     "nameEn": "Sturgeon",
-    "namePt": "Esturjão"
+    "namePt": "Esturjão",
+    "sources": [
+      "Fishing",
+      "Summer",
+      "Winter"
+    ]
   },
   {
     "id": "(O)245",
     "nameEn": "Sugar",
-    "namePt": "Açúcar"
+    "namePt": "Açúcar",
+    "sources": [
+      "Mill",
+      "Pierre's General Store"
+    ]
   },
   {
     "id": "(O)496",
     "nameEn": "Summer Seeds",
-    "namePt": "Sementes de verão"
+    "namePt": "Sementes de verão",
+    "sources": []
   },
   {
     "id": "(O)593",
     "nameEn": "Summer Spangle",
-    "namePt": "Flor-Miçanga"
+    "namePt": "Flor-Miçanga",
+    "sources": [
+      "Farming",
+      "Summer"
+    ]
   },
   {
     "id": "(O)145",
     "nameEn": "Sunfish",
-    "namePt": "Peixe-sol"
+    "namePt": "Peixe-sol",
+    "sources": [
+      "Spring",
+      "Summer"
+    ]
   },
   {
     "id": "(O)421",
     "nameEn": "Sunflower",
-    "namePt": "Girassol"
+    "namePt": "Girassol",
+    "sources": [
+      "Crops",
+      "Fall",
+      "Farming",
+      "Summer"
+    ]
   },
   {
     "id": "(O)155",
     "nameEn": "Super Cucumber",
-    "namePt": "Superpepino"
+    "namePt": "Superpepino",
+    "sources": [
+      "Fishing"
+    ]
   },
   {
     "id": "(O)237",
     "nameEn": "Super Meal",
-    "namePt": "Superprato"
+    "namePt": "Superprato",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)241",
     "nameEn": "Survival Burger",
-    "namePt": "Hambúrguer de Sobrevivência"
+    "namePt": "Hambúrguer de Sobrevivência",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)417",
     "nameEn": "Sweet Gem Berry",
-    "namePt": "Cereja de Joia Doce"
+    "namePt": "Cereja de Joia Doce",
+    "sources": []
   },
   {
     "id": "(O)402",
     "nameEn": "Sweet Pea",
-    "namePt": "Ervilha-de-cheiro"
+    "namePt": "Ervilha-de-cheiro",
+    "sources": [
+      "Foraging",
+      "Summer"
+    ]
   },
   {
     "id": "(O)815",
     "nameEn": "Tea Leaves",
-    "namePt": "Folhas de Chá"
+    "namePt": "Folhas de Chá",
+    "sources": [
+      "Tea Bush"
+    ]
   },
   {
     "id": "(O)341",
     "nameEn": "Tea Set",
-    "namePt": "Conjunto de chá"
+    "namePt": "Conjunto de chá",
+    "sources": []
   },
   {
     "id": "(O)Book_Trash",
     "nameEn": "The Alleyway Buffet",
-    "namePt": "O Bufê do Beco"
+    "namePt": "O Bufê do Beco",
+    "sources": [
+      "Books"
+    ]
   },
   {
     "id": "(O)699",
     "nameEn": "Tiger Trout",
-    "namePt": "Salmão híbrido"
+    "namePt": "Salmão híbrido",
+    "sources": [
+      "Fall",
+      "Fishing",
+      "Winter",
+      "weather"
+    ]
   },
   {
     "id": "(O)562",
     "nameEn": "Tigerseye",
-    "namePt": "Olho de tigre"
+    "namePt": "Olho de tigre",
+    "sources": [
+      "Magma Geode",
+      "Omni Geode"
+    ]
   },
   {
     "id": "(O)701",
     "nameEn": "Tilapia",
-    "namePt": "Tilápia"
+    "namePt": "Tilápia",
+    "sources": [
+      "Fall",
+      "Summer"
+    ]
   },
   {
     "id": "(O)218",
     "nameEn": "Tom Kha Soup",
-    "namePt": "Sopa Tom Kha"
+    "namePt": "Sopa Tom Kha",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)256",
     "nameEn": "Tomato",
-    "namePt": "Tomate"
+    "namePt": "Tomate",
+    "sources": [
+      "Crops",
+      "Summer"
+    ]
   },
   {
     "id": "(O)68",
     "nameEn": "Topaz",
-    "namePt": "Topázio"
+    "namePt": "Topázio",
+    "sources": [
+      "Mining"
+    ]
   },
   {
     "id": "(O)93",
     "nameEn": "Torch",
-    "namePt": "Tocha"
+    "namePt": "Tocha",
+    "sources": []
   },
   {
     "id": "(O)229",
     "nameEn": "Tortilla",
-    "namePt": "Tortilha"
+    "namePt": "Tortilha",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)166",
     "nameEn": "Treasure Chest",
-    "namePt": "Baú do tesouro"
+    "namePt": "Baú do tesouro",
+    "sources": [
+      "Artifact Trove",
+      "Fish Pond",
+      "Fishing",
+      "Secret Notes",
+      "SquidFest"
+    ]
   },
   {
     "id": "(O)253",
     "nameEn": "Triple Shot Espresso",
-    "namePt": "Café Expresso Triplo"
+    "namePt": "Café Expresso Triplo",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)907",
     "nameEn": "Tropical Curry",
-    "namePt": "Curry Tropical"
+    "namePt": "Curry Tropical",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)219",
     "nameEn": "Trout Soup",
-    "namePt": "Sopa de truta"
+    "namePt": "Sopa de truta",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)430",
     "nameEn": "Truffle",
-    "namePt": "Trufa"
+    "namePt": "Trufa",
+    "sources": [
+      "Pig",
+      "Truffle Crab"
+    ]
   },
   {
     "id": "(O)432",
     "nameEn": "Truffle Oil",
-    "namePt": "Óleo de trufas"
+    "namePt": "Óleo de trufas",
+    "sources": [
+      "Oil Maker",
+      "Truffle"
+    ]
   },
   {
     "id": "(O)591",
     "nameEn": "Tulip",
-    "namePt": "Tulipa"
+    "namePt": "Tulipa",
+    "sources": [
+      "Farming"
+    ]
   },
   {
     "id": "(O)130",
     "nameEn": "Tuna",
-    "namePt": "Atum"
+    "namePt": "Atum",
+    "sources": [
+      "Summer",
+      "Winter"
+    ]
   },
   {
     "id": "(O)271",
     "nameEn": "Unmilled Rice",
-    "namePt": "Arroz não moído"
+    "namePt": "Arroz não moído",
+    "sources": [
+      "Crops"
+    ]
   },
   {
     "id": "(O)200",
     "nameEn": "Vegetable Medley",
-    "namePt": "Mexido de legumes"
+    "namePt": "Mexido de legumes",
+    "sources": [
+      "Cooking"
+    ]
   },
   {
     "id": "(O)419",
     "nameEn": "Vinegar",
-    "namePt": "Vinagre"
+    "namePt": "Vinagre",
+    "sources": []
   },
   {
     "id": "(O)305",
     "nameEn": "Void Egg",
-    "namePt": "Ovo nulo"
+    "namePt": "Ovo nulo",
+    "sources": [
+      "Void Chicken"
+    ]
   },
   {
     "id": "(O)769",
     "nameEn": "Void Essence",
-    "namePt": "Essência nula"
+    "namePt": "Essência nula",
+    "sources": [
+      "Fish Pond",
+      "Krobus",
+      "Monster Loot",
+      "Serpent",
+      "Shadow Brute",
+      "Shadow Shaman",
+      "Skull Cavern",
+      "The Mines",
+      "Void Salmon"
+    ]
   },
   {
     "id": "(O)308",
     "nameEn": "Void Mayonnaise",
-    "namePt": "Maionese nula"
+    "namePt": "Maionese nula",
+    "sources": [
+      "Mayonnaise Machine"
+    ]
   },
   {
     "id": "(O)795",
     "nameEn": "Void Salmon",
-    "namePt": "Salmão nulo"
+    "namePt": "Salmão nulo",
+    "sources": [
+      "Fishing",
+      "Witch's Swamp"
+    ]
   },
   {
     "id": "(O)140",
     "nameEn": "Walleye",
-    "namePt": "Picão-verde"
+    "namePt": "Picão-verde",
+    "sources": [
+      "Fall",
+      "Rain Totem",
+      "Winter"
+    ]
   },
   {
     "id": "(O)690",
     "nameEn": "Warp Totem Beach",
-    "namePt": "Totem de teletransporte: Praia"
+    "namePt": "Totem de teletransporte: Praia",
+    "sources": []
   },
   {
     "id": "(O)261",
     "nameEn": "Warp Totem Desert",
-    "namePt": "Totem de Teletransporte: Deserto"
+    "namePt": "Totem de Teletransporte: Deserto",
+    "sources": []
   },
   {
     "id": "(O)688",
     "nameEn": "Warp Totem Farm",
-    "namePt": "Totem de teletransporte: Fazenda"
+    "namePt": "Totem de teletransporte: Fazenda",
+    "sources": []
   },
   {
     "id": "(O)886",
     "nameEn": "Warp Totem Island",
-    "namePt": "Totem de Teletransporte: Ilha"
+    "namePt": "Totem de Teletransporte: Ilha",
+    "sources": []
   },
   {
     "id": "(O)689",
     "nameEn": "Warp Totem Mountains",
-    "namePt": "Totem de teletransporte: Montanhas"
+    "namePt": "Totem de teletransporte: Montanhas",
+    "sources": []
   },
   {
     "id": "(O)262",
     "nameEn": "Wheat",
-    "namePt": "Trigo"
+    "namePt": "Trigo",
+    "sources": [
+      "Crops",
+      "Fall",
+      "Summer"
+    ]
   },
   {
     "id": "(O)246",
     "nameEn": "Wheat Flour",
-    "namePt": "Farinha de trigo"
+    "namePt": "Farinha de trigo",
+    "sources": []
   },
   {
     "id": "(O)157",
     "nameEn": "White Algae",
-    "namePt": "Algas brancas"
+    "namePt": "Algas brancas",
+    "sources": []
   },
   {
     "id": "(O)774",
     "nameEn": "Wild Bait",
-    "namePt": "Isca selvagem"
+    "namePt": "Isca selvagem",
+    "sources": [
+      "Crafting"
+    ]
   },
   {
     "id": "(O)16",
     "nameEn": "Wild Horseradish",
-    "namePt": "Raiz-forte"
+    "namePt": "Raiz-forte",
+    "sources": [
+      "Foraging",
+      "Spring"
+    ]
   },
   {
     "id": "(O)406",
     "nameEn": "Wild Plum",
-    "namePt": "Ameixa selvagem"
+    "namePt": "Ameixa selvagem",
+    "sources": [
+      "Fall",
+      "Foraging",
+      "The Cave"
+    ]
   },
   {
     "id": "(O)348",
     "nameEn": "Wine",
-    "namePt": "Vinho"
+    "namePt": "Vinho",
+    "sources": [
+      "Cask",
+      "Ginger Island",
+      "Keg"
+    ]
   },
   {
     "id": "(O)412",
     "nameEn": "Winter Root",
-    "namePt": "Raiz de inverno"
+    "namePt": "Raiz de inverno",
+    "sources": [
+      "Artifact Spot",
+      "Foraging",
+      "Hoes",
+      "Slimes",
+      "The Mines",
+      "Winter"
+    ]
   },
   {
     "id": "(O)498",
     "nameEn": "Winter Seeds",
-    "namePt": "Sementes de inverno"
+    "namePt": "Sementes de inverno",
+    "sources": []
   },
   {
     "id": "(O)388",
     "nameEn": "Wood",
-    "namePt": "Madeira"
+    "namePt": "Madeira",
+    "sources": [
+      "Axes",
+      "Carpenter's Shop",
+      "Trees"
+    ]
   },
   {
     "id": "(O)SkillBook_2",
     "nameEn": "Woodcutter's Weekly",
-    "namePt": "Semanário do Lenhador"
+    "namePt": "Semanário do Lenhador",
+    "sources": [
+      "Bookseller"
+    ]
   },
   {
     "id": "(O)734",
     "nameEn": "Woodskip",
-    "namePt": "Madeirão"
+    "namePt": "Madeirão",
+    "sources": [
+      "Farm Maps",
+      "Secret Woods"
+    ]
   },
   {
     "id": "(O)Book_Woodcutting",
     "nameEn": "Woody's Secret",
-    "namePt": "O Segredo da Floresta"
+    "namePt": "O Segredo da Floresta",
+    "sources": [
+      "Bookseller"
+    ]
   },
   {
     "id": "(O)440",
     "nameEn": "Wool",
-    "namePt": "Lã"
+    "namePt": "Lã",
+    "sources": [
+      "Animals",
+      "Rabbit",
+      "Sheep"
+    ]
   },
   {
     "id": "(O)280",
     "nameEn": "Yam",
-    "namePt": "Inhame"
+    "namePt": "Inhame",
+    "sources": [
+      "Crops",
+      "Duggy",
+      "Fall",
+      "Farming",
+      "The Mines"
+    ]
   }
 ]

@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { meta } from "../data/index.ts";
+import { useAppState } from "../db/AppState.tsx";
+import { PlayerSwitcher } from "./PlayerSwitcher.tsx";
 import {
   BookIcon,
   CalendarIcon,
@@ -36,16 +38,16 @@ const MORE = [
 export function Layout() {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
+  const { farm } = useAppState();
   useEffect(() => setMenuOpen(false), [location.pathname]);
 
   return (
     <div className="mx-auto flex min-h-dvh max-w-2xl flex-col">
       <header className="sticky top-0 z-20 flex items-center justify-between gap-3 bg-leaf px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))] text-cream shadow-md">
-        <NavLink to="/" className="text-lg font-extrabold tracking-tight">
-          Stardew Companion
+        <NavLink to="/" className="min-w-0 truncate text-lg font-extrabold tracking-tight">
+          {farm.name}
         </NavLink>
-        {/* Seletor de jogador: entra na Fase 1 junto com a fazenda e os jogadores. */}
-        <span className="rounded-full bg-leaf-dark/60 px-3 py-1 text-sm text-cream/80">Jogador —</span>
+        <PlayerSwitcher />
       </header>
 
       <main className="flex-1 px-4 pb-28 pt-5">
