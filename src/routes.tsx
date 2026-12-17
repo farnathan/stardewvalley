@@ -23,6 +23,7 @@ export const router = createBrowserRouter(
         { path: "/buscar", lazy: async () => ({ Component: (await import("./features/search/SearchPage.tsx")).SearchPage }) },
         { path: "/cultivos", lazy: async () => ({ Component: (await import("./features/crops/CropsPage.tsx")).CropsPage }) },
         { path: "/guia", lazy: async () => ({ Component: (await import("./features/layout/LayoutGuidePage.tsx")).LayoutGuidePage }) },
+        { path: "/ferramentas", lazy: async () => ({ Component: (await import("./features/tools/ToolsPage.tsx")).ToolsPage }) },
         { path: "/peixes", lazy: async () => ({ Component: (await import("./features/fish/FishPage.tsx")).FishPage }) },
         { path: "/colecoes", lazy: async () => ({ Component: (await import("./features/collections/CollectionsPage.tsx")).CollectionsPage }) },
         { path: "/perfeicao", lazy: async () => ({ Component: (await import("./features/perfection/PerfectionPage.tsx")).PerfectionPage }) },

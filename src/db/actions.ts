@@ -15,7 +15,7 @@ import { MAX_PLAYERS, PLAYER_COLORS, progressOwner, type Tracked } from "../lib/
 import { toggledDone, type Repeat } from "../lib/notes.ts";
 import { canLiveWith, clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
-import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type Planting, type Player, type Settings } from "./db.ts";
+import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type LayoutArea, type Planting, type Player, type Settings } from "./db.ts";
 
 const DEFAULT_SETTINGS: Settings = {
   key: "app",
@@ -81,9 +81,10 @@ export async function createFarm(name: string, db: CompanionDB = defaultDb): Pro
 }
 
 export async function deleteFarm(farmId: number, db: CompanionDB = defaultDb): Promise<void> {
-  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.plantings], async () => {
+  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.plantings, db.layoutAreas], async () => {
     await db.players.where("farmId").equals(farmId).delete();
     await db.plantings.where("farmId").equals(farmId).delete();
+    await db.layoutAreas.where("farmId").equals(farmId).delete();
     await db.collections.where("farmId").equals(farmId).delete();
     await db.bundleProgress.where("farmId").equals(farmId).delete();
     await db.friendships.where("farmId").equals(farmId).delete();
@@ -484,4 +485,20 @@ export async function harvestPlanting(id: number, day: number, regrows: boolean,
 
 export async function deletePlanting(id: number, db: CompanionDB = defaultDb): Promise<void> {
   await db.plantings.delete(id);
+}
+
+// ---------------------------------------------------------------- áreas do Guia de layout (da fazenda)
+
+export async function saveLayoutArea(
+  farmId: number,
+  a: Omit<LayoutArea, "id" | "farmId" | "createdAt">,
+  db: CompanionDB = defaultDb,
+): Promise<number> {
+  progressOwner("layoutAreas", null);
+  const name = a.name.trim().slice(0, 40) || `${a.width}×${a.height}`;
+  return db.layoutAreas.add({ ...a, name, farmId, createdAt: Date.now() } as LayoutArea);
+}
+
+export async function deleteLayoutArea(id: number, db: CompanionDB = defaultDb): Promise<void> {
+  await db.layoutAreas.delete(id);
 }

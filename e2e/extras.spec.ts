@@ -96,3 +96,36 @@ test("pacotes: aba 'Dá para hoje' lista o que falta da estação e entrega com 
   await horseradish.click();
   await expect(today.getByRole("checkbox", { name: /Raiz-forte/ })).toHaveCount(0);
 });
+
+test("ferreiro: deixar o regador, ver no Hoje e buscar depois de 2 dias", async ({ page }) => {
+  await page.goto("/ferramentas");
+  const can = page.getByRole("region", { name: "Regador" });
+  await expect(can).toContainText("Regador de Cobre");
+  await can.getByRole("button", { name: "Deixei com o Clint hoje" }).click();
+  await expect(can.getByRole("status")).toContainText("buscar em Primavera 3");
+  await expect(page.getByRole("region", { name: "Enxada" }).getByRole("button", { name: /outra ferramenta/ })).toBeDisabled();
+  await page.goto("/");
+  await expect(page.getByTestId("clint-status")).toContainText("Primavera 3");
+  for (let i = 0; i < 2; i++) {
+    await page.getByRole("button", { name: "Avançar um dia" }).click();
+    await expect(page.getByTestId("game-date")).toContainText(`Primavera ${i + 2}`);
+  }
+  await expect(page.getByTestId("clint-status")).toContainText("Pode buscar: Regador de Cobre");
+  await page.getByRole("button", { name: "Busquei" }).click();
+  await expect(page.getByTestId("clint-status")).toHaveCount(0);
+  await page.goto("/ferramentas");
+  await expect(page.getByRole("radio", { name: "Regador de Cobre" })).toHaveAttribute("aria-checked", "true");
+});
+
+test("guia: salvar área e carregar de novo", async ({ page }) => {
+  await page.goto("/guia");
+  await page.getByRole("tab", { name: "Minha área" }).click();
+  await page.getByLabel("Largura").fill("7");
+  await expect(page.getByTestId("area-result")).toBeVisible();
+  await page.getByLabel("Nome da área").fill("Campo norte");
+  await page.getByRole("button", { name: "Salvar" }).click();
+  await expect(page.getByRole("list", { name: "Lista de áreas salvas" })).toContainText("Campo norte");
+  await page.getByLabel("Largura").fill("12");
+  await page.getByRole("button", { name: /^Campo norte/ }).click();
+  await expect(page.getByLabel("Largura")).toHaveValue("7");
+});

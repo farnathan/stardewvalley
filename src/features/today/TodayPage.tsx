@@ -16,6 +16,7 @@ import { GiftChips, GiftStatus, useGifting } from "../villagers/gifting.tsx";
 import { AddNote, NoteList, useDayNotes } from "../notes/Notes.tsx";
 import { BackupReminder } from "../backup/BackupReminder.tsx";
 import { HarvestsCard } from "./HarvestsCard.tsx";
+import { ClintCard } from "./ClintCard.tsx";
 import { setGameTime, setTomorrowForecast, shiftDay } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import {
@@ -142,6 +143,8 @@ export function TodayPage() {
       </Card>
 
       <HarvestsCard />
+
+      <ClintCard />
 
       {/* Aniversário */}
       {todayBirthdays.map((v) => (

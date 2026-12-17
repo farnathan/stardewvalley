@@ -40,6 +40,7 @@ import { buildCrops, buildFertilizers } from "./sources/crops.ts";
 import { buildFish } from "./sources/fish.ts";
 import { buildCollections, craftingRows } from "./sources/collections.ts";
 import { buildLayouts } from "./sources/layouts.ts";
+import { buildTools } from "./sources/tools.ts";
 import { buildRecipes, ingredientsOf, unlocksOf } from "./sources/recipes.ts";
 import { allTables, plain, section, sections, season, SEASONS, slug, tables, to24h, type Season } from "./lib/wikitext.ts";
 
@@ -735,6 +736,14 @@ async function main() {
     scarecrows: rawLayouts.scarecrows.map((s) => ({ ...s, itemId: lookupId(s.nameEn) ?? null })),
   };
 
+  // ---- ferreiro: melhorias de ferramentas
+  const rawTools = await buildTools();
+  const toolBars = new Map(
+    rawTools.tools.flatMap((t) => t.levels.flatMap((l) => (l.upgrade ? [[l.upgrade.barEn, itemId(l.upgrade.barEn, "melhoria de ferramenta")] as const] : []))),
+  );
+  for (const t of rawTools.tools)
+    for (const l of t.levels) if (!l.namePt) warn(`${l.nameEn}: sem nome em português na wiki`);
+
   // ---- coleções e Perfeição (Fase 4)
   const rawCollections = await buildCollections();
   const collectionLists = {
@@ -910,6 +919,7 @@ async function main() {
     ...bundleImageFile.values(),
     ...Object.values({ ...collections, ...collections.museum }).flatMap((l) => (Array.isArray(l) ? l.map((e) => fileOf(e.nameEn)) : [])),
     ...rawLayouts.scarecrows.map((s) => fileOf(s.nameEn)),
+    ...rawTools.tools.flatMap((t) => t.levels.flatMap((l) => (l.file ? [l.file] : []))),
   ], blockedImages);
   if (blockedImages.length) warn(`Imagens que a wiki recusou consultar (filtro do Cloudflare): ${blockedImages.join(", ")}`);
   const firstUrl = (files: string[]) => files.map((f) => urls.get(f)).find(Boolean) ?? null;
@@ -961,7 +971,20 @@ async function main() {
     })),
   };
 
-  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, layouts, meta };
+  const tools = {
+    upgradeDays: rawTools.upgradeDays,
+    tools: rawTools.tools.map((t) => ({
+      id: t.id,
+      levels: t.levels.map((l) => ({
+        nameEn: l.nameEn,
+        namePt: l.namePt,
+        image: l.file ? (urls.get(l.file) ?? null) : null,
+        upgrade: l.upgrade && { barItemId: toolBars.get(l.upgrade.barEn) ?? null, bars: l.upgrade.bars, price: l.upgrade.price },
+      })),
+    })),
+  };
+
+  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, layouts, tools, meta };
 
   // validação: nada é gravado se algo não bater com o schema
   const errors: string[] = [];
@@ -1007,6 +1030,7 @@ async function main() {
     recipes: "recipes.json",
     craftingRecipes: "crafting-recipes.json",
     layouts: "layouts.json",
+    tools: "tools.json",
     pageNames: "page-names.json",
     collections: "collections.json",
     perfection: "perfection.json",

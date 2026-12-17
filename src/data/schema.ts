@@ -278,6 +278,28 @@ export const Layouts = z.object({
     .min(1),
 });
 
+/** Ferramentas que o Ferreiro melhora; levels[0] é a versão inicial. */
+export const Tools = z.object({
+  upgradeDays: z.number().int().positive(),
+  tools: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        levels: z
+          .array(
+            z.object({
+              nameEn: z.string().min(1),
+              namePt: z.string().nullable(),
+              image: WikiImage,
+              upgrade: z.object({ barItemId: ItemId.nullable(), bars: z.number().int().positive(), price: z.number().int().positive() }).nullable(),
+            }),
+          )
+          .min(2),
+      }),
+    )
+    .length(6),
+});
+
 /** Título de página da wiki em inglês -> título em português (locais, lojas, fontes). */
 export const PageNames = z.record(z.string(), z.string());
 
@@ -303,6 +325,7 @@ export const GameData = {
   pageNames: PageNames,
   collections: Collections,
   layouts: Layouts,
+  tools: Tools,
   perfection: z.array(PerfectionCategory).length(11).refine((l) => l.reduce((a, c) => a + c.weight, 0) === 100, "pesos não somam 100%"),
   meta: Meta,
 };
@@ -328,6 +351,7 @@ export type RecipeUnlock = z.infer<typeof RecipeUnlock>;
 export type CraftingRecipe = z.infer<typeof CraftingRecipe>;
 export type Shape = z.infer<typeof Shape>;
 export type Layouts = z.infer<typeof Layouts>;
+export type Tools = z.infer<typeof Tools>;
 export type ItemCategory = Item["category"];
 export type CollectionEntry = z.infer<typeof CollectionEntry>;
 export type Collections = z.infer<typeof Collections>;
