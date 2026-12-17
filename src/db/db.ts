@@ -123,6 +123,24 @@ export interface Planting {
   createdAt: number;
 }
 
+/** Área salva no Guia de layout (da fazenda), com o resultado do cálculo na hora de salvar. */
+export interface LayoutArea {
+  id: number;
+  farmId: number;
+  name: string;
+  width: number;
+  height: number;
+  border: boolean;
+  sprinklerId: "sprinkler" | "quality" | "iridium";
+  nozzle: boolean;
+  /** id do espantalho (layouts.json) ou null. */
+  scarecrowId: string | null;
+  sprinklers: number;
+  plants: number;
+  scarecrows: number;
+  createdAt: number;
+}
+
 /** Nome corrigido pelo usuário (key = itemId ou "name:<slug>"). */
 export interface NameFix {
   key: string;
@@ -139,6 +157,7 @@ export class CompanionDB extends Dexie {
   collections!: Table<CollectionEntry, [number, number, string, string]>;
   nameFixes!: EntityTable<NameFix, "key">;
   plantings!: EntityTable<Planting, "id">;
+  layoutAreas!: EntityTable<LayoutArea, "id">;
 
   constructor(name = "stardew-companion") {
     super(name);
@@ -162,10 +181,12 @@ export class CompanionDB extends Dexie {
     this.version(4).stores({ nameFixes: "key" });
     // plantios registrados (colheitas no painel Hoje). Tabela nova, nada para migrar.
     this.version(5).stores({ plantings: "++id, farmId" });
+    // áreas salvas no Guia de layout. Tabela nova, nada para migrar.
+    this.version(6).stores({ layoutAreas: "++id, farmId" });
   }
 }
 
 /** Versão atual do esquema (vai no backup). */
-export const SCHEMA_VERSION = 5;
+export const SCHEMA_VERSION = 6;
 
 export const db = new CompanionDB();

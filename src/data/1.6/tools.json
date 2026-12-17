@@ -1,0 +1,301 @@
+{
+  "upgradeDays": 2,
+  "tools": [
+    {
+      "id": "hoe",
+      "levels": [
+        {
+          "nameEn": "Hoe",
+          "namePt": "Enxada",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Hoe.png",
+          "upgrade": null
+        },
+        {
+          "nameEn": "Copper Hoe",
+          "namePt": "Enxada de Cobre",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Copper_Hoe.png",
+          "upgrade": {
+            "barItemId": "(O)334",
+            "bars": 5,
+            "price": 2000
+          }
+        },
+        {
+          "nameEn": "Steel Hoe",
+          "namePt": "Enxada de Aço",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f5/Steel_Hoe.png",
+          "upgrade": {
+            "barItemId": "(O)335",
+            "bars": 5,
+            "price": 5000
+          }
+        },
+        {
+          "nameEn": "Gold Hoe",
+          "namePt": "Enxada de Ouro",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d3/Gold_Hoe.png",
+          "upgrade": {
+            "barItemId": "(O)336",
+            "bars": 5,
+            "price": 10000
+          }
+        },
+        {
+          "nameEn": "Iridium Hoe",
+          "namePt": "Enxada de Irídio",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5f/Iridium_Hoe.png",
+          "upgrade": {
+            "barItemId": "(O)337",
+            "bars": 5,
+            "price": 25000
+          }
+        }
+      ]
+    },
+    {
+      "id": "pickaxe",
+      "levels": [
+        {
+          "nameEn": "Pickaxe",
+          "namePt": "Picareta",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b7/Pickaxe.png",
+          "upgrade": null
+        },
+        {
+          "nameEn": "Copper Pickaxe",
+          "namePt": "Picareta de Cobre",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d7/Copper_Pickaxe.png",
+          "upgrade": {
+            "barItemId": "(O)334",
+            "bars": 5,
+            "price": 2000
+          }
+        },
+        {
+          "nameEn": "Steel Pickaxe",
+          "namePt": "Picareta de Aço",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d1/Steel_Pickaxe.png",
+          "upgrade": {
+            "barItemId": "(O)335",
+            "bars": 5,
+            "price": 5000
+          }
+        },
+        {
+          "nameEn": "Gold Pickaxe",
+          "namePt": "Picareta de Ouro",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d3/Gold_Pickaxe.png",
+          "upgrade": {
+            "barItemId": "(O)336",
+            "bars": 5,
+            "price": 10000
+          }
+        },
+        {
+          "nameEn": "Iridium Pickaxe",
+          "namePt": "Picareta de Irídio",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Iridium_Pickaxe.png",
+          "upgrade": {
+            "barItemId": "(O)337",
+            "bars": 5,
+            "price": 25000
+          }
+        }
+      ]
+    },
+    {
+      "id": "axe",
+      "levels": [
+        {
+          "nameEn": "Axe",
+          "namePt": "Machado",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fb/Axe.png",
+          "upgrade": null
+        },
+        {
+          "nameEn": "Copper Axe",
+          "namePt": "Machado de Cobre",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/21/Copper_Axe.png",
+          "upgrade": {
+            "barItemId": "(O)334",
+            "bars": 5,
+            "price": 2000
+          }
+        },
+        {
+          "nameEn": "Steel Axe",
+          "namePt": "Machado de Aço",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Steel_Axe.png",
+          "upgrade": {
+            "barItemId": "(O)335",
+            "bars": 5,
+            "price": 5000
+          }
+        },
+        {
+          "nameEn": "Gold Axe",
+          "namePt": "Machado de Ouro",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/29/Gold_Axe.png",
+          "upgrade": {
+            "barItemId": "(O)336",
+            "bars": 5,
+            "price": 10000
+          }
+        },
+        {
+          "nameEn": "Iridium Axe",
+          "namePt": "Machado de Irídio",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8b/Iridium_Axe.png",
+          "upgrade": {
+            "barItemId": "(O)337",
+            "bars": 5,
+            "price": 25000
+          }
+        }
+      ]
+    },
+    {
+      "id": "watering-can",
+      "levels": [
+        {
+          "nameEn": "Watering Can",
+          "namePt": "Regador",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Watering_Can.png",
+          "upgrade": null
+        },
+        {
+          "nameEn": "Copper Watering Can",
+          "namePt": "Regador de Cobre",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0d/Copper_Watering_Can.png",
+          "upgrade": {
+            "barItemId": "(O)334",
+            "bars": 5,
+            "price": 2000
+          }
+        },
+        {
+          "nameEn": "Steel Watering Can",
+          "namePt": "Regador de Aço",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/66/Steel_Watering_Can.png",
+          "upgrade": {
+            "barItemId": "(O)335",
+            "bars": 5,
+            "price": 5000
+          }
+        },
+        {
+          "nameEn": "Gold Watering Can",
+          "namePt": "Regador de Ouro",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/74/Gold_Watering_Can.png",
+          "upgrade": {
+            "barItemId": "(O)336",
+            "bars": 5,
+            "price": 10000
+          }
+        },
+        {
+          "nameEn": "Iridium Watering Can",
+          "namePt": "Regador de Irídio",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/5e/Iridium_Watering_Can.png",
+          "upgrade": {
+            "barItemId": "(O)337",
+            "bars": 5,
+            "price": 25000
+          }
+        }
+      ]
+    },
+    {
+      "id": "pan",
+      "levels": [
+        {
+          "nameEn": "Copper Pan",
+          "namePt": "Peneira de Cobre",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/71/Copper_Pan.png",
+          "upgrade": null
+        },
+        {
+          "nameEn": "Steel Pan",
+          "namePt": "Peneira de Aço",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/49/Steel_Pan.png",
+          "upgrade": {
+            "barItemId": "(O)335",
+            "bars": 5,
+            "price": 5000
+          }
+        },
+        {
+          "nameEn": "Gold Pan",
+          "namePt": "Peneira de Ouro",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Gold_Pan.png",
+          "upgrade": {
+            "barItemId": "(O)336",
+            "bars": 5,
+            "price": 10000
+          }
+        },
+        {
+          "nameEn": "Iridium Pan",
+          "namePt": "Peneira de Irídio",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/66/Iridium_Pan.png",
+          "upgrade": {
+            "barItemId": "(O)337",
+            "bars": 5,
+            "price": 25000
+          }
+        }
+      ]
+    },
+    {
+      "id": "trash-can",
+      "levels": [
+        {
+          "nameEn": "Trash Can",
+          "namePt": "Lixeira",
+          "image": null,
+          "upgrade": null
+        },
+        {
+          "nameEn": "Copper Trash Can",
+          "namePt": "Lixeira de Cobre",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6f/Trash_Can_Copper.png",
+          "upgrade": {
+            "barItemId": "(O)334",
+            "bars": 5,
+            "price": 1000
+          }
+        },
+        {
+          "nameEn": "Steel Trash Can",
+          "namePt": "Lixeira de Aço",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b9/Trash_Can_Steel.png",
+          "upgrade": {
+            "barItemId": "(O)335",
+            "bars": 5,
+            "price": 2500
+          }
+        },
+        {
+          "nameEn": "Gold Trash Can",
+          "namePt": "Lixeira de Ouro",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Trash_Can_Gold.png",
+          "upgrade": {
+            "barItemId": "(O)336",
+            "bars": 5,
+            "price": 5000
+          }
+        },
+        {
+          "nameEn": "Iridium Trash Can",
+          "namePt": "Lixeira de Irídio",
+          "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Trash_Can_Iridium.png",
+          "upgrade": {
+            "barItemId": "(O)337",
+            "bars": 5,
+            "price": 12500
+          }
+        }
+      ]
+    }
+  ]
+}

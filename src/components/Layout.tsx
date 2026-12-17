@@ -9,6 +9,7 @@ import {
   CloseIcon,
   FishIcon,
   GridIcon,
+  HammerIcon,
   GearIcon,
   MenuIcon,
   PackageIcon,
@@ -31,6 +32,7 @@ const PRIMARY = [
 const MORE = [
   { to: "/cultivos", label: "Cultivos", Icon: SproutIcon },
   { to: "/guia", label: "Guia de layout", Icon: GridIcon },
+  { to: "/ferramentas", label: "Ferramentas", Icon: HammerIcon },
   { to: "/peixes", label: "Peixes", Icon: FishIcon },
   { to: "/colecoes", label: "Coleções", Icon: BookIcon },
   { to: "/perfeicao", label: "Perfeição", Icon: StarIcon },

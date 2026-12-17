@@ -1,3 +1,4 @@
+import { useLiveQuery } from "dexie-react-hooks";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { GameIcon } from "../../components/GameIcon.tsx";
@@ -7,6 +8,8 @@ import { crops, itemsById } from "../../data/index.ts";
 import { layouts } from "../../data/layouts.ts";
 import type { Crop, Layouts, Shape } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
+import { deleteLayoutArea, saveLayoutArea } from "../../db/actions.ts";
+import { db, type LayoutArea } from "../../db/db.ts";
 import { greenhouseProfit, NO_BOOST } from "../../lib/crops.ts";
 import { isCropVisible, isNozzleVisible } from "../../lib/spoilers.ts";
 import {
@@ -105,7 +108,16 @@ export function LayoutGuidePage() {
 
       {tab === "tiers" && <TiersTab nozzleVisible={nozzleVisible} />}
       {tab === "greenhouse" && <GreenhouseTab sprinkler={sprinkler} nozzle={nozzle} />}
-      {tab === "area" && <AreaTab sprinkler={sprinkler} nozzle={nozzle} />}
+      {tab === "area" && (
+        <AreaTab
+          sprinkler={sprinkler}
+          nozzle={nozzle}
+          onLoad={(a) => {
+            setTier(a.sprinklerId);
+            setNozzle(a.nozzle);
+          }}
+        />
+      )}
     </div>
   );
 }
@@ -312,7 +324,10 @@ function GreenhouseTab({ sprinkler, nozzle }: { sprinkler: Sprinkler; nozzle: bo
 
 // ---- aba Minha área
 
-function AreaTab({ sprinkler, nozzle }: { sprinkler: Sprinkler; nozzle: boolean }) {
+function AreaTab({ sprinkler, nozzle, onLoad }: { sprinkler: Sprinkler; nozzle: boolean; onLoad: (a: LayoutArea) => void }) {
+  const { farm } = useAppState();
+  const [areaName, setAreaName] = useState("");
+  const [saved, setSaved] = useState(false);
   const [width, setWidth] = useState(9);
   const [height, setHeight] = useState(9);
   const [border, setBorder] = useState(false);
@@ -404,6 +419,60 @@ function AreaTab({ sprinkler, nozzle }: { sprinkler: Sprinkler; nozzle: boolean 
           <p className="text-sm text-soil-light">Calculando…</p>
         )}
       </section>
+      <section className={card} aria-label="Áreas salvas">
+        <h2 className="font-bold text-bark">Áreas salvas</h2>
+        <form
+          className="flex gap-2"
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (!layout) return;
+            void saveLayoutArea(farm.id, {
+              name: areaName,
+              width,
+              height,
+              border,
+              sprinklerId: sprinkler.id,
+              nozzle,
+              scarecrowId: crow?.id ?? null,
+              sprinklers: n,
+              plants,
+              scarecrows: crows.length,
+            });
+            setAreaName("");
+            setSaved(true);
+          }}
+        >
+          <input
+            aria-label="Nome da área"
+            placeholder={`Ex.: Campo norte (${width}×${height})`}
+            value={areaName}
+            maxLength={40}
+            onChange={(e) => {
+              setAreaName(e.target.value);
+              setSaved(false);
+            }}
+            className="min-h-11 min-w-0 flex-1 rounded-xl bg-cream px-3 ring-1 ring-soil/20"
+          />
+          <button type="submit" disabled={!layout} className="min-h-11 shrink-0 rounded-xl bg-leaf px-3 text-sm font-bold text-cream disabled:opacity-40">
+            Salvar
+          </button>
+        </form>
+        {saved && (
+          <p className="text-sm font-semibold text-leaf" role="status">
+            ✓ Área salva
+          </p>
+        )}
+        <SavedAreas
+          onLoad={(a) => {
+            setWidth(a.width);
+            setHeight(a.height);
+            setBorder(a.border);
+            setCrowId(a.scarecrowId ?? "none");
+            onLoad(a);
+          }}
+        />
+      </section>
+
       <p className="text-xs text-soil-light">
         Busca automática: mais plantas primeiro e, empatando, menos aspersores. Pode existir arranjo igual ou melhor.
       </p>
@@ -455,5 +524,78 @@ function Legend({ border = false, scarecrow = false }: { border?: boolean; scare
         </li>
       ))}
     </ul>
+  );
+}
+
+/** Áreas salvas da fazenda: tocar carrega; total de material de todas. */
+function SavedAreas({ onLoad }: { onLoad: (a: LayoutArea) => void }) {
+  const { farm } = useAppState();
+  const areas = useLiveQuery(() => db.layoutAreas.where("farmId").equals(farm.id).sortBy("createdAt"), [farm.id]);
+  if (!areas?.length) return <p className="text-sm text-soil-light">Nenhuma área salva ainda.</p>;
+  const bars = new Map<string, number>();
+  let nozzles = 0;
+  let crows = 0;
+  for (const a of areas) {
+    const s = layouts.sprinklers.find((x) => x.id === a.sprinklerId);
+    for (const i of s?.ingredients ?? []) bars.set(i.itemId, (bars.get(i.itemId) ?? 0) + i.quantity * a.sprinklers);
+    if (a.nozzle) nozzles += a.sprinklers;
+    crows += a.scarecrows;
+  }
+  return (
+    <>
+      <ul className="divide-y divide-soil/10" aria-label="Lista de áreas salvas">
+        {areas.map((a) => {
+          const s = layouts.sprinklers.find((x) => x.id === a.sprinklerId);
+          return (
+            <li key={a.id} className="flex items-center gap-2 py-2">
+              <button type="button" className="flex min-h-11 min-w-0 flex-1 items-center gap-2 text-left" onClick={() => onLoad(a)}>
+                <GameIcon src={s?.image} size={24} />
+                <span className="min-w-0">
+                  <span className="block font-semibold text-bark">{a.name}</span>
+                  <span className="block text-xs text-soil-light">
+                    {a.width}×{a.height} · {a.plants} plantas · {sprinklersLabel(a.sprinklers)}
+                    {a.nozzle ? " com bico" : ""}
+                    {a.scarecrows ? ` · ${a.scarecrows} espantalho${a.scarecrows > 1 ? "s" : ""}` : ""}
+                  </span>
+                </span>
+              </button>
+              <button
+                type="button"
+                aria-label={`Apagar ${a.name}`}
+                className="flex h-11 w-9 shrink-0 items-center justify-center rounded-lg text-soil-light"
+                onClick={() => {
+                  if (confirm(`Apagar a área "${a.name}"?`)) void deleteLayoutArea(a.id);
+                }}
+              >
+                ✕
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      {areas.length > 1 && (
+        <div>
+          <h3 className="text-sm font-bold text-bark">Material de todas as áreas</h3>
+          <ul className="mt-1 flex flex-wrap gap-1.5">
+            {[...bars].map(([id, q]) => {
+              const item = itemsById.get(id);
+              return (
+                <li key={id} className="inline-flex items-center gap-1 rounded-full border border-soil/15 bg-cream px-2.5 py-1 text-sm text-soil">
+                  <GameIcon src={item?.image} size={18} />
+                  {q}× {item ? itemName(item) : id}
+                </li>
+              );
+            })}
+            {nozzles > 0 && (
+              <li className="inline-flex items-center gap-1 rounded-full border border-soil/15 bg-cream px-2.5 py-1 text-sm text-soil">
+                <GameIcon src={layouts.nozzle.image} size={18} />
+                {nozzles}× {layouts.nozzle.namePt ?? "Bico de pressão"}
+              </li>
+            )}
+            {crows > 0 && <li className="rounded-full border border-soil/15 bg-cream px-2.5 py-1 text-sm text-soil">{crows}× espantalho</li>}
+          </ul>
+        </div>
+      )}
+    </>
   );
 }

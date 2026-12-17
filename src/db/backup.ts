@@ -92,6 +92,22 @@ const PlantingRow = z.object({
   createdAt: z.number(),
 });
 
+const LayoutAreaRow = z.object({
+  id: Id,
+  farmId: Id,
+  name: z.string().min(1),
+  width: z.number().int().min(1).max(60),
+  height: z.number().int().min(1).max(60),
+  border: z.boolean(),
+  sprinklerId: z.enum(["sprinkler", "quality", "iridium"]),
+  nozzle: z.boolean(),
+  scarecrowId: z.string().nullable(),
+  sprinklers: z.number().int().min(0),
+  plants: z.number().int().min(0),
+  scarecrows: z.number().int().min(0),
+  createdAt: z.number(),
+});
+
 export const Backup = z.object({
   app: z.literal(BACKUP_APP),
   schemaVersion: z.number().int().min(1).max(SCHEMA_VERSION),
@@ -106,12 +122,13 @@ export const Backup = z.object({
     collections: z.array(CollectionRow).default([]),
     nameFixes: z.array(NameFixRow).default([]),
     plantings: z.array(PlantingRow).default([]),
+    layoutAreas: z.array(LayoutAreaRow).default([]),
   }),
 });
 export type Backup = z.infer<typeof Backup>;
 
 export async function exportBackup(db: CompanionDB = defaultDb): Promise<Backup> {
-  return db.transaction("r", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes, db.plantings], async () => ({
+  return db.transaction("r", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes, db.plantings, db.layoutAreas], async () => ({
     app: BACKUP_APP,
     schemaVersion: SCHEMA_VERSION,
     exportedAt: new Date().toISOString(),
@@ -125,6 +142,7 @@ export async function exportBackup(db: CompanionDB = defaultDb): Promise<Backup>
       collections: await db.collections.toArray(),
       nameFixes: await db.nameFixes.toArray(),
       plantings: await db.plantings.toArray(),
+      layoutAreas: await db.layoutAreas.toArray(),
     },
   }));
 }
@@ -158,7 +176,8 @@ export function parseBackup(text: string): ParseResult {
     d.friendships.some((f) => !farmIds.has(f.farmId) || !playerIds.has(f.playerId)) ||
     d.notes.some((n) => !farmIds.has(n.farmId) || (n.playerId !== null && !playerIds.has(n.playerId))) ||
     d.collections.some((c) => !farmIds.has(c.farmId) || (c.playerId !== 0 && !playerIds.has(c.playerId))) ||
-    d.plantings.some((p) => !farmIds.has(p.farmId))
+    d.plantings.some((p) => !farmIds.has(p.farmId)) ||
+    d.layoutAreas.some((a) => !farmIds.has(a.farmId))
   )
     return { ok: false, error: "Backup incompleto: há progresso de fazenda ou jogador que não está no arquivo." };
   return { ok: true, backup: r.data };
@@ -167,10 +186,11 @@ export function parseBackup(text: string): ParseResult {
 /** Troca todo o progresso deste aparelho pelo do backup (tudo ou nada). */
 export async function restoreBackup(backup: Backup, db: CompanionDB = defaultDb): Promise<void> {
   const d = backup.data;
-  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes, db.plantings], async () => {
+  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes, db.plantings, db.layoutAreas], async () => {
     await Promise.all([
       db.nameFixes.clear(),
       db.plantings.clear(),
+      db.layoutAreas.clear(),
       db.collections.clear(),
       db.farms.clear(),
       db.players.clear(),
@@ -187,6 +207,7 @@ export async function restoreBackup(backup: Backup, db: CompanionDB = defaultDb)
     await db.collections.bulkAdd(d.collections);
     await db.nameFixes.bulkAdd(d.nameFixes);
     await db.plantings.bulkAdd(d.plantings as never[]);
+    await db.layoutAreas.bulkAdd(d.layoutAreas as never[]);
     const s = d.settings[0];
     const farmId = s?.activeFarmId && d.farms.some((f) => f.id === s.activeFarmId) ? s.activeFarmId : d.farms[0].id;
     const players = d.players.filter((p) => p.farmId === farmId);

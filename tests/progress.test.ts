@@ -309,7 +309,7 @@ describe("plantios", () => {
     expect(await db.plantings.count()).toBe(0);
   });
 
-  it("abrir a versão 5 sobre um banco da versão 4 mantém o progresso", async () => {
+  it("abrir a versão atual sobre um banco da versão 4 mantém o progresso", async () => {
     const name = `v4-${n++}`;
     const v4 = new Dexie(name);
     v4.version(4).stores({
@@ -326,8 +326,26 @@ describe("plantios", () => {
     v4.close();
     const v5 = new CompanionDB(name);
     await v5.open();
-    expect(v5.verno).toBe(5);
+    expect(v5.verno).toBe(SCHEMA_VERSION);
+    expect(await v5.layoutAreas.count()).toBe(0);
     expect((await v5.notes.toArray())[0].text).toBe("guardar");
     expect(await v5.plantings.count()).toBe(0);
+  });
+});
+
+describe("áreas do guia", () => {
+  it("são da fazenda, vão no backup e saem com a fazenda; nome vazio vira o tamanho", async () => {
+    const { saveLayoutArea } = await import("../src/db/actions.ts");
+    const id = await saveLayoutArea(
+      farmId,
+      { name: "  ", width: 15, height: 9, border: false, sprinklerId: "iridium", nozzle: false, scarecrowId: null, sprinklers: 6, plants: 129, scarecrows: 0 },
+      db,
+    );
+    expect((await db.layoutAreas.get(id))!.name).toBe("15×9");
+    const backup = await exportBackup(db);
+    expect(backup.data.layoutAreas).toHaveLength(1);
+    expect(parseBackup(JSON.stringify(backup)).ok).toBe(true);
+    await deleteFarm(farmId, db);
+    expect(await db.layoutAreas.count()).toBe(0);
   });
 });

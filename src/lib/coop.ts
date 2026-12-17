@@ -18,6 +18,8 @@ export const SCOPES = {
   notes: "farm",
   /** Plantios registrados (colheitas). */
   plantings: "farm",
+  /** Áreas salvas no Guia de layout. */
+  layoutAreas: "farm",
   museum: "farm",
   friendships: "player",
   fish: "player",
