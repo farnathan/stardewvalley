@@ -1,6 +1,6 @@
 # Relatório dos dados do jogo (1.6)
 
-Gerado por `npm run data` em 2026-12-16T21:27:29.454Z.
+Gerado por `npm run data` em 2026-12-17T14:24:08.259Z.
 
 ## Contagens
 
@@ -12,8 +12,8 @@ Gerado por `npm run data` em 2026-12-16T21:27:29.454Z.
 | Festivais | 12 |
 | Salas do Centro Comunitário | 7 |
 | Pacotes | 31 |
-| Itens referenciados | 576 |
-| Itens com nome em português | 573 |
+| Itens referenciados | 577 |
+| Itens com nome em português | 574 |
 | Cultivos | 44 |
 | Peixes | 71 |
 | Receitas de cozinha | 81 |

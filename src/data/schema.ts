@@ -236,6 +236,48 @@ export const CraftingRecipe = z.object({
   unlocks: z.array(RecipeUnlock),
 });
 
+/** Alcance de um aspersor: em cruz (cima, baixo e lados) ou quadrado de lado 2r+1. */
+export const Shape = z.object({ kind: z.enum(["plus", "square"]), radius: z.number().int().positive() });
+
+export const Layouts = z.object({
+  sprinklers: z
+    .array(
+      z.object({
+        id: z.enum(["sprinkler", "quality", "iridium"]),
+        itemId: ItemId.nullable(),
+        nameEn: z.string(),
+        namePt: z.string().nullable(),
+        image: WikiImage,
+        shape: Shape,
+        /** Alcance com o bico de pressão. */
+        nozzleShape: Shape,
+        farmingLevel: z.number().int().nullable(),
+        ingredients: z.array(z.object({ itemId: ItemId, quantity: z.number().int().positive() })).min(1),
+      }),
+    )
+    .length(3),
+  nozzle: z.object({ itemId: ItemId.nullable(), namePt: z.string().nullable(), image: WikiImage }),
+  greenhouse: z.object({
+    width: z.number().int().positive(),
+    height: z.number().int().positive(),
+    reference: z.array(
+      z.object({ sprinklerId: z.enum(["sprinkler", "quality", "iridium"]), nozzle: z.boolean(), sprinklers: z.number().int(), plants: z.number().int() }),
+    ),
+  }),
+  scarecrows: z
+    .array(
+      z.object({
+        id: z.string(),
+        itemId: ItemId.nullable(),
+        nameEn: z.string(),
+        namePt: z.string().nullable(),
+        image: WikiImage,
+        radius: z.number().int().positive(),
+      }),
+    )
+    .min(1),
+});
+
 /** Título de página da wiki em inglês -> título em português (locais, lojas, fontes). */
 export const PageNames = z.record(z.string(), z.string());
 
@@ -260,6 +302,7 @@ export const GameData = {
   craftingRecipes: z.array(CraftingRecipe),
   pageNames: PageNames,
   collections: Collections,
+  layouts: Layouts,
   perfection: z.array(PerfectionCategory).length(11).refine((l) => l.reduce((a, c) => a + c.weight, 0) === 100, "pesos não somam 100%"),
   meta: Meta,
 };
@@ -283,6 +326,8 @@ export type FishLocation = z.infer<typeof FishLocation>;
 export type Recipe = z.infer<typeof Recipe>;
 export type RecipeUnlock = z.infer<typeof RecipeUnlock>;
 export type CraftingRecipe = z.infer<typeof CraftingRecipe>;
+export type Shape = z.infer<typeof Shape>;
+export type Layouts = z.infer<typeof Layouts>;
 export type ItemCategory = Item["category"];
 export type CollectionEntry = z.infer<typeof CollectionEntry>;
 export type Collections = z.infer<typeof Collections>;

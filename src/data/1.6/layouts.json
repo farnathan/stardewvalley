@@ -1,0 +1,149 @@
+{
+  "sprinklers": [
+    {
+      "id": "sprinkler",
+      "itemId": "(O)599",
+      "nameEn": "Sprinkler",
+      "namePt": "Aspersor",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/08/Sprinkler.png",
+      "shape": {
+        "kind": "plus",
+        "radius": 1
+      },
+      "nozzleShape": {
+        "kind": "square",
+        "radius": 1
+      },
+      "farmingLevel": 2,
+      "ingredients": [
+        {
+          "itemId": "(O)334",
+          "quantity": 1
+        },
+        {
+          "itemId": "(O)335",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "itemId": "(O)621",
+      "nameEn": "Quality Sprinkler",
+      "namePt": "Aspersor de qualidade",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/af/Quality_Sprinkler.png",
+      "shape": {
+        "kind": "square",
+        "radius": 1
+      },
+      "nozzleShape": {
+        "kind": "square",
+        "radius": 2
+      },
+      "farmingLevel": 6,
+      "ingredients": [
+        {
+          "itemId": "(O)335",
+          "quantity": 1
+        },
+        {
+          "itemId": "(O)336",
+          "quantity": 1
+        },
+        {
+          "itemId": "(O)338",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "iridium",
+      "itemId": "(O)645",
+      "nameEn": "Iridium Sprinkler",
+      "namePt": "Aspersor de irídio",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/90/Iridium_Sprinkler.png",
+      "shape": {
+        "kind": "square",
+        "radius": 2
+      },
+      "nozzleShape": {
+        "kind": "square",
+        "radius": 3
+      },
+      "farmingLevel": 9,
+      "ingredients": [
+        {
+          "itemId": "(O)336",
+          "quantity": 1
+        },
+        {
+          "itemId": "(O)337",
+          "quantity": 1
+        },
+        {
+          "itemId": "(O)787",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "nozzle": {
+    "itemId": "(O)915",
+    "namePt": "Bocal de Pressão",
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/37/Pressure_Nozzle.png"
+  },
+  "greenhouse": {
+    "width": 12,
+    "height": 10,
+    "reference": [
+      {
+        "sprinklerId": "sprinkler",
+        "nozzle": false,
+        "sprinklers": 33,
+        "plants": 96
+      },
+      {
+        "sprinklerId": "quality",
+        "nozzle": false,
+        "sprinklers": 16,
+        "plants": 108
+      },
+      {
+        "sprinklerId": "iridium",
+        "nozzle": false,
+        "sprinklers": 6,
+        "plants": 116
+      },
+      {
+        "sprinklerId": "iridium",
+        "nozzle": true,
+        "sprinklers": 4,
+        "plants": 118
+      },
+      {
+        "sprinklerId": "iridium",
+        "nozzle": true,
+        "sprinklers": 5,
+        "plants": 119
+      }
+    ]
+  },
+  "scarecrows": [
+    {
+      "id": "scarecrow",
+      "itemId": null,
+      "nameEn": "Scarecrow",
+      "namePt": "Espantalho",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/75/Scarecrow.png",
+      "radius": 8
+    },
+    {
+      "id": "deluxe-scarecrow",
+      "itemId": null,
+      "nameEn": "Deluxe Scarecrow",
+      "namePt": "Espantalho de Luxo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Deluxe_Scarecrow.png",
+      "radius": 16
+    }
+  ]
+}

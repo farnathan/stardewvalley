@@ -39,6 +39,7 @@ import { imageUrls, ptTitles, wikitext } from "./lib/wiki.ts";
 import { buildCrops, buildFertilizers } from "./sources/crops.ts";
 import { buildFish } from "./sources/fish.ts";
 import { buildCollections, craftingRows } from "./sources/collections.ts";
+import { buildLayouts } from "./sources/layouts.ts";
 import { buildRecipes, ingredientsOf, unlocksOf } from "./sources/recipes.ts";
 import { allTables, plain, section, sections, season, SEASONS, slug, tables, to24h, type Season } from "./lib/wikitext.ts";
 
@@ -717,6 +718,23 @@ async function main() {
     recipesRaw.push({ id: r.id, itemId: id, type: "cooking", ingredients: ingredients.filter((i) => i.itemId || i.labelPt), unlocks });
   }
 
+  // ---- guia de layout: aspersores, estufa e espantalhos
+  const rawLayouts = await buildLayouts();
+  const SPRINKLER_ID: Record<string, "sprinkler" | "quality" | "iridium"> = {
+    Sprinkler: "sprinkler",
+    "Quality Sprinkler": "quality",
+    "Iridium Sprinkler": "iridium",
+  };
+  const layoutIds = {
+    sprinklers: rawLayouts.sprinklers.map((s) => ({
+      ...s,
+      itemId: itemId(s.nameEn, "guia de layout"),
+      ingredients: s.ingredients.map((i) => ({ itemId: itemId(i.nameEn, `ingrediente de ${s.nameEn}`), quantity: i.quantity })),
+    })),
+    nozzleItemId: itemId("Pressure Nozzle", "guia de layout"),
+    scarecrows: rawLayouts.scarecrows.map((s) => ({ ...s, itemId: lookupId(s.nameEn) ?? null })),
+  };
+
   // ---- coleções e Perfeição (Fase 4)
   const rawCollections = await buildCollections();
   const collectionLists = {
@@ -743,6 +761,7 @@ async function main() {
   // nomes em português
   const pt = await ptTitles([
     ...Object.values(collectionLists).flat(),
+    ...rawLayouts.scarecrows.map((s) => s.nameEn),
     ...villagersRaw.map((v) => v.nameEn),
     ...festivalsRaw.map((f) => f.nameEn),
     ...festivalsRaw.flatMap((f) => [f.location, `The ${f.location}`]),
@@ -890,6 +909,7 @@ async function main() {
     ...villagers.map((v) => `${v.nameEn} Icon.png`),
     ...bundleImageFile.values(),
     ...Object.values({ ...collections, ...collections.museum }).flatMap((l) => (Array.isArray(l) ? l.map((e) => fileOf(e.nameEn)) : [])),
+    ...rawLayouts.scarecrows.map((s) => fileOf(s.nameEn)),
   ], blockedImages);
   if (blockedImages.length) warn(`Imagens que a wiki recusou consultar (filtro do Cloudflare): ${blockedImages.join(", ")}`);
   const firstUrl = (files: string[]) => files.map((f) => urls.get(f)).find(Boolean) ?? null;
@@ -903,7 +923,45 @@ async function main() {
   if (withoutImage.length) warn(`${withoutImage.length} itens sem imagem na wiki: ${withoutImage.slice(0, 15).join(", ")}${withoutImage.length > 15 ? "…" : ""}`);
   for (const v of villagers) if (!v.image) warn(`${v.nameEn}: sem ícone na wiki`);
 
-  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, meta };
+  const itemById = new Map(items.map((i) => [i.id, i]));
+  const layouts = {
+    sprinklers: layoutIds.sprinklers.map((s) => {
+      const it = s.itemId ? itemById.get(s.itemId) : undefined;
+      return {
+        id: SPRINKLER_ID[s.nameEn],
+        itemId: s.itemId,
+        nameEn: s.nameEn,
+        namePt: it?.namePt ?? null,
+        image: it?.image ?? null,
+        shape: s.shape,
+        nozzleShape: s.nozzleShape,
+        farmingLevel: s.farmingLevel,
+        ingredients: s.ingredients.filter((i): i is { itemId: string; quantity: number } => !!i.itemId),
+      };
+    }),
+    nozzle: {
+      itemId: layoutIds.nozzleItemId,
+      namePt: layoutIds.nozzleItemId ? (itemById.get(layoutIds.nozzleItemId)?.namePt ?? null) : null,
+      image: layoutIds.nozzleItemId ? (itemById.get(layoutIds.nozzleItemId)?.image ?? null) : null,
+    },
+    greenhouse: {
+      width: rawLayouts.greenhouse.width,
+      height: rawLayouts.greenhouse.height,
+      reference: rawLayouts.greenhouse.reference
+        .filter((r) => SPRINKLER_ID[r.sprinklerEn])
+        .map((r) => ({ sprinklerId: SPRINKLER_ID[r.sprinklerEn], nozzle: r.nozzle, sprinklers: r.sprinklers, plants: r.plants })),
+    },
+    scarecrows: layoutIds.scarecrows.map((s) => ({
+      id: slug(s.nameEn),
+      itemId: s.itemId,
+      nameEn: s.nameEn,
+      namePt: (s.itemId ? itemById.get(s.itemId)?.namePt : null) ?? pt.get(s.nameEn) ?? null,
+      image: (s.itemId ? itemById.get(s.itemId)?.image : null) ?? urls.get(fileOf(s.nameEn)) ?? null,
+      radius: s.radius,
+    })),
+  };
+
+  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, layouts, meta };
 
   // validação: nada é gravado se algo não bater com o schema
   const errors: string[] = [];
@@ -948,6 +1006,7 @@ async function main() {
     fish: "fish.json",
     recipes: "recipes.json",
     craftingRecipes: "crafting-recipes.json",
+    layouts: "layouts.json",
     pageNames: "page-names.json",
     collections: "collections.json",
     perfection: "perfection.json",

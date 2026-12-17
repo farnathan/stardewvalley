@@ -165,6 +165,11 @@ export function isCropVisible(ctx: SpoilerContext, crop: Pick<Crop, "seedSources
  * Peixe aparece se algum local dele está liberado. Os lendários II (missão do Sr. Qi)
  * só aparecem com a ilha liberada.
  */
+/** Bico de pressão: vendido na Sala das Nozes do Sr. Qi, na Ilha Gengibre. */
+export function isNozzleVisible(ctx: SpoilerContext): boolean {
+  return allowed(ctx, { area: "island" });
+}
+
 export function isFishVisible(ctx: SpoilerContext, fish: Pick<Fish, "kind" | "locations">): boolean {
   if (!ctx.enabled) return true;
   if (fish.kind === "legendary2" && !ctx.unlockedAreas.includes("island")) return false;
