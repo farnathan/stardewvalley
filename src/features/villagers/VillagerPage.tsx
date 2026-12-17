@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { Card } from "../../components/Card.tsx";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { HiddenNote } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
 import { itemsById, universalGifts, villagers } from "../../data/index.ts";
@@ -50,7 +51,8 @@ function VillagerBody({ v }: { v: Villager }) {
         ← Aldeões
       </Link>
       <header>
-        <h1 className="text-3xl font-extrabold text-bark">
+        <h1 className="flex items-center gap-3 text-3xl font-extrabold text-bark">
+          <GameIcon src={v.image} size={48} />
           {isBirthday(v, farm.date) && <span aria-hidden>🎂 </span>}
           {v.namePt}
         </h1>

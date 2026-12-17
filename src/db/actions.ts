@@ -12,7 +12,8 @@ import {
 import type { Bundle, Villager } from "../data/schema.ts";
 import { bundleStatus, fillBundle, toggleDelivered } from "../lib/bundles.ts";
 import { MAX_PLAYERS, PLAYER_COLORS, progressOwner, type Tracked } from "../lib/coop.ts";
-import { clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
+import { toggledDone, type Repeat } from "../lib/notes.ts";
+import { canLiveWith, clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
 import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type Player, type Settings } from "./db.ts";
 
@@ -111,7 +112,8 @@ export async function shiftDay(farmId: number, delta: number, db: CompanionDB = 
     const farm = await db.farms.get(farmId);
     if (!farm) return null;
     const date = addDays(farm.date, delta);
-    await db.farms.update(farmId, { date, forecasts: pruneForecasts(farm.forecasts, date) });
+    // a hora marcada vale só para o dia em que foi marcada
+    await db.farms.update(farmId, { date, forecasts: pruneForecasts(farm.forecasts, date), time: null });
     return date;
   });
 }
@@ -125,6 +127,12 @@ export async function setDate(farmId: number, change: Partial<GameDate>, db: Com
     if (!isValidDate(date)) throw new Error("Data inválida");
     await db.farms.update(farmId, { date });
   });
+}
+
+/** Hora do jogo agora (HHMM), ou null para "não sei / qualquer hora". */
+export async function setGameTime(farmId: number, time: number | null, db: CompanionDB = defaultDb): Promise<void> {
+  if (time !== null && (!Number.isInteger(time) || time < 600 || time > 2600)) throw new Error("Hora inválida");
+  await db.farms.update(farmId, { time });
 }
 
 /** Toque no clima de amanhã; tocar de novo no mesmo clima apaga. */
@@ -210,6 +218,14 @@ export async function removePlayer(playerId: number, db: CompanionDB = defaultDb
 
 export async function setSpoilerFree(on: boolean, db: CompanionDB = defaultDb): Promise<void> {
   await db.settings.update("app", { spoilerFree: on });
+}
+
+export async function setTheme(theme: "auto" | "light" | "dark", db: CompanionDB = defaultDb): Promise<void> {
+  await db.settings.update("app", { theme });
+}
+
+export async function setShowImages(on: boolean, db: CompanionDB = defaultDb): Promise<void> {
+  await db.settings.update("app", { showImages: on });
 }
 
 // ---------------------------------------------------------------- pacotes (da fazenda)
@@ -321,18 +337,26 @@ export async function addNote(
   text: string,
   playerId: number | null,
   db: CompanionDB = defaultDb,
+  repeat: Repeat | null = null,
 ): Promise<number | null> {
   const t = text.trim();
   if (!t) return null;
-  return db.notes.add({ farmId, day, text: t.slice(0, 200), playerId, done: false, createdAt: Date.now() } as Parameters<
-    typeof db.notes.add
-  >[0]);
+  return db.notes.add({
+    farmId,
+    day,
+    text: t.slice(0, 200),
+    playerId,
+    done: false,
+    createdAt: Date.now(),
+    ...(repeat ? { repeat, doneOn: [] } : {}),
+  } as Parameters<typeof db.notes.add>[0]);
 }
 
-export async function toggleNote(noteId: number, db: CompanionDB = defaultDb): Promise<void> {
+/** Marca/desmarca a nota; nas repetidas, só a ocorrência do dia `day`. */
+export async function toggleNote(noteId: number, db: CompanionDB = defaultDb, day?: number): Promise<void> {
   await db.transaction("rw", db.notes, async () => {
     const n = await db.notes.get(noteId);
-    if (n) await db.notes.update(noteId, { done: !n.done });
+    if (n) await db.notes.update(noteId, toggledDone(n, day ?? n.day));
   });
 }
 
@@ -401,6 +425,15 @@ export async function setStat(
   else await db.collections.put({ farmId, playerId: owner, kind, itemId: key, quantity: v });
 }
 
+// ---------------------------------------------------------------- nomes corrigidos
+
+/** Grava (ou apaga, com texto vazio) a correção de nome de um item. */
+export async function setNameFix(key: string, namePt: string, db: CompanionDB = defaultDb): Promise<void> {
+  const name = namePt.trim().slice(0, 60);
+  if (name) await db.nameFixes.put({ key, namePt: name });
+  else await db.nameFixes.delete(key);
+}
+
 // ---------------------------------------------------------------- casamento (por jogador)
 
 /**
@@ -415,7 +448,7 @@ export async function setSpouse(
   db: CompanionDB = defaultDb,
 ): Promise<{ ok: true } | { ok: false; reason: "taken" | "notMarriageable"; byPlayerId?: number }> {
   const playerId = progressOwner("friendships", activePlayerId)!;
-  if (villager && !villager.marriageable) return { ok: false, reason: "notMarriageable" };
+  if (villager && !canLiveWith(villager)) return { ok: false, reason: "notMarriageable" };
   return db.transaction("rw", db.players, db.friendships, async () => {
     if (villager) {
       const taken = (await db.players.where("farmId").equals(farmId).toArray()).find((p) => p.id !== playerId && p.spouseId === villager.id);

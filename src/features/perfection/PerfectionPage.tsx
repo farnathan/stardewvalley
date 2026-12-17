@@ -1,3 +1,4 @@
+import { SwitchRow } from "../../components/Controls.tsx";
 import { Link } from "react-router-dom";
 import { Card } from "../../components/Card.tsx";
 import { Stepper } from "../../components/Stepper.tsx";
@@ -75,7 +76,7 @@ function CategoryCard({ r }: { r: CategoryResult }) {
       <div className="mt-3">
         {c.id === "obelisks" && <Stepper label="obeliscos" value={farmStat("obelisks")} max={c.total} onChange={(v) => setFarm("obelisks", v)} />}
         {c.id === "goldClock" && (
-          <Toggle on={farmStat("goldClock") > 0} onClick={() => setFarm("goldClock", farmStat("goldClock") ? 0 : 1)} label="Relógio Dourado construído" />
+          <SwitchRow on={farmStat("goldClock") > 0} onClick={() => setFarm("goldClock", farmStat("goldClock") ? 0 : 1)} label="Relógio Dourado construído" />
         )}
         {c.id === "walnuts" && (
           <div className="flex flex-wrap items-center gap-2">
@@ -86,7 +87,7 @@ function CategoryCard({ r }: { r: CategoryResult }) {
           </div>
         )}
         {c.id === "monsterSlayer" && (
-          <Toggle
+          <SwitchRow
             on={playerStat("monsterSlayer") > 0}
             onClick={() => setPlayer("monsterSlayer", playerStat("monsterSlayer") ? 0 : 1)}
             label={`${activePlayer?.name ?? "Jogador"} completou as metas da Guilda`}
@@ -120,13 +121,3 @@ function CategoryCard({ r }: { r: CategoryResult }) {
   );
 }
 
-function Toggle({ on, onClick, label }: { on: boolean; onClick: () => void; label: string }) {
-  return (
-    <button type="button" role="switch" aria-checked={on} onClick={onClick} className="flex min-h-12 w-full items-center justify-between gap-3 text-left">
-      <span className="font-semibold text-bark">{label}</span>
-      <span className={`relative h-7 w-12 shrink-0 rounded-full transition ${on ? "bg-leaf" : "bg-soil/25"}`} aria-hidden>
-        <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-all ${on ? "left-6" : "left-1"}`} />
-      </span>
-    </button>
-  );
-}

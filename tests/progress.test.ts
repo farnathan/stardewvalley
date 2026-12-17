@@ -108,6 +108,11 @@ describe("casamento", () => {
     await setSpouse(farmId, me, abigail, db);
     expect(await setSpouse(farmId, other, abigail, db)).toEqual({ ok: false, reason: "taken", byPlayerId: me });
     expect(await setSpouse(farmId, other, lewis, db)).toEqual({ ok: false, reason: "notMarriageable" });
+    // Krobus não é casável, mas pode ser colega de quarto (wiki, Krobus)
+    const krobus = villagers.find((v) => v.id === "krobus")!;
+    expect(await setSpouse(farmId, other, krobus, db)).toEqual({ ok: true });
+    await setHearts(farmId, other, krobus, 14, db);
+    expect((await db.friendships.get([farmId, other, "krobus"]))!.hearts).toBe(14);
     await setHearts(farmId, me, abigail, 13, db);
     await setSpouse(farmId, me, null, db);
     expect((await db.players.get(me))!.spouseId).toBeNull();
@@ -255,5 +260,34 @@ describe("migração do esquema", () => {
     expect((await v2.settings.get("app"))!.spoilerFree).toBe(false);
     expect(await v2.notes.count()).toBe(0);
     expect(await v2.collections.count()).toBe(0);
+  });
+});
+
+describe("hora do jogo", () => {
+  it("marca a hora e zera ao mudar de dia; recusa hora inválida", async () => {
+    const { setGameTime, shiftDay } = await import("../src/db/actions.ts");
+    await setGameTime(farmId, 1400, db);
+    expect((await db.farms.get(farmId))!.time).toBe(1400);
+    await shiftDay(farmId, 1, db);
+    expect((await db.farms.get(farmId))!.time).toBeNull();
+    await expect(setGameTime(farmId, 500, db)).rejects.toThrow();
+  });
+});
+
+describe("nomes corrigidos", () => {
+  it("grava, apaga com vazio, vai no backup e muda o nome mostrado", async () => {
+    const { setNameFix } = await import("../src/db/actions.ts");
+    const { displayName, setNameFixes, overridesSnippet } = await import("../src/lib/names.ts");
+    await setNameFix("(O)344", "  Geleia  ", db);
+    expect((await db.nameFixes.get("(O)344"))!.namePt).toBe("Geleia");
+    expect(parseBackup(JSON.stringify(await exportBackup(db))).ok).toBe(true);
+    expect((await exportBackup(db)).data.nameFixes).toEqual([{ key: "(O)344", namePt: "Geleia" }]);
+    setNameFixes(new Map([["(O)344", "Geleia"]]));
+    expect(displayName({ id: "(O)344", namePt: null, nameEn: "Jelly" })).toBe("Geleia");
+    expect(displayName({ id: "(O)1", namePt: null, nameEn: "X" })).toBe("X");
+    expect(JSON.parse(overridesSnippet(new Map([["(O)344", "Geleia"]])))).toEqual({ itemNamesPt: { "(O)344": "Geleia" } });
+    setNameFixes(new Map());
+    await setNameFix("(O)344", "", db);
+    expect(await db.nameFixes.get("(O)344")).toBeUndefined();
   });
 });

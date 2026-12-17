@@ -1,11 +1,12 @@
 /** Salva o backup como arquivo: folha de compartilhar no celular, download no computador. */
 import { recordBackup } from "../lib/backupReminder.ts";
-import { backupFileName, exportBackup } from "./backup.ts";
 import type { CompanionDB } from "./db.ts";
 
 export type SaveResult = "shared" | "downloaded" | "cancelled";
 
 export async function saveBackupFile(farmName: string, db?: CompanionDB): Promise<{ result: SaveResult; fileName: string }> {
+  // carregado só na hora (traz o zod, que não precisa pesar na abertura do site)
+  const { backupFileName, exportBackup } = await import("./backup.ts");
   const backup = await exportBackup(db);
   const fileName = backupFileName(farmName);
   const file = new File([JSON.stringify(backup, null, 2)], fileName, { type: "application/json" });

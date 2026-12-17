@@ -1,5 +1,7 @@
+import { CheckBox } from "../../components/Controls.tsx";
 import { useState } from "react";
 import { formatTime } from "../../components/format.ts";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
 import { festivals, fish, itemsById } from "../../data/index.ts";
@@ -22,7 +24,8 @@ export function FishPage() {
   const recorded = weatherOn(farm.forecasts, farm.date);
   const [now, setNow] = useState(true);
   const [weather, setWeather] = useState<Weather | null>(recorded);
-  const [time, setTime] = useState<number | null>(null);
+  // começa na hora marcada no Hoje, se houver
+  const [time, setTime] = useState<number | null>(farm.time ?? null);
   const [location, setLocation] = useState<string | null>(null);
   const [missingOnly, setMissingOnly] = useState(false);
 
@@ -128,14 +131,8 @@ function FishRow({ fish: f, caught, showSeasons }: { fish: Fish; caught: boolean
         onClick={() => void toggleCollected(farm.id, activePlayer?.id ?? null, "fish", f.itemId)}
         className="flex min-h-14 w-full items-start gap-3 px-4 py-2.5 text-left active:bg-cream"
       >
-        <span
-          aria-hidden
-          className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border-2 font-bold ${
-            caught ? "border-leaf bg-leaf text-cream" : "border-soil/30 bg-cream"
-          }`}
-        >
-          {caught && "✓"}
-        </span>
+        <CheckBox on={caught} className="mt-0.5" />
+        <GameIcon src={item.image} size={32} />
         <span className="min-w-0 flex-1">
           <span className="flex flex-wrap items-baseline gap-x-2">
             <span className="font-bold text-bark" title={item.nameEn}>

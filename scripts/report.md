@@ -1,6 +1,6 @@
 # Relatório dos dados do jogo (1.6)
 
-Gerado por `npm run data` em 2026-12-16T19:54:34.950Z.
+Gerado por `npm run data` em 2026-12-16T21:27:29.454Z.
 
 ## Contagens
 
@@ -27,7 +27,7 @@ _nenhum_
 Adicione em `overrides.json` → `itemIds` (nome em inglês → ID qualificado).
 
 - Jellies and Pickles — usado em: presentes de Harvey, presentes de Sam, presentes de Shane, presentes de Maru, presentes de Leo
-- Mystic Syrup — usado em: presentes de Haley, universais (neutral), coleção shipped
+- Mystic Syrup — usado em: presentes de Haley, universais (neutral), coleção shipped, ingrediente de Blue Grass Starter, ingrediente de Treasure Totem
 - Jewels Of The Sea — usado em: presentes de Willy
 - The Art O' Crabbing — usado em: presentes de Willy
 - Stardrop Tea — usado em: universais (love)
@@ -44,9 +44,9 @@ Adicione em `overrides.json` → `itemIds` (nome em inglês → ID qualificado).
 - Smoked Fish — usado em: coleção shipped
 - Dried Fruit — usado em: coleção shipped
 - Dried Mushrooms — usado em: coleção shipped
-- Sea Jelly — usado em: coleção fish
-- River Jelly — usado em: coleção fish
-- Cave Jelly — usado em: coleção fish
+- Sea Jelly — usado em: coleção fish, ingrediente de Fish Smoker
+- River Jelly — usado em: coleção fish, ingrediente de Fish Smoker
+- Cave Jelly — usado em: coleção fish, ingrediente de Fish Smoker
 - Mayonnaise Machine — usado em: coleção crafting
 - Loom — usado em: coleção crafting
 - Oil Maker — usado em: coleção crafting
@@ -75,7 +75,7 @@ Adicione em `overrides.json` → `itemIds` (nome em inglês → ID qualificado).
 - Slime Egg-Press — usado em: coleção crafting
 - Tapper — usado em: coleção crafting
 - Heavy Tapper — usado em: coleção crafting
-- Worm Bin — usado em: coleção crafting
+- Worm Bin — usado em: coleção crafting, ingrediente de Deluxe Worm Bin
 - Deluxe Worm Bin — usado em: coleção crafting
 - Bone Mill — usado em: coleção crafting
 - Geode Crusher — usado em: coleção crafting
@@ -128,6 +128,7 @@ Geralmente a página em inglês redireciona para outro item. Corrija em `itemNam
 
 - Receita Banana Pudding: forma de aprender não reconhecida ("for Bone Fragment")
 - Peixe woodskip: local "Forest Farm" sem nome em português
+- 1 itens sem imagem na wiki: (O)FrogEgg Frog Egg
 
 ## Presentes completados com os dados do jogo
 

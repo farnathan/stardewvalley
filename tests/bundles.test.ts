@@ -68,3 +68,18 @@ describe("salas", () => {
     expect(isRoomVisible({ ...ctx, enabled: false }, "abandoned-jojamart", false)).toBe(true);
   });
 });
+
+describe("itens que ainda faltam nos pacotes", () => {
+  it("lista itens de pacotes abertos que ainda não foram entregues", async () => {
+    const { pendingBundleItems } = await import("../src/lib/bundles.ts");
+    const b = bundle("spring-foraging");
+    const none = pendingBundleItems(data, new Map());
+    expect(none.has(b.items[0].itemId)).toBe(true);
+    const some = pendingBundleItems(data, new Map([[b.id, p(b.id, [0])]]));
+    // o item 0 foi entregue; se ele não estiver em outro pacote aberto, sai da lista
+    const elsewhere = data.bundles.some((x) => x.id !== b.id && x.items.some((i) => i.itemId === b.items[0].itemId));
+    expect(some.has(b.items[0].itemId)).toBe(elsewhere);
+    const done = pendingBundleItems(data, new Map([[b.id, p(b.id, [0, 1, 2, 3])]]));
+    expect(done.has(b.items[1].itemId)).toBe(data.bundles.some((x) => x.id !== b.id && x.items.some((i) => i.itemId === b.items[1].itemId)));
+  });
+});

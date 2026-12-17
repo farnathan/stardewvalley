@@ -20,8 +20,10 @@ useLiveQuery, zod, vite-plugin-pwa, Vitest. Sem backend e sem biblioteca de esta
   a partir da Stardew Valley Wiki, com cache e correções em overrides.json.
   Nunca digitar dados do jogo à mão nos componentes.
 - Nomes em português iguais aos do jogo; itens sem nome vão para o relatório.
-- Crédito à Stardew Valley Wiki (CC BY-NC-SA 3.0) no rodapé. Sem retratos
-  nem ícones do jogo se o site for público.
+- Crédito à Stardew Valley Wiki (CC BY-NC-SA 3.0) no rodapé. Ícones do jogo
+  (arte © ConcernedApe) só carregados direto da wiki pelo navegador, nunca
+  copiados para o repositório; com opção para desligar em Configurações.
+  Sem retratos.
 - Dados do jogo (só leitura) e progresso do usuário (Dexie) nunca se misturam.
 - Lógica de datas do jogo só em src/lib/calendar.ts (28 dias por estação,
   4 estações; o dia 1 de cada estação é segunda-feira).

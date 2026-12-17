@@ -1,6 +1,7 @@
 /** Progresso de todos os jogadores da fazenda para a Perfeição (lido do Dexie). */
 import { useLiveQuery } from "dexie-react-hooks";
-import { collections as data, perfection, villagers } from "../../data/index.ts";
+import { villagers } from "../../data/index.ts";
+import { collections as data, perfection } from "../../data/extra.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import { db, FARM_OWNER } from "../../db/db.ts";
 import { friendsAtMax, perfectionScore, SKILLS, type FarmProgress, type PlayerProgress } from "../../lib/perfection.ts";

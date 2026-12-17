@@ -68,14 +68,25 @@ async function templateLinks(name: string): Promise<string[]> {
   return [...new Set(names)];
 }
 
-/** Itens criáveis: 2ª coluna das tabelas de cada seção da página Crafting. */
-async function craftingNames(): Promise<string[]> {
+export interface RawCrafting {
+  nameEn: string;
+  /** Célula de ingredientes (wikitext), lida por ingredientsOf. */
+  ingredients: string;
+  /** Célula "Recipe Source" (wikitext), lida por unlocksOf. */
+  source: string;
+}
+
+/** Itens criáveis da página Crafting, com ingredientes e como aprender. */
+export async function craftingRows(): Promise<RawCrafting[]> {
   const page = await wikitext("Crafting");
-  const out: string[] = [];
+  const out: RawCrafting[] = [];
+  const seen = new Set<string>();
   for (const s of sections(page, 2)) {
     if (/Achievements|Crafted goods outside|References|History/.test(s.title)) continue;
     for (const t of allTables(s.body)) {
       if (!/Ingredients/i.test(plain(t.rows[0]?.join(" ") ?? ""))) continue;
+      const ingCol = t.rows[0].findIndex((c) => /Ingredients/i.test(plain(c)));
+      const srcCol = t.rows[0].findIndex((c) => /Recipe Source|Source/i.test(plain(c)));
       for (const r of t.rows.slice(1)) {
         // linhas de item começam com a imagem dele (tabelas auxiliares, como a de durabilidade das cercas, não)
         if (!/^\s*\|?\s*\[\[File:/.test(r[0] ?? "")) continue;
@@ -83,11 +94,20 @@ async function craftingNames(): Promise<string[]> {
         if (!cell || /^\s*\[\[File:/.test(cell)) continue;
         // "Wild Seeds (Sp)<br />([[Spring Seeds]])" -> o item; "Transmute (Fe)" -> o texto
         const name = cell.match(/\[\[(?!File:)([^\]|#]+)/)?.[1]?.trim() ?? plain(cell);
-        if (name) out.push(name);
+        if (!name || seen.has(name)) continue;
+        seen.add(name);
+        // cabeçalhos com colspan (ex.: "Duration" nas cercas) deslocam as colunas: o ingrediente é a
+        // primeira célula depois do nome com {{Name|...}}, e a fonte da receita vem logo depois
+        // contando do fim da linha: os colspans do cabeçalho ficam antes dessas colunas
+        const header = t.rows[0];
+        const fromEnd = (col: number) => (col >= 0 ? r[r.length - (header.length - col)] : undefined);
+        let ingredients = fromEnd(ingCol) ?? "";
+        if (!/\{\{Name\|/.test(ingredients)) ingredients = r.find((c, i) => i > 1 && /\{\{Name\|/.test(c)) ?? "";
+        out.push({ nameEn: name, ingredients, source: fromEnd(srcCol) ?? "" });
       }
     }
   }
-  return [...new Set(out)];
+  return out;
 }
 
 const PERFECTION_MATCH: [RegExp, PerfectionId][] = [
@@ -138,7 +158,7 @@ export async function buildCollections(): Promise<RawCollections> {
     minerals: await templateLinks("Collections Minerals"),
     cooking: await templateLinks("Collections Cooking"),
     // a Perfeição não conta o Anel de Casamento (wiki, Perfection)
-    crafting: (await craftingNames()).filter((n) => n !== "Wedding Ring"),
+    crafting: (await craftingRows()).map((r) => r.nameEn).filter((n) => n !== "Wedding Ring"),
     perfection: await perfectionTable(),
   };
 }

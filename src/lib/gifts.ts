@@ -98,6 +98,18 @@ export function undoTodayGift(log: readonly GiftEntry[], d: GameDate): GiftEntry
 
 // ---------------------------------------------------------------- corações
 
+/**
+ * Aldeões que podem morar com o jogador sem casar (colega de quarto). A wiki (Krobus, Roommate)
+ * diz que as regras são quase as do casamento, e presentes não estão entre as exceções:
+ * presente todo dia e 14 corações.
+ */
+export const ROOMMATE_IDS: readonly string[] = ["krobus"];
+
+/** Pode virar cônjuge ou colega de quarto? */
+export function canLiveWith(v: { id: string; marriageable: boolean }): boolean {
+  return v.marriageable || ROOMMATE_IDS.includes(v.id);
+}
+
 export const MAX_HEARTS = 10;
 export const MAX_HEARTS_SPOUSE = 14;
 

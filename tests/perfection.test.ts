@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { collections, perfection, villagers } from "../src/data/index.ts";
+import { villagers } from "../src/data/index.ts";
+import { collections, perfection } from "../src/data/extra.ts";
 import { categoryResult, friendsAtMax, perfectionScore, type FarmProgress, type PlayerProgress } from "../src/lib/perfection.ts";
 
 const cat = (id: string) => perfection.find((c) => c.id === id)!;

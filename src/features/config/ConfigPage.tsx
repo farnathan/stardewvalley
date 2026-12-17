@@ -1,6 +1,8 @@
+import { SwitchKnob } from "../../components/Controls.tsx";
 import { useState } from "react";
 import { Card } from "../../components/Card.tsx";
 import { BackupCard } from "./BackupCard.tsx";
+import { NameFixesCard } from "./NameFixesCard.tsx";
 import {
   addPlayer,
   createFarm,
@@ -10,6 +12,8 @@ import {
   setActiveFarm,
   setDate,
   setMe,
+  setShowImages,
+  setTheme,
   setSpoilerFree,
   toggleArea,
   updatePlayer,
@@ -124,12 +128,58 @@ export function ConfigPage() {
                     <span className="block font-semibold text-bark">{a.label}</span>
                     <span className="block text-xs text-soil-light">{a.hint}</span>
                   </span>
-                  <Toggle on={on} />
+                  <SwitchKnob on={on} />
                 </button>
               </li>
             );
           })}
         </ul>
+      </Card>
+
+      <Card title="Aparência">
+        <div role="radiogroup" aria-label="Tema" className="grid grid-cols-3 gap-2">
+          {(
+            [
+              ["auto", "Automático"],
+              ["light", "Claro"],
+              ["dark", "Escuro"],
+            ] as const
+          ).map(([id, label]) => {
+            const on = (settings.theme ?? "auto") === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                role="radio"
+                aria-checked={on}
+                onClick={() => void setTheme(id)}
+                className={`min-h-11 rounded-xl text-sm font-semibold ring-1 ${on ? "bg-leaf text-cream ring-leaf" : "bg-cream text-soil ring-soil/20"}`}
+              >
+                {label}
+              </button>
+            );
+          })}
+        </div>
+        <p className="mt-2 text-xs text-soil-light">Automático segue o modo escuro do celular.</p>
+      </Card>
+
+      <Card title="Imagens do jogo">
+        <button
+          type="button"
+          role="switch"
+          aria-checked={settings.showImages !== false}
+          onClick={() => void setShowImages(settings.showImages === false)}
+          className="flex min-h-14 w-full items-center justify-between gap-3 text-left"
+        >
+          <span>
+            <span className="block font-semibold text-bark">{settings.showImages !== false ? "Mostrando" : "Escondidas"}</span>
+            <span className="block text-xs text-soil-light">
+              Ícones de itens, aldeões e pacotes, carregados direto da Stardew Valley Wiki (arte © ConcernedApe). Ficam
+              guardados no aparelho para funcionar sem internet.
+            </span>
+          </span>
+          <SwitchKnob on={settings.showImages !== false} />
+        </button>
       </Card>
 
       <Card title="Modo sem spoilers">
@@ -146,9 +196,11 @@ export function ConfigPage() {
               Esconde o que é de áreas não liberadas e de anos à frente (por exemplo, o Kent só chega no Ano 2).
             </span>
           </span>
-          <Toggle on={settings.spoilerFree} />
+          <SwitchKnob on={settings.spoilerFree} />
         </button>
       </Card>
+
+      <NameFixesCard />
 
       <FarmsCard />
     </div>
@@ -277,10 +329,3 @@ function BlurInput({ value, onCommit, id, ariaLabel }: { value: string; onCommit
   );
 }
 
-function Toggle({ on }: { on: boolean }) {
-  return (
-    <span className={`relative h-7 w-12 shrink-0 rounded-full transition ${on ? "bg-leaf" : "bg-soil/25"}`} aria-hidden>
-      <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-all ${on ? "left-6" : "left-1"}`} />
-    </span>
-  );
-}

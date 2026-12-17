@@ -18,6 +18,8 @@ export interface Farm {
   forecasts: Forecasts;
   unlockedAreas: Area[];
   createdAt: number;
+  /** Hora do jogo marcada no Hoje (HHMM, 600–2600), ou null. Zera ao mudar de dia. Campo opcional. */
+  time?: number | null;
 }
 
 export interface Player {
@@ -38,6 +40,10 @@ export interface Settings {
   spoilerFree: boolean;
   activeFarmId: number | null;
   activePlayerId: number | null;
+  /** Mostrar imagens do jogo (da wiki). Ausente = ligado. Campo opcional: não muda o esquema. */
+  showImages?: boolean;
+  /** Tema: segue o aparelho (padrão), claro ou escuro. Campo opcional. */
+  theme?: "auto" | "light" | "dark";
 }
 
 /** Pacote do Centro Comunitário (da fazenda). */
@@ -72,6 +78,10 @@ export interface Note {
   playerId: number | null;
   done: boolean;
   createdAt: number;
+  /** Repetição (campo opcional): todo dia ou toda semana, a partir de `day`. */
+  repeat?: "daily" | "weekly" | null;
+  /** Dias (toIndex) em que a nota repetida foi feita. */
+  doneOn?: number[];
 }
 
 /**
@@ -93,6 +103,12 @@ export interface CollectionEntry {
 /** Dono "fazenda" nas coleções (ex.: museu). */
 export const FARM_OWNER = 0;
 
+/** Nome corrigido pelo usuário (key = itemId ou "name:<slug>"). */
+export interface NameFix {
+  key: string;
+  namePt: string;
+}
+
 export class CompanionDB extends Dexie {
   farms!: EntityTable<Farm, "id">;
   players!: EntityTable<Player, "id">;
@@ -101,6 +117,7 @@ export class CompanionDB extends Dexie {
   friendships!: Table<Friendship, [number, number, string]>;
   notes!: EntityTable<Note, "id">;
   collections!: Table<CollectionEntry, [number, number, string, string]>;
+  nameFixes!: EntityTable<NameFix, "key">;
 
   constructor(name = "stardew-companion") {
     super(name);
@@ -120,10 +137,12 @@ export class CompanionDB extends Dexie {
     this.version(3).stores({
       collections: "[farmId+playerId+kind+itemId], farmId, playerId, [farmId+playerId]",
     });
+    // correções de nome feitas no site (valem para todas as fazendas deste aparelho). Tabela nova.
+    this.version(4).stores({ nameFixes: "key" });
   }
 }
 
 /** Versão atual do esquema (vai no backup). */
-export const SCHEMA_VERSION = 3;
+export const SCHEMA_VERSION = 4;
 
 export const db = new CompanionDB();

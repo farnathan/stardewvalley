@@ -1,16 +1,29 @@
-/** Presentes e corações do jogador ativo com um aldeão (marcação em um toque). */
+/** Presentes e corações de um jogador com um aldeão (marcação em um toque). */
+import { useLiveQuery } from "dexie-react-hooks";
 import { useState } from "react";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { itemsById } from "../../data/index.ts";
 import type { Item, Villager } from "../../data/schema.ts";
 import { giveGiftTo, setHearts, setSpouse, undoGift } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
+import { db } from "../../db/db.ts";
 import { isBirthday } from "../../lib/calendar.ts";
-import { canGive, GIFT_BLOCK_MESSAGE, giftsThisWeek, GIFTS_PER_WEEK, giftToday, heartsAfterTap, maxHearts } from "../../lib/gifts.ts";
+import { canGive, canLiveWith, ROOMMATE_IDS, GIFT_BLOCK_MESSAGE, giftsThisWeek, GIFTS_PER_WEEK, giftToday, heartsAfterTap, maxHearts } from "../../lib/gifts.ts";
 
-export function useGifting(villager: Villager) {
-  const { farm, activePlayer, friendships } = useAppState();
-  const friendship = friendships.get(villager.id);
+/**
+ * Presentes de um jogador com o aldeão: o jogador ativo por padrão, ou outro
+ * (ex.: marcar o presente de aniversário do outro jogador sem trocar o ativo).
+ */
+export function useGifting(villager: Villager, playerId?: number) {
+  const { farm, activePlayer: active, players, friendships } = useAppState();
+  const activePlayer = (playerId !== undefined ? players.find((p) => p.id === playerId) : active) ?? active;
+  const isActive = activePlayer?.id === active?.id;
+  const other = useLiveQuery(
+    () => (isActive || !activePlayer ? undefined : db.friendships.get([farm.id, activePlayer.id, villager.id])),
+    [isActive, activePlayer?.id, farm.id, villager.id],
+  );
+  const friendship = isActive ? friendships.get(villager.id) : other;
   const log = friendship?.gifts ?? [];
   const week = giftsThisWeek(log, farm.date);
   const today = giftToday(log, farm.date);
@@ -31,7 +44,8 @@ export function useGifting(villager: Villager) {
     await undoGift(farm.id, activePlayer?.id ?? null, villager.id);
     setMessage(null);
   }
-  return { friendship, hearts: friendship?.hearts ?? 0, week, today, check, birthday, isSpouse, message, give, undo, activePlayer };
+  const roommate = ROOMMATE_IDS.includes(villager.id);
+  return { friendship, hearts: friendship?.hearts ?? 0, week, today, check, birthday, isSpouse, roommate, message, give, undo, activePlayer };
 }
 
 type Gifting = ReturnType<typeof useGifting>;
@@ -43,7 +57,7 @@ export function GiftStatus({ g }: { g: Gifting }) {
     <div className="space-y-1.5">
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
         {g.isSpouse ? (
-          <span className="font-semibold text-berry">💍 Cônjuge: um presente por dia, todos os dias</span>
+          <span className="font-semibold text-berry">💍 {g.roommate ? "Colega de quarto" : "Cônjuge"}: um presente por dia, todos os dias</span>
         ) : (
           <span className="flex items-center gap-1.5 font-semibold text-soil" aria-label={`${g.week.length} de ${GIFTS_PER_WEEK} presentes nesta semana`}>
             Semana
@@ -92,11 +106,11 @@ export function GiftChips({ items, g, tone = "default" }: { items: Item[]; g: Gi
               aria-label={`Dar ${itemName(i)}`}
               aria-disabled={!g.check.ok}
               onClick={() => void g.give(i)}
-              className={`min-h-10 rounded-full border px-3 py-1 text-[0.95rem] font-medium active:scale-95 ${
+              className={`inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3 py-1 text-[0.95rem] font-medium active:scale-95 ${
                 given ? "border-leaf bg-leaf text-cream" : base
               } ${!g.check.ok && !given ? "opacity-60" : ""}`}
             >
-              {given && "✓ "}
+              {given ? "✓ " : <GameIcon src={i.image} size={20} className="-ml-1" />}
               {itemName(i)}
             </button>
           </li>
@@ -130,14 +144,23 @@ export function HeartsBar({ villager, hearts }: { villager: Villager; hearts: nu
   );
 }
 
-/** Casamento do jogador ativo com um aldeão casável (cada aldeão casa com um jogador só). */
+/**
+ * Casamento (ou colega de quarto, no caso do Krobus) do jogador ativo.
+ * Cada aldeão mora com um jogador só.
+ */
 export function MarriageToggle({ villager }: { villager: Villager }) {
   const { farm, players, activePlayer } = useAppState();
-  if (!villager.marriageable || !activePlayer) return null;
+  if (!canLiveWith(villager) || !activePlayer) return null;
+  const roommate = ROOMMATE_IDS.includes(villager.id);
+  const what = roommate ? "Colega de quarto" : "Casado(a)";
   const married = activePlayer.spouseId === villager.id;
   const other = players.find((p) => p.id !== activePlayer.id && p.spouseId === villager.id);
   if (other)
-    return <p className="mt-3 text-sm font-semibold text-soil">💍 Casado(a) com {other.name}</p>;
+    return (
+      <p className="mt-3 text-sm font-semibold text-soil">
+        💍 {what} {roommate ? "de" : "com"} {other.name}
+      </p>
+    );
   const current = activePlayer.spouseId && !married ? activePlayer.spouseId : null;
   return (
     <button
@@ -145,14 +168,14 @@ export function MarriageToggle({ villager }: { villager: Villager }) {
       role="switch"
       aria-checked={married}
       onClick={() => {
-        if (current && !married && !confirm(`${activePlayer.name} já está casado(a) com outro aldeão. Trocar?`)) return;
+        if (current && !married && !confirm(`${activePlayer.name} já mora com outro aldeão. Trocar?`)) return;
         void setSpouse(farm.id, activePlayer.id, married ? null : villager);
       }}
       className={`mt-3 flex min-h-11 items-center gap-2 rounded-xl px-3 text-sm font-semibold ring-1 ${
         married ? "bg-berry/10 text-berry ring-berry/40" : "bg-cream text-soil ring-soil/20"
       }`}
     >
-      💍 {married ? `Casado(a) com ${activePlayer.name}` : `Marcar casamento com ${activePlayer.name}`}
+      💍 {married ? `${what} ${roommate ? "de" : "com"} ${activePlayer.name}` : roommate ? `Marcar como colega de quarto de ${activePlayer.name}` : `Marcar casamento com ${activePlayer.name}`}
     </button>
   );
 }

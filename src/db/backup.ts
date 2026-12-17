@@ -23,6 +23,7 @@ const FarmRow = z.object({
   forecasts: z.record(z.string(), Weather),
   unlockedAreas: z.array(Area),
   createdAt: z.number(),
+  time: z.number().int().min(600).max(2600).nullable().optional(),
 });
 const PlayerRow = z.object({
   id: Id,
@@ -39,6 +40,8 @@ const SettingsRow = z.object({
   spoilerFree: z.boolean(),
   activeFarmId: Id.nullable(),
   activePlayerId: Id.nullable(),
+  showImages: z.boolean().optional(),
+  theme: z.enum(["auto", "light", "dark"]).optional(),
 });
 const BundleProgressRow = z.object({
   farmId: Id,
@@ -62,6 +65,8 @@ const NoteRow = z.object({
   playerId: Id.nullable(),
   done: z.boolean(),
   createdAt: z.number(),
+  repeat: z.enum(["daily", "weekly"]).nullable().optional(),
+  doneOn: z.array(z.number().int().min(0)).optional(),
 });
 
 const CollectionRow = z.object({
@@ -71,6 +76,8 @@ const CollectionRow = z.object({
   itemId: z.string(),
   quantity: z.number().int().min(0),
 });
+
+const NameFixRow = z.object({ key: z.string().min(1), namePt: z.string().min(1) });
 
 export const Backup = z.object({
   app: z.literal(BACKUP_APP),
@@ -84,12 +91,13 @@ export const Backup = z.object({
     friendships: z.array(FriendshipRow).default([]),
     notes: z.array(NoteRow).default([]),
     collections: z.array(CollectionRow).default([]),
+    nameFixes: z.array(NameFixRow).default([]),
   }),
 });
 export type Backup = z.infer<typeof Backup>;
 
 export async function exportBackup(db: CompanionDB = defaultDb): Promise<Backup> {
-  return db.transaction("r", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections], async () => ({
+  return db.transaction("r", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes], async () => ({
     app: BACKUP_APP,
     schemaVersion: SCHEMA_VERSION,
     exportedAt: new Date().toISOString(),
@@ -101,6 +109,7 @@ export async function exportBackup(db: CompanionDB = defaultDb): Promise<Backup>
       friendships: await db.friendships.toArray(),
       notes: await db.notes.toArray(),
       collections: await db.collections.toArray(),
+      nameFixes: await db.nameFixes.toArray(),
     },
   }));
 }
@@ -142,8 +151,9 @@ export function parseBackup(text: string): ParseResult {
 /** Troca todo o progresso deste aparelho pelo do backup (tudo ou nada). */
 export async function restoreBackup(backup: Backup, db: CompanionDB = defaultDb): Promise<void> {
   const d = backup.data;
-  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections], async () => {
+  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes], async () => {
     await Promise.all([
+      db.nameFixes.clear(),
       db.collections.clear(),
       db.farms.clear(),
       db.players.clear(),
@@ -158,6 +168,7 @@ export async function restoreBackup(backup: Backup, db: CompanionDB = defaultDb)
     await db.friendships.bulkAdd(d.friendships);
     await db.notes.bulkAdd(d.notes as never[]);
     await db.collections.bulkAdd(d.collections);
+    await db.nameFixes.bulkAdd(d.nameFixes);
     const s = d.settings[0];
     const farmId = s?.activeFarmId && d.farms.some((f) => f.id === s.activeFarmId) ? s.activeFarmId : d.farms[0].id;
     const players = d.players.filter((p) => p.farmId === farmId);
@@ -165,6 +176,8 @@ export async function restoreBackup(backup: Backup, db: CompanionDB = defaultDb)
       key: "app",
       language: "pt-BR",
       spoilerFree: s?.spoilerFree ?? true,
+      ...(s?.showImages !== undefined ? { showImages: s.showImages } : {}),
+      ...(s?.theme !== undefined ? { theme: s.theme } : {}),
       activeFarmId: farmId,
       activePlayerId:
         s?.activePlayerId && players.some((p) => p.id === s.activePlayerId)

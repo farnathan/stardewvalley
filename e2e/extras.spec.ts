@@ -1,0 +1,59 @@
+import { expect, test } from "@playwright/test";
+import { expectNoHorizontalScroll, openToday, setGameDate } from "./helpers.ts";
+
+test("presente de aniversário para o outro jogador sem trocar o jogador ativo", async ({ page }) => {
+  await setGameDate(page, { season: "fall", day: 13 });
+  await openToday(page);
+  const card = page.locator("section", { hasText: "Aniversário hoje" });
+  await card.getByRole("radiogroup", { name: "Presente de quem" }).getByRole("radio", { name: "Jogador 2" }).click();
+  await card.getByRole("button", { name: /^Dar / }).first().click();
+  await expect(card.getByRole("status")).toContainText("marcado para Jogador 2");
+  await expect(page.getByRole("radiogroup", { name: "Jogador ativo" }).getByRole("radio", { checked: true })).toHaveText("Você");
+});
+
+test("plano de plantio soma canteiros e lucro", async ({ page }) => {
+  await page.goto("/cultivos");
+  await page.getByRole("button", { name: /^Mais 10 canteiros/ }).first().click();
+  const plan = page.getByRole("region", { name: "Plano de plantio" });
+  await expect(plan).toContainText("10 canteiros em 1 cultivo");
+  await expect(plan).toContainText("Lucro estimado");
+});
+
+test("busca acha máquinas pela receita de criação", async ({ page }) => {
+  await page.goto("/buscar?q=barril");
+  await page.getByRole("button", { name: /Barril de madeira/ }).click();
+  await expect(page.getByText("Criar com:")).toBeVisible();
+});
+
+test("corrigir nome muda o nome mostrado", async ({ page }) => {
+  await page.goto("/buscar?q=jelly");
+  await page.getByRole("button", { name: /Jelly/ }).first().click();
+  await page.getByRole("button", { name: "Corrigir nome" }).click();
+  const input = page.getByLabel("Nome como aparece no Switch");
+  await input.fill("Geleia");
+  await input.press("Enter");
+  await expect(page.getByRole("heading", { level: 2, name: "Geleia" })).toBeVisible();
+});
+
+test("modo escuro: telas cabem em 375 px", async ({ browser }) => {
+  const context = await browser.newContext({ viewport: { width: 375, height: 800 }, colorScheme: "dark" });
+  const page = await context.newPage();
+  for (const path of ["/", "/pacotes", "/cultivos", "/config"]) {
+    await page.goto(path);
+    await expect(page.locator("main h1").first()).toBeAttached();
+    await expectNoHorizontalScroll(page);
+  }
+  expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).not.toBe("rgb(246, 238, 220)");
+  await context.close();
+});
+
+test("nota que se repete toda semana", async ({ page }) => {
+  await openToday(page);
+  await page.getByLabel("Nova nota").fill("regar a estufa");
+  await page.getByRole("radiogroup", { name: "Repetir" }).getByRole("radio", { name: "Toda semana" }).click();
+  await page.getByRole("button", { name: "Anotar" }).click();
+  await expect(page.getByText("🔁 toda semana")).toBeVisible();
+  for (let i = 0; i < 7; i++) await page.getByRole("button", { name: "Avançar um dia" }).click();
+  await expect(page.getByTestId("game-date")).toHaveText("Primavera 8");
+  await expect(page.getByRole("checkbox", { name: /regar a estufa/ })).toHaveAttribute("aria-checked", "false");
+});

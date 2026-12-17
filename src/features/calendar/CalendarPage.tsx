@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Card } from "../../components/Card.tsx";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { formatTimeRange } from "../../components/format.ts";
 import { HiddenNote, ItemList } from "../../components/ItemChip.tsx";
 import { SEASON_BG, SEASON_TEXT } from "../../components/SeasonChip.tsx";
@@ -20,13 +21,14 @@ import {
   WEEKDAYS_SHORT,
 } from "../../lib/calendar.ts";
 import { AddNote, NoteList, useDayNotes } from "../notes/Notes.tsx";
+import { isDoneOn, occursOn } from "../../lib/notes.ts";
 import { isFestivalVisible, isVillagerVisible, suggestedGifts } from "../../lib/spoilers.ts";
 
 const DAYS = Array.from({ length: DAYS_PER_SEASON }, (_, i) => i + 1);
 
 export function CalendarPage() {
-  const { farm, spoilers, notes } = useAppState();
-  const pendingNoteDays = new Set(notes.filter((n) => !n.done).map((n) => n.day));
+  const { farm, spoilers, notes, settings } = useAppState();
+  const hasPendingNote = (day: number) => notes.some((n) => occursOn(n, day) && !isDoneOn(n, day));
   const [season, setSeason] = useState<Season>(farm.date.season);
   const [selected, setSelected] = useState<number | null>(null);
 
@@ -90,8 +92,8 @@ export function CalendarPage() {
                 <span className={`font-bold ${isToday(day) && !sel ? "text-berry" : ""}`}>{day}</span>
                 <span className="mt-0.5 flex flex-wrap justify-center text-base leading-none" aria-hidden>
                   {f.length > 0 && "🎪"}
-                  {b.length > 0 && "🎂"}
-                  {pendingNoteDays.has(toIndex(nextOccurrence(farm.date, { season, day }))) && "📝"}
+                  {b.length > 0 && (settings.showImages !== false && b[0].image ? <GameIcon src={b[0].image} size={22} /> : "🎂")}
+                  {hasPendingNote(toIndex(nextOccurrence(farm.date, { season, day }))) && "📝"}
                 </span>
                 {b.length > 0 && (
                   <span className={`mt-0.5 w-full truncate text-[0.6rem] leading-tight ${sel ? "text-cream" : "text-soil"}`} aria-hidden>
@@ -185,7 +187,7 @@ function DayNotes({ day }: { day: number }) {
   return (
     <div className="mt-4 border-t border-soil/10 pt-3">
       <h3 className="text-sm font-bold uppercase tracking-wide text-soil-light">Notas</h3>
-      {dayNotes.length > 0 && <NoteList notes={dayNotes} />}
+      {dayNotes.length > 0 && <NoteList notes={dayNotes} day={day} />}
       <AddNote day={day} />
     </div>
   );

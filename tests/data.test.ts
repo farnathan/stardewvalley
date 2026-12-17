@@ -47,3 +47,27 @@ describe("dados do jogo", () => {
     expect(new Set(festivals.map((f) => f.season)).size).toBe(4);
   });
 });
+
+describe("imagens (da wiki)", () => {
+  it("quase todo item e todo aldeão e pacote têm ícone com endereço da wiki", async () => {
+    const { items, villagers, bundles } = await import("../src/data/index.ts");
+    const withImage = items.filter((i) => i.image).length;
+    expect(withImage / items.length).toBeGreaterThan(0.95);
+    for (const v of villagers) expect(v.image, v.id).toMatch(/^https:\/\/stardewvalleywiki\.com\/mediawiki\/images\//);
+    for (const b of bundles.bundles) expect(b.image, b.id).toBeTruthy();
+    // ícone, não retrato
+    for (const v of villagers) expect(v.image, v.id).toMatch(/_Icon\.png$/);
+  });
+});
+
+describe("receitas de criação", () => {
+  it("todas as 149 da Perfeição têm ingredientes e a mesma key da coleção", async () => {
+    const { craftingRecipes, collections } = await import("../src/data/extra.ts");
+    expect(craftingRecipes).toHaveLength(collections.crafting.length);
+    const keys = new Set(collections.crafting.map((e) => e.key));
+    for (const r of craftingRecipes) {
+      expect(keys.has(r.key), r.key).toBe(true);
+      expect(r.ingredients.length, r.key).toBeGreaterThan(0);
+    }
+  });
+});

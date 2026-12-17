@@ -28,6 +28,47 @@
   --color-winter-soft: #d6e7f5;
 }
 
+/*
+ * Modo escuro: troca só as variáveis de cor (as classes continuam as mesmas).
+ * data-theme="dark" força; "auto" segue o aparelho; "light" força o claro.
+ */
+:root[data-theme="dark"] {
+    --color-cream: #1b1814;
+    --color-parchment: #27221d;
+    --color-soil: #e4d6c1;
+    --color-soil-light: #b9a68d;
+    --color-bark: #f3ebdd;
+    --color-leaf: #5f9c52;
+    --color-leaf-dark: #a6d495;
+    --color-leaf-light: #b5d66a;
+    --color-wheat: #b8923a;
+    --color-berry: #e486a9;
+    --color-spring-soft: #223a20;
+    --color-summer-soft: #3d3313;
+    --color-fall-soft: #3f2618;
+    --color-winter-soft: #19304a;
+    color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] {
+      --color-cream: #1b1814;
+      --color-parchment: #27221d;
+      --color-soil: #e4d6c1;
+      --color-soil-light: #b9a68d;
+      --color-bark: #f3ebdd;
+      --color-leaf: #5f9c52;
+      --color-leaf-dark: #a6d495;
+      --color-leaf-light: #b5d66a;
+      --color-wheat: #b8923a;
+      --color-berry: #e486a9;
+      --color-spring-soft: #223a20;
+      --color-summer-soft: #3d3313;
+      --color-fall-soft: #3f2618;
+      --color-winter-soft: #19304a;
+      color-scheme: dark;
+  }
+}
+
 @layer base {
   html {
     /* texto grande para ler de relance com o jogo aberto */

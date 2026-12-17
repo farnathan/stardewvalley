@@ -11,6 +11,7 @@ export type RawUnlock =
   | { kind: "event"; villagerEn: string; hearts: number }
   | { kind: "tv"; season: string; day: number; year: number }
   | { kind: "skill"; skill: string; level: number }
+  | { kind: "mastery"; skill: string }
   | { kind: "shop"; placeEn: string; placePage: string | null; price: number }
   | { kind: "other"; textEn: string };
 
@@ -23,7 +24,7 @@ export interface RawRecipe {
   sellPrice: number | null;
 }
 
-function ingredientsOf(field: string): RawRecipe["ingredients"] {
+export function ingredientsOf(field: string): RawRecipe["ingredients"] {
   const named = [...field.matchAll(/\{\{Name\|([^|}]+)((?:\|[^}]*)?)\}\}/g)].map((m) => {
     const qty = m[2]
       .split("|")
@@ -40,7 +41,7 @@ function ingredientsOf(field: string): RawRecipe["ingredients"] {
   return [...named, ...any];
 }
 
-function unlocksOf(field: string): RawUnlock[] {
+export function unlocksOf(field: string): RawUnlock[] {
   const out: RawUnlock[] = [];
   for (const part of field.split(/<p[^>]*>|<br\s*\/?>/i)) {
     const mail = part.match(/\{\{NPC\|([^|}]+)\|Mail - (\d+)/i);
@@ -52,9 +53,13 @@ function unlocksOf(field: string): RawUnlock[] {
     else if (/^\s*Starter\s*$/i.test(plain(part))) out.push({ kind: "starter" });
     else {
       const text = plain(part);
-      const skill = text.match(/^(Farming|Foraging|Fishing|Mining|Combat) Level (\d+)$/i);
-      const shop = text.match(/^(.+?) for ([\d,]+)g$/);
+      const skill = text.match(/(Farming|Foraging|Fishing|Mining|Combat) Level (\d+)/i);
+      const mastery = text.match(/^(Farming|Foraging|Fishing|Mining|Combat) Mastery$/i);
+      const heartEvent = text.match(/^(\w+) (\d+)-heart event$/i);
+      const shop = text.match(/^(.+?) for ([\d,]+)g$/) ?? text.match(/^(.+?) \(([\d,]+)g\)$/);
       if (skill) out.push({ kind: "skill", skill: skill[1].toLowerCase(), level: Number(skill[2]) });
+      else if (mastery) out.push({ kind: "mastery", skill: mastery[1].toLowerCase() });
+      else if (heartEvent) out.push({ kind: "event", villagerEn: heartEvent[1], hearts: Number(heartEvent[2]) });
       else if (shop)
         out.push({
           kind: "shop",
@@ -62,7 +67,8 @@ function unlocksOf(field: string): RawUnlock[] {
           placePage: part.match(/\[\[(?!File:)([^\]|#]+)/)?.[1]?.trim() ?? null,
           price: Number(shop[2].replace(/,/g, "")),
         });
-      else if (text) out.push({ kind: "other", textEn: text });
+      // "Foraging Skill Icon": sobra do ícone da habilidade, sem informação
+      else if (text && !/Skill Icon$/i.test(text)) out.push({ kind: "other", textEn: text });
     }
   }
   return out;

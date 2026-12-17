@@ -1,5 +1,7 @@
+import { CheckBox } from "../../components/Controls.tsx";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
+import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
 import { bundles as data, itemsById } from "../../data/index.ts";
@@ -110,7 +112,10 @@ function BundleCard({ bundle }: { bundle: Bundle }) {
     >
       <header className="p-4 pb-2">
         <div className="flex items-start justify-between gap-2">
-          <h2 className="text-lg font-bold text-bark">{bundle.namePt ?? bundle.nameEn}</h2>
+          <h2 className="flex items-center gap-2 text-lg font-bold text-bark">
+            <GameIcon src={bundle.image} size={32} />
+            {bundle.namePt ?? bundle.nameEn}
+          </h2>
           <span className={`shrink-0 text-sm font-bold ${status.complete ? "text-leaf" : "text-soil-light"}`}>
             {status.complete ? "✓ Concluído" : `${status.filled}/${status.slots}`}
           </span>
@@ -169,14 +174,8 @@ function BundleCard({ bundle }: { bundle: Bundle }) {
                     onClick={() => !blocked && void tap(index)}
                     className={`flex min-h-14 w-full items-start gap-3 px-4 py-2.5 text-left active:bg-cream ${blocked ? "opacity-45" : ""}`}
                   >
-                    <span
-                      aria-hidden
-                      className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border-2 text-base font-bold ${
-                        on ? "border-leaf bg-leaf text-cream" : "border-soil/30 bg-cream"
-                      }`}
-                    >
-                      {on && "✓"}
-                    </span>
+                    <CheckBox on={on} className="mt-0.5 text-base" />
+                    <GameIcon src={visible || on ? item.image : null} size={28} className={on ? "opacity-50" : ""} />
                     <span className="min-w-0 flex-1">
                       <span className={`block font-semibold ${on ? "text-soil-light line-through" : "text-bark"}`} title={item.nameEn}>
                         {itemName(item)}

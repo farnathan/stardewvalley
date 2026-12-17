@@ -8,6 +8,7 @@
       "day": 13
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Alex_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -69,6 +70,7 @@
       "day": 5
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6f/Elliott_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -144,6 +146,7 @@
       "day": 14
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7a/Harvey_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -235,6 +238,7 @@
       "day": 17
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/52/Sam_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -316,6 +320,7 @@
       "day": 10
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6a/Sebastian_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -385,6 +390,7 @@
       "day": 20
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b4/Shane_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -446,6 +452,7 @@
       "day": 13
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Abigail_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -513,6 +520,7 @@
       "day": 27
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Emily_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -595,6 +603,7 @@
       "day": 14
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f7/Haley_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -663,6 +672,7 @@
       "day": 23
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Leah_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -741,6 +751,7 @@
       "day": 10
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/23/Maru_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -823,6 +834,7 @@
       "day": 2
     },
     "marriageable": true,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bc/Penny_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -899,6 +911,7 @@
       "day": 7
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d4/Caroline_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -962,6 +975,7 @@
       "day": 26
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/74/Clint_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1033,6 +1047,7 @@
       "day": 19
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0b/Demetrius_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1091,6 +1106,7 @@
       "day": 22
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/08/Dwarf_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1165,6 +1181,7 @@
       "day": 20
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/54/Evelyn_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1243,6 +1260,7 @@
       "day": 24
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/George_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1306,6 +1324,7 @@
       "day": 8
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Gus_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1370,6 +1389,7 @@
       "day": 4
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/68/Jas_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1447,6 +1467,7 @@
       "day": 11
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f7/Jodi_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1511,6 +1532,7 @@
       "day": 4
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/86/Kent_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1573,6 +1595,7 @@
       "day": 1
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/10/Krobus_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1638,6 +1661,7 @@
       "day": 26
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Leo_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1716,6 +1740,7 @@
       "day": 7
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b6/Lewis_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1784,6 +1809,7 @@
       "day": 3
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Linus_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1845,6 +1871,7 @@
       "day": 18
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d4/Marnie_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1907,6 +1934,7 @@
       "day": 18
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b6/Pam_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -1982,6 +2010,7 @@
       "day": 26
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Pierre_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -2045,6 +2074,7 @@
       "day": 21
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d1/Robin_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -2105,6 +2135,7 @@
       "day": 15
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7d/Sandy_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -2168,6 +2199,7 @@
       "day": 10
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0b/Vincent_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -2243,6 +2275,7 @@
       "day": 24
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Willy_Icon.png",
     "gifts": {
       "love": {
         "items": [
@@ -2329,6 +2362,7 @@
       "day": 17
     },
     "marriageable": false,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e9/Wizard_Icon.png",
     "gifts": {
       "love": {
         "items": [
