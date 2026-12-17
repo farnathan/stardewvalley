@@ -1,3 +1,4 @@
+import { layouts } from "../src/data/layouts.ts";
 /** Confere os JSON gerados contra os schemas e algumas regras de sanidade. */
 import { describe, expect, it } from "vitest";
 import { bundles, festivals, items, itemsById, meta, universalGifts, villagers } from "../src/data/index.ts";
@@ -11,6 +12,7 @@ describe("dados do jogo", () => {
     expect(() => GameData.festivals.parse(festivals)).not.toThrow();
     expect(() => GameData.bundles.parse(bundles)).not.toThrow();
     expect(() => GameData.meta.parse(meta)).not.toThrow();
+    expect(() => GameData.layouts.parse(layouts)).not.toThrow();
   });
 
   it("todo aldeão tem aniversário e pelo menos um presente amado", () => {

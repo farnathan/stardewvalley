@@ -57,3 +57,15 @@ test("nota que se repete toda semana", async ({ page }) => {
   await expect(page.getByTestId("game-date")).toHaveText("Primavera 8");
   await expect(page.getByRole("checkbox", { name: /regar a estufa/ })).toHaveAttribute("aria-checked", "false");
 });
+
+test("guia de layout: estufa e área própria", async ({ page }) => {
+  await page.goto("/guia");
+  await page.getByRole("radio", { name: /Aspersor de irídio/ }).click();
+  await expect(page.getByTestId("greenhouse-result")).toContainText("116 plantas com 6 aspersores");
+  await page.getByRole("tab", { name: "Minha área" }).click();
+  await page.getByLabel("Largura").fill("5");
+  await page.getByLabel("Altura").fill("5");
+  await expect(page.getByTestId("area-result")).toContainText("24 plantas com 1 aspersor");
+  await page.getByRole("tab", { name: "Aspersores" }).click();
+  await expect(page.getByRole("heading", { name: "Aspersor de qualidade" })).toBeVisible();
+});

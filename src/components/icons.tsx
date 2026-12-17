@@ -60,6 +60,12 @@ export const SproutIcon = (p: IconProps) => (
     <path d="M12 12C7 12 4 9 4 5c5 0 8 3 8 7zm0 0c5 0 8-3 8-7-5 0-8 3-8 7z" />
   </svg>
 );
+export const GridIcon = (p: IconProps) => (
+  <svg {...base(p)}>
+    <rect x="3" y="3" width="18" height="18" rx="2" />
+    <path d="M3 9h18M3 15h18M9 3v18M15 3v18" />
+  </svg>
+);
 export const FishIcon = (p: IconProps) => (
   <svg {...base(p)}>
     <path d="M3 12c3-4 7-6 11-6 3 0 5 2 7 6-2 4-4 6-7 6-4 0-8-2-11-6z" />

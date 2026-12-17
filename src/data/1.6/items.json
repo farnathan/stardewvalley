@@ -4219,6 +4219,15 @@
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1e/Preserves_Jar.png"
   },
   {
+    "id": "(O)915",
+    "nameEn": "Pressure Nozzle",
+    "namePt": "Bocal de Pressão",
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/37/Pressure_Nozzle.png"
+  },
+  {
     "id": "(O)Book_PriceCatalogue",
     "nameEn": "Price Catalogue",
     "namePt": "Catálogo de Preço",

@@ -146,3 +146,25 @@ export function planSummary(rows: readonly PlanRow[], plant: GameDate, opts: Gro
   }
   return { tiles, seedCost, profit, unknownPrices, tooLate };
 }
+
+/**
+ * Lucro por canteiro na estufa em `days` dias (sem estações: nada morre).
+ * Semente sem preço de loja: só conta para quem rebrota (paga uma vez, entra como 0 e
+ * knownPrices fica false); quem replanta a cada colheita fica sem lucro (null).
+ */
+export function greenhouseProfit(crop: Crop, opts: GrowthOptions = NO_BOOST, days = 112) {
+  if (crop.sellPrice === null || (crop.seedPrice === null && !crop.regrowDays)) return null;
+  const sell = crop.sellPrice;
+  const seed = crop.seedPrice ?? 0;
+  const grow = growthDays(crop, opts);
+  let harvests = 0;
+  let profit = 0;
+  if (crop.regrowDays) {
+    for (let d = grow; d <= days; d += crop.regrowDays) harvests++;
+    profit = harvests * crop.harvestYield * sell - seed;
+  } else {
+    harvests = Math.floor(days / grow);
+    profit = harvests * (crop.harvestYield * sell - seed);
+  }
+  return { harvests, profit, perDay: profit / days, knownPrices: crop.seedPrice !== null };
+}
