@@ -77,3 +77,27 @@ export function pendingBundleItems(file: BundlesFile, progress: ReadonlyMap<stri
 }
 
 export const QUALITY_LABEL: Record<number, string> = { 1: "prata", 2: "ouro", 4: "irídio" };
+
+/** Item que ainda falta num pacote aberto (índice em bundle.items). */
+export interface PendingEntry {
+  bundle: Bundle;
+  index: number;
+  itemId: string;
+}
+
+/** Todas as vagas de itens que ainda dá para preencher, sala por sala. */
+export function pendingEntries(file: BundlesFile, roomIds: readonly string[], progress: ReadonlyMap<string, BundleProgressLike>): PendingEntry[] {
+  const out: PendingEntry[] = [];
+  for (const room of file.rooms) {
+    if (!roomIds.includes(room.id)) continue;
+    for (const id of room.bundleIds) {
+      const b = file.bundles.find((x) => x.id === id);
+      if (!b || b.goldCost) continue;
+      const p = progress.get(b.id);
+      if (bundleStatus(b, p).complete) continue;
+      const delivered = new Set(p?.delivered ?? []);
+      b.items.forEach((bi, index) => !delivered.has(index) && out.push({ bundle: b, index, itemId: bi.itemId }));
+    }
+  }
+  return out;
+}

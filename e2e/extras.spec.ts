@@ -69,3 +69,30 @@ test("guia de layout: estufa e área própria", async ({ page }) => {
   await page.getByRole("tab", { name: "Aspersores" }).click();
   await expect(page.getByRole("heading", { name: "Aspersor de qualidade" })).toBeVisible();
 });
+
+test("plantei hoje: o painel avisa a colheita e 'Colhi' tira da lista", async ({ page }) => {
+  await page.goto("/cultivos");
+  const row = page.locator("li", { hasText: "Chirívia" }).first();
+  await row.getByRole("button", { name: /Plantei hoje/ }).click();
+  await expect(row.getByRole("status")).toContainText("Registrado");
+  await page.goto("/");
+  const card = page.getByRole("list", { name: "Plantios" });
+  await expect(card).toContainText("Colhe em Primavera 5");
+  for (let i = 0; i < 4; i++) {
+    await page.getByRole("button", { name: "Avançar um dia" }).click();
+    await expect(page.getByTestId("game-date")).toContainText(`Primavera ${i + 2}`);
+  }
+  await expect(card).toContainText("Pronto para colher hoje");
+  await page.getByRole("button", { name: /^Colhi/ }).click();
+  await expect(card).toHaveCount(0);
+});
+
+test("pacotes: aba 'Dá para hoje' lista o que falta da estação e entrega com um toque", async ({ page }) => {
+  await page.goto("/pacotes");
+  await page.getByRole("tab", { name: "Dá para hoje" }).click();
+  const today = page.getByRole("region", { name: /aproveite hoje/ });
+  const horseradish = today.getByRole("checkbox", { name: /Raiz-forte/ });
+  await expect(horseradish).toBeVisible();
+  await horseradish.click();
+  await expect(today.getByRole("checkbox", { name: /Raiz-forte/ })).toHaveCount(0);
+});

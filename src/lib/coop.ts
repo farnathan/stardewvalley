@@ -16,6 +16,8 @@ export const SCOPES = {
   unlockedAreas: "farm",
   bundles: "farm",
   notes: "farm",
+  /** Plantios registrados (colheitas). */
+  plantings: "farm",
   museum: "farm",
   friendships: "player",
   fish: "player",

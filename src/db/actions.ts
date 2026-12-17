@@ -15,7 +15,7 @@ import { MAX_PLAYERS, PLAYER_COLORS, progressOwner, type Tracked } from "../lib/
 import { toggledDone, type Repeat } from "../lib/notes.ts";
 import { canLiveWith, clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
-import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type Player, type Settings } from "./db.ts";
+import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type Planting, type Player, type Settings } from "./db.ts";
 
 const DEFAULT_SETTINGS: Settings = {
   key: "app",
@@ -81,8 +81,9 @@ export async function createFarm(name: string, db: CompanionDB = defaultDb): Pro
 }
 
 export async function deleteFarm(farmId: number, db: CompanionDB = defaultDb): Promise<void> {
-  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections], async () => {
+  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.plantings], async () => {
     await db.players.where("farmId").equals(farmId).delete();
+    await db.plantings.where("farmId").equals(farmId).delete();
     await db.collections.where("farmId").equals(farmId).delete();
     await db.bundleProgress.where("farmId").equals(farmId).delete();
     await db.friendships.where("farmId").equals(farmId).delete();
@@ -462,4 +463,25 @@ export async function setSpouse(
     }
     return { ok: true as const };
   });
+}
+
+// ---------------------------------------------------------------- plantios (da fazenda)
+
+export async function addPlanting(
+  farmId: number,
+  p: Pick<Planting, "cropId" | "tiles" | "plantedDay" | "fertilizer" | "agriculturist" | "greenhouse">,
+  db: CompanionDB = defaultDb,
+): Promise<number> {
+  progressOwner("plantings", null);
+  return db.plantings.add({ ...p, farmId, tiles: Math.max(1, Math.round(p.tiles)), lastHarvestDay: null, createdAt: Date.now() } as Planting);
+}
+
+/** "Colhi": quem rebrota guarda o dia da colheita; os outros saem da lista. */
+export async function harvestPlanting(id: number, day: number, regrows: boolean, db: CompanionDB = defaultDb): Promise<void> {
+  if (regrows) await db.plantings.update(id, { lastHarvestDay: day });
+  else await db.plantings.delete(id);
+}
+
+export async function deletePlanting(id: number, db: CompanionDB = defaultDb): Promise<void> {
+  await db.plantings.delete(id);
 }

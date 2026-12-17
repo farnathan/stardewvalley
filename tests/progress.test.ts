@@ -291,3 +291,43 @@ describe("nomes corrigidos", () => {
     expect(await db.nameFixes.get("(O)344")).toBeUndefined();
   });
 });
+
+describe("plantios", () => {
+  it("são da fazenda, vão no backup, colher mantém quem rebrota e apagar a fazenda apaga", async () => {
+    const { addPlanting, harvestPlanting } = await import("../src/db/actions.ts");
+    const a = await addPlanting(farmId, { cropId: "strawberry", tiles: 12, plantedDay: 0, fertilizer: "none", agriculturist: false, greenhouse: false }, db);
+    const b = await addPlanting(farmId, { cropId: "parsnip", tiles: 0, plantedDay: 0, fertilizer: "none", agriculturist: false, greenhouse: true }, db);
+    expect((await db.plantings.get(b))!.tiles).toBe(1);
+    await harvestPlanting(a, 8, true, db);
+    await harvestPlanting(b, 4, false, db);
+    expect((await db.plantings.get(a))!.lastHarvestDay).toBe(8);
+    expect(await db.plantings.get(b)).toBeUndefined();
+    const backup = await exportBackup(db);
+    expect(backup.data.plantings).toHaveLength(1);
+    expect(parseBackup(JSON.stringify(backup)).ok).toBe(true);
+    await deleteFarm(farmId, db);
+    expect(await db.plantings.count()).toBe(0);
+  });
+
+  it("abrir a versão 5 sobre um banco da versão 4 mantém o progresso", async () => {
+    const name = `v4-${n++}`;
+    const v4 = new Dexie(name);
+    v4.version(4).stores({
+      farms: "++id",
+      players: "++id, farmId",
+      settings: "key",
+      bundleProgress: "[farmId+bundleId], farmId",
+      friendships: "[farmId+playerId+villagerId], farmId, playerId, [farmId+playerId]",
+      notes: "++id, farmId, [farmId+day], playerId",
+      collections: "[farmId+playerId+kind+itemId], farmId, playerId, [farmId+playerId]",
+      nameFixes: "key",
+    });
+    await v4.table("notes").add({ farmId: 1, day: 3, text: "guardar", playerId: null, done: false, createdAt: 1 });
+    v4.close();
+    const v5 = new CompanionDB(name);
+    await v5.open();
+    expect(v5.verno).toBe(5);
+    expect((await v5.notes.toArray())[0].text).toBe("guardar");
+    expect(await v5.plantings.count()).toBe(0);
+  });
+});

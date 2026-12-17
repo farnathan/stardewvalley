@@ -13,7 +13,7 @@ export function trackChanges(db: CompanionDB, storage: Pick<Storage, "getItem" |
       /* localStorage indisponível: sem lembrete, sem quebrar a marcação */
     }
   };
-  for (const table of [db.farms, db.players, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes]) {
+  for (const table of [db.farms, db.players, db.bundleProgress, db.friendships, db.notes, db.collections, db.nameFixes, db.plantings]) {
     table.hook("creating", mark);
     table.hook("updating", mark);
     table.hook("deleting", mark);
