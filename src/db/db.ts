@@ -103,6 +103,26 @@ export interface CollectionEntry {
 /** Dono "fazenda" nas coleções (ex.: museu). */
 export const FARM_OWNER = 0;
 
+/**
+ * Plantio registrado (da fazenda): o painel Hoje avisa quando dá para colher.
+ * Dias contados como em toIndex (calendar.ts).
+ */
+export interface Planting {
+  id: number;
+  farmId: number;
+  cropId: string;
+  tiles: number;
+  plantedDay: number;
+  /** Fertilizante de velocidade (FertilizerId de crops.ts). */
+  fertilizer: string;
+  agriculturist: boolean;
+  /** Na estufa nada morre na troca de estação. */
+  greenhouse: boolean;
+  /** Última colheita (cultivos que rebrotam); null antes da primeira. */
+  lastHarvestDay: number | null;
+  createdAt: number;
+}
+
 /** Nome corrigido pelo usuário (key = itemId ou "name:<slug>"). */
 export interface NameFix {
   key: string;
@@ -118,6 +138,7 @@ export class CompanionDB extends Dexie {
   notes!: EntityTable<Note, "id">;
   collections!: Table<CollectionEntry, [number, number, string, string]>;
   nameFixes!: EntityTable<NameFix, "key">;
+  plantings!: EntityTable<Planting, "id">;
 
   constructor(name = "stardew-companion") {
     super(name);
@@ -139,10 +160,12 @@ export class CompanionDB extends Dexie {
     });
     // correções de nome feitas no site (valem para todas as fazendas deste aparelho). Tabela nova.
     this.version(4).stores({ nameFixes: "key" });
+    // plantios registrados (colheitas no painel Hoje). Tabela nova, nada para migrar.
+    this.version(5).stores({ plantings: "++id, farmId" });
   }
 }
 
 /** Versão atual do esquema (vai no backup). */
-export const SCHEMA_VERSION = 4;
+export const SCHEMA_VERSION = 5;
 
 export const db = new CompanionDB();

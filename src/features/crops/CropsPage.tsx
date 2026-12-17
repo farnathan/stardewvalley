@@ -5,10 +5,11 @@ import { SEASON_BG, SEASON_TEXT } from "../../components/SeasonChip.tsx";
 import { crops, fertilizers, itemsById, pagePt } from "../../data/index.ts";
 import type { Crop, Season } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
-import { setStat } from "../../db/actions.ts";
+import { addPlanting, setStat } from "../../db/actions.ts";
 import { Stepper } from "../../components/Stepper.tsx";
 import { DAYS_PER_SEASON, formatDay, relativeDays, SEASON_LABEL, SEASONS, toIndex, type GameDate } from "../../lib/calendar.ts";
 import {
+  canStillPlant,
   growsAllYear,
   growthDays,
   harvestDates,
@@ -22,16 +23,26 @@ import {
 import { isCropVisible } from "../../lib/spoilers.ts";
 
 type Sort = "profit" | "deadline" | "name";
+/** Contador por jogador da profissão Agricultor (0/1). */
+const AGRICULTURIST_KEY = "profession:agriculturist";
 const chip = (on: boolean) =>
   `min-h-10 shrink-0 rounded-full px-3 text-sm font-semibold ring-1 ${on ? "bg-leaf text-cream ring-leaf" : "bg-parchment text-soil ring-soil/15"}`;
 
 const cropName = (c: Crop) => itemName(itemsById.get(c.harvestItemId)!);
 
 export function CropsPage() {
-  const { farm, spoilers } = useAppState();
+  const { farm, spoilers, activePlayer, quantities } = useAppState();
   const [season, setSeason] = useState<Season>(farm.date.season);
   const [day, setDay] = useState<number>(farm.date.day);
-  const [opts, setOpts] = useState<GrowthOptions>({ fertilizer: "none", agriculturist: false });
+  const [fertilizer, setFertilizer] = useState<FertilizerId>("none");
+  // a profissão fica guardada por jogador (é de cada um no co-op)
+  const agriculturist = (quantities.get(`playerStat|${AGRICULTURIST_KEY}`) ?? 0) > 0;
+  const opts: GrowthOptions = { fertilizer, agriculturist };
+  const setOpts = (next: GrowthOptions) => {
+    setFertilizer(next.fertilizer);
+    if (next.agriculturist !== agriculturist && activePlayer)
+      void setStat(farm.id, activePlayer.id, "playerStat", AGRICULTURIST_KEY, next.agriculturist ? 1 : 0);
+  };
   const [sort, setSort] = useState<Sort>("profit");
 
   // plantio no ano atual; se a estação escolhida já passou, no ano seguinte
@@ -116,7 +127,7 @@ export function CropsPage() {
           className={chip(opts.agriculturist)}
           onClick={() => setOpts({ ...opts, agriculturist: !opts.agriculturist })}
         >
-          {opts.agriculturist ? "✓ " : ""}Profissão Agricultor (+10%)
+          {opts.agriculturist ? "✓ " : ""}Profissão Agricultor (+10%){activePlayer ? ` · ${activePlayer.name}` : ""}
         </button>
         <p className="text-sm text-soil">
           <strong>{stillOk}</strong> de {rows.length} cultivos ainda dão colheita plantando em {formatDay(plant)}.
@@ -218,6 +229,7 @@ function CropRow({
         Semente: {itemName(seed)}
         {crop.seedSources.length > 0 && ` · ${[...new Set(crop.seedSources.map(pagePt))].join(", ")}`}
       </p>
+      <RegisterPlanting crop={crop} tiles={tiles} opts={opts} />
       {ok && (
         <div className="mt-2 flex items-center justify-between gap-2 border-t border-soil/10 pt-2">
           <span className="text-sm font-semibold text-soil">Plano: canteiros</span>
@@ -264,5 +276,38 @@ function PlanCard({ season, plant, opts, rows }: { season: Season; plant: GameDa
         Zerar plano
       </button>
     </section>
+  );
+}
+
+/** "Plantei hoje": registra o plantio para o painel Hoje avisar a colheita. */
+function RegisterPlanting({ crop, tiles, opts }: { crop: Crop; tiles: number; opts: GrowthOptions }) {
+  const { farm } = useAppState();
+  const [done, setDone] = useState<"field" | "greenhouse" | null>(null);
+  const n = Math.max(1, tiles);
+  const field = canStillPlant(crop, farm.date, opts);
+  const register = (greenhouse: boolean) => {
+    void addPlanting(farm.id, { cropId: crop.id, tiles: n, plantedDay: toIndex(farm.date), fertilizer: opts.fertilizer, agriculturist: opts.agriculturist, greenhouse });
+    setDone(greenhouse ? "greenhouse" : "field");
+  };
+  const btn = "min-h-11 rounded-xl px-3 text-sm font-semibold ring-1";
+  return (
+    <div className="mt-2 flex flex-wrap items-center gap-2 border-t border-soil/10 pt-2">
+      {done ? (
+        <p className="text-sm font-semibold text-leaf" role="status">
+          ✓ Registrado: {n} canteiro{n > 1 ? "s" : ""}{done === "greenhouse" ? " na estufa" : ""}. O painel Hoje avisa a colheita.
+        </p>
+      ) : (
+        <>
+          {field && (
+            <button type="button" className={`${btn} bg-leaf text-cream ring-leaf`} onClick={() => register(false)}>
+              Plantei hoje · {n} canteiro{n > 1 ? "s" : ""}
+            </button>
+          )}
+          <button type="button" className={`${btn} bg-cream text-soil ring-soil/20`} onClick={() => register(true)}>
+            {field ? "Na estufa" : `Plantei na estufa · ${n} canteiro${n > 1 ? "s" : ""}`}
+          </button>
+        </>
+      )}
+    </div>
   );
 }

@@ -9,7 +9,7 @@ import { trackChanges } from "./changeTracking.ts";
 import { setNameFixes } from "../lib/names.ts";
 import type { SpoilerContext } from "../lib/spoilers.ts";
 import { ensureSetup } from "./actions.ts";
-import { db, FARM_OWNER, type BundleProgress, type CollectionEntry, type Farm, type Friendship, type Note, type Player, type Settings } from "./db.ts";
+import { db, FARM_OWNER, type BundleProgress, type CollectionEntry, type Farm, type Friendship, type Note, type Planting, type Player, type Settings } from "./db.ts";
 
 export interface AppState {
   settings: Settings;
@@ -28,6 +28,8 @@ export interface AppState {
   collected: ReadonlyMap<CollectionEntry["kind"], ReadonlySet<string>>;
   /** Contadores do jogador ativo e da fazenda: "playerStat|skill:farming" -> 7. */
   quantities: ReadonlyMap<string, number>;
+  /** Plantios registrados da fazenda. */
+  plantings: Planting[];
 }
 
 const Ctx = createContext<AppState | null>(null);
@@ -57,11 +59,12 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     if (!settings?.activeFarmId) return null;
     const farm = await db.farms.get(settings.activeFarmId);
     if (!farm) return null;
-    const [farms, players, bundleProgress, notes] = await Promise.all([
+    const [farms, players, bundleProgress, notes, plantings] = await Promise.all([
       db.farms.toArray(),
       db.players.where("farmId").equals(farm.id).sortBy("order"),
       db.bundleProgress.where("farmId").equals(farm.id).toArray(),
       db.notes.where("farmId").equals(farm.id).sortBy("day"),
+      db.plantings.where("farmId").equals(farm.id).toArray(),
     ]);
     const activePlayer = players.find((p) => p.id === settings.activePlayerId) ?? players[0] ?? null;
     const friendships = activePlayer
@@ -72,12 +75,12 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       .anyOf([[farm.id, FARM_OWNER], ...(activePlayer ? [[farm.id, activePlayer.id]] : [])])
       .toArray();
     const nameFixes = await db.nameFixes.toArray();
-    return { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections, nameFixes };
+    return { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections, nameFixes, plantings };
   });
 
   const value = useMemo<AppState | null>(() => {
     if (!state) return null;
-    const { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections, nameFixes } = state;
+    const { settings, farm, farms, players, activePlayer, bundleProgress, notes, friendships, collections, nameFixes, plantings } = state;
     // aplicado antes de desenhar as telas (itemName lê daqui)
     setNameFixes(new Map(nameFixes.map((f) => [f.key, f.namePt])));
     const collected = new Map<CollectionEntry["kind"], Set<string>>();
@@ -99,6 +102,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       notes,
       collected,
       quantities,
+      plantings,
     };
   }, [state]);
 

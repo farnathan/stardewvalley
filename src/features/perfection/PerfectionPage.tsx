@@ -6,6 +6,11 @@ import { setStat } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import { MAX_SKILL_LEVEL, SKILL_LABEL, SKILLS, type CategoryResult } from "../../lib/perfection.ts";
 import { usePerfection } from "./usePerfection.ts";
+import { craftingEntryByKey, craftingRecipes, recipes } from "../../data/extra.ts";
+import { itemsById } from "../../data/index.ts";
+import { itemName } from "../../components/ItemChip.tsx";
+import { unlockedAtLevel } from "../../lib/skills.ts";
+import type { Skill } from "../../lib/perfection.ts";
 
 /** Onde se marca cada categoria calculada. */
 const LINK: Partial<Record<CategoryResult["category"]["id"], { to: string; label: string }>> = {
@@ -103,9 +108,12 @@ function CategoryCard({ r }: { r: CategoryResult }) {
           <div className="space-y-2">
             <p className="text-xs text-soil-light">Níveis de {activePlayer?.name} (vale a soma ÷ 2):</p>
             {SKILLS.map((s) => (
-              <div key={s} className="flex items-center justify-between gap-2">
-                <span className="text-sm font-semibold text-bark">{SKILL_LABEL[s]}</span>
-                <Stepper label={`nível de ${SKILL_LABEL[s]}`} value={playerStat(`skill:${s}`)} max={MAX_SKILL_LEVEL} onChange={(v) => setPlayer(`skill:${s}`, v)} />
+              <div key={s}>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-sm font-semibold text-bark">{SKILL_LABEL[s]}</span>
+                  <Stepper label={`nível de ${SKILL_LABEL[s]}`} value={playerStat(`skill:${s}`)} max={MAX_SKILL_LEVEL} onChange={(v) => setPlayer(`skill:${s}`, v)} />
+                </div>
+                <NextLevel skill={s} level={playerStat(`skill:${s}`)} />
               </div>
             ))}
           </div>
@@ -121,3 +129,25 @@ function CategoryCard({ r }: { r: CategoryResult }) {
   );
 }
 
+
+/** O que o próximo nível libera (receitas de criação e de culinária). */
+function NextLevel({ skill, level }: { skill: Skill; level: number }) {
+  if (level >= MAX_SKILL_LEVEL) return null;
+  const next = level + 1;
+  const names = [
+    ...unlockedAtLevel(craftingRecipes, skill, next).map((r) => {
+      const e = craftingEntryByKey.get(r.key);
+      return e ? itemName(e) : r.key;
+    }),
+    ...unlockedAtLevel(recipes, skill, next).map((r) => {
+      const i = itemsById.get(r.itemId);
+      return i ? itemName(i) : r.id;
+    }),
+  ];
+  const parts = [next === 5 || next === 10 ? "escolhe uma profissão" : null, names.length ? `libera ${names.join(", ")}` : null].filter(Boolean);
+  return (
+    <p className="mb-1 text-xs text-soil-light">
+      Nível {next}: {parts.join("; ") || "sem receitas novas"}
+    </p>
+  );
+}

@@ -21,13 +21,13 @@ O MVP vem em duas fases. A Fase 1 é só consulta (Hoje, Aldeões e Calendário)
 | Hoje (painel) | Data do jogo; clima de amanhã com um toque (a previsão da TV); aniversário do dia com presentes sugeridos; festival; notas do dia | Fazenda | Fase 1 |
 | Aldeões | Aniversário e presentes por gosto (amados, apreciados, odiados); na Fase 2, corações e contador de 2 presentes por semana | Por jogador | Fases 1 e 2 |
 | Calendário | Grade de 28 dias por estação com aniversários e festivais; clique no dia mostra o que preparar | Fazenda | Fase 1 |
-| Pacotes do Centro Comunitário | Pacotes padrão de cada sala; itens com quantidade e qualidade, onde obter, recompensa e progresso | Fazenda | Fase 2 |
+| Pacotes do Centro Comunitário | Pacotes padrão de cada sala; itens com quantidade e qualidade, onde obter, recompensa e progresso; aba "Dá para hoje" com o que falta e dá para conseguir hoje (estação e clima registrado) | Fazenda | Fase 2 |
 | Notas | Tarefas por dia do jogo, com jogador responsável opcional ("comprar 5 sementes de morango no Festival do Ovo") | Fazenda | Fase 2 |
 | Busca global | Digitar um item e ver: onde conseguir, quem ama, quais pacotes e receitas usam | Fazenda | Fase 3 |
-| Cultivos | Estação, dias até colher, rebrota, preço de venda, lucro por dia; calculadora "ainda dá tempo de plantar até o dia 28?" com fertilizante; aviso no painel Hoje dos últimos dias para plantar cada cultura | Fazenda | Fase 3 |
+| Cultivos | Estação, dias até colher, rebrota, preço de venda, lucro por dia; calculadora "ainda dá tempo de plantar até o dia 28?" com fertilizante; aviso no painel Hoje dos últimos dias para plantar cada cultura; "Plantei hoje" (campo ou estufa) registra o plantio e o painel Hoje avisa a colheita, com "Colhi" em um toque; a profissão Agricultor fica guardada por jogador | Fazenda | Fase 3 |
 | Peixes | Local, horário, clima e estação; filtro "pescável agora" usando o clima registrado; lista do que falta | Por jogador | Fase 3 |
 | Coleções | Museu (da fazenda); itens enviados e receitas (por jogador) | Misto | Fase 4 |
-| Perfeição | Painel com os percentuais de cada requisito de perfeição | Fazenda | Fase 4 |
+| Perfeição | Painel com os percentuais de cada requisito de perfeição; níveis de habilidade de cada jogador com o que o próximo nível libera (o Guia de layout usa o nível de Cultivo) | Fazenda | Fase 4 |
 | Guia de layout | Aspersores por nível (alcance, receita, com e sem bico de pressão), estufa 12×10 com o melhor arranjo de cada nível e o que plantar nela, e uma área própria (largura × altura) com aspersores, espantalhos e material necessário. Só consulta, nada é salvo | — | Extra |
 
 **Critérios de aceite do MVP** (o que define "pronto" para o Claude Code)

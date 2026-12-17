@@ -4,16 +4,20 @@ import { useSearchParams } from "react-router-dom";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SeasonChip } from "../../components/SeasonChip.tsx";
-import { bundles as data, itemsById } from "../../data/index.ts";
+import { bundles as data, festivals, fishByItemId, itemsById } from "../../data/index.ts";
 import type { Bundle, Room } from "../../data/schema.ts";
 import { completeBundle, resetBundle, toggleBundleItem } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
-import { bundleStatus, communityCenterComplete, QUALITY_LABEL, roomStatus } from "../../lib/bundles.ts";
-import { SEASON_LABEL } from "../../lib/calendar.ts";
+import { bundleStatus, communityCenterComplete, pendingEntries, QUALITY_LABEL, roomStatus, type PendingEntry } from "../../lib/bundles.ts";
+import { SEASON_LABEL, WEATHER_EMOJI, WEATHER_LABEL, weatherOn } from "../../lib/calendar.ts";
+import { WEATHER_NEED_LABEL } from "../../lib/fish.ts";
+import { availability } from "../../lib/today.ts";
 import { isInSeason, itemSeasons } from "../../lib/items.ts";
-import { isItemVisible, isRoomVisible } from "../../lib/spoilers.ts";
+import { isFishVisible, isItemVisible, isRoomVisible } from "../../lib/spoilers.ts";
 
 const bundleById = new Map(data.bundles.map((b) => [b.id, b]));
+/** Valor de ?sala= da aba "Dá para hoje". */
+const TODAY = "hoje";
 
 function rewardText(b: Bundle): string | null {
   if (!b.reward) return null;
@@ -27,6 +31,7 @@ export function BundlesPage() {
   const ccDone = communityCenterComplete(data, bundleProgress);
   const rooms = data.rooms.filter((r) => isRoomVisible(spoilers, r.id, ccDone));
   const firstOpen = rooms.find((r) => !roomStatus(r, data, bundleProgress).complete) ?? rooms[0];
+  const todayView = params.get("sala") === TODAY;
   const room = rooms.find((r) => r.id === params.get("sala")) ?? firstOpen;
   const totals = rooms.reduce(
     (acc, r) => {
@@ -46,9 +51,18 @@ export function BundlesPage() {
       </div>
 
       <div role="tablist" aria-label="Salas" className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1">
+        <button
+          type="button"
+          role="tab"
+          aria-selected={todayView}
+          onClick={() => setParams({ sala: TODAY }, { replace: true })}
+          className={`min-h-11 shrink-0 rounded-full px-4 text-sm font-semibold ring-1 ${todayView ? "bg-wheat text-bark ring-wheat" : "bg-parchment text-soil ring-soil/15"}`}
+        >
+          Dá para hoje
+        </button>
         {rooms.map((r) => {
           const s = roomStatus(r, data, bundleProgress);
-          const sel = r.id === room.id;
+          const sel = !todayView && r.id === room.id;
           return (
             <button
               key={r.id}
@@ -70,7 +84,7 @@ export function BundlesPage() {
         })}
       </div>
 
-      <RoomView room={room} />
+      {todayView ? <TodayView roomIds={rooms.map((r) => r.id)} /> : <RoomView room={room} />}
     </div>
   );
 }
@@ -215,6 +229,81 @@ function BundleCard({ bundle }: { bundle: Bundle }) {
             </div>
           )}
         </>
+      )}
+    </section>
+  );
+}
+
+/** Itens que faltam nos pacotes e que dá para conseguir hoje (estação e clima registrado). */
+function TodayView({ roomIds }: { roomIds: string[] }) {
+  const { farm, bundleProgress, spoilers } = useAppState();
+  const weather = weatherOn(farm.forecasts, farm.date);
+  const groups = { today: [] as PendingEntry[], anytime: [] as PendingEntry[] };
+  for (const e of pendingEntries(data, roomIds, bundleProgress)) {
+    const item = itemsById.get(e.itemId);
+    if (!item || !isItemVisible(spoilers, item)) continue;
+    const fish = fishByItemId.get(e.itemId);
+    if (fish && !isFishVisible(spoilers, fish)) continue;
+    const a = availability(item, fish, farm.date, weather, festivals);
+    if (a !== "notToday") groups[a].push(e);
+  }
+  return (
+    <div className="space-y-4">
+      <p className="text-sm text-soil">
+        {SEASON_LABEL[farm.date.season]} {farm.date.day}
+        {weather ? ` · ${WEATHER_EMOJI[weather]} ${WEATHER_LABEL[weather]}` : " · clima de hoje não marcado (peixes de chuva e de sol aparecem juntos)"}
+      </p>
+      <EntryList title="Só nesta estação ou clima: aproveite hoje" entries={groups.today} showWeatherNeed={!weather} empty="Nada da estação faltando nos pacotes." />
+      <EntryList title="A qualquer momento" entries={groups.anytime} empty="Nada faltando." />
+    </div>
+  );
+}
+
+function EntryList({ title, entries, empty, showWeatherNeed = false }: { title: string; entries: PendingEntry[]; empty: string; showWeatherNeed?: boolean }) {
+  const { farm, bundleProgress } = useAppState();
+  return (
+    <section className="overflow-hidden rounded-2xl bg-parchment ring-1 ring-soil/10" aria-label={title}>
+      <h2 className="px-4 pb-2 pt-3 text-sm font-bold uppercase tracking-wide text-soil-light">
+        {title} ({entries.length})
+      </h2>
+      {entries.length === 0 ? (
+        <p className="px-4 pb-3 text-sm text-soil-light">{empty}</p>
+      ) : (
+        <ul className="divide-y divide-soil/10 border-t border-soil/10">
+          {entries.map((e) => {
+            const item = itemsById.get(e.itemId)!;
+            const bi = e.bundle.items[e.index];
+            const fish = fishByItemId.get(e.itemId);
+            const blocked = !bundleStatus(e.bundle, bundleProgress.get(e.bundle.id)).canDeliverMore;
+            return (
+              <li key={`${e.bundle.id}:${e.index}`}>
+                <button
+                  type="button"
+                  role="checkbox"
+                  aria-checked={false}
+                  aria-disabled={blocked}
+                  onClick={() => !blocked && void toggleBundleItem(farm.id, e.bundle, e.index)}
+                  className="flex min-h-14 w-full items-start gap-3 px-4 py-2.5 text-left active:bg-cream"
+                >
+                  <CheckBox on={false} className="mt-0.5 text-base" />
+                  <GameIcon src={item.image} size={28} />
+                  <span className="min-w-0 flex-1">
+                    <span className="block font-semibold text-bark">
+                      {bi.quantity > 1 ? `${bi.quantity}× ` : ""}
+                      {itemName(item)}
+                      {bi.minQuality > 0 && <span className="ml-1 text-xs font-semibold text-summer">{QUALITY_LABEL[bi.minQuality]}</span>}
+                    </span>
+                    <span className="block text-xs text-soil-light">
+                      {e.bundle.namePt ?? e.bundle.nameEn}
+                      {showWeatherNeed && fish && fish.weather !== "any" && ` · só com ${WEATHER_NEED_LABEL[fish.weather]}`}
+                      {(bi.sourcePt ?? bi.sourceEn) && ` · ${bi.sourcePt ?? bi.sourceEn}`}
+                    </span>
+                  </span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
       )}
     </section>
   );

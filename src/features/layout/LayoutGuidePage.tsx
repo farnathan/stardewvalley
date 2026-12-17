@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SwitchRow } from "../../components/Controls.tsx";
@@ -32,10 +33,22 @@ const shapeOf = (s: Sprinkler, nozzle: boolean): Shape => (nozzle ? s.nozzleShap
 const shapeLabel = (shape: Shape) =>
   shape.kind === "plus" ? "em cruz" : `${2 * shape.radius + 1}×${2 * shape.radius + 1}`;
 
+/** Nível de Cultivo do jogador ativo (0 quando não marcado em Perfeição). */
+function useFarmingLevel(): number {
+  const { quantities } = useAppState();
+  return quantities.get("playerStat|skill:farming") ?? 0;
+}
+
+const canCraft = (s: Sprinkler, level: number) => s.farmingLevel === null || level >= s.farmingLevel;
+
 export function LayoutGuidePage() {
   const { spoilers } = useAppState();
+  const level = useFarmingLevel();
   const [tab, setTab] = useState<Tab>("greenhouse");
-  const [tier, setTier] = useState<Sprinkler["id"]>("quality");
+  // começa no melhor aspersor que o jogador ativo já sabe fazer
+  const [tier, setTier] = useState<Sprinkler["id"]>(
+    () => (level > 0 ? [...layouts.sprinklers].reverse().find((s) => canCraft(s, level))?.id : undefined) ?? "quality",
+  );
   const nozzleVisible = isNozzleVisible(spoilers);
   const [nozzleOn, setNozzle] = useState(false);
   const nozzle = nozzleVisible && nozzleOn;
@@ -72,7 +85,10 @@ export function LayoutGuidePage() {
             {layouts.sprinklers.map((s) => (
               <button key={s.id} type="button" role="radio" aria-checked={tier === s.id} className={chip(tier === s.id)} onClick={() => setTier(s.id)}>
                 <GameIcon src={s.image} size={20} />
-                <span className="leading-tight">{name(s)}</span>
+                <span className="leading-tight">
+                  {name(s)}
+                  {level > 0 && !canCraft(s, level) && <span className="block text-[0.7rem] font-semibold opacity-80">Cultivo {s.farmingLevel}</span>}
+                </span>
               </button>
             ))}
           </div>
@@ -109,8 +125,18 @@ function useLayout(shape: Shape, area: Area): SprinklerLayout | null {
 // ---- aba Aspersores
 
 function TiersTab({ nozzleVisible }: { nozzleVisible: boolean }) {
+  const level = useFarmingLevel();
   return (
     <div className="space-y-3">
+      {level === 0 && (
+        <p className="text-sm text-soil-light">
+          Marque o nível de Cultivo em{" "}
+          <Link to="/perfeicao" className="font-semibold text-leaf underline">
+            Perfeição
+          </Link>{" "}
+          para ver quais aspersores você já sabe fazer.
+        </p>
+      )}
       {layouts.sprinklers.map((s) => (
         <SprinklerCard key={s.id} s={s} nozzleVisible={nozzleVisible} />
       ))}
@@ -133,6 +159,8 @@ function TiersTab({ nozzleVisible }: { nozzleVisible: boolean }) {
 }
 
 function SprinklerCard({ s, nozzleVisible }: { s: Sprinkler; nozzleVisible: boolean }) {
+  const { activePlayer } = useAppState();
+  const level = useFarmingLevel();
   const base = tilesWatered(s.shape);
   const withNozzle = tilesWatered(s.nozzleShape);
   const bars = s.ingredients.reduce((n, i) => n + i.quantity, 0);
@@ -151,7 +179,17 @@ function SprinklerCard({ s, nozzleVisible }: { s: Sprinkler; nozzleVisible: bool
               </>
             )}
           </p>
-          {s.farmingLevel !== null && <p className="text-xs text-soil-light">Receita: Cultivo nível {s.farmingLevel}</p>}
+          {s.farmingLevel !== null && (
+            <p className="text-xs text-soil-light">
+              Receita: Cultivo nível {s.farmingLevel}
+              {level > 0 &&
+                (canCraft(s, level) ? (
+                  <span className="ml-1 font-semibold text-leaf">· {activePlayer?.name ?? "você"} já pode fazer</span>
+                ) : (
+                  <span className="ml-1 font-semibold text-berry">· {s.farmingLevel - level === 1 ? "falta 1 nível" : `faltam ${s.farmingLevel - level} níveis`}</span>
+                ))}
+            </p>
+          )}
         </div>
         <CoverageMini shape={s.shape} />
       </div>
