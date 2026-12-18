@@ -52,9 +52,17 @@ export function BackupCard() {
         if ((e as DOMException).name === "AbortError") return;
       }
     }
-    await navigator.clipboard?.writeText(link.url);
-    markBackupDone();
-    setMessage({ tone: "ok", text: "Link copiado." });
+    if (!navigator.clipboard?.writeText) {
+      setMessage({ tone: "error", text: "Não foi possível copiar automaticamente. Selecione e copie o link." });
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(link.url);
+      markBackupDone();
+      setMessage({ tone: "ok", text: "Link copiado." });
+    } catch {
+      setMessage({ tone: "error", text: "O navegador bloqueou a cópia do link." });
+    }
   }
 
   async function save() {

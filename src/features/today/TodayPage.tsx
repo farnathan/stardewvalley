@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Card } from "../../components/Card.tsx";
 import { formatTime, formatTimeRange } from "../../components/format.ts";
@@ -184,9 +184,9 @@ export function TodayPage() {
 
 function BirthdayCard({ villager, spoilers, heading }: { villager: Villager; spoilers: SpoilerContext; heading: string }) {
   const { bundleProgress } = useAppState();
-  const keep = pendingBundleItems(bundlesData, bundleProgress);
-  const gifts = suggestedGifts(spoilers, villager, itemsById, 3, keep);
-  const { hidden } = filterItems(spoilers, villager.gifts.love.items, itemsById);
+  const keep = useMemo(() => pendingBundleItems(bundlesData, bundleProgress), [bundleProgress]);
+  const gifts = useMemo(() => suggestedGifts(spoilers, villager, itemsById, 3, keep), [spoilers, villager, keep]);
+  const { hidden } = useMemo(() => filterItems(spoilers, villager.gifts.love.items, itemsById), [spoilers, villager.gifts.love.items]);
   const isToday = heading === "Aniversário hoje";
   return (
     <Card title={heading} className={isToday ? "ring-2 ring-berry/50" : ""}>
