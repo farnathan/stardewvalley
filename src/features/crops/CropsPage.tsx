@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ConfirmDialog } from "../../components/ConfirmDialog.tsx";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SEASON_BG, SEASON_TEXT } from "../../components/SeasonChip.tsx";
@@ -253,6 +254,7 @@ function CropRow({
 /** Resumo do plano de plantio da estação (canteiros marcados em cada cultivo). */
 function PlanCard({ season, plant, opts, rows }: { season: Season; plant: GameDate; opts: GrowthOptions; rows: Crop[] }) {
   const { farm, quantities } = useAppState();
+  const [confirmClear, setConfirmClear] = useState(false);
   const plan = rows.map((crop) => ({ crop, tiles: quantities.get(`farmStat|plan:${season}:${crop.id}`) ?? 0 })).filter((r) => r.tiles > 0);
   if (!plan.length) return null;
   const s = planSummary(plan, plant, opts);
@@ -269,12 +271,21 @@ function PlanCard({ season, plant, opts, rows }: { season: Season; plant: GameDa
       <button
         type="button"
         className="mt-2 text-xs font-semibold underline"
-        onClick={() => {
-          if (confirm("Zerar o plano desta estação?")) for (const r of plan) void setStat(farm.id, null, "farmStat", `plan:${season}:${r.crop.id}`, 0);
-        }}
+        onClick={() => setConfirmClear(true)}
       >
         Zerar plano
       </button>
+      <ConfirmDialog
+        open={confirmClear}
+        title="Zerar o plano desta estação?"
+        confirmLabel="Zerar"
+        tone="danger"
+        onCancel={() => setConfirmClear(false)}
+        onConfirm={() => {
+          setConfirmClear(false);
+          for (const r of plan) void setStat(farm.id, null, "farmStat", `plan:${season}:${r.crop.id}`, 0);
+        }}
+      />
     </section>
   );
 }

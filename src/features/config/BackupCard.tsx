@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Card } from "../../components/Card.tsx";
+import { ConfirmDialog } from "../../components/ConfirmDialog.tsx";
 import { QrCode, qrMatrix } from "../../components/QrCode.tsx";
 import { useAppState } from "../../db/AppState.tsx";
 import { exportBackup, parseBackup, restoreBackup, type Backup } from "../../db/backup.ts";
@@ -16,6 +17,7 @@ export function BackupCard() {
   const [message, setMessage] = useState<{ tone: "ok" | "error"; text: string } | null>(null);
   const [link, setLink] = useState<{ url: string; qr: boolean[][] | null } | null>(null);
   const [incoming, setIncoming] = useState<Backup | null>(null);
+  const [pendingRestore, setPendingRestore] = useState<{ backup: Backup; when: string; farms: string } | null>(null);
 
   // abriu um link de backup (#backup=...): mostra o que veio e pede confirmação
   useEffect(() => {
@@ -82,15 +84,7 @@ export function BackupCard() {
     const { data, exportedAt } = parsed.backup;
     const when = new Date(exportedAt).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
     const farms = data.farms.map((f) => f.name).join(", ");
-    if (
-      !confirm(
-        `Restaurar o backup de ${when} (${farms})?\n\nTodo o progresso deste aparelho será trocado pelo do arquivo. Não dá para desfazer.`,
-      )
-    )
-      return;
-    await restoreBackup(parsed.backup);
-    markBackupDone();
-    setMessage({ tone: "ok", text: "Backup restaurado." });
+    setPendingRestore({ backup: parsed.backup, when, farms });
   }
 
   const incomingSummary = incoming && (
@@ -191,6 +185,26 @@ export function BackupCard() {
           {message.text}
         </p>
       )}
+      <ConfirmDialog
+        open={pendingRestore !== null}
+        title={pendingRestore ? `Restaurar backup de ${pendingRestore.when}?` : ""}
+        description={
+          pendingRestore
+            ? `Fazendas: ${pendingRestore.farms}. Todo o progresso deste aparelho será trocado pelo do arquivo. Não dá para desfazer.`
+            : undefined
+        }
+        confirmLabel="Restaurar"
+        tone="danger"
+        onCancel={() => setPendingRestore(null)}
+        onConfirm={async () => {
+          if (!pendingRestore) return;
+          const b = pendingRestore.backup;
+          setPendingRestore(null);
+          await restoreBackup(b);
+          markBackupDone();
+          setMessage({ tone: "ok", text: "Backup restaurado." });
+        }}
+      />
     </Card>
   );
 }

@@ -1,6 +1,7 @@
 /** Presentes e corações de um jogador com um aldeão (marcação em um toque). */
 import { useLiveQuery } from "dexie-react-hooks";
 import { useState } from "react";
+import { ConfirmDialog } from "../../components/ConfirmDialog.tsx";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { itemsById } from "../../data/index.ts";
@@ -161,21 +162,35 @@ export function MarriageToggle({ villager }: { villager: Villager }) {
         💍 {what} {roommate ? "de" : "com"} {other.name}
       </p>
     );
+  const [confirmSwap, setConfirmSwap] = useState(false);
   const current = activePlayer.spouseId && !married ? activePlayer.spouseId : null;
   return (
-    <button
-      type="button"
-      role="switch"
-      aria-checked={married}
-      onClick={() => {
-        if (current && !married && !confirm(`${activePlayer.name} já mora com outro aldeão. Trocar?`)) return;
-        void setSpouse(farm.id, activePlayer.id, married ? null : villager);
-      }}
-      className={`mt-3 flex min-h-11 items-center gap-2 rounded-xl px-3 text-sm font-semibold ring-1 ${
-        married ? "bg-berry/10 text-berry ring-berry/40" : "bg-cream text-soil ring-soil/20"
-      }`}
-    >
-      💍 {married ? `${what} ${roommate ? "de" : "com"} ${activePlayer.name}` : roommate ? `Marcar como colega de quarto de ${activePlayer.name}` : `Marcar casamento com ${activePlayer.name}`}
-    </button>
+    <>
+      <button
+        type="button"
+        role="switch"
+        aria-checked={married}
+        onClick={() => {
+          if (current && !married) setConfirmSwap(true);
+          else void setSpouse(farm.id, activePlayer.id, married ? null : villager);
+        }}
+        className={`mt-3 flex min-h-11 items-center gap-2 rounded-xl px-3 text-sm font-semibold ring-1 ${
+          married ? "bg-berry/10 text-berry ring-berry/40" : "bg-cream text-soil ring-soil/20"
+        }`}
+      >
+        💍 {married ? `${what} ${roommate ? "de" : "com"} ${activePlayer.name}` : roommate ? `Marcar como colega de quarto de ${activePlayer.name}` : `Marcar casamento com ${activePlayer.name}`}
+      </button>
+      <ConfirmDialog
+        open={confirmSwap}
+        title="Trocar cônjuge?"
+        description={`${activePlayer.name} já mora com outro aldeão. Deseja trocar para ${villager.namePt ?? villager.nameEn}?`}
+        confirmLabel="Trocar"
+        onCancel={() => setConfirmSwap(false)}
+        onConfirm={() => {
+          setConfirmSwap(false);
+          void setSpouse(farm.id, activePlayer.id, villager);
+        }}
+      />
+    </>
   );
 }

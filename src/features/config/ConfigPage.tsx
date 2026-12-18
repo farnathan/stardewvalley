@@ -1,6 +1,7 @@
 import { SwitchKnob } from "../../components/Controls.tsx";
 import { useState } from "react";
 import { Card } from "../../components/Card.tsx";
+import { ConfirmDialog } from "../../components/ConfirmDialog.tsx";
 import { BackupCard } from "./BackupCard.tsx";
 import { NameFixesCard } from "./NameFixesCard.tsx";
 import {
@@ -211,6 +212,7 @@ export function ConfigPage() {
 function FarmsCard() {
   const { farm, farms } = useAppState();
   const [name, setName] = useState("");
+  const [pendingDelete, setPendingDelete] = useState<{ id: number; name: string } | null>(null);
   return (
     <Card title="Fazendas">
       <ul className="space-y-2">
@@ -230,9 +232,7 @@ function FarmsCard() {
               <button
                 type="button"
                 className={`${button} text-berry`}
-                onClick={() => {
-                  if (confirm(`Apagar a fazenda "${f.name}" e todo o progresso dela? Não dá para desfazer.`)) void deleteFarm(f.id);
-                }}
+                onClick={() => setPendingDelete({ id: f.id, name: f.name })}
               >
                 Apagar
               </button>
@@ -253,11 +253,24 @@ function FarmsCard() {
           Criar
         </button>
       </form>
+      <ConfirmDialog
+        open={pendingDelete !== null}
+        title={`Apagar a fazenda "${pendingDelete?.name ?? ""}"?`}
+        description="Todo o progresso desta fazenda será perdido. Não dá para desfazer."
+        confirmLabel="Apagar"
+        tone="danger"
+        onCancel={() => setPendingDelete(null)}
+        onConfirm={() => {
+          if (pendingDelete) void deleteFarm(pendingDelete.id);
+          setPendingDelete(null);
+        }}
+      />
     </Card>
   );
 }
 
 function PlayerRow({ player, canRemove }: { player: Player; canRemove: boolean }) {
+  const [confirmRemove, setConfirmRemove] = useState(false);
   return (
     <li className="rounded-xl bg-cream p-3 ring-1 ring-soil/10">
       <div className="flex items-center gap-2">
@@ -295,14 +308,24 @@ function PlayerRow({ player, canRemove }: { player: Player; canRemove: boolean }
           <button
             type="button"
             className="min-h-10 px-3 text-sm font-semibold text-berry"
-            onClick={() => {
-              if (confirm(`Remover ${player.name}?`)) void removePlayer(player.id);
-            }}
+            onClick={() => setConfirmRemove(true)}
           >
             Remover
           </button>
         )}
       </div>
+      <ConfirmDialog
+        open={confirmRemove}
+        title={`Remover ${player.name}?`}
+        description="As amizades e marcações deste jogador serão apagadas."
+        confirmLabel="Remover"
+        tone="danger"
+        onCancel={() => setConfirmRemove(false)}
+        onConfirm={() => {
+          setConfirmRemove(false);
+          void removePlayer(player.id);
+        }}
+      />
     </li>
   );
 }
