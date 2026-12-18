@@ -1,6 +1,6 @@
 import { CheckBox } from "../../components/Controls.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemsById } from "../../data/index.ts";
@@ -35,8 +35,8 @@ export function CollectionsPage() {
   const { collected, activePlayer } = useAppState();
   const [missingOnly, setMissingOnly] = useState(false);
   const done = collected.get(tab.kind) ?? new Set<string>();
-  const all = tab.groups.flatMap((g) => g.list);
-  const count = all.filter((e) => done.has(e.key)).length;
+  const all = useMemo(() => tab.groups.flatMap((g) => g.list), [tab]);
+  const count = useMemo(() => all.filter((e) => done.has(e.key)).length, [all, done]);
 
   return (
     <div className="space-y-4">

@@ -1,5 +1,5 @@
 import { SwitchKnob } from "../../components/Controls.tsx";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Card } from "../../components/Card.tsx";
 import { ConfirmDialog } from "../../components/ConfirmDialog.tsx";
 import { BackupCard } from "./BackupCard.tsx";
@@ -333,11 +333,9 @@ function PlayerRow({ player, canRemove }: { player: Player; canRemove: boolean }
 /** Campo de texto que grava ao sair do campo ou apertar Enter. */
 function BlurInput({ value, onCommit, id, ariaLabel }: { value: string; onCommit: (v: string) => void; id?: string; ariaLabel?: string }) {
   const [draft, setDraft] = useState(value);
-  const [last, setLast] = useState(value);
-  if (value !== last) {
-    setLast(value);
+  useEffect(() => {
     setDraft(value);
-  }
+  }, [value]);
   return (
     <input
       id={id}
