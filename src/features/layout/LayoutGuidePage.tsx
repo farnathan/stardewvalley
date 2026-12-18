@@ -1,6 +1,7 @@
 import { useLiveQuery } from "dexie-react-hooks";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import { ConfirmDialog } from "../../components/ConfirmDialog.tsx";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { SwitchRow } from "../../components/Controls.tsx";
@@ -12,6 +13,7 @@ import { deleteLayoutArea, saveLayoutArea } from "../../db/actions.ts";
 import { db, type LayoutArea } from "../../db/db.ts";
 import { greenhouseProfit, NO_BOOST } from "../../lib/crops.ts";
 import { isCropVisible, isNozzleVisible } from "../../lib/spoilers.ts";
+import type { SprinklerWorkerRequest, SprinklerWorkerResponse } from "../../lib/sprinklerWorker.ts";
 import {
   buildGrid,
   covers,
@@ -123,8 +125,33 @@ export function LayoutGuidePage() {
 }
 
 const layoutCache = new Map<string, SprinklerLayout>();
+let worker: Worker | null = null;
+let nextRequestId = 1;
+const pendingRequests = new Map<number, (layout: SprinklerLayout) => void>();
 
-/** Calcula depois de desenhar a tela e guarda em cache para trocas instantâneas entre abas/opções. */
+function getWorker(): Worker | null {
+  if (typeof Worker === "undefined") return null;
+  if (!worker) {
+    try {
+      worker = new Worker(new URL("../../lib/sprinklerWorker.ts", import.meta.url), { type: "module" });
+      worker.onmessage = (e: MessageEvent<SprinklerWorkerResponse>) => {
+        const resolve = pendingRequests.get(e.data.id);
+        pendingRequests.delete(e.data.id);
+        resolve?.(e.data.layout);
+      };
+      worker.onerror = () => {
+        // se falhar ao iniciar o worker, cai para o cálculo síncrono nas próximas chamadas
+        worker?.terminate();
+        worker = null;
+      };
+    } catch {
+      return null;
+    }
+  }
+  return worker;
+}
+
+/** Calcula fora da thread principal (Web Worker) e guarda em cache para trocas instantâneas. */
 function useLayout(shape: Shape, area: Area): SprinklerLayout | null {
   const key = `${shape.kind}${shape.radius}|${area.width}x${area.height}|${area.border}`;
   const [result, setResult] = useState<{ key: string; layout: SprinklerLayout } | null>(() => {
@@ -137,12 +164,28 @@ function useLayout(shape: Shape, area: Area): SprinklerLayout | null {
       setResult({ key, layout: cached });
       return;
     }
+    let cancelled = false;
+    let reqId: number | null = null;
     const t = setTimeout(() => {
-      const layout = optimize(shape, area);
-      layoutCache.set(key, layout);
-      setResult({ key, layout });
+      const w = getWorker();
+      if (w) {
+        reqId = nextRequestId++;
+        pendingRequests.set(reqId, (layout) => {
+          layoutCache.set(key, layout);
+          if (!cancelled) setResult({ key, layout });
+        });
+        w.postMessage({ id: reqId, shape, area } satisfies SprinklerWorkerRequest);
+      } else {
+        const layout = optimize(shape, area);
+        layoutCache.set(key, layout);
+        if (!cancelled) setResult({ key, layout });
+      }
     }, 30);
-    return () => clearTimeout(t);
+    return () => {
+      cancelled = true;
+      clearTimeout(t);
+      if (reqId !== null) pendingRequests.delete(reqId);
+    };
     // a chave resume shape e area
   }, [key]);
   return result?.key === key ? result.layout : null;
@@ -572,6 +615,7 @@ function Legend({ border = false, scarecrow = false }: { border?: boolean; scare
 /** Áreas salvas da fazenda: tocar carrega; total de material de todas. */
 function SavedAreas({ onLoad }: { onLoad: (a: LayoutArea) => void }) {
   const { farm } = useAppState();
+  const [pendingDelete, setPendingDelete] = useState<LayoutArea | null>(null);
   const areas = useLiveQuery(() => db.layoutAreas.where("farmId").equals(farm.id).sortBy("createdAt"), [farm.id]);
   if (!areas?.length) return <p className="text-sm text-soil-light">Nenhuma área salva ainda.</p>;
   const bars = new Map<string, number>();
@@ -605,9 +649,7 @@ function SavedAreas({ onLoad }: { onLoad: (a: LayoutArea) => void }) {
                 type="button"
                 aria-label={`Apagar ${a.name}`}
                 className="flex h-11 w-9 shrink-0 items-center justify-center rounded-lg text-soil-light"
-                onClick={() => {
-                  if (confirm(`Apagar a área "${a.name}"?`)) void deleteLayoutArea(a.id);
-                }}
+                onClick={() => setPendingDelete(a)}
               >
                 ✕
               </button>
@@ -615,6 +657,17 @@ function SavedAreas({ onLoad }: { onLoad: (a: LayoutArea) => void }) {
           );
         })}
       </ul>
+      <ConfirmDialog
+        open={pendingDelete !== null}
+        title={`Apagar a área "${pendingDelete?.name ?? ""}"?`}
+        confirmLabel="Apagar"
+        tone="danger"
+        onCancel={() => setPendingDelete(null)}
+        onConfirm={() => {
+          if (pendingDelete) void deleteLayoutArea(pendingDelete.id);
+          setPendingDelete(null);
+        }}
+      />
       {areas.length > 1 && (
         <div>
           <h3 className="text-sm font-bold text-bark">Material de todas as áreas</h3>

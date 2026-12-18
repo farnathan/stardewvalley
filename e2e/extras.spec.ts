@@ -128,6 +128,11 @@ test("guia: salvar área e carregar de novo", async ({ page }) => {
   await page.getByLabel("Largura").fill("12");
   await page.getByRole("button", { name: /^Campo norte/ }).click();
   await expect(page.getByLabel("Largura")).toHaveValue("7");
+  await page.getByRole("button", { name: "Apagar Campo norte" }).click();
+  const dialog = page.getByRole("alertdialog");
+  await expect(dialog).toBeVisible();
+  await dialog.getByRole("button", { name: "Apagar" }).click();
+  await expect(page.getByText("Nenhuma área salva ainda.")).toBeVisible();
 });
 
 test("busca encontra item pelo nome corrigido pelo usuário", async ({ page }) => {
