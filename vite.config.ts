@@ -48,7 +48,27 @@ export default defineConfig({
     }),
   ],
   // os dados do jogo vão no bundle (~210 KB com gzip na Fase 3) e ficam no cache do service worker
-  build: { chunkSizeWarningLimit: 900 },
+  build: {
+    chunkSizeWarningLimit: 900,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes("/src/data/1.6/")) {
+            if (
+              id.endsWith("collections.json") ||
+              id.endsWith("crafting-recipes.json") ||
+              id.endsWith("perfection.json") ||
+              id.endsWith("recipes.json")
+            ) {
+              return "game-data-extra";
+            }
+            return "game-data";
+          }
+          if (id.includes("node_modules/react") || id.includes("node_modules/dexie")) return "vendor";
+        },
+      },
+    },
+  },
   test: {
     include: ["tests/**/*.test.ts"],
   },

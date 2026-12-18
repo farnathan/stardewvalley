@@ -67,7 +67,10 @@ class Board {
   readonly rows: number;
   readonly water: Int16Array;
   readonly has: Uint8Array;
+  readonly soilMask: Uint8Array;
   readonly offs: number[];
+  readonly activePos: Int32Array;
+  readonly active: number[] = [];
   count = 0;
   plants = 0;
 
@@ -80,6 +83,12 @@ class Board {
     this.rows = area.height + 2 * this.pad;
     this.water = new Int16Array(this.cols * this.rows);
     this.has = new Uint8Array(this.cols * this.rows);
+    this.soilMask = new Uint8Array(this.cols * this.rows);
+    this.activePos = new Int32Array(this.cols * this.rows).fill(-1);
+    for (let y = 0; y < area.height; y++) {
+      const rowOff = (y + this.pad) * this.cols + this.pad;
+      this.soilMask.fill(1, rowOff, rowOff + area.width);
+    }
     this.offs = offsets(shape).map((o) => o.y * this.cols + o.x);
   }
 
@@ -90,8 +99,7 @@ class Board {
     return { x: (i % this.cols) - this.pad, y: Math.floor(i / this.cols) - this.pad };
   }
   isSoil(i: number) {
-    const { x, y } = this.point(i);
-    return x >= 0 && y >= 0 && x < this.area.width && y < this.area.height;
+    return this.soilMask[i] === 1;
   }
   /** Posições onde dá para pôr aspersor. */
   allowed(): number[] {
@@ -103,10 +111,10 @@ class Board {
   /** Quanto muda o número de plantas ao pôr (+1) ou tirar (-1) o aspersor em i. */
   delta(i: number, sign: 1 | -1): number {
     let d = 0;
-    if (this.isSoil(i) && this.water[i] > 0) d -= sign; // o tile do aspersor deixa (ou volta) de ser planta
+    if (this.soilMask[i] === 1 && this.water[i] > 0) d -= sign; // o tile do aspersor deixa (ou volta) de ser planta
     for (const o of this.offs) {
       const j = i + o;
-      if (this.has[j] || !this.isSoil(j)) continue;
+      if (this.has[j] || this.soilMask[j] === 0) continue;
       if (sign === 1 && this.water[j] === 0) d++;
       if (sign === -1 && this.water[j] === 1) d--;
     }
@@ -117,12 +125,22 @@ class Board {
     this.plants += this.delta(i, on ? 1 : -1);
     this.has[i] = on ? 1 : 0;
     this.count += on ? 1 : -1;
+    if (on) {
+      this.activePos[i] = this.active.length;
+      this.active.push(i);
+    } else {
+      const pos = this.activePos[i];
+      const last = this.active.pop()!;
+      if (pos < this.active.length) {
+        this.active[pos] = last;
+        this.activePos[last] = pos;
+      }
+      this.activePos[i] = -1;
+    }
     for (const o of this.offs) this.water[i + o] += on ? 1 : -1;
   }
   list(): number[] {
-    const out: number[] = [];
-    this.has.forEach((v, i) => v && out.push(i));
-    return out;
+    return this.active.slice().sort((a, b) => a - b);
   }
   score() {
     return this.plants * 1000 - this.count;
@@ -180,8 +198,8 @@ function improve(board: Board, spots: number[], random: () => number, rounds: nu
   const spotSet = new Set(spots);
   const near: number[] = [];
   for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) if (dx || dy) near.push(dy * board.cols + dx);
+  let list = board.list();
   for (let r = 0; r < rounds; r++) {
-    const list = board.list();
     if (list.length === 0) return;
     const i = list[Math.floor(random() * list.length)];
     const j = i + near[Math.floor(random() * near.length)];
@@ -194,6 +212,8 @@ function improve(board: Board, spots: number[], random: () => number, rounds: nu
       // desfaz: volta ao estado anterior refazendo a partir da lista salva
       for (const k of board.list()) board.set(k, false);
       for (const k of list) board.set(k, true);
+    } else {
+      list = board.list();
     }
   }
 }

@@ -2,12 +2,15 @@
  * Ícone do jogo carregado direto da Stardew Valley Wiki (arte © ConcernedApe).
  * Some quando a opção "Imagens do jogo" está desligada ou a imagem não carrega.
  */
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useAppState } from "../db/AppState.tsx";
 
 export function GameIcon({ src, size = 24, className = "" }: { src: string | null | undefined; size?: number; className?: string }) {
   const { settings } = useAppState();
   const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    setFailed(false);
+  }, [src]);
   if (!src || failed || settings.showImages === false) return null;
   return (
     <img

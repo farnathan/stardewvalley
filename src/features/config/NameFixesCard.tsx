@@ -1,5 +1,5 @@
 import { useLiveQuery } from "dexie-react-hooks";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Card } from "../../components/Card.tsx";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { items } from "../../data/index.ts";
@@ -66,11 +66,9 @@ export function NameFixesCard() {
 /** Campo que grava ao sair ou apertar Enter (vazio apaga a correção). */
 export function FixInput({ itemKey, value, label }: { itemKey: string; value: string; label?: string }) {
   const [draft, setDraft] = useState(value);
-  const [last, setLast] = useState(value);
-  if (value !== last) {
-    setLast(value);
+  useEffect(() => {
     setDraft(value);
-  }
+  }, [value]);
   return (
     <input
       aria-label={label ?? `Nome em português de ${itemKey}`}

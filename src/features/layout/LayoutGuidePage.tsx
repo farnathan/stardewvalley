@@ -122,12 +122,26 @@ export function LayoutGuidePage() {
   );
 }
 
-/** Calcula depois de desenhar a tela (a busca leva alguns décimos de segundo no celular). */
+const layoutCache = new Map<string, SprinklerLayout>();
+
+/** Calcula depois de desenhar a tela e guarda em cache para trocas instantâneas entre abas/opções. */
 function useLayout(shape: Shape, area: Area): SprinklerLayout | null {
   const key = `${shape.kind}${shape.radius}|${area.width}x${area.height}|${area.border}`;
-  const [result, setResult] = useState<{ key: string; layout: SprinklerLayout } | null>(null);
+  const [result, setResult] = useState<{ key: string; layout: SprinklerLayout } | null>(() => {
+    const cached = layoutCache.get(key);
+    return cached ? { key, layout: cached } : null;
+  });
   useEffect(() => {
-    const t = setTimeout(() => setResult({ key, layout: optimize(shape, area) }), 30);
+    const cached = layoutCache.get(key);
+    if (cached) {
+      setResult({ key, layout: cached });
+      return;
+    }
+    const t = setTimeout(() => {
+      const layout = optimize(shape, area);
+      layoutCache.set(key, layout);
+      setResult({ key, layout });
+    }, 30);
     return () => clearTimeout(t);
     // a chave resume shape e area
   }, [key]);
@@ -330,6 +344,8 @@ function AreaTab({ sprinkler, nozzle, onLoad }: { sprinkler: Sprinkler; nozzle: 
   const [saved, setSaved] = useState(false);
   const [width, setWidth] = useState(9);
   const [height, setHeight] = useState(9);
+  const [widthText, setWidthText] = useState("9");
+  const [heightText, setHeightText] = useState("9");
   const [border, setBorder] = useState(false);
   const [crowId, setCrowId] = useState<string>("none");
   const area: Area = { width, height, border };
@@ -340,7 +356,13 @@ function AreaTab({ sprinkler, nozzle, onLoad }: { sprinkler: Sprinkler; nozzle: 
   const cells = layout ? buildGrid(shape, area, layout, crows) : [];
   const plants = cells.flat().filter((c) => c === "plant").length;
   const n = layout?.sprinklers.length ?? 0;
-  const size = (v: string) => Math.max(1, Math.min(60, Math.round(Number(v) || 1)));
+  const clampSize = (v: string, fallback: number) => {
+    const trimmed = v.trim();
+    if (!trimmed) return fallback;
+    const parsed = Number(trimmed);
+    if (!Number.isFinite(parsed)) return fallback;
+    return Math.max(1, Math.min(60, Math.round(parsed)));
+  };
 
   return (
     <div className="space-y-3">
@@ -353,8 +375,17 @@ function AreaTab({ sprinkler, nozzle, onLoad }: { sprinkler: Sprinkler; nozzle: 
               inputMode="numeric"
               min={1}
               max={60}
-              value={width}
-              onChange={(e) => setWidth(size(e.target.value))}
+              value={widthText}
+              onChange={(e) => {
+                const raw = e.target.value;
+                setWidthText(raw);
+                if (raw.trim() !== "") setWidth(clampSize(raw, width));
+              }}
+              onBlur={() => {
+                const clamped = clampSize(widthText, width);
+                setWidth(clamped);
+                setWidthText(String(clamped));
+              }}
               className="mt-1 block min-h-11 w-full rounded-xl bg-cream px-3 text-lg ring-1 ring-soil/20"
             />
           </label>
@@ -365,8 +396,17 @@ function AreaTab({ sprinkler, nozzle, onLoad }: { sprinkler: Sprinkler; nozzle: 
               inputMode="numeric"
               min={1}
               max={60}
-              value={height}
-              onChange={(e) => setHeight(size(e.target.value))}
+              value={heightText}
+              onChange={(e) => {
+                const raw = e.target.value;
+                setHeightText(raw);
+                if (raw.trim() !== "") setHeight(clampSize(raw, height));
+              }}
+              onBlur={() => {
+                const clamped = clampSize(heightText, height);
+                setHeight(clamped);
+                setHeightText(String(clamped));
+              }}
               className="mt-1 block min-h-11 w-full rounded-xl bg-cream px-3 text-lg ring-1 ring-soil/20"
             />
           </label>
@@ -466,6 +506,8 @@ function AreaTab({ sprinkler, nozzle, onLoad }: { sprinkler: Sprinkler; nozzle: 
           onLoad={(a) => {
             setWidth(a.width);
             setHeight(a.height);
+            setWidthText(String(a.width));
+            setHeightText(String(a.height));
             setBorder(a.border);
             setCrowId(a.scarecrowId ?? "none");
             onLoad(a);

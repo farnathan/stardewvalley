@@ -77,14 +77,29 @@ export function SearchPage() {
   );
 }
 
+/** Pré-indexação dos nomes normalizados para evitar recomputar a cada tecla digitada. */
+const ITEM_SEARCH_NAMES = new Map(items.map((i) => [i.id, [i.namePt, i.nameEn].filter((n): n is string => !!n).map(normalize)]));
+const VILLAGER_SEARCH_NAMES = new Map(villagers.map((v) => [v.id, [v.namePt, v.nameEn].filter((n): n is string => !!n).map(normalize)]));
+const CRAFT_ENTRIES = craftingRecipes
+  .filter((r) => !r.itemId)
+  .map((r) => {
+    const entry = craftingEntryByKey.get(r.key)!;
+    return {
+      entry,
+      names: [entry.namePt, entry.nameEn].filter((n): n is string => !!n).map(normalize),
+    };
+  });
+
 function Results({ q }: { q: string }) {
   const { spoilers } = useAppState();
   const [params, setParams] = useSearchParams();
   const term = normalize(q);
   if (term.length < 2) return <p className="text-sm text-soil-light">Digite pelo menos 2 letras. Vale o nome em português ou em inglês.</p>;
 
-  const match = (...names: (string | null)[]) => names.some((n) => n && normalize(n).includes(term));
-  const found = items.filter((i) => match(i.namePt, i.nameEn) && isItemVisible(spoilers, i));
+  const matchPre = (names: string[], fixedName?: string) =>
+    names.some((n) => n.includes(term)) || (fixedName ? normalize(fixedName).includes(term) : false);
+
+  const found = items.filter((i) => matchPre(ITEM_SEARCH_NAMES.get(i.id) ?? [], itemName(i)) && isItemVisible(spoilers, i));
   const fishFound = found.filter((i) => {
     const f = fishByItemId.get(i.id);
     return i.category === "fish" && (!f || isFishVisible(spoilers, f));
@@ -94,12 +109,9 @@ function Results({ q }: { q: string }) {
     { title: "Cultivos", list: found.filter((i) => i.category === "crop") },
     { title: "Itens", list: found.filter((i) => i.category !== "fish" && i.category !== "crop") },
   ];
-  const people = villagers.filter((v) => isVillagerVisible(spoilers, v) && match(v.namePt, v.nameEn));
+  const people = villagers.filter((v) => isVillagerVisible(spoilers, v) && matchPre(VILLAGER_SEARCH_NAMES.get(v.id) ?? []));
   // máquinas e outros criáveis sem ID de item (ex.: Barril) só aparecem pela receita
-  const crafted = craftingRecipes
-    .filter((r) => !r.itemId)
-    .map((r) => craftingEntryByKey.get(r.key)!)
-    .filter((e) => match(e.namePt, e.nameEn));
+  const crafted = CRAFT_ENTRIES.filter(({ entry, names }) => matchPre(names, itemName(entry))).map(({ entry }) => entry);
   const open = (id: string) => setParams({ q: params.get("q") ?? "", item: id });
   const openCraft = (key: string) => setParams({ q: params.get("q") ?? "", craft: key });
 
@@ -154,6 +166,11 @@ function Results({ q }: { q: string }) {
                 </li>
               ))}
             </ul>
+            {g.list.length > 40 && (
+              <p className="mt-2 text-xs text-soil-light">
+                Mostrando 40 de {g.list.length} resultados — digite mais letras para refinar a busca.
+              </p>
+            )}
           </Card>
         ))}
     </div>

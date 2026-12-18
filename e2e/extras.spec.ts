@@ -129,3 +129,14 @@ test("guia: salvar área e carregar de novo", async ({ page }) => {
   await page.getByRole("button", { name: /^Campo norte/ }).click();
   await expect(page.getByLabel("Largura")).toHaveValue("7");
 });
+
+test("busca encontra item pelo nome corrigido pelo usuário", async ({ page }) => {
+  await page.goto("/buscar?q=jelly");
+  await page.getByRole("button", { name: /Jelly/ }).first().click();
+  await page.getByRole("button", { name: "Corrigir nome" }).click();
+  const input = page.getByLabel("Nome como aparece no Switch");
+  await input.fill("Geleia");
+  await input.press("Enter");
+  await page.goto("/buscar?q=geleia");
+  await expect(page.getByRole("button", { name: /Geleia/ }).first()).toBeVisible();
+});
