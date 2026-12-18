@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Card } from "../../components/Card.tsx";
 import { GameIcon } from "../../components/GameIcon.tsx";
@@ -27,13 +27,12 @@ import { isFestivalVisible, isVillagerVisible, suggestedGifts } from "../../lib/
 const DAYS = Array.from({ length: DAYS_PER_SEASON }, (_, i) => i + 1);
 
 export function CalendarPage() {
-  const { farm, spoilers, notes, settings } = useAppState();
+  const { farm, notes, settings } = useAppState();
   const hasPendingNote = (day: number) => notes.some((n) => occursOn(n, day) && !isDoneOn(n, day));
   const [season, setSeason] = useState<Season>(farm.date.season);
   const [selected, setSelected] = useState<number | null>(null);
 
-  const visibleVillagers = villagers.filter((v) => isVillagerVisible(spoilers, v));
-  const visibleFestivals = festivals.filter((f) => isFestivalVisible(spoilers, f));
+  const { visibleVillagers, visibleFestivals } = useVisible();
   const hidden =
     villagers.filter((v) => v.birthday.season === season).length -
     visibleVillagers.filter((v) => v.birthday.season === season).length +
@@ -119,10 +118,13 @@ export function CalendarPage() {
 /** Hooks de visibilidade compartilhados pela página e pelos painéis. */
 function useVisible() {
   const { spoilers } = useAppState();
-  return {
-    visibleVillagers: villagers.filter((v) => isVillagerVisible(spoilers, v)),
-    visibleFestivals: festivals.filter((f) => isFestivalVisible(spoilers, f)),
-  };
+  return useMemo(
+    () => ({
+      visibleVillagers: villagers.filter((v) => isVillagerVisible(spoilers, v)),
+      visibleFestivals: festivals.filter((f) => isFestivalVisible(spoilers, f)),
+    }),
+    [spoilers],
+  );
 }
 
 function DayDetail({ season, day }: { season: Season; day: number }) {

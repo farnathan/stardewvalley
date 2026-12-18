@@ -1,5 +1,5 @@
 import { CheckBox } from "../../components/Controls.tsx";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { formatTime } from "../../components/format.ts";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
@@ -30,17 +30,25 @@ export function FishPage() {
   const [missingOnly, setMissingOnly] = useState(false);
 
   const caught = collected.get("fish") ?? new Set<string>();
-  const visible = fish.filter((f) => isFishVisible(spoilers, f));
+  const visible = useMemo(() => fish.filter((f) => isFishVisible(spoilers, f)), [spoilers]);
   const hidden = fish.length - visible.length;
-  const locations = [...new Map(visible.flatMap((f) => f.locations.map((l) => [l.key, locationLabel(l)] as const))).entries()].sort(
-    (a, b) => a[1].localeCompare(b[1], "pt-BR"),
+  const locations = useMemo(
+    () =>
+      [...new Map(visible.flatMap((f) => f.locations.map((l) => [l.key, locationLabel(l)] as const))).entries()].sort((a, b) =>
+        a[1].localeCompare(b[1], "pt-BR"),
+      ),
+    [visible],
   );
-  const list = visible
-    .filter((f) => !now || isCatchable(f, { date: farm.date, weather, time, location }, festivals))
-    .filter((f) => now || !location || f.locations.some((l) => l.key === location))
-    .filter((f) => !missingOnly || !caught.has(f.itemId))
-    .sort((a, b) => itemName(itemsById.get(a.itemId)!).localeCompare(itemName(itemsById.get(b.itemId)!), "pt-BR"));
-  const caughtCount = visible.filter((f) => caught.has(f.itemId)).length;
+  const list = useMemo(
+    () =>
+      visible
+        .filter((f) => !now || isCatchable(f, { date: farm.date, weather, time, location }, festivals))
+        .filter((f) => now || !location || f.locations.some((l) => l.key === location))
+        .filter((f) => !missingOnly || !caught.has(f.itemId))
+        .sort((a, b) => itemName(itemsById.get(a.itemId)!).localeCompare(itemName(itemsById.get(b.itemId)!), "pt-BR")),
+    [visible, now, farm.date, weather, time, location, missingOnly, caught],
+  );
+  const caughtCount = useMemo(() => visible.filter((f) => caught.has(f.itemId)).length, [visible, caught]);
 
   return (
     <div className="space-y-4">

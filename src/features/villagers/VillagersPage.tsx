@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { HiddenNote } from "../../components/ItemChip.tsx";
@@ -24,7 +24,7 @@ export function VillagersPage() {
   const [filter, setFilter] = useState<Filter>("all");
   const [order, setOrder] = useState<"name" | "birthday">("name");
 
-  const visible = villagers.filter((v) => isVillagerVisible(spoilers, v));
+  const visible = useMemo(() => villagers.filter((v) => isVillagerVisible(spoilers, v)), [spoilers]);
   const hidden = villagers.length - visible.length;
   const todayIndex = toIndex(farm.date);
   /** dias até o próximo aniversário (0 = hoje) */
@@ -33,17 +33,21 @@ export function VillagersPage() {
     return (((bday - todayIndex) % DAYS_PER_YEAR) + DAYS_PER_YEAR) % DAYS_PER_YEAR;
   };
 
-  const list = visible
-    .filter((v) => filter !== "marriageable" || v.marriageable)
-    .filter((v) => filter !== "noGift" || (activePlayer?.spouseId !== v.id && weekGifts(v.id) === 0))
-    .filter((v) => filter !== "season" || v.birthday.season === farm.date.season)
-    .sort((a, b) =>
-      order === "name"
-        ? a.namePt.localeCompare(b.namePt, "pt-BR")
-        : filter === "season"
-          ? a.birthday.day - b.birthday.day
-          : daysUntil(a) - daysUntil(b),
-    );
+  const list = useMemo(
+    () =>
+      visible
+        .filter((v) => filter !== "marriageable" || v.marriageable)
+        .filter((v) => filter !== "noGift" || (activePlayer?.spouseId !== v.id && weekGifts(v.id) === 0))
+        .filter((v) => filter !== "season" || v.birthday.season === farm.date.season)
+        .sort((a, b) =>
+          order === "name"
+            ? a.namePt.localeCompare(b.namePt, "pt-BR")
+            : filter === "season"
+              ? a.birthday.day - b.birthday.day
+              : daysUntil(a) - daysUntil(b),
+        ),
+    [visible, filter, order, activePlayer?.spouseId, friendships, farm.date, todayIndex],
+  );
 
   return (
     <div className="space-y-4">
