@@ -1,6 +1,6 @@
 # Relatório dos dados do jogo (1.6)
 
-Gerado por `npm run data` em 2026-12-17T19:22:16.522Z.
+Gerado por `npm run data` em 2026-12-21T19:12:19.167Z.
 
 ## Contagens
 
