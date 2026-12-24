@@ -32,6 +32,9 @@ O MVP vem em duas fases. A Fase 1 é só consulta (Hoje, Aldeões e Calendário)
 | Sorte do dia | No Hoje: toque na previsão do Vidente (TV); mostra a mensagem, o que fazer em cada previsão, comidas com sorte e o que a sorte afeta (luck.json) | Por jogador | Extra |
 | Presentes da semana | No Hoje: quem ainda pode ganhar presente, com 2 sugestões em um toque, quando a semana recomeça, aniversários; "Aniversário amanhã · guarde um presente"; itens dos pacotes que saem com a estação | Por jogador | Extra |
 | Áreas | O que é cada área (Minas, Deserto, Oásis, Caverna da Caveira, Esgotos, Ilha Gengibre, Vulcão), sementes do Oásis, armas por área e comidas para curar e com bônus (areas.json), respeitando o modo sem spoilers | Fazenda | Extra |
+| Festivais: comprar e levar | No cartão do festival (Hoje): itens da loja do festival (ouro ou estrelas, selo "pacote"), o que levar para a sopa do Luau, o display da Feira e o presente da Estrela de Inverno (festivals.json) | Fazenda | Extra |
+| Barril ou jarra | Regras do barril e da jarra (artisan.json), ponto de virada por item e por dia de máquina, e cada fruta ou legume da estação com o que rende em cada máquina | Fazenda | Extra |
+| Lista de compras | Sementes dos cultivos que faltam nos pacotes, próxima melhoria de cada ferramenta (jogador ativo) e material das áreas salvas | Fazenda e por jogador | Extra |
 | Ferramentas | Nível de cada ferramenta (enxada, picareta, machado, regador, peneira, lixeira), custo da próxima melhoria e do que falta; "Deixei com o Clint hoje" e o painel Hoje avisa quando buscar (pula dia de festival com a loja fechada) | Por jogador | Extra |
 
 **Critérios de aceite do MVP** (o que define "pronto" para o Claude Code)
@@ -147,6 +150,8 @@ O site abre sempre no painel Hoje, com o seletor de jogador no topo. No celular,
 | /buscar | Busca | Campo único, resultados agrupados: item, aldeão, peixe, cultura |
 | /cultivos | Cultivos | Tabela ordenável por lucro por dia; calculadora de prazo |
 | /guia | Guia de layout | Abas: aspersores, estufa e minha área; o mapa é calculado no aparelho (src/lib/sprinklers.ts) a partir de layouts.json |
+| /barril | Barril ou jarra | Abas por estação; regras e ponto de virada no topo |
+| /compras | Lista de compras | Sementes, melhorias e material, com links para Pacotes, Ferramentas e Guia |
 | /areas | Áreas | Um cartão por área liberada; as fechadas aparecem só com a dica de como abrir |
 | /ferramentas | Ferramentas | Uma ferramenta por cartão: nível em um toque, próxima melhoria e botão do Clint |
 | /peixes | Peixes | Filtro "pescável agora" pela hora, clima e local |
