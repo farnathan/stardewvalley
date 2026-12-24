@@ -86,3 +86,41 @@ test("lista de compras: sementes para os pacotes e próximas melhorias", async (
   await expect(page.getByText("Salve uma área no Guia de layout")).toBeVisible();
   await expectNoHorizontalScroll(page);
 });
+
+test("barril ou jarra: a profissão Artesão aumenta os preços e fica gravada para o jogador", async ({ page }) => {
+  await page.goto("/barril");
+  const rows = page.getByTestId("artisan-rows");
+  const before = await rows.getByRole("listitem").first().innerText();
+  const artisan = page.getByRole("switch", { name: /Profissão Artesão/ });
+  await artisan.click();
+  await expect(artisan).toHaveAttribute("aria-checked", "true");
+  await expect(rows.getByRole("listitem").first()).not.toHaveText(before);
+  await page.reload();
+  await expect(page.getByRole("switch", { name: /Profissão Artesão/ })).toHaveAttribute("aria-checked", "true");
+});
+
+test("árvores frutíferas: muda registrada hoje cresce em 28 dias (ouro: 10)", async ({ page }) => {
+  await openToday(page);
+  await page.getByRole("button", { name: "Plantei uma muda hoje" }).click();
+  const form = page.getByRole("group", { name: "Registrar muda" });
+  await form.getByRole("radio", { name: /^ouro/ }).click();
+  await form.getByRole("button", { name: "Registrar" }).click();
+  const list = page.getByTestId("fruit-trees");
+  await expect(list).toContainText("cresce em 10 dias");
+  await page.getByRole("button", { name: "Avançar um dia" }).click();
+  await expect(list).toContainText("cresce em 9 dias");
+  await expectNoHorizontalScroll(page);
+});
+
+test("minas: andar do elevador mostra o próximo baú e as armas que já dá para pegar", async ({ page }) => {
+  await page.goto("/config");
+  const mines = page.getByRole("switch", { name: /^Minas/ });
+  await mines.click();
+  await expect(mines).toHaveAttribute("aria-checked", "true");
+  await page.goto("/areas");
+  await expect(page.getByTestId("mines-next-reward")).toContainText("andar 10");
+  for (let i = 0; i < 4; i++) await page.getByRole("button", { name: "Mais 5 andares" }).click();
+  await expect(page.getByTestId("mines-floor")).toHaveText("20");
+  await expect(page.getByTestId("mines-next-reward")).toContainText("andar 40");
+  await expect(page.getByTestId("area-mines").getByText("já dá").first()).toBeVisible();
+});

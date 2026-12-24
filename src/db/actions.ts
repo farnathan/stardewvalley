@@ -16,7 +16,7 @@ import { toggledDone, type Repeat } from "../lib/notes.ts";
 import { canLiveWith, clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
 import type { LuckChoice } from "../lib/luck.ts";
-import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type LayoutArea, type Planting, type Player, type Settings } from "./db.ts";
+import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type FruitTreePlanting, type LayoutArea, type Planting, type Player, type Settings } from "./db.ts";
 
 const DEFAULT_SETTINGS: Settings = {
   key: "app",
@@ -82,8 +82,9 @@ export async function createFarm(name: string, db: CompanionDB = defaultDb): Pro
 }
 
 export async function deleteFarm(farmId: number, db: CompanionDB = defaultDb): Promise<void> {
-  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.plantings, db.layoutAreas], async () => {
+  await db.transaction("rw", [db.farms, db.players, db.settings, db.bundleProgress, db.friendships, db.notes, db.collections, db.plantings, db.layoutAreas, db.fruitTrees], async () => {
     await db.players.where("farmId").equals(farmId).delete();
+    await db.fruitTrees.where("farmId").equals(farmId).delete();
     await db.plantings.where("farmId").equals(farmId).delete();
     await db.layoutAreas.where("farmId").equals(farmId).delete();
     await db.collections.where("farmId").equals(farmId).delete();
@@ -518,6 +519,24 @@ export async function saveLayoutArea(
   progressOwner("layoutAreas", null);
   const name = a.name.trim().slice(0, 40) || `${a.width}×${a.height}`;
   return db.layoutAreas.add({ ...a, name, farmId, createdAt: Date.now() } as LayoutArea);
+}
+
+/** Registra mudas plantadas hoje (da fazenda). */
+export async function addFruitTree(
+  farmId: number,
+  t: Pick<FruitTreePlanting, "treeId" | "quality" | "count" | "greenhouse">,
+  db: CompanionDB = defaultDb,
+): Promise<number> {
+  progressOwner("fruitTrees", null);
+  return db.transaction("rw", db.farms, db.fruitTrees, async () => {
+    const farm = await db.farms.get(farmId);
+    if (!farm) throw new Error("Fazenda não encontrada");
+    return db.fruitTrees.add({ ...t, farmId, plantedDay: toIndex(farm.date), createdAt: Date.now() } as FruitTreePlanting);
+  });
+}
+
+export async function deleteFruitTree(id: number, db: CompanionDB = defaultDb): Promise<void> {
+  await db.fruitTrees.delete(id);
 }
 
 export async function deleteLayoutArea(id: number, db: CompanionDB = defaultDb): Promise<void> {

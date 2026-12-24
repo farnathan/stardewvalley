@@ -21,6 +21,9 @@ export interface RawArtisan {
   kegFixed: { productEn: string; ingredientEn: string; quantity: number; price: number; minutes: number }[];
   fruitsEn: string[];
   vegetablesEn: string[];
+  /** Profissão Artesão: artesanato vale N% a mais, menos as exceções (página Artisan Goods). */
+  artisanPercent: number;
+  artisanExceptEn: string[];
 }
 
 function rule(row: string[], what: string): Rule {
@@ -56,7 +59,12 @@ export async function buildArtisan(): Promise<RawArtisan> {
       .map((r) => r[1]?.match(/\[\[([^\]|]+)/)?.[1].trim())
       .filter((x): x is string => !!x && !x.startsWith("File:"));
   };
+  const goods = await wikitext("Artisan Goods");
+  const bonus = goods.match(/Artisan Goods will be worth (\d+)% more(?: \(with the exception of ([^)]*)\))?/);
+  if (!bonus) throw new Error("Artesanato: bônus da profissão Artesão não encontrado");
   return {
+    artisanPercent: Number(bonus[1]),
+    artisanExceptEn: [...(bonus[2] ?? "").matchAll(/\[\[([^\]|]+)/g)].map((m) => m[1].trim()),
     wine: rule(need(keg.rows, "Wine"), "vinho"),
     juice: rule(need(keg.rows, "Juice"), "suco"),
     jelly: rule(need(jar.rows, "Jelly"), "geleia"),

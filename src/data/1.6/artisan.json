@@ -124,6 +124,11 @@
     "(O)262",
     "(O)280"
   ],
+  "artisanPercent": 40,
+  "artisanExcept": [
+    "(O)247",
+    "(O)395"
+  ],
   "kegItemId": "(BC)12",
   "jarItemId": "(BC)15"
 }

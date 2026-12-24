@@ -19,6 +19,7 @@ import { BackupReminder } from "../backup/BackupReminder.tsx";
 import { HarvestsCard } from "./HarvestsCard.tsx";
 import { ClintCard } from "./ClintCard.tsx";
 import { LuckCard } from "./LuckCard.tsx";
+import { FruitTreesCard } from "./FruitTreesCard.tsx";
 import { setGameTime, setTomorrowForecast, shiftDay } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import {
@@ -151,6 +152,8 @@ export function TodayPage() {
       <HarvestsCard />
 
       <ClintCard />
+
+      <FruitTreesCard />
 
       {/* Aniversário */}
       {todayBirthdays.map((v) => (

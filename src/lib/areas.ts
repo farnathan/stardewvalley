@@ -105,3 +105,17 @@ export function formatDuration(seconds: number | null): string {
   const s = seconds % 60;
   return s ? `${m}min ${s}s` : `${m}min`;
 }
+
+/** Chave do andar mais fundo das Minas (contador da fazenda: o elevador é da fazenda). */
+export const MINES_FLOOR_KEY = "mines:floor";
+
+/** Próximo baú de recompensa depois do andar alcançado, ou null se já passou de todos. */
+export function nextReward<R extends { floor: number }>(rewards: readonly R[], reached: number): R | null {
+  return [...rewards].sort((a, b) => a.floor - b.floor).find((r) => r.floor > reached) ?? null;
+}
+
+/** A arma já dá para pegar com o andar alcançado (Guilda, baú ou monstros das Minas)? */
+export function weaponReady(w: Weapon, reached: number): boolean {
+  const f = minesFloor(w);
+  return f !== null && f <= reached;
+}
