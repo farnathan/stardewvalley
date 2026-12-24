@@ -4,12 +4,13 @@ import { Card } from "../../components/Card.tsx";
 import { formatTime, formatTimeRange } from "../../components/format.ts";
 import { HiddenNote, ItemList } from "../../components/ItemChip.tsx";
 import { SEASON_BG } from "../../components/SeasonChip.tsx";
-import { bundles as bundlesData, crops, festivals, fish, itemsById, villagers } from "../../data/index.ts";
-import { pendingBundleItems } from "../../lib/bundles.ts";
+import { bundles as bundlesData, crops, festivals, fish, fishByItemId, itemsById, villagers } from "../../data/index.ts";
+import { communityCenterComplete, pendingBundleItems, pendingEntries } from "../../lib/bundles.ts";
+import { leavesWithSeason } from "../../lib/today.ts";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { lastPlantingDate } from "../../lib/crops.ts";
-import { giftsThisWeek } from "../../lib/gifts.ts";
+import { daysUntilGiftReset, giftsPending, giftsThisWeek } from "../../lib/gifts.ts";
 import { rainOnlyFish, weatherTips } from "../../lib/weatherTips.ts";
 import type { Crop, Festival, Item, Villager } from "../../data/schema.ts";
 import { GiftChips, GiftStatus, useGifting } from "../villagers/gifting.tsx";
@@ -17,10 +18,13 @@ import { AddNote, NoteList, useDayNotes } from "../notes/Notes.tsx";
 import { BackupReminder } from "../backup/BackupReminder.tsx";
 import { HarvestsCard } from "./HarvestsCard.tsx";
 import { ClintCard } from "./ClintCard.tsx";
+import { LuckCard } from "./LuckCard.tsx";
 import { setGameTime, setTomorrowForecast, shiftDay } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import {
   birthdaysOn,
+  DAYS_PER_SEASON,
+  SEASONS,
   festivalsOn,
   formatDay,
   nextDay,
@@ -37,7 +41,7 @@ import {
   weekday,
   type GameDate,
 } from "../../lib/calendar.ts";
-import { filterItems, isFishVisible, isCropVisible, isFestivalVisible, isVillagerVisible, suggestedGifts, type SpoilerContext } from "../../lib/spoilers.ts";
+import { filterItems, isFishVisible, isItemVisible, isRoomVisible, isCropVisible, isFestivalVisible, isVillagerVisible, suggestedGifts, type SpoilerContext } from "../../lib/spoilers.ts";
 
 export function TodayPage() {
   const { farm, spoilers } = useAppState();
@@ -142,6 +146,8 @@ export function TodayPage() {
         </div>
       </Card>
 
+      <LuckCard />
+
       <HarvestsCard />
 
       <ClintCard />
@@ -154,7 +160,11 @@ export function TodayPage() {
         <BirthdayCard
           villager={nextBirthday.item}
           spoilers={spoilers}
-          heading={`Próximo aniversário · ${formatDay(nextBirthday.date)}, ${relativeDays(nextBirthday.inDays)}`}
+          heading={
+            nextBirthday.inDays === 1
+              ? "Aniversário amanhã · guarde um presente"
+              : `Próximo aniversário · ${formatDay(nextBirthday.date)}, ${relativeDays(nextBirthday.inDays)}`
+          }
         />
       )}
 
@@ -175,6 +185,8 @@ export function TodayPage() {
 
       <WeekSummary />
 
+      <SeasonEndCard />
+
       <PlantingDeadlines />
 
       <NotesCard />
@@ -188,15 +200,20 @@ function BirthdayCard({ villager, spoilers, heading }: { villager: Villager; spo
   const gifts = useMemo(() => suggestedGifts(spoilers, villager, itemsById, 3, keep), [spoilers, villager, keep]);
   const { hidden } = useMemo(() => filterItems(spoilers, villager.gifts.love.items, itemsById), [spoilers, villager.gifts.love.items]);
   const isToday = heading === "Aniversário hoje";
+  const isTomorrow = heading.startsWith("Aniversário amanhã");
   return (
-    <Card title={heading} className={isToday ? "ring-2 ring-berry/50" : ""}>
+    <Card title={heading} className={isToday ? "ring-2 ring-berry/50" : isTomorrow ? "ring-2 ring-wheat" : ""}>
       <Link to={`/aldeoes/${villager.id}`} className="flex items-center gap-2 text-2xl font-extrabold text-bark underline-offset-4 hover:underline">
         <GameIcon src={villager.image} size={40} />
         {isToday && <span aria-hidden>🎂 </span>}
         {villager.namePt}
       </Link>
       <p className="mb-2 mt-1 text-sm text-soil-light">
-        {isToday ? "Presentes amados (valem 8× hoje). Toque para marcar:" : "Presentes amados:"}
+        {isToday
+          ? "Presentes amados (valem 8× hoje). Toque para marcar:"
+          : isTomorrow
+            ? "Separe hoje um destes; amanhã ele vale 8×:"
+            : "Presentes amados:"}
       </p>
       {gifts.length === 0 ? (
         <p className="text-sm text-soil">Nenhum amado liberado ainda. Veja os apreciados na página do aldeão.</p>
@@ -291,9 +308,55 @@ function FestivalCard({
   );
 }
 
+/** Itens que faltam nos pacotes e saem com a estação, na última semana dela. */
+function SeasonEndCard() {
+  const { farm, spoilers, bundleProgress } = useAppState();
+  const left = DAYS_PER_SEASON - farm.date.day;
+  const list = useMemo(() => {
+    if (left >= 7) return [];
+    const next = SEASONS[(SEASONS.indexOf(farm.date.season) + 1) % SEASONS.length];
+    const ccDone = communityCenterComplete(bundlesData, bundleProgress);
+    const roomIds = bundlesData.rooms.filter((r) => isRoomVisible(spoilers, r.id, ccDone)).map((r) => r.id);
+    const out: { item: Item; bundles: string[] }[] = [];
+    for (const e of pendingEntries(bundlesData, roomIds, bundleProgress)) {
+      const item = itemsById.get(e.itemId);
+      if (!item || !isItemVisible(spoilers, item)) continue;
+      if (!leavesWithSeason(item, fishByItemId.get(item.id), farm.date.season, next)) continue;
+      const name = e.bundle.namePt ?? e.bundle.nameEn;
+      const found = out.find((o) => o.item.id === item.id);
+      if (found) {
+        if (!found.bundles.includes(name)) found.bundles.push(name);
+      } else out.push({ item, bundles: [name] });
+    }
+    return out;
+  }, [left, farm.date.season, bundleProgress, spoilers]);
+  if (!list.length) return null;
+  return (
+    <Card
+      title={left === 0 ? "Último dia da estação" : `A estação acaba em ${left} ${left === 1 ? "dia" : "dias"}`}
+      className="ring-2 ring-wheat"
+      action={<Link to="/pacotes" className="text-sm font-semibold text-leaf">Pacotes →</Link>}
+    >
+      <p className="mb-2 text-sm text-soil-light">Faltam nos pacotes e só voltam no ano que vem:</p>
+      <ul className="space-y-1" data-testid="season-end">
+        {list.map(({ item, bundles }) => (
+          <li key={item.id} className="flex items-center justify-between gap-2">
+            <span className="flex items-center gap-2 font-semibold text-bark">
+              <GameIcon src={item.image} size={24} />
+              {itemName(item)}
+            </span>
+            <span className="text-right text-xs text-soil">{bundles.join(", ")}</span>
+          </li>
+        ))}
+      </ul>
+    </Card>
+  );
+}
+
 /** Cultivos da estação cujo último dia para plantar (sem fertilizante) é hoje ou nos próximos 3 dias. */
 function PlantingDeadlines() {
-  const { farm, spoilers } = useAppState();
+  const { farm, spoilers, bundleProgress } = useAppState();
+  const keep = useMemo(() => pendingBundleItems(bundlesData, bundleProgress), [bundleProgress]);
   const today = toIndex(farm.date);
   const soon = crops
     .filter((c) => isCropVisible(spoilers, c) && c.seasons.includes(farm.date.season))
@@ -306,7 +369,10 @@ function PlantingDeadlines() {
       <ul className="space-y-1">
         {soon.map(({ crop, last }) => (
           <li key={crop.id} className="flex justify-between gap-2">
-            <span className="font-semibold text-bark">{itemName(itemsById.get(crop.harvestItemId)!)}</span>
+            <span className="font-semibold text-bark">
+              {itemName(itemsById.get(crop.harvestItemId)!)}
+              {keep.has(crop.harvestItemId) && <span className="ml-1.5 rounded bg-wheat/50 px-1.5 text-xs font-bold text-bark">pacote</span>}
+            </span>
             <span className={`shrink-0 text-sm ${toIndex(last) === today ? "font-bold text-berry" : "text-soil"}`}>
               {toIndex(last) === today ? "hoje é o último dia" : `até ${formatDay(last)} (${relativeDays(toIndex(last) - today)})`}
             </span>
@@ -339,36 +405,84 @@ function WeatherTips() {
   );
 }
 
-/** Aniversários dos próximos 7 dias e quantos aldeões já ganharam presente nesta semana. */
+/** Presentes da semana: quem ainda pode ganhar (com sugestão em um toque) e aniversários dos próximos 7 dias. */
 function WeekSummary() {
   const { farm, spoilers, friendships, activePlayer } = useAppState();
-  const visible = villagers.filter((v) => isVillagerVisible(spoilers, v));
-  const soon = upcomingBirthdays(farm.date, visible, 10).filter((b) => b.inDays <= 7);
+  const visible = useMemo(() => villagers.filter((v) => isVillagerVisible(spoilers, v)), [spoilers]);
+  const soon = upcomingBirthdays(farm.date, visible, 10).filter((b) => b.inDays <= 7 && b.inDays > 0);
   const gifted = visible.filter((v) => giftsThisWeek(friendships.get(v.id)?.gifts ?? [], farm.date).length > 0).length;
+  const pending = giftsPending(visible, friendships, farm.date, activePlayer?.spouseId ?? null);
+  const [all, setAll] = useState(false);
+  const shown = all ? pending : pending.slice(0, 4);
+  const reset = daysUntilGiftReset(farm.date);
   return (
-    <Card title="Esta semana" action={<Link to="/aldeoes" className="text-sm font-semibold text-leaf">Aldeões →</Link>}>
+    <Card title="Presentes da semana" action={<Link to="/aldeoes" className="text-sm font-semibold text-leaf">Aldeões →</Link>}>
       <p className="text-soil">
-        {activePlayer?.name ?? "Você"} deu presente a <strong>{gifted}</strong> de {visible.length} aldeões nesta semana.
+        {activePlayer?.name ?? "Você"} deu presente a <strong>{gifted}</strong> de {visible.length} aldeões nesta semana.{" "}
+        <span className={reset === 1 ? "font-semibold text-berry" : "text-soil-light"}>
+          {reset === 1 ? "Hoje é o último dia: amanhã (domingo) a semana recomeça." : reset === 7 ? "A semana começou hoje." : `A semana recomeça no domingo, em ${reset} dias.`}
+        </span>
       </p>
-      {soon.length > 0 ? (
-        <ul className="mt-2 space-y-1">
-          {soon.map((b) => (
-            <li key={b.item.id}>
-              <Link to={`/aldeoes/${b.item.id}`} className="flex items-center justify-between gap-2">
-                <span className="flex items-center gap-2 font-semibold text-bark">
-                  <GameIcon src={b.item.image} size={24} />
-                  {b.item.namePt}
-                </span>
-                <span className="text-sm text-soil-light">
-                  {formatDay(b.date)} · {relativeDays(b.inDays)}
-                </span>
-              </Link>
-            </li>
+      {pending.length > 0 ? (
+        <div className="mt-3 space-y-3" data-testid="gifts-pending">
+          <p className="text-sm text-soil-light">Ainda podem ganhar presente (toque no item para marcar):</p>
+          {shown.map((p) => (
+            <PendingGift key={p.villager.id} villager={p.villager} />
           ))}
-        </ul>
+          {pending.length > 4 && (
+            <button type="button" onClick={() => setAll(!all)} className="min-h-10 text-sm font-semibold text-leaf underline">
+              {all ? "Mostrar menos" : `Ver todos (${pending.length})`}
+            </button>
+          )}
+        </div>
       ) : (
-        <p className="mt-1 text-sm text-soil-light">Nenhum aniversário nos próximos 7 dias.</p>
+        gifted === 0 && (
+          <p className="mt-1 text-sm text-soil-light">Marque corações ou presentes na página de cada aldeão para ver aqui quem falta presentear.</p>
+        )
+      )}
+      {soon.length > 0 && (
+        <>
+          <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-soil-light">Aniversários nos próximos 7 dias</p>
+          <ul className="mt-1 space-y-1">
+            {soon.map((b) => (
+              <li key={b.item.id}>
+                <Link to={`/aldeoes/${b.item.id}`} className="flex items-center justify-between gap-2">
+                  <span className="flex items-center gap-2 font-semibold text-bark">
+                    <GameIcon src={b.item.image} size={24} />
+                    {b.item.namePt}
+                  </span>
+                  <span className="text-sm text-soil-light">
+                    {formatDay(b.date)} · {relativeDays(b.inDays)}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
       )}
     </Card>
+  );
+}
+
+/** Uma linha de "ainda podem ganhar": aldeão, presentes da semana e 2 sugestões (amados, sem itens dos pacotes primeiro). */
+function PendingGift({ villager }: { villager: Villager }) {
+  const { spoilers, bundleProgress } = useAppState();
+  const keep = useMemo(() => pendingBundleItems(bundlesData, bundleProgress), [bundleProgress]);
+  const gifts = useMemo(() => suggestedGifts(spoilers, villager, itemsById, 2, keep), [spoilers, villager, keep]);
+  const g = useGifting(villager);
+  return (
+    <div className="space-y-1.5 rounded-xl bg-cream/60 p-2 ring-1 ring-soil/10">
+      <div className="flex items-center justify-between gap-2">
+        <Link to={`/aldeoes/${villager.id}`} className="flex items-center gap-2 font-semibold text-bark">
+          <GameIcon src={villager.image} size={28} />
+          {villager.namePt}
+        </Link>
+        <span className="text-sm text-soil">
+          <span className="text-berry" aria-hidden>♥</span> {g.hearts}
+        </span>
+      </div>
+      {gifts.length > 0 && <GiftChips items={gifts} g={g} tone="love" />}
+      <GiftStatus g={g} />
+    </div>
   );
 }

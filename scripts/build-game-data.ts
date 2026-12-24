@@ -41,6 +41,8 @@ import { buildFish } from "./sources/fish.ts";
 import { buildCollections, craftingRows } from "./sources/collections.ts";
 import { buildLayouts } from "./sources/layouts.ts";
 import { buildTools } from "./sources/tools.ts";
+import { buildLuck } from "./sources/luck.ts";
+import { buildAreas, buildFoods } from "./sources/areas.ts";
 import { buildRecipes, ingredientsOf, unlocksOf } from "./sources/recipes.ts";
 import { allTables, plain, section, sections, season, SEASONS, slug, tables, to24h, type Season } from "./lib/wikitext.ts";
 
@@ -738,6 +740,21 @@ async function main() {
 
   // ---- ferreiro: melhorias de ferramentas
   const rawTools = await buildTools();
+
+  // ---- sorte do dia (Vidente da TV)
+  const rawLuck = await buildLuck();
+  const luckFoods = rawLuck.foodsEn.map((n) => itemId(n, "comida com sorte")).filter((x): x is string => !!x);
+
+  // ---- guia das áreas: Oásis, armas e comidas para levar
+  const rawAreas = await buildAreas();
+  // a loja do Oásis também vende roupas e móveis; ficam as sementes e plantas
+  const oasisShop = rawAreas.oasis
+    .filter((o) => /Seeds$|^Seasonal Plant$/.test(o.nameEn))
+    .map((o) => ({ itemId: itemId(o.nameEn, "loja do Oásis"), price: o.price }))
+    .filter((o): o is { itemId: string; price: number } => !!o.itemId);
+  const dishIds = new Map(recipesRaw.map((r) => [nameById.get(r.itemId) ?? r.itemId, r.itemId]));
+  const rawFoods = await buildFoods((await buildRecipes()).map((r) => r.dishEn));
+  const weaponPt = await ptTitles([...rawAreas.weapons.map((w) => w.nameEn), "Adventurer's Guild"]);
   const toolBars = new Map(
     rawTools.tools.flatMap((t) => t.levels.flatMap((l) => (l.upgrade ? [[l.upgrade.barEn, itemId(l.upgrade.barEn, "melhoria de ferramenta")] as const] : []))),
   );
@@ -920,6 +937,9 @@ async function main() {
     ...Object.values({ ...collections, ...collections.museum }).flatMap((l) => (Array.isArray(l) ? l.map((e) => fileOf(e.nameEn)) : [])),
     ...rawLayouts.scarecrows.map((s) => fileOf(s.nameEn)),
     ...rawTools.tools.flatMap((t) => t.levels.flatMap((l) => (l.file ? [l.file] : []))),
+    ...rawLuck.levels.flatMap((l) => l.files),
+    ...(rawLayouts.greenhouse.trees.referenceFile ? [rawLayouts.greenhouse.trees.referenceFile] : []),
+    ...rawAreas.weapons.flatMap((w) => (w.file ? [w.file] : [])),
   ], blockedImages);
   if (blockedImages.length) warn(`Imagens que a wiki recusou consultar (filtro do Cloudflare): ${blockedImages.join(", ")}`);
   const firstUrl = (files: string[]) => files.map((f) => urls.get(f)).find(Boolean) ?? null;
@@ -960,6 +980,7 @@ async function main() {
       reference: rawLayouts.greenhouse.reference
         .filter((r) => SPRINKLER_ID[r.sprinklerEn])
         .map((r) => ({ sprinklerId: SPRINKLER_ID[r.sprinklerEn], nozzle: r.nozzle, sprinklers: r.sprinklers, plants: r.plants })),
+      trees: (({ referenceFile, ...t }) => ({ ...t, referenceImage: referenceFile ? (urls.get(referenceFile) ?? null) : null }))(rawLayouts.greenhouse.trees),
     },
     scarecrows: layoutIds.scarecrows.map((s) => ({
       id: slug(s.nameEn),
@@ -984,7 +1005,41 @@ async function main() {
     })),
   };
 
-  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, layouts, tools, meta };
+  const luck = {
+    levels: rawLuck.levels.map((l) => ({
+      id: l.id,
+      messagePt: l.messagePt,
+      messageEn: l.messageEn,
+      images: l.files.map((f) => urls.get(f)).filter((u): u is string => !!u),
+    })),
+    effectsPt: rawLuck.effectsPt,
+    foods: luckFoods,
+  };
+  for (const l of luck.levels) if (!l.messagePt) warn(`Sorte ${l.id}: sem mensagem em português`);
+
+  const areas = {
+    areas: rawAreas.areas.map((a) => ({ id: a.id, area: a.area, page: a.page, namePt: a.titlePt, introPt: a.introPt, introEn: a.introEn })),
+    oasis: oasisShop,
+    guildNamePt: weaponPt.get("Adventurer's Guild") ?? null,
+    weapons: rawAreas.weapons.map(({ file, nameEn, ...w }) => ({
+      id: slug(nameEn),
+      nameEn,
+      namePt: weaponPt.get(nameEn) ?? null,
+      image: file ? (urls.get(file) ?? null) : null,
+      ...w,
+    })),
+    // Energia e vida como no jogo: energia = teto(edibility × 2,5); vida = energia × 0,45 (para baixo)
+    foods: rawFoods.flatMap((f) => {
+      const id = dishIds.get(f.dishEn) ?? lookupId(f.dishEn);
+      if (!id) return [];
+      const energy = Math.ceil(f.edibility * 2.5);
+      return [{ itemId: id, energy, health: Math.floor(energy * 0.45), buffs: f.buffs, duration: f.duration }];
+    }),
+  };
+  for (const a of areas.areas) if (!a.namePt || !a.introPt) warn(`Área ${a.id}: sem nome ou texto em português`);
+  for (const w of areas.weapons) if (!w.namePt) warn(`Arma ${w.nameEn}: sem nome em português`);
+
+  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, layouts, tools, luck, areas, meta };
 
   // validação: nada é gravado se algo não bater com o schema
   const errors: string[] = [];
@@ -1031,6 +1086,8 @@ async function main() {
     craftingRecipes: "crafting-recipes.json",
     layouts: "layouts.json",
     tools: "tools.json",
+    luck: "luck.json",
+    areas: "areas.json",
     pageNames: "page-names.json",
     collections: "collections.json",
     perfection: "perfection.json",

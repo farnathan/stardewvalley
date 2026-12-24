@@ -3,7 +3,7 @@
  * (ou climas) e hoje é uma delas. Peixes seguem estação, clima registrado e Mercado Noturno
  * (fish.ts); os outros itens, as estações das fontes (items.ts).
  */
-import type { Festival, Fish, Item } from "../data/schema.ts";
+import type { Festival, Fish, Item, Season } from "../data/schema.ts";
 import type { GameDate, Weather } from "./calendar.ts";
 import { isCatchable } from "./fish.ts";
 import { isInSeason } from "./items.ts";
@@ -26,4 +26,13 @@ export function availability(
   if (fish) return isCatchable(fish, { date, weather, time: null, location: null }, festivals) ? "today" : "notToday";
   const s = isInSeason(item, date.season);
   return s === null ? "anytime" : s ? "today" : "notToday";
+}
+
+/**
+ * Itens que saem com a estação: dá para conseguir nesta estação e não na próxima
+ * (peixes pelas estações da pesca; os outros pelas estações das fontes).
+ */
+export function leavesWithSeason(item: Pick<Item, "sources">, fish: Fish | undefined, season: Season, next: Season): boolean {
+  if (fish) return fish.seasons.includes(season) && !fish.seasons.includes(next);
+  return isInSeason(item, season) === true && isInSeason(item, next) === false;
 }

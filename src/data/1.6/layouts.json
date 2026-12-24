@@ -126,7 +126,15 @@
         "sprinklers": 5,
         "plants": 119
       }
-    ]
+    ],
+    "trees": {
+      "region": 2,
+      "gap": 2,
+      "clearance": 1,
+      "growDays": 28,
+      "reference": 18,
+      "referenceImage": "https://stardewvalleywiki.com/mediawiki/images/en/8/86/Greenhouse18Trees.png"
+    }
   },
   "scarecrows": [
     {

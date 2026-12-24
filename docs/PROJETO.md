@@ -28,7 +28,10 @@ O MVP vem em duas fases. A Fase 1 é só consulta (Hoje, Aldeões e Calendário)
 | Peixes | Local, horário, clima e estação; filtro "pescável agora" usando o clima registrado; lista do que falta | Por jogador | Fase 3 |
 | Coleções | Museu (da fazenda); itens enviados e receitas (por jogador) | Misto | Fase 4 |
 | Perfeição | Painel com os percentuais de cada requisito de perfeição; níveis de habilidade de cada jogador com o que o próximo nível libera (o Guia de layout usa o nível de Cultivo) | Fazenda | Fase 4 |
-| Guia de layout | Aspersores por nível (alcance, receita, com e sem bico de pressão), estufa 12×10 com o melhor arranjo de cada nível e o que plantar nela, e uma área própria (largura × altura) com aspersores, espantalhos e material necessário; áreas salvas com nome e o material somado | Fazenda | Extra |
+| Guia de layout | Aspersores por nível (alcance, receita, com e sem bico de pressão), estufa 12×10 com o melhor arranjo de cada nível, as 18 árvores frutíferas na volta (e os aspersores da borda que esperam elas crescerem) e o que plantar nela, e uma área própria (largura × altura) com aspersores, espantalhos e material necessário; áreas salvas com nome e o material somado | Fazenda | Extra |
+| Sorte do dia | No Hoje: toque na previsão do Vidente (TV); mostra a mensagem, o que fazer em cada previsão, comidas com sorte e o que a sorte afeta (luck.json) | Por jogador | Extra |
+| Presentes da semana | No Hoje: quem ainda pode ganhar presente, com 2 sugestões em um toque, quando a semana recomeça, aniversários; "Aniversário amanhã · guarde um presente"; itens dos pacotes que saem com a estação | Por jogador | Extra |
+| Áreas | O que é cada área (Minas, Deserto, Oásis, Caverna da Caveira, Esgotos, Ilha Gengibre, Vulcão), sementes do Oásis, armas por área e comidas para curar e com bônus (areas.json), respeitando o modo sem spoilers | Fazenda | Extra |
 | Ferramentas | Nível de cada ferramenta (enxada, picareta, machado, regador, peneira, lixeira), custo da próxima melhoria e do que falta; "Deixei com o Clint hoje" e o painel Hoje avisa quando buscar (pula dia de festival com a loja fechada) | Por jogador | Extra |
 
 **Critérios de aceite do MVP** (o que define "pronto" para o Claude Code)
@@ -144,6 +147,7 @@ O site abre sempre no painel Hoje, com o seletor de jogador no topo. No celular,
 | /buscar | Busca | Campo único, resultados agrupados: item, aldeão, peixe, cultura |
 | /cultivos | Cultivos | Tabela ordenável por lucro por dia; calculadora de prazo |
 | /guia | Guia de layout | Abas: aspersores, estufa e minha área; o mapa é calculado no aparelho (src/lib/sprinklers.ts) a partir de layouts.json |
+| /areas | Áreas | Um cartão por área liberada; as fechadas aparecem só com a dica de como abrir |
 | /ferramentas | Ferramentas | Uma ferramenta por cartão: nível em um toque, próxima melhoria e botão do Clint |
 | /peixes | Peixes | Filtro "pescável agora" pela hora, clima e local |
 | /colecoes | Coleções | Abas: museu, enviados, receitas |
