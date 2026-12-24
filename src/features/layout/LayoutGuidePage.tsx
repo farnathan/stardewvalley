@@ -92,7 +92,7 @@ export function LayoutGuidePage() {
                 <GameIcon src={s.image} size={20} />
                 <span className="leading-tight">
                   {name(s)}
-                  {level > 0 && !canCraft(s, level) && <span className="block text-[0.7rem] font-semibold opacity-80">Cultivo {s.farmingLevel}</span>}
+                  {level > 0 && !canCraft(s, level) && <span className="block text-[0.7rem] font-semibold opacity-90">Cultivo {s.farmingLevel}</span>}
                 </span>
               </button>
             ))}

@@ -300,6 +300,11 @@ describe("plantios", () => {
     expect((await db.plantings.get(b))!.tiles).toBe(1);
     await harvestPlanting(a, 8, true, db);
     await harvestPlanting(b, 4, false, db);
+    const { deletePlantings } = await import("../src/db/actions.ts");
+    const c = await addPlanting(farmId, { cropId: "parsnip", tiles: 1, plantedDay: 0, fertilizer: "none", agriculturist: false, greenhouse: false }, db);
+    const d2 = await addPlanting(farmId, { cropId: "parsnip", tiles: 1, plantedDay: 1, fertilizer: "none", agriculturist: false, greenhouse: false }, db);
+    await deletePlantings([c, d2], db);
+    expect(await db.plantings.bulkGet([c, d2])).toEqual([undefined, undefined]);
     expect((await db.plantings.get(a))!.lastHarvestDay).toBe(8);
     expect(await db.plantings.get(b)).toBeUndefined();
     const backup = await exportBackup(db);

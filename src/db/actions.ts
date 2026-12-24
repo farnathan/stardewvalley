@@ -487,6 +487,11 @@ export async function deletePlanting(id: number, db: CompanionDB = defaultDb): P
   await db.plantings.delete(id);
 }
 
+/** "Limpar": apaga de uma vez os plantios que morreram na virada da estação. */
+export async function deletePlantings(ids: readonly number[], db: CompanionDB = defaultDb): Promise<void> {
+  await db.plantings.bulkDelete([...ids]);
+}
+
 // ---------------------------------------------------------------- áreas do Guia de layout (da fazenda)
 
 export async function saveLayoutArea(

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { ConfirmDialog } from "../../components/ConfirmDialog.tsx";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
-import { SEASON_BG, SEASON_TEXT } from "../../components/SeasonChip.tsx";
+import { SEASON_TAB, SEASON_TEXT } from "../../components/SeasonChip.tsx";
 import { crops, fertilizers, itemsById, pagePt } from "../../data/index.ts";
 import type { Crop, Season } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
@@ -85,7 +85,7 @@ export function CropsPage() {
             role="tab"
             aria-selected={season === s}
             onClick={() => pickSeason(s)}
-            className={`min-h-11 rounded-xl text-sm font-bold ${season === s ? `${SEASON_BG[s]} text-white shadow` : SEASON_TEXT[s]}`}
+            className={`min-h-11 rounded-xl text-sm font-bold ${season === s ? `${SEASON_TAB[s]} shadow` : SEASON_TEXT[s]}`}
           >
             {SEASON_LABEL[s]}
           </button>
@@ -261,13 +261,13 @@ function PlanCard({ season, plant, opts, rows }: { season: Season; plant: GameDa
   const g = (n: number) => `${Math.round(n).toLocaleString("pt-BR")}g`;
   return (
     <section className="rounded-2xl bg-leaf p-4 text-cream shadow" aria-label="Plano de plantio">
-      <p className="text-sm font-semibold opacity-80">Plano de {SEASON_LABEL[season]} · plantando em {formatDay(plant)}</p>
+      <p className="text-sm font-semibold opacity-90">Plano de {SEASON_LABEL[season]} · plantando em {formatDay(plant)}</p>
       <p className="mt-1 text-2xl font-extrabold">Lucro estimado: {g(s.profit)}</p>
       <p className="text-sm">
         {s.tiles} canteiros em {plan.length} cultivo{plan.length > 1 ? "s" : ""} · sementes: {g(s.seedCost)}
       </p>
       {s.tooLate > 0 && <p className="mt-1 text-sm font-semibold">{s.tooLate} canteiros não dão colheita plantando nesse dia.</p>}
-      {s.unknownPrices && <p className="mt-1 text-xs opacity-80">Alguma semente sem preço de loja: o custo dela não entra.</p>}
+      {s.unknownPrices && <p className="mt-1 text-xs opacity-90">Alguma semente sem preço de loja: o custo dela não entra.</p>}
       <button
         type="button"
         className="mt-2 text-xs font-semibold underline"

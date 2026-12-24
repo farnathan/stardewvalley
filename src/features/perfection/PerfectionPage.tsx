@@ -30,14 +30,14 @@ export function PerfectionPage() {
     <div className="space-y-4">
       <h1 className="text-2xl font-bold text-leaf-dark">Perfeição</h1>
       <section className="rounded-2xl bg-leaf p-5 text-cream shadow">
-        <p className="text-sm font-semibold opacity-80">Perfeição da fazenda</p>
+        <p className="text-sm font-semibold opacity-90">Perfeição da fazenda</p>
         <p className="text-5xl font-extrabold" data-testid="perfection-total">
           {pct(data.total)}
         </p>
         <div className="mt-3 h-3 overflow-hidden rounded-full bg-cream/25" aria-hidden>
           <div className="h-full rounded-full bg-wheat" style={{ width: `${data.total}%` }} />
         </div>
-        <p className="mt-2 text-xs opacity-80">No co-op vale o melhor jogador em cada categoria (sem somar entre jogadores).</p>
+        <p className="mt-2 text-xs opacity-90">No co-op vale o melhor jogador em cada categoria (sem somar entre jogadores).</p>
       </section>
       {data.results.map((r) => (
         <CategoryCard key={r.category.id} r={r} />
