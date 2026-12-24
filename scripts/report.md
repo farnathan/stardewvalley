@@ -1,6 +1,6 @@
 # Relatório dos dados do jogo (1.6)
 
-Gerado por `npm run data` em 2026-12-24T17:02:28.854Z.
+Gerado por `npm run data` em 2026-12-24T17:23:59.427Z.
 
 ## Contagens
 
@@ -12,8 +12,8 @@ Gerado por `npm run data` em 2026-12-24T17:02:28.854Z.
 | Festivais | 12 |
 | Salas do Centro Comunitário | 7 |
 | Pacotes | 31 |
-| Itens referenciados | 579 |
-| Itens com nome em português | 574 |
+| Itens referenciados | 587 |
+| Itens com nome em português | 584 |
 | Cultivos | 44 |
 | Peixes | 71 |
 | Receitas de cozinha | 81 |
@@ -115,10 +115,8 @@ Complete com o nome que aparece no seu Switch: itens em `itemNamesPt` (por ID), 
 - coleção crafting: Transmute (Fe)
 - coleção crafting: Transmute (Au)
 - item (O)349 Energy Tonic
-- item (O)928 Golden Egg
 - item (O)344 Jelly
 - item (O)351 Muscle Remedy
-- item (O)434 Stardrop
 
 ## Mesmo nome em português para itens diferentes
 

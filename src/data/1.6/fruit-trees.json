@@ -1,0 +1,74 @@
+{
+  "growDays": 28,
+  "speed": {
+    "silver": 2,
+    "gold": 3,
+    "iridium": 5
+  },
+  "trees": [
+    {
+      "id": "apricot-tree",
+      "saplingItemId": "(O)629",
+      "fruitItemId": "(O)634",
+      "season": "spring",
+      "price": 2000,
+      "area": null
+    },
+    {
+      "id": "cherry-tree",
+      "saplingItemId": "(O)628",
+      "fruitItemId": "(O)638",
+      "season": "spring",
+      "price": 3400,
+      "area": null
+    },
+    {
+      "id": "banana-tree",
+      "saplingItemId": "(O)69",
+      "fruitItemId": "(O)91",
+      "season": "summer",
+      "price": null,
+      "area": "island"
+    },
+    {
+      "id": "mango-tree",
+      "saplingItemId": "(O)835",
+      "fruitItemId": "(O)834",
+      "season": "summer",
+      "price": null,
+      "area": "island"
+    },
+    {
+      "id": "orange-tree",
+      "saplingItemId": "(O)630",
+      "fruitItemId": "(O)635",
+      "season": "summer",
+      "price": 4000,
+      "area": null
+    },
+    {
+      "id": "peach-tree",
+      "saplingItemId": "(O)631",
+      "fruitItemId": "(O)636",
+      "season": "summer",
+      "price": 6000,
+      "area": null
+    },
+    {
+      "id": "apple-tree",
+      "saplingItemId": "(O)633",
+      "fruitItemId": "(O)613",
+      "season": "fall",
+      "price": 4000,
+      "area": null
+    },
+    {
+      "id": "pomegranate-tree",
+      "saplingItemId": "(O)632",
+      "fruitItemId": "(O)637",
+      "season": "fall",
+      "price": 6000,
+      "area": null
+    }
+  ]
+}

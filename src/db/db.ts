@@ -144,6 +144,22 @@ export interface LayoutArea {
   createdAt: number;
 }
 
+/** Árvore frutífera plantada (da fazenda): o Hoje avisa quando ela cresce. */
+export interface FruitTreePlanting {
+  id: number;
+  farmId: number;
+  /** id da árvore em fruit-trees.json. */
+  treeId: string;
+  /** Dia do plantio (toIndex). */
+  plantedDay: number;
+  /** Qualidade da muda: 0 normal, 1 prata, 2 ouro, 4 irídio (mudas de qualidade crescem mais rápido). */
+  quality: 0 | 1 | 2 | 4;
+  /** Quantas mudas iguais plantadas no mesmo dia. */
+  count: number;
+  greenhouse: boolean;
+  createdAt: number;
+}
+
 /** Nome corrigido pelo usuário (key = itemId ou "name:<slug>"). */
 export interface NameFix {
   key: string;
@@ -161,6 +177,7 @@ export class CompanionDB extends Dexie {
   nameFixes!: EntityTable<NameFix, "key">;
   plantings!: EntityTable<Planting, "id">;
   layoutAreas!: EntityTable<LayoutArea, "id">;
+  fruitTrees!: EntityTable<FruitTreePlanting, "id">;
 
   constructor(name = "stardew-companion") {
     super(name);
@@ -186,10 +203,12 @@ export class CompanionDB extends Dexie {
     this.version(5).stores({ plantings: "++id, farmId" });
     // áreas salvas no Guia de layout. Tabela nova, nada para migrar.
     this.version(6).stores({ layoutAreas: "++id, farmId" });
+    // árvores frutíferas plantadas. Tabela nova, nada para migrar.
+    this.version(7).stores({ fruitTrees: "++id, farmId" });
   }
 }
 
 /** Versão atual do esquema (vai no backup). */
-export const SCHEMA_VERSION = 6;
+export const SCHEMA_VERSION = 7;
 
 export const db = new CompanionDB();

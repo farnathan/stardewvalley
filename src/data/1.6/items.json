@@ -212,6 +212,15 @@
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7d/Apple.png"
   },
   {
+    "id": "(O)633",
+    "nameEn": "Apple Sapling",
+    "namePt": "Muda de macieira",
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/68/Apple_Sapling.png"
+  },
+  {
     "id": "(O)634",
     "nameEn": "Apricot",
     "namePt": "Damasco",
@@ -223,6 +232,15 @@
     "category": "other",
     "price": null,
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fc/Apricot.png"
+  },
+  {
+    "id": "(O)629",
+    "nameEn": "Apricot Sapling",
+    "namePt": "Muda de damasqueiro",
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Apricot_Sapling.png"
   },
   {
     "id": "(O)62",
@@ -350,6 +368,15 @@
     "category": "cooking",
     "price": 260,
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Banana_Pudding.png"
+  },
+  {
+    "id": "(O)69",
+    "nameEn": "Banana Sapling",
+    "namePt": "Muda de Bananeira",
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/69/Banana_Sapling.png"
   },
   {
     "id": "(O)691",
@@ -1035,6 +1062,15 @@
     "category": "other",
     "price": null,
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Cherry_Bomb.png"
+  },
+  {
+    "id": "(O)628",
+    "nameEn": "Cherry Sapling",
+    "namePt": "Muda de cerejeira",
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/22/Cherry_Sapling.png"
   },
   {
     "id": "(O)105",
@@ -2465,7 +2501,7 @@
   {
     "id": "(O)928",
     "nameEn": "Golden Egg",
-    "namePt": null,
+    "namePt": "Ovo Dourado",
     "sources": [],
     "category": "other",
     "price": null,
@@ -3302,6 +3338,15 @@
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/38/Mango.png"
   },
   {
+    "id": "(O)835",
+    "nameEn": "Mango Sapling",
+    "namePt": "Muda de Mangueira",
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b0/Mango_Sapling.png"
+  },
+  {
     "id": "(O)905",
     "nameEn": "Mango Sticky Rice",
     "namePt": "Arroz Doce de Manga",
@@ -3731,6 +3776,15 @@
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Orange.png"
   },
   {
+    "id": "(O)630",
+    "nameEn": "Orange Sapling",
+    "namePt": "Muda de laranjeira",
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/08/Orange_Sapling.png"
+  },
+  {
     "id": "(O)106",
     "nameEn": "Ornamental Fan",
     "namePt": "Leque ornamental",
@@ -3874,6 +3928,15 @@
     "category": "other",
     "price": null,
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/Peach.png"
+  },
+  {
+    "id": "(O)631",
+    "nameEn": "Peach Sapling",
+    "namePt": "Muda de pessegueiro",
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e3/Peach_Sapling.png"
   },
   {
     "id": "(O)797",
@@ -4072,6 +4135,15 @@
     "category": "other",
     "price": null,
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Pomegranate.png"
+  },
+  {
+    "id": "(O)632",
+    "nameEn": "Pomegranate Sapling",
+    "namePt": "Muda de romanzeira",
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/10/Pomegranate_Sapling.png"
   },
   {
     "id": "(O)376",
@@ -5350,7 +5422,7 @@
   {
     "id": "(O)434",
     "nameEn": "Stardrop",
-    "namePt": null,
+    "namePt": "Fruta-estrela",
     "sources": [],
     "category": "other",
     "price": null,

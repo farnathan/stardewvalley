@@ -352,6 +352,10 @@ export const Areas = z.object({
   oasis: z.array(z.object({ itemId: ItemId, price: z.number().int().positive() })).min(3),
   /** Nome da Guilda dos Aventureiros em português (onde se compram armas). */
   guildNamePt: z.string().nullable(),
+  /** O elevador das Minas para nos andares múltiplos de N. */
+  elevatorStep: z.number().int().positive(),
+  /** Baús de recompensa das Minas, por andar. */
+  minesRewards: z.array(z.object({ floor: z.number().int().positive(), nameEn: z.string(), namePt: z.string().nullable(), image: WikiImage })).min(5),
   weapons: z
     .array(
       z.object({
@@ -404,6 +408,30 @@ export const Artisan = z.object({
   vegetables: z.array(ItemId).min(10),
   kegItemId: ItemId.nullable(),
   jarItemId: ItemId.nullable(),
+  /** Profissão Artesão: +N% no artesanato, menos estes itens (óleo, café). */
+  artisanPercent: z.number().int().positive(),
+  artisanExcept: z.array(ItemId),
+});
+
+/** Árvores frutíferas (página Fruit Trees). */
+export const FruitTrees = z.object({
+  growDays: z.number().int().positive(),
+  /** A muda de qualidade cresce N vezes mais rápido. */
+  speed: z.object({ silver: z.number().positive(), gold: z.number().positive(), iridium: z.number().positive() }),
+  trees: z
+    .array(
+      z.object({
+        id: z.string(),
+        saplingItemId: ItemId,
+        fruitItemId: ItemId,
+        season: Season,
+        /** Preço da muda no Pierre; null se não vende lá. */
+        price: z.number().int().positive().nullable(),
+        /** Área do modo sem spoilers de onde vem a muda (Ilha Gengibre). */
+        area: z.enum(["island"]).nullable(),
+      }),
+    )
+    .min(6),
 });
 
 export const Meta = z.object({
@@ -432,6 +460,7 @@ export const GameData = {
   luck: Luck,
   areas: Areas,
   artisan: Artisan,
+  fruitTrees: FruitTrees,
   perfection: z.array(PerfectionCategory).length(11).refine((l) => l.reduce((a, c) => a + c.weight, 0) === 100, "pesos não somam 100%"),
   meta: Meta,
 };
@@ -462,6 +491,8 @@ export type LuckId = z.infer<typeof LuckId>;
 export type Luck = z.infer<typeof Luck>;
 export type Areas = z.infer<typeof Areas>;
 export type Artisan = z.infer<typeof Artisan>;
+export type FruitTrees = z.infer<typeof FruitTrees>;
+export type FruitTree = FruitTrees["trees"][number];
 export type BuffStat = z.infer<typeof BuffStat>;
 export type ItemCategory = Item["category"];
 export type CollectionEntry = z.infer<typeof CollectionEntry>;

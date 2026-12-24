@@ -76,6 +76,75 @@
     }
   ],
   "guildNamePt": "Guilda dos Aventureiros",
+  "elevatorStep": 5,
+  "minesRewards": [
+    {
+      "floor": 10,
+      "nameEn": "Leather Boots",
+      "namePt": "Botas de couro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fd/Leather_Boots.png"
+    },
+    {
+      "floor": 20,
+      "nameEn": "Steel Smallsword",
+      "namePt": "Espada de aço",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Steel_Smallsword.png"
+    },
+    {
+      "floor": 40,
+      "nameEn": "Slingshot",
+      "namePt": "Estilingue",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3f/Slingshot.png"
+    },
+    {
+      "floor": 50,
+      "nameEn": "Tundra Boots",
+      "namePt": "Botas de tundra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/93/Tundra_Boots.png"
+    },
+    {
+      "floor": 60,
+      "nameEn": "Crystal Dagger",
+      "namePt": "Adaga de cristal",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8a/Crystal_Dagger.png"
+    },
+    {
+      "floor": 70,
+      "nameEn": "Master Slingshot",
+      "namePt": "Estilingue-mestre",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Master_Slingshot.png"
+    },
+    {
+      "floor": 80,
+      "nameEn": "Firewalker Boots",
+      "namePt": "Botas de Salamandra",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/fa/Firewalker_Boots.png"
+    },
+    {
+      "floor": 90,
+      "nameEn": "Obsidian Edge",
+      "namePt": "Espada de Obsidiana",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Obsidian_Edge.png"
+    },
+    {
+      "floor": 100,
+      "nameEn": "Stardrop",
+      "namePt": "Fruta-estrela",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Stardrop.png"
+    },
+    {
+      "floor": 110,
+      "nameEn": "Space Boots",
+      "namePt": "Botas espaciais",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6e/Space_Boots.png"
+    },
+    {
+      "floor": 120,
+      "nameEn": "Skull Key",
+      "namePt": "Chave de Caveira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d3/Skull_Key.png"
+    }
+  ],
   "weapons": [
     {
       "id": "steel-smallsword",

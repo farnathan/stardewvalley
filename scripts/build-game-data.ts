@@ -45,6 +45,7 @@ import { buildLuck } from "./sources/luck.ts";
 import { buildAreas, buildFoods } from "./sources/areas.ts";
 import { buildFestivalExtras } from "./sources/festivalShops.ts";
 import { buildArtisan } from "./sources/artisan.ts";
+import { buildFruitTrees } from "./sources/fruitTrees.ts";
 import { buildRecipes, ingredientsOf, unlocksOf } from "./sources/recipes.ts";
 import { allTables, plain, section, sections, season, SEASONS, slug, tables, to24h, type Season } from "./lib/wikitext.ts";
 
@@ -764,8 +765,23 @@ async function main() {
     // só frutas e legumes que já estão nos dados (cultivos)
     fruits: usedOnly(rawArtisan.fruitsEn),
     vegetables: usedOnly(rawArtisan.vegetablesEn),
+    artisanPercent: rawArtisan.artisanPercent,
+    artisanExcept: rawArtisan.artisanExceptEn.map((n) => lookupId(n)).filter((id): id is string => !!id),
     kegItemId: itemId("Keg", "barril"),
     jarItemId: itemId("Preserves Jar", "jarra"),
+  };
+
+  // ---- árvores frutíferas (registro no Hoje)
+  const rawTrees = await buildFruitTrees();
+  const fruitTrees = {
+    growDays: rawTrees.growDays,
+    speed: rawTrees.speed,
+    trees: rawTrees.trees.flatMap((t) => {
+      const sapling = itemId(t.saplingEn, "árvore frutífera");
+      const fruit = itemId(t.fruitEn, "árvore frutífera");
+      // sem preço no Pierre: a muda vem da Ilha Gengibre (Banana, Manga)
+      return sapling && fruit ? [{ id: slug(t.treeEn), saplingItemId: sapling, fruitItemId: fruit, season: t.season, price: t.price, area: t.price ? null : "island" }] : [];
+    }),
   };
 
   // ---- guia das áreas: Oásis, armas e comidas para levar
@@ -777,7 +793,7 @@ async function main() {
     .filter((o): o is { itemId: string; price: number } => !!o.itemId);
   const dishIds = new Map(recipesRaw.map((r) => [nameById.get(r.itemId) ?? r.itemId, r.itemId]));
   const rawFoods = await buildFoods((await buildRecipes()).map((r) => r.dishEn));
-  const weaponPt = await ptTitles([...rawAreas.weapons.map((w) => w.nameEn), "Adventurer's Guild"]);
+  const weaponPt = await ptTitles([...rawAreas.weapons.map((w) => w.nameEn), ...rawAreas.minesRewards.map((r) => r.nameEn), "Adventurer's Guild"]);
   const toolBars = new Map(
     rawTools.tools.flatMap((t) => t.levels.flatMap((l) => (l.upgrade ? [[l.upgrade.barEn, itemId(l.upgrade.barEn, "melhoria de ferramenta")] as const] : []))),
   );
@@ -890,6 +906,12 @@ async function main() {
       image: null as string | null,
     }))
     .sort((a, b) => a.nameEn.localeCompare(b.nameEn));
+  // itens registrados depois da busca de nomes (festivais, árvores...): busca o nome em português que faltou
+  const latePt = await ptTitles(items.filter((i) => !i.namePt).map((i) => i.nameEn));
+  for (const i of items) {
+    const n = latePt.get(i.nameEn);
+    if (!i.namePt && n) i.namePt = n;
+  }
 
   // conferências
   for (const v of villagers) {
@@ -982,6 +1004,7 @@ async function main() {
     ...rawLuck.levels.flatMap((l) => l.files),
     ...(rawLayouts.greenhouse.trees.referenceFile ? [rawLayouts.greenhouse.trees.referenceFile] : []),
     ...rawAreas.weapons.flatMap((w) => (w.file ? [w.file] : [])),
+    ...rawAreas.minesRewards.map((r) => r.file),
   ], blockedImages);
   if (blockedImages.length) warn(`Imagens que a wiki recusou consultar (filtro do Cloudflare): ${blockedImages.join(", ")}`);
   const firstUrl = (files: string[]) => files.map((f) => urls.get(f)).find(Boolean) ?? null;
@@ -1063,6 +1086,13 @@ async function main() {
     areas: rawAreas.areas.map((a) => ({ id: a.id, area: a.area, page: a.page, namePt: a.titlePt, introPt: a.introPt, introEn: a.introEn })),
     oasis: oasisShop,
     guildNamePt: weaponPt.get("Adventurer's Guild") ?? null,
+    elevatorStep: rawAreas.elevatorStep,
+    minesRewards: rawAreas.minesRewards.map((r) => ({
+      floor: r.floor,
+      nameEn: r.nameEn,
+      namePt: weaponPt.get(r.nameEn) ?? null,
+      image: urls.get(r.file) ?? null,
+    })),
     weapons: rawAreas.weapons.map(({ file, nameEn, ...w }) => ({
       id: slug(nameEn),
       nameEn,
@@ -1081,7 +1111,7 @@ async function main() {
   for (const a of areas.areas) if (!a.namePt || !a.introPt) warn(`Área ${a.id}: sem nome ou texto em português`);
   for (const w of areas.weapons) if (!w.namePt) warn(`Arma ${w.nameEn}: sem nome em português`);
 
-  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, layouts, tools, luck, areas, artisan, meta };
+  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, layouts, tools, luck, areas, artisan, fruitTrees, meta };
 
   // validação: nada é gravado se algo não bater com o schema
   const errors: string[] = [];
@@ -1131,6 +1161,7 @@ async function main() {
     luck: "luck.json",
     areas: "areas.json",
     artisan: "artisan.json",
+    fruitTrees: "fruit-trees.json",
     pageNames: "page-names.json",
     collections: "collections.json",
     perfection: "perfection.json",

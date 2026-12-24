@@ -5,14 +5,18 @@ import { itemsById } from "../../data/index.ts";
 import { areasData } from "../../data/areas.ts";
 import type { Item } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
+import { setStat } from "../../db/actions.ts";
 import {
   AREA_BUFFS,
   BUFF_LABEL,
   buffFoods,
   formatDuration,
   healingFoods,
+  MINES_FLOOR_KEY,
   minesFloor,
   minesWeapons,
+  nextReward,
+  weaponReady,
   strongestWeapons,
   weaponAreas,
   type AreaKey,
@@ -73,6 +77,7 @@ export function AreasPage() {
             </h2>
             <p className="text-soil">{a.introPt ?? a.introEn}</p>
             {a.id === "oasis" && <OasisShop />}
+            {a.id === "mines" && <MinesProgress />}
             {a.id === "mines" && <MinesWeapons weapons={weapons} />}
             {(a.id === "skullCavern" || a.id === "volcano") && (
               <WeaponList
@@ -142,18 +147,70 @@ function OasisShop() {
   );
 }
 
+/** Andar mais fundo das Minas (elevador, da fazenda) e o próximo baú de recompensa. */
+function MinesProgress() {
+  const { farm, quantities } = useAppState();
+  const reached = quantities.get(`farmStat|${MINES_FLOOR_KEY}`) ?? 0;
+  const step = areasData.elevatorStep;
+  const bottom = Math.max(...areasData.minesRewards.map((r) => r.floor));
+  const next = nextReward(areasData.minesRewards, reached);
+  const set = (v: number) => void setStat(farm.id, null, "farmStat", MINES_FLOOR_KEY, Math.max(0, Math.min(bottom, v)));
+  const btn = "flex h-11 w-11 items-center justify-center rounded-xl bg-cream text-xl font-bold text-soil ring-1 ring-soil/20 active:scale-95 disabled:opacity-30";
+  return (
+    <div className="space-y-2 rounded-xl bg-cream/60 p-3 ring-1 ring-soil/10">
+      <div className="flex items-center justify-between gap-2">
+        <span className="text-sm font-semibold text-soil">Elevador até o andar</span>
+        <div className="flex items-center gap-2" role="group" aria-label="Andar do elevador">
+          <button type="button" className={btn} aria-label={`Menos ${step} andares`} disabled={reached <= 0} onClick={() => set(reached - step)}>
+            −
+          </button>
+          <span className="min-w-12 text-center text-lg font-bold text-bark" data-testid="mines-floor">
+            {reached}
+          </span>
+          <button type="button" className={btn} aria-label={`Mais ${step} andares`} disabled={reached >= bottom} onClick={() => set(reached + step)}>
+            +
+          </button>
+        </div>
+      </div>
+      {next ? (
+        <p className="flex items-center gap-2 text-sm text-soil" data-testid="mines-next-reward">
+          <GameIcon src={next.image} size={24} />
+          <span>
+            Próximo baú: <strong>andar {next.floor}</strong>, {next.namePt ?? next.nameEn} (cada jogador pega o seu).
+          </span>
+        </p>
+      ) : (
+        <p className="text-sm font-semibold text-leaf-dark">Fundo das Minas alcançado!</p>
+      )}
+    </div>
+  );
+}
+
 function MinesWeapons({ weapons }: { weapons: Weapon[] }) {
+  const { quantities } = useAppState();
+  const reached = quantities.get(`farmStat|${MINES_FLOOR_KEY}`) ?? 0;
   return (
     <div className="space-y-2">
       <h3 className="text-sm font-semibold text-soil">Armas por andar</h3>
       {minesWeapons(weapons.filter((w) => minesFloor(w) !== null)).map(({ band, weapons: list }) => (
-        <WeaponList key={band[0]} title={`Até o andar ${band[1]}`} weapons={list} small />
+        <WeaponList key={band[0]} title={`Até o andar ${band[1]}`} weapons={list} small ready={(w) => weaponReady(w, reached)} />
       ))}
     </div>
   );
 }
 
-function WeaponList({ title, weapons, small = false }: { title: string; weapons: Weapon[]; small?: boolean }) {
+function WeaponList({
+  title,
+  weapons,
+  small = false,
+  ready,
+}: {
+  title: string;
+  weapons: Weapon[];
+  small?: boolean;
+  /** Marca as armas que já dá para pegar. */
+  ready?: (w: Weapon) => boolean;
+}) {
   if (!weapons.length) return null;
   return (
     <div>
@@ -164,6 +221,7 @@ function WeaponList({ title, weapons, small = false }: { title: string; weapons:
             <GameIcon src={w.image} size={28} className="mt-0.5" />
             <span className="min-w-0 flex-1 leading-tight">
               <span className="font-semibold text-bark">{weaponName(w)}</span>{" "}
+              {ready?.(w) && <span className="rounded bg-leaf/15 px-1.5 text-xs font-bold text-leaf-dark">já dá</span>}{" "}
               <span className="text-sm text-soil">
                 · dano {w.damage[0]}–{w.damage[1]} · nível {w.level}
               </span>

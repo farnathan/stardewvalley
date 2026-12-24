@@ -6,18 +6,22 @@ import { artisanData } from "../../data/artisan.ts";
 import { crops, itemsById } from "../../data/index.ts";
 import type { Item, Season } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
-import { artisanChoice, breakEven, formatDays, KIND_LABEL, MINUTES_PER_DAY, type MachineResult } from "../../lib/artisan.ts";
+import { artisanChoice, breakEven, formatDays, KIND_LABEL, MINUTES_PER_DAY, withArtisan, type MachineResult } from "../../lib/artisan.ts";
+import { setStat } from "../../db/actions.ts";
 import { SEASON_LABEL, SEASONS } from "../../lib/calendar.ts";
 import { isCropVisible, isItemVisible } from "../../lib/spoilers.ts";
 
 const card = "space-y-3 rounded-2xl bg-parchment p-4 shadow-sm ring-1 ring-soil/10";
 const gold = (n: number) => `${Math.round(n).toLocaleString("pt-BR")}g`;
 const a = artisanData;
+export const ARTISAN_KEY = "profession:artisan";
 const rule = (r: typeof a.wine) => `${r.mult.toLocaleString("pt-BR")}× o preço${r.add ? ` + ${r.add}g` : ""}, ${formatDays(r.minutes / MINUTES_PER_DAY)}`;
 
 export function ArtisanPage() {
-  const { farm, spoilers } = useAppState();
+  const { farm, spoilers, quantities, activePlayer } = useAppState();
   const [season, setSeason] = useState<Season>(farm.date.season);
+  // profissão Artesão do jogador ativo (cada jogador escolhe a sua)
+  const artisan = (quantities.get(`playerStat|${ARTISAN_KEY}`) ?? 0) > 0;
   const keg = a.kegItemId ? itemsById.get(a.kegItemId) : undefined;
   const jar = a.jarItemId ? itemsById.get(a.jarItemId) : undefined;
   const kegName = keg ? itemName(keg) : "Barril";
@@ -28,7 +32,7 @@ export function ArtisanPage() {
     .flatMap((c) => {
       const item = itemsById.get(c.harvestItemId);
       if (!item?.price) return [];
-      const choice = artisanChoice(a, item.id, item.price);
+      const choice = artisanChoice(a, item.id, item.price, artisan);
       return choice ? [{ item, choice }] : [];
     })
     .sort((x, y) => Math.max(y.choice.keg.price, y.choice.jar.price) - Math.max(x.choice.keg.price, x.choice.jar.price));
@@ -60,8 +64,20 @@ export function ArtisanPage() {
             </span>
           </li>
         </ul>
-        <BreakEven kegName={kegName} jarName={jarName} />
-        <p className="text-xs text-soil-light">Preço base, qualidade normal, sem a profissão Artesão. Regras da Stardew Valley Wiki.</p>
+        <button
+          type="button"
+          role="switch"
+          aria-checked={artisan}
+          disabled={!activePlayer}
+          onClick={() => activePlayer && void setStat(farm.id, activePlayer.id, "playerStat", ARTISAN_KEY, artisan ? 0 : 1)}
+          className={`min-h-11 rounded-full px-4 text-sm font-semibold ring-1 ${artisan ? "bg-leaf text-cream ring-leaf" : "bg-cream text-soil ring-soil/20"}`}
+        >
+          {artisan ? "✓ " : ""}Profissão Artesão (+{a.artisanPercent}%){activePlayer ? ` · ${activePlayer.name}` : ""}
+        </button>
+        <BreakEven kegName={kegName} jarName={jarName} artisan={artisan} />
+        <p className="text-xs text-soil-light">
+          Preço base e qualidade normal{artisan ? `, com o Artesão (+${a.artisanPercent}%)` : ""}. Regras da Stardew Valley Wiki.
+        </p>
       </section>
 
       <div role="tablist" aria-label="Estação" className="grid grid-cols-4 gap-1 rounded-2xl bg-parchment p-1 ring-1 ring-soil/10">
@@ -115,7 +131,7 @@ export function ArtisanPage() {
                   <strong className="text-bark">{itemName(k.product as Item)}</strong>
                 </span>
                 <span className="block text-xs text-soil-light">
-                  {gold(k.price)} · {formatDays(k.minutes / MINUTES_PER_DAY)}
+                  {gold(withArtisan(a, k.price, k.productItemId, artisan))} · {formatDays(k.minutes / MINUTES_PER_DAY)}
                 </span>
               </li>
             ))}
@@ -126,13 +142,13 @@ export function ArtisanPage() {
   );
 }
 
-function BreakEven({ kegName, jarName }: { kegName: string; jarName: string }) {
+function BreakEven({ kegName, jarName, artisan }: { kegName: string; jarName: string; artisan: boolean }) {
   const keg = kegName.toLowerCase();
   const jar = jarName.toLowerCase();
-  const fruitItem = breakEven(a, true, "item");
-  const vegItem = breakEven(a, false, "item");
-  const fruitDay = breakEven(a, true, "day");
-  const vegDay = breakEven(a, false, "day");
+  const fruitItem = breakEven(a, true, "item", artisan);
+  const vegItem = breakEven(a, false, "item", artisan);
+  const fruitDay = breakEven(a, true, "day", artisan);
+  const vegDay = breakEven(a, false, "day", artisan);
   return (
     <div className="space-y-1.5 text-sm text-soil" data-testid="artisan-breakeven">
       <p>

@@ -47,6 +47,10 @@ export interface RawFood {
 }
 
 export interface RawAreas {
+  /** Baús de recompensa das Minas (tabela "Reward Floors", sem os "remixed"). */
+  minesRewards: { floor: number; nameEn: string; file: string }[];
+  /** O elevador para nos andares múltiplos de N. */
+  elevatorStep: number;
   areas: { id: AreaId; area: string; page: string; titlePt: string | null; introPt: string | null; introEn: string }[];
   weapons: RawWeapon[];
   oasis: { nameEn: string; price: number }[];
@@ -172,5 +176,14 @@ export async function buildAreas(): Promise<RawAreas> {
     .map((r) => ({ nameEn: plain(r[1] ?? "").trim(), price: Number(plain(r[3] ?? "").replace(/\D/g, "")) }))
     .filter((x) => x.nameEn && x.price > 0);
 
-  return { areas, weapons: await buildWeapons(), oasis };
+  const mines = await wikitext("The Mines");
+  const step = mines.match(/previously visited floors which are a multiple of (\d+)/);
+  const rewardTable = tables(mines.slice(mines.indexOf("===Reward Floors==="))).find((t) => /! ?Floor/.test(t.raw));
+  if (!step || !rewardTable) throw new Error("Minas: elevador ou baús de recompensa não encontrados");
+  const minesRewards = rewardTable.rows.flatMap((r) => {
+    const floor = Number(r[0]?.trim());
+    const name = r[1]?.match(/\{\{Name\|([^|}]+)/)?.[1].trim();
+    return floor && name ? [{ floor, nameEn: name, file: `${name.replace(/:/g, "")}.png` }] : [];
+  });
+  return { areas, weapons: await buildWeapons(), oasis, minesRewards, elevatorStep: Number(step[1]) };
 }
