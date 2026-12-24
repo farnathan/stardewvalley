@@ -67,3 +67,28 @@ export function atClint(tools: readonly Tool[], stat: (key: string) => number): 
   }
   return null;
 }
+
+export interface PlayerClint extends ClintState {
+  playerId: number;
+  /** Nível atual da ferramenta que está com o Clint. */
+  level: number;
+}
+
+/**
+ * Ferramentas com o Clint de todos os jogadores, a partir dos contadores ("playerStat")
+ * de cada um. Um usuário marca por todos: o painel mostra os jogadores juntos.
+ */
+export function clintForPlayers(
+  tools: readonly Tool[],
+  stats: readonly { playerId: number; itemId: string; quantity: number }[],
+  playerIds: readonly number[],
+): PlayerClint[] {
+  const out: PlayerClint[] = [];
+  for (const playerId of playerIds) {
+    const mine = new Map(stats.filter((s) => s.playerId === playerId).map((s) => [s.itemId, s.quantity]));
+    const stat = (k: string) => mine.get(k) ?? 0;
+    const c = atClint(tools, stat);
+    if (c && c.tool.levels[stat(toolLevelKey(c.tool.id)) + 1]) out.push({ ...c, playerId, level: stat(toolLevelKey(c.tool.id)) });
+  }
+  return out;
+}

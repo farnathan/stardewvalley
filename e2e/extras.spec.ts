@@ -111,7 +111,7 @@ test("ferreiro: deixar o regador, ver no Hoje e buscar depois de 2 dias", async 
     await expect(page.getByTestId("game-date")).toContainText(`Primavera ${i + 2}`);
   }
   await expect(page.getByTestId("clint-status")).toContainText("Pode buscar: Regador de Cobre");
-  await page.getByRole("button", { name: "Busquei" }).click();
+  await page.getByRole("button", { name: /^Busquei/ }).click();
   await expect(page.getByTestId("clint-status")).toHaveCount(0);
   await page.goto("/ferramentas");
   await expect(page.getByRole("radio", { name: "Regador de Cobre" })).toHaveAttribute("aria-checked", "true");
@@ -142,6 +142,53 @@ test("busca encontra item pelo nome corrigido pelo usuário", async ({ page }) =
   const input = page.getByLabel("Nome como aparece no Switch");
   await input.fill("Geleia");
   await input.press("Enter");
+  // espera a correção ser gravada antes de sair da página
+  await expect(page.getByText("Geleia").first()).toBeVisible();
   await page.goto("/buscar?q=geleia");
   await expect(page.getByRole("button", { name: /Geleia/ }).first()).toBeVisible();
+});
+
+test("ferreiro do outro jogador aparece no Hoje e 'Busquei' grava para ele", async ({ page }) => {
+  await page.goto("/ferramentas");
+  await page.getByRole("radiogroup", { name: "Jogador ativo" }).getByRole("radio", { name: "Jogador 2" }).click();
+  await expect(page.getByRole("radiogroup", { name: "Jogador ativo" }).getByRole("radio", { name: "Jogador 2" })).toHaveAttribute("aria-checked", "true");
+  await page.getByRole("region", { name: "Machado" }).getByRole("button", { name: "Deixei com o Clint hoje" }).click();
+  await expect(page.getByRole("region", { name: "Machado" }).getByRole("status")).toContainText("Com o Clint");
+  await page.getByRole("radiogroup", { name: "Jogador ativo" }).getByRole("radio", { name: "Você" }).click();
+  await expect(page.getByRole("radiogroup", { name: "Jogador ativo" }).getByRole("radio", { name: "Você" })).toHaveAttribute("aria-checked", "true");
+  await page.goto("/");
+  await expect(page.getByTestId("clint-status")).toContainText("Jogador 2:");
+  for (let i = 0; i < 2; i++) {
+    await page.getByRole("button", { name: "Avançar um dia" }).click();
+    await expect(page.getByTestId("game-date")).toContainText(`Primavera ${i + 2}`);
+  }
+  await page.getByRole("button", { name: "Busquei Machado de Cobre de Jogador 2" }).click();
+  await expect(page.getByTestId("clint-status")).toHaveCount(0);
+  await page.getByRole("radiogroup", { name: "Jogador ativo" }).getByRole("radio", { name: "Jogador 2" }).click();
+  await expect(page.getByRole("radiogroup", { name: "Jogador ativo" }).getByRole("radio", { name: "Jogador 2" })).toHaveAttribute("aria-checked", "true");
+  await page.goto("/ferramentas");
+  await expect(page.getByRole("radio", { name: "Machado de Cobre" })).toHaveAttribute("aria-checked", "true");
+});
+
+test("sem spoilers, a peneira só aparece depois da Sala da Caldeira", async ({ page }) => {
+  await page.goto("/ferramentas");
+  await expect(page.getByRole("region", { name: "Peneira de Cobre" })).toHaveCount(0);
+  await expect(page.getByText("1 ferramenta chega mais tarde")).toBeVisible();
+});
+
+test("colheitas mortas na virada saem com um toque", async ({ page }) => {
+  await setGameDate(page, { season: "spring", day: 24 });
+  await page.goto("/cultivos");
+  // Chirívia leva 4 dias: plantada no dia 24 fica pronta no 28; sem colher, morre na virada
+  const row = page.locator("li", { hasText: "Chirívia" }).first();
+  await row.getByRole("button", { name: /Plantei hoje/ }).click();
+  await expect(row.getByRole("status")).toContainText("Registrado");
+  await page.goto("/");
+  for (const d of ["Primavera 25", "Primavera 26", "Primavera 27", "Primavera 28", "Verão 1"]) {
+    await page.getByRole("button", { name: "Avançar um dia" }).click();
+    await expect(page.getByTestId("game-date")).toContainText(d);
+  }
+  await expect(page.getByRole("list", { name: "Plantios" })).toContainText("a estação acaba");
+  await page.getByRole("button", { name: /Limpar o que morreu/ }).click();
+  await expect(page.getByRole("list", { name: "Plantios" })).toHaveCount(0);
 });

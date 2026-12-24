@@ -36,8 +36,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # meta.json muda a cada execução (data de geração): só conta se mais algum arquivo mudou
-          if git diff --quiet -- src/data scripts/report.md ':!src/data/1.6/meta.json'; then
+          # a data de geração muda a cada execução (meta.json e a linha "Gerado por" do relatório):
+          # só conta se mais alguma coisa mudou
+          if git diff --quiet -I '^Gerado por ' -- src/data scripts/report.md ':!src/data/1.6/meta.json'; then
             echo "Nada mudou na wiki."
             exit 0
           fi

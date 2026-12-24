@@ -4,7 +4,7 @@ import { Card } from "../../components/Card.tsx";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { formatTimeRange } from "../../components/format.ts";
 import { HiddenNote, ItemList } from "../../components/ItemChip.tsx";
-import { SEASON_BG, SEASON_TEXT } from "../../components/SeasonChip.tsx";
+import { SEASON_TAB, SEASON_TEXT } from "../../components/SeasonChip.tsx";
 import { festivals, itemsById, villagers } from "../../data/index.ts";
 import type { Season } from "../../data/schema.ts";
 import { useAppState } from "../../db/AppState.tsx";
@@ -25,6 +25,8 @@ import { isDoneOn, occursOn } from "../../lib/notes.ts";
 import { isFestivalVisible, isVillagerVisible, suggestedGifts } from "../../lib/spoilers.ts";
 
 const DAYS = Array.from({ length: DAYS_PER_SEASON }, (_, i) => i + 1);
+/** As 4 semanas da estação (o dia 1 é segunda), uma linha da grade cada. */
+const WEEKS = Array.from({ length: DAYS_PER_SEASON / 7 }, (_, w) => DAYS.slice(w * 7, w * 7 + 7));
 
 export function CalendarPage() {
   const { farm, notes, settings } = useAppState();
@@ -57,7 +59,7 @@ export function CalendarPage() {
             role="tab"
             aria-selected={season === s}
             onClick={() => pickSeason(s)}
-            className={`min-h-11 rounded-xl text-sm font-bold ${season === s ? `${SEASON_BG[s]} text-white shadow` : SEASON_TEXT[s]}`}
+            className={`min-h-11 rounded-xl text-sm font-bold ${season === s ? `${SEASON_TAB[s]} shadow` : SEASON_TEXT[s]}`}
           >
             {SEASON_LABEL[s]}
           </button>
@@ -72,7 +74,10 @@ export function CalendarPage() {
         </div>
         {/* dia 1 é segunda: 28 dias = 4 semanas certinhas */}
         <div className="grid grid-cols-7 gap-1" role="grid" aria-label={`Dias de ${SEASON_LABEL[season]}`}>
-          {DAYS.map((day) => {
+          {WEEKS.map((week, w) => (
+            // cada semana é uma linha da grade (para leitores de tela); "contents" mantém o grid de 7 colunas
+            <div key={w} role="row" className="contents">
+          {week.map((day) => {
             const b = birthdaysOn({ season, day }, visibleVillagers);
             const f = festivalsOn({ season, day }, visibleFestivals);
             const sel = selected === day;
@@ -102,6 +107,8 @@ export function CalendarPage() {
               </button>
             );
           })}
+            </div>
+          ))}
         </div>
       </div>
 

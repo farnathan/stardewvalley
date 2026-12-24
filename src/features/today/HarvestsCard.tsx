@@ -3,7 +3,7 @@ import { Card } from "../../components/Card.tsx";
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
 import { crops, itemsById } from "../../data/index.ts";
-import { deletePlanting, harvestPlanting } from "../../db/actions.ts";
+import { deletePlanting, deletePlantings, harvestPlanting } from "../../db/actions.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import { formatDay, relativeDays, toIndex } from "../../lib/calendar.ts";
 import { plantingStatus, sortByHarvest } from "../../lib/plantings.ts";
@@ -19,6 +19,10 @@ export function HarvestsCard() {
     const c = cropById.get(p.cropId);
     return c && plantingStatus(p, c, farm.date).kind === "ready";
   }).length;
+  const dead = list.filter((p) => {
+    const c = cropById.get(p.cropId);
+    return !c || plantingStatus(p, c, farm.date).kind === "dead";
+  });
   return (
     <Card
       title={ready ? `Colheitas · ${ready} pronta${ready > 1 ? "s" : ""}` : "Colheitas"}
@@ -72,6 +76,15 @@ export function HarvestsCard() {
           );
         })}
       </ul>
+      {dead.length > 0 && (
+        <button
+          type="button"
+          onClick={() => void deletePlantings(dead.map((p) => p.id))}
+          className="mt-2 min-h-11 w-full rounded-xl bg-cream text-sm font-semibold text-soil ring-1 ring-soil/20"
+        >
+          Limpar {dead.length === 1 ? "o que morreu" : `os ${dead.length} que morreram`} na virada da estação
+        </button>
+      )}
     </Card>
   );
 }

@@ -16,7 +16,7 @@
   --color-leaf-dark: #2c4d29;
   --color-leaf-light: #a7c957;
   --color-wheat: #e9c46a;
-  --color-berry: #b5446e;
+  --color-berry: #9e3a60;
 
   --color-spring: #4f9d48;
   --color-spring-soft: #dcefd4;
@@ -26,6 +26,12 @@
   --color-fall-soft: #f6dcc8;
   --color-winter: #3d7fb6;
   --color-winter-soft: #d6e7f5;
+
+  /* texto na cor da estação: escuro o bastante para ler sobre o fundo claro (contraste 4,5:1) */
+  --color-spring-ink: #2e6328;
+  --color-summer-ink: #6b5200;
+  --color-fall-ink: #9a4416;
+  --color-winter-ink: #265a87;
 }
 
 /*
@@ -47,6 +53,10 @@
     --color-summer-soft: #3d3313;
     --color-fall-soft: #3f2618;
     --color-winter-soft: #19304a;
+    --color-spring-ink: #8fd185;
+    --color-summer-ink: #e8c55c;
+    --color-fall-ink: #f2a77a;
+    --color-winter-ink: #94c4ee;
     color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -65,6 +75,10 @@
       --color-summer-soft: #3d3313;
       --color-fall-soft: #3f2618;
       --color-winter-soft: #19304a;
+      --color-spring-ink: #8fd185;
+      --color-summer-ink: #e8c55c;
+      --color-fall-ink: #f2a77a;
+      --color-winter-ink: #94c4ee;
       color-scheme: dark;
   }
 }

@@ -156,6 +156,16 @@ export function isRoomVisible(ctx: SpoilerContext, roomId: string, communityCent
   return roomId !== "abandoned-jojamart" || communityCenterDone;
 }
 
+/**
+ * Ferramentas que chegam com a história: a peneira vem do Willy depois que a pedra brilhante
+ * da ponte some (wiki, Pans), ou seja, com a Sala da Caldeira concluída. Se o jogador já
+ * marcou um nível dela, aparece de qualquer jeito.
+ */
+export function isToolVisible(ctx: SpoilerContext, toolId: string, boilerRoomDone: boolean, alreadyHas: boolean): boolean {
+  if (!ctx.enabled || alreadyHas) return true;
+  return toolId !== "pan" || boilerRoomDone;
+}
+
 /** Cultivo aparece se dá para conseguir a semente fora das áreas fechadas (ex.: Carambola vem do Oásis, no deserto). */
 export function isCropVisible(ctx: SpoilerContext, crop: Pick<Crop, "seedSources">): boolean {
   return isItemVisible(ctx, { sources: crop.seedSources });

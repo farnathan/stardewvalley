@@ -56,7 +56,7 @@ export function BundlesPage() {
           role="tab"
           aria-selected={todayView}
           onClick={() => setParams({ sala: TODAY }, { replace: true })}
-          className={`min-h-11 shrink-0 rounded-full px-4 text-sm font-semibold ring-1 ${todayView ? "bg-wheat text-bark ring-wheat" : "bg-parchment text-soil ring-soil/15"}`}
+          className={`min-h-11 shrink-0 rounded-full px-4 text-sm font-semibold ring-1 ${todayView ? "bg-summer-ink text-cream ring-summer-ink" : "bg-parchment text-soil ring-soil/15"}`}
         >
           Dá para hoje
         </button>
@@ -76,7 +76,7 @@ export function BundlesPage() {
             >
               {s.complete && "✓ "}
               {r.namePt ?? r.nameEn}{" "}
-              <span className="opacity-75">
+              <span className="opacity-90">
                 {s.done}/{s.total}
               </span>
             </button>
@@ -95,7 +95,7 @@ function RoomView({ room }: { room: Room }) {
   return (
     <div className="space-y-4">
       <div className={`rounded-2xl p-4 ${s.complete ? "bg-leaf text-cream" : "bg-parchment text-soil ring-1 ring-soil/10"}`}>
-        <p className="text-sm font-semibold opacity-80">{s.complete ? "Sala concluída! Recompensa:" : "Recompensa da sala:"}</p>
+        <p className="text-sm font-semibold opacity-90">{s.complete ? "Sala concluída! Recompensa:" : "Recompensa da sala:"}</p>
         <p className="text-lg font-bold">{room.rewardPt ?? room.rewardEn}</p>
       </div>
       {room.bundleIds.map((id) => (
@@ -291,7 +291,7 @@ function EntryList({ title, entries, empty, showWeatherNeed = false }: { title: 
                     <span className="block font-semibold text-bark">
                       {bi.quantity > 1 ? `${bi.quantity}× ` : ""}
                       {itemName(item)}
-                      {bi.minQuality > 0 && <span className="ml-1 text-xs font-semibold text-summer">{QUALITY_LABEL[bi.minQuality]}</span>}
+                      {bi.minQuality > 0 && <span className="ml-1 rounded bg-wheat/50 px-1.5 text-xs font-bold text-bark">{QUALITY_LABEL[bi.minQuality]}</span>}
                     </span>
                     <span className="block text-xs text-soil-light">
                       {e.bundle.namePt ?? e.bundle.nameEn}

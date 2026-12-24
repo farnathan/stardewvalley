@@ -1,10 +1,12 @@
 import { GameIcon } from "../../components/GameIcon.tsx";
 import { itemName } from "../../components/ItemChip.tsx";
-import { festivals, itemsById } from "../../data/index.ts";
+import { bundles, festivals, itemsById } from "../../data/index.ts";
 import { toolsData } from "../../data/tools.ts";
 import { useAppState } from "../../db/AppState.tsx";
 import { formatDay, fromIndex, relativeDays, toIndex } from "../../lib/calendar.ts";
 import { useToolStats } from "./useToolStats.ts";
+import { roomStatus } from "../../lib/bundles.ts";
+import { isToolVisible } from "../../lib/spoilers.ts";
 import { atClint, nextLevel, pickupDay, remainingCost, toolAtKey, toolLevelKey, type Cost, type Tool } from "../../lib/tools.ts";
 
 const levelName = (l: { namePt: string | null; nameEn: string }) => l.namePt ?? l.nameEn;
@@ -14,9 +16,15 @@ const gold = (n: number) => `${n.toLocaleString("pt-BR")}g`;
 
 export function ToolsPage() {
   const { stat, activePlayer } = useToolStats();
-  const clint = atClint(toolsData.tools, stat);
+  const { spoilers, bundleProgress } = useAppState();
+  const boiler = bundles.rooms.find((r) => r.id === "boiler-room");
+  const boilerDone = !!boiler && roomStatus(boiler, bundles, bundleProgress).complete;
+  const tools = toolsData.tools.filter((t) =>
+    isToolVisible(spoilers, t.id, boilerDone, stat(toolLevelKey(t.id)) > 0 || stat(toolAtKey(t.id)) > 0),
+  );
+  const clint = atClint(tools, stat);
   const total: Cost = { gold: 0, bars: new Map() };
-  for (const t of toolsData.tools) remainingCost(t, stat(toolLevelKey(t.id)), total);
+  for (const t of tools) remainingCost(t, stat(toolLevelKey(t.id)), total);
 
   return (
     <div className="space-y-4">
@@ -28,9 +36,15 @@ export function ToolsPage() {
         Toque no nível que a ferramenta já tem. O Clint leva {toolsData.upgradeDays} dias para melhorar e fica com uma ferramenta por vez.
       </p>
 
-      {toolsData.tools.map((t) => (
+      {tools.map((t) => (
         <ToolCard key={t.id} tool={t} busy={clint !== null && clint.tool.id !== t.id} />
       ))}
+      {toolsData.tools.length > tools.length && (
+        <p className="text-xs text-soil-light">
+          {toolsData.tools.length - tools.length === 1 ? "1 ferramenta chega" : `${toolsData.tools.length - tools.length} ferramentas chegam`} mais tarde no
+          jogo (oculta pelo modo sem spoilers)
+        </p>
+      )}
 
       {total.gold > 0 && (
         <section className="space-y-2 rounded-2xl bg-parchment p-4 ring-1 ring-soil/10" aria-label="Falta para tudo de irídio">

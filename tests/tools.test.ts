@@ -40,3 +40,33 @@ describe("ferreiro", () => {
     expect(atClint(toolsData.tools, () => 0)).toBeNull();
   });
 });
+
+describe("ferreiro no co-op", () => {
+  it("lista a ferramenta com o Clint de cada jogador, com o nível de cada um", async () => {
+    const { clintForPlayers, toolAtKey: at, toolLevelKey: lv } = await import("../src/lib/tools.ts");
+    const stats = [
+      { playerId: 1, itemId: at("watering-can"), quantity: 5 },
+      { playerId: 2, itemId: lv("pickaxe"), quantity: 2 },
+      { playerId: 2, itemId: at("pickaxe"), quantity: 8 },
+      { playerId: 3, itemId: lv("axe"), quantity: 4 },
+      { playerId: 3, itemId: at("axe"), quantity: 9 }, // já no máximo: não aparece
+    ];
+    const list = clintForPlayers(toolsData.tools, stats, [1, 2, 3]);
+    expect(list.map((c) => [c.playerId, c.tool.id, c.level, c.ready])).toEqual([
+      [1, "watering-can", 0, 4],
+      [2, "pickaxe", 2, 7],
+    ]);
+  });
+});
+
+describe("peneira e spoilers", () => {
+  it("só aparece com a Sala da Caldeira concluída, ou se o jogador já tem", async () => {
+    const { isToolVisible } = await import("../src/lib/spoilers.ts");
+    const ctx = { enabled: true, unlockedAreas: [], date: { year: 1, season: "spring" as const, day: 1 } };
+    expect(isToolVisible(ctx, "pan", false, false)).toBe(false);
+    expect(isToolVisible(ctx, "pan", true, false)).toBe(true);
+    expect(isToolVisible(ctx, "pan", false, true)).toBe(true);
+    expect(isToolVisible(ctx, "hoe", false, false)).toBe(true);
+    expect(isToolVisible({ ...ctx, enabled: false }, "pan", false, false)).toBe(true);
+  });
+});
