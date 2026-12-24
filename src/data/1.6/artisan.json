@@ -1,0 +1,129 @@
+{
+  "wine": {
+    "mult": 3,
+    "add": 0,
+    "minutes": 10000,
+    "productItemId": "(O)348"
+  },
+  "juice": {
+    "mult": 2.25,
+    "add": 0,
+    "minutes": 6000,
+    "productItemId": "(O)350"
+  },
+  "jelly": {
+    "mult": 2,
+    "add": 50,
+    "minutes": 4000,
+    "productItemId": "(O)344"
+  },
+  "pickles": {
+    "mult": 2,
+    "add": 50,
+    "minutes": 4000,
+    "productItemId": "(O)342"
+  },
+  "kegFixed": [
+    {
+      "productItemId": "(O)346",
+      "ingredientItemId": "(O)262",
+      "quantity": 1,
+      "price": 200,
+      "minutes": 1750
+    },
+    {
+      "productItemId": "(O)419",
+      "ingredientItemId": "(O)423",
+      "quantity": 1,
+      "price": 100,
+      "minutes": 600
+    },
+    {
+      "productItemId": "(O)395",
+      "ingredientItemId": "(O)433",
+      "quantity": 5,
+      "price": 150,
+      "minutes": 120
+    },
+    {
+      "productItemId": "(O)614",
+      "ingredientItemId": "(O)815",
+      "quantity": 1,
+      "price": 100,
+      "minutes": 180
+    },
+    {
+      "productItemId": "(O)459",
+      "ingredientItemId": "(O)340",
+      "quantity": 1,
+      "price": 300,
+      "minutes": 600
+    },
+    {
+      "productItemId": "(O)303",
+      "ingredientItemId": "(O)304",
+      "quantity": 1,
+      "price": 300,
+      "minutes": 2250
+    }
+  ],
+  "fruits": [
+    "(O)454",
+    "(O)613",
+    "(O)634",
+    "(O)91",
+    "(O)410",
+    "(O)258",
+    "(O)90",
+    "(O)638",
+    "(O)88",
+    "(O)282",
+    "(O)414",
+    "(O)398",
+    "(O)260",
+    "(O)834",
+    "(O)254",
+    "(O)635",
+    "(O)636",
+    "(O)832",
+    "(O)637",
+    "(O)Powdermelon",
+    "(O)889",
+    "(O)252",
+    "(O)296",
+    "(O)396",
+    "(O)268",
+    "(O)400",
+    "(O)406"
+  ],
+  "vegetables": [
+    "(O)300",
+    "(O)274",
+    "(O)284",
+    "(O)278",
+    "(O)Broccoli",
+    "(O)Carrot",
+    "(O)190",
+    "(O)270",
+    "(O)272",
+    "(O)259",
+    "(O)248",
+    "(O)188",
+    "(O)304",
+    "(O)250",
+    "(O)24",
+    "(O)192",
+    "(O)276",
+    "(O)264",
+    "(O)266",
+    "(O)SummerSquash",
+    "(O)830",
+    "(O)815",
+    "(O)256",
+    "(O)271",
+    "(O)262",
+    "(O)280"
+  ],
+  "kegItemId": "(BC)12",
+  "jarItemId": "(BC)15"
+}

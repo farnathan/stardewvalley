@@ -12,7 +12,18 @@
     "time": {
       "start": 900,
       "end": 1400
-    }
+    },
+    "shop": [
+      {
+        "itemId": "(O)745",
+        "price": 100,
+        "currency": "gold",
+        "limit": null
+      }
+    ],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "desert-festival",
@@ -27,7 +38,11 @@
     "time": {
       "start": 1000,
       "end": 2600
-    }
+    },
+    "shop": [],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "flower-dance",
@@ -42,7 +57,24 @@
     "time": {
       "start": 900,
       "end": 1400
-    }
+    },
+    "shop": [
+      {
+        "itemId": "(O)18",
+        "price": 50,
+        "currency": "gold",
+        "limit": 10
+      },
+      {
+        "itemId": "(O)22",
+        "price": 50,
+        "currency": "gold",
+        "limit": 10
+      }
+    ],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "luau",
@@ -57,7 +89,183 @@
     "time": {
       "start": 900,
       "end": 1400
-    }
+    },
+    "shop": [
+      {
+        "itemId": "(O)268",
+        "price": 3000,
+        "currency": "gold",
+        "limit": 1
+      }
+    ],
+    "bring": [
+      {
+        "itemId": "(O)800",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)159",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)426",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)161",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)438",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)162",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)163",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)900",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)851",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)459",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)289",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)303",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)898",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)268",
+        "minQuality": "silver"
+      },
+      {
+        "itemId": "(O)160",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)274",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)346",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)143",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)190",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)281",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)424",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)595",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)775",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)902",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)436",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)928",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)186",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)306",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)254",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)899",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)682",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)832",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)422",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)901",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)266",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)799",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)836",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)698",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)155",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)430",
+        "minQuality": "gold"
+      },
+      {
+        "itemId": "(O)280",
+        "minQuality": "gold"
+      }
+    ],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "trout-derby",
@@ -72,7 +280,11 @@
     "time": {
       "start": 610,
       "end": 2600
-    }
+    },
+    "shop": [],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "dance-of-the-moonlight-jellies",
@@ -87,7 +299,18 @@
     "time": {
       "start": 2200,
       "end": 2400
-    }
+    },
+    "shop": [
+      {
+        "itemId": "(O)265",
+        "price": 5000,
+        "currency": "gold",
+        "limit": 1
+      }
+    ],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "stardew-valley-fair",
@@ -102,7 +325,21 @@
     "time": {
       "start": 900,
       "end": 1500
-    }
+    },
+    "shop": [
+      {
+        "itemId": "(O)434",
+        "price": 2000,
+        "currency": "token",
+        "limit": null
+      }
+    ],
+    "bring": [],
+    "grange": {
+      "items": 9,
+      "shared": true
+    },
+    "giftMultiplier": null
   },
   {
     "id": "spirit-eve",
@@ -117,7 +354,18 @@
     "time": {
       "start": 2200,
       "end": 2350
-    }
+    },
+    "shop": [
+      {
+        "itemId": "(O)746",
+        "price": 750,
+        "currency": "gold",
+        "limit": 5
+      }
+    ],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "festival-of-ice",
@@ -132,7 +380,30 @@
     "time": {
       "start": 900,
       "end": 1400
-    }
+    },
+    "shop": [
+      {
+        "itemId": "(O)238",
+        "price": 200,
+        "currency": "gold",
+        "limit": 1
+      },
+      {
+        "itemId": "(O)239",
+        "price": 200,
+        "currency": "gold",
+        "limit": 1
+      },
+      {
+        "itemId": "(O)236",
+        "price": 250,
+        "currency": "gold",
+        "limit": 1
+      }
+    ],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "squidfest",
@@ -147,7 +418,11 @@
     "time": {
       "start": 610,
       "end": 2600
-    }
+    },
+    "shop": [],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "night-market",
@@ -162,7 +437,11 @@
     "time": {
       "start": 1700,
       "end": 2600
-    }
+    },
+    "shop": [],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": null
   },
   {
     "id": "feast-of-the-winter-star",
@@ -177,6 +456,10 @@
     "time": {
       "start": 900,
       "end": 1400
-    }
+    },
+    "shop": [],
+    "bring": [],
+    "grange": null,
+    "giftMultiplier": 5
   }
 ]

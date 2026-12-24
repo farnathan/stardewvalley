@@ -12,6 +12,7 @@ import { useAppState } from "../../db/AppState.tsx";
 import { deleteLayoutArea, saveLayoutArea } from "../../db/actions.ts";
 import { db, type LayoutArea } from "../../db/db.ts";
 import { greenhouseProfit, NO_BOOST } from "../../lib/crops.ts";
+import { areasMaterial } from "../../lib/shopping.ts";
 import { isCropVisible, isNozzleVisible } from "../../lib/spoilers.ts";
 import type { SprinklerWorkerRequest, SprinklerWorkerResponse } from "../../lib/sprinklerWorker.ts";
 import {
@@ -684,15 +685,7 @@ function SavedAreas({ onLoad }: { onLoad: (a: LayoutArea) => void }) {
   const [pendingDelete, setPendingDelete] = useState<LayoutArea | null>(null);
   const areas = useLiveQuery(() => db.layoutAreas.where("farmId").equals(farm.id).sortBy("createdAt"), [farm.id]);
   if (!areas?.length) return <p className="text-sm text-soil-light">Nenhuma área salva ainda.</p>;
-  const bars = new Map<string, number>();
-  let nozzles = 0;
-  let crows = 0;
-  for (const a of areas) {
-    const s = layouts.sprinklers.find((x) => x.id === a.sprinklerId);
-    for (const i of s?.ingredients ?? []) bars.set(i.itemId, (bars.get(i.itemId) ?? 0) + i.quantity * a.sprinklers);
-    if (a.nozzle) nozzles += a.sprinklers;
-    crows += a.scarecrows;
-  }
+  const { items: bars, nozzles, scarecrows: crows } = areasMaterial(areas, layouts.sprinklers);
   return (
     <>
       <ul className="divide-y divide-soil/10" aria-label="Lista de áreas salvas">

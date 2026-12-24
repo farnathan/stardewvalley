@@ -2463,6 +2463,15 @@
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Golden_Coconut.png"
   },
   {
+    "id": "(O)928",
+    "nameEn": "Golden Egg",
+    "namePt": null,
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Golden_Egg.png"
+  },
+  {
     "id": "(O)124",
     "nameEn": "Golden Mask",
     "namePt": "Máscara dourada",
@@ -5337,6 +5346,15 @@
     "category": "other",
     "price": null,
     "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/28/Stardew_Valley_Almanac.png"
+  },
+  {
+    "id": "(O)434",
+    "nameEn": "Stardrop",
+    "namePt": null,
+    "sources": [],
+    "category": "other",
+    "price": null,
+    "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Stardrop.png"
   },
   {
     "id": "(O)268",

@@ -61,3 +61,28 @@ test("áreas: fechadas pelo modo sem spoilers; liberar as Minas mostra armas e c
   await expect(page.getByTestId("area-oasis")).toBeHidden();
   await expectNoHorizontalScroll(page);
 });
+
+test("festival: o cartão mostra a loja do festival (sementes de morango no Festival do Ovo)", async ({ page }) => {
+  await setGameDate(page, { season: "spring", day: 12 });
+  await openToday(page);
+  const plan = page.getByTestId("festival-plan");
+  await expect(plan).toContainText("Na loja do festival");
+  await expect(plan).toContainText(/morango/i);
+});
+
+test("barril ou jarra: regras, ponto de virada e cultivos da estação", async ({ page }) => {
+  await page.goto("/barril");
+  await expect(page.getByTestId("artisan-breakeven")).toContainText("50g");
+  await expect(page.getByTestId("artisan-rows").getByRole("listitem").first()).toBeVisible();
+  await page.getByRole("tab", { name: "Verão" }).click();
+  await expect(page.getByRole("heading", { name: "Cultivos de verão" })).toBeVisible();
+  await expectNoHorizontalScroll(page);
+});
+
+test("lista de compras: sementes para os pacotes e próximas melhorias", async ({ page }) => {
+  await page.goto("/compras");
+  await expect(page.getByTestId("buy-seeds").getByRole("listitem").first()).toBeVisible();
+  await expect(page.getByTestId("buy-tools").getByRole("listitem").first()).toBeVisible();
+  await expect(page.getByText("Salve uma área no Guia de layout")).toBeVisible();
+  await expectNoHorizontalScroll(page);
+});

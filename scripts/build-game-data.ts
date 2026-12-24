@@ -43,6 +43,8 @@ import { buildLayouts } from "./sources/layouts.ts";
 import { buildTools } from "./sources/tools.ts";
 import { buildLuck } from "./sources/luck.ts";
 import { buildAreas, buildFoods } from "./sources/areas.ts";
+import { buildFestivalExtras } from "./sources/festivalShops.ts";
+import { buildArtisan } from "./sources/artisan.ts";
 import { buildRecipes, ingredientsOf, unlocksOf } from "./sources/recipes.ts";
 import { allTables, plain, section, sections, season, SEASONS, slug, tables, to24h, type Season } from "./lib/wikitext.ts";
 
@@ -401,10 +403,11 @@ function festivalDetails(body: string): { location: string | null; time: { start
   return { location: loc ? titleCase(loc[1].replace(/^the\s+/i, "")) : null, time };
 }
 
-async function buildFestivals(): Promise<{ festivals: Festival[]; birthdays: Map<string, { season: Season; day: number }> }> {
+type RawFestival = Omit<Festival, "shop" | "bring" | "grange" | "giftMultiplier">;
+async function buildFestivals(): Promise<{ festivals: RawFestival[]; birthdays: Map<string, { season: Season; day: number }> }> {
   const page = await wikitext("Festivals");
   const bodies = new Map(sections(page, 3).map((s) => [s.title, s.body]));
-  const festivals: Festival[] = [];
+  const festivals: RawFestival[] = [];
   const birthdays = new Map<string, { season: Season; day: number }>();
   for (const s of SEASONS) {
     const ev = await seasonEvents(s);
@@ -745,6 +748,26 @@ async function main() {
   const rawLuck = await buildLuck();
   const luckFoods = rawLuck.foodsEn.map((n) => itemId(n, "comida com sorte")).filter((x): x is string => !!x);
 
+  // ---- barril ou jarra
+  const rawArtisan = await buildArtisan();
+  const usedOnly = (names: string[]) => names.map((n) => lookupId(n)).filter((id): id is string => !!id && usedItems.has(id));
+  const artisan = {
+    wine: { ...rawArtisan.wine, productItemId: itemId("Wine", "barril") },
+    juice: { ...rawArtisan.juice, productItemId: itemId("Juice", "barril") },
+    jelly: { ...rawArtisan.jelly, productItemId: itemId("Jelly", "jarra") },
+    pickles: { ...rawArtisan.pickles, productItemId: itemId("Pickles", "jarra") },
+    kegFixed: rawArtisan.kegFixed.flatMap((k) => {
+      const product = itemId(k.productEn, "barril");
+      const ingredient = lookupId(k.ingredientEn) && usedItems.has(lookupId(k.ingredientEn)!) ? lookupId(k.ingredientEn)! : null;
+      return product && ingredient ? [{ productItemId: product, ingredientItemId: ingredient, quantity: k.quantity, price: k.price, minutes: k.minutes }] : [];
+    }),
+    // só frutas e legumes que já estão nos dados (cultivos)
+    fruits: usedOnly(rawArtisan.fruitsEn),
+    vegetables: usedOnly(rawArtisan.vegetablesEn),
+    kegItemId: itemId("Keg", "barril"),
+    jarItemId: itemId("Preserves Jar", "jarra"),
+  };
+
   // ---- guia das áreas: Oásis, armas e comidas para levar
   const rawAreas = await buildAreas();
   // a loja do Oásis também vende roupas e móveis; ficam as sementes e plantas
@@ -823,9 +846,28 @@ async function main() {
     overrides.villagers,
     "villagers",
   );
+  // lojas dos festivais e o que levar: só itens com ID (móveis e decorações ficam de fora)
+  const known = (nameEn: string) => (lookupId(nameEn) ? itemId(nameEn, "festival") : null);
+  const festivalExtras = new Map<string, Pick<Festival, "shop" | "bring" | "grange" | "giftMultiplier">>();
+  for (const f of festivalsRaw) {
+    const x = await buildFestivalExtras(f.nameEn);
+    festivalExtras.set(f.id, {
+      shop: x.shop.flatMap((s) => {
+        const id = known(s.nameEn);
+        return id ? [{ itemId: id, price: s.price, currency: s.currency, limit: s.limit }] : [];
+      }),
+      bring: x.bring.flatMap((b) => {
+        const id = known(b.nameEn);
+        return id ? [{ itemId: id, minQuality: b.minQuality }] : [];
+      }),
+      grange: x.grange,
+      giftMultiplier: x.giftMultiplier,
+    });
+  }
   const festivals = applyOverrides(
     festivalsRaw.map((f) => ({
       ...f,
+      ...festivalExtras.get(f.id)!,
       namePt: pt.get(f.nameEn) ?? null,
       locationPt: pt.get(f.location) ?? pt.get(`The ${f.location}`) ?? null,
     })),
@@ -1039,7 +1081,7 @@ async function main() {
   for (const a of areas.areas) if (!a.namePt || !a.introPt) warn(`Área ${a.id}: sem nome ou texto em português`);
   for (const w of areas.weapons) if (!w.namePt) warn(`Arma ${w.nameEn}: sem nome em português`);
 
-  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, layouts, tools, luck, areas, meta };
+  const files = { items, villagers, universalGifts, festivals, bundles, crops, fertilizers, fish, recipes, craftingRecipes, pageNames, collections, perfection, layouts, tools, luck, areas, artisan, meta };
 
   // validação: nada é gravado se algo não bater com o schema
   const errors: string[] = [];
@@ -1088,6 +1130,7 @@ async function main() {
     tools: "tools.json",
     luck: "luck.json",
     areas: "areas.json",
+    artisan: "artisan.json",
     pageNames: "page-names.json",
     collections: "collections.json",
     perfection: "perfection.json",

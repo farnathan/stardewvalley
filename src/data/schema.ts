@@ -76,6 +76,14 @@ export const Festival = z.object({
   location: z.string().min(1),
   locationPt: z.string().min(1).nullable(),
   time: z.object({ start: GameTime, end: GameTime }),
+  /** Loja do festival (só itens; móveis e decorações ficam de fora). Ouro ou estrelas (Feira). */
+  shop: z.array(z.object({ itemId: ItemId, price: z.number().int().positive(), currency: z.enum(["gold", "token"]), limit: z.number().int().positive().nullable() })),
+  /** O que levar para a melhor reação (sopa do Luau), com a qualidade mínima. */
+  bring: z.array(z.object({ itemId: ItemId, minQuality: z.enum(["silver", "gold"]) })),
+  /** Feira: itens no display e se é um só para a fazenda no co-op. */
+  grange: z.object({ items: z.number().int().positive(), shared: z.boolean() }).nullable(),
+  /** Estrela de Inverno: o presente do amigo secreto vale N× (amizade). */
+  giftMultiplier: z.number().int().positive().nullable(),
 });
 
 export const BundleItem = z.object({
@@ -377,6 +385,27 @@ export const Areas = z.object({
     .min(40),
 });
 
+const ArtisanRule = z.object({
+  mult: z.number().positive(),
+  add: z.number().int().nonnegative(),
+  minutes: z.number().int().positive(),
+  productItemId: ItemId.nullable(),
+});
+/** Barril ou jarra (páginas Keg, Preserves Jar, Fruits e Vegetables). */
+export const Artisan = z.object({
+  wine: ArtisanRule,
+  juice: ArtisanRule,
+  jelly: ArtisanRule,
+  pickles: ArtisanRule,
+  kegFixed: z.array(
+    z.object({ productItemId: ItemId, ingredientItemId: ItemId, quantity: z.number().int().positive(), price: z.number().int().positive(), minutes: z.number().int().positive() }),
+  ),
+  fruits: z.array(ItemId).min(5),
+  vegetables: z.array(ItemId).min(10),
+  kegItemId: ItemId.nullable(),
+  jarItemId: ItemId.nullable(),
+});
+
 export const Meta = z.object({
   gameVersion: z.string(),
   language: z.literal("pt-BR"),
@@ -402,6 +431,7 @@ export const GameData = {
   tools: Tools,
   luck: Luck,
   areas: Areas,
+  artisan: Artisan,
   perfection: z.array(PerfectionCategory).length(11).refine((l) => l.reduce((a, c) => a + c.weight, 0) === 100, "pesos não somam 100%"),
   meta: Meta,
 };
@@ -431,6 +461,7 @@ export type Tools = z.infer<typeof Tools>;
 export type LuckId = z.infer<typeof LuckId>;
 export type Luck = z.infer<typeof Luck>;
 export type Areas = z.infer<typeof Areas>;
+export type Artisan = z.infer<typeof Artisan>;
 export type BuffStat = z.infer<typeof BuffStat>;
 export type ItemCategory = Item["category"];
 export type CollectionEntry = z.infer<typeof CollectionEntry>;

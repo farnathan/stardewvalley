@@ -304,7 +304,83 @@ function FestivalCard({
       </p>
       <p className="text-soil-light">{festival.locationPt ?? festival.location}</p>
       {festival.passive && <p className="mt-1 text-xs text-soil-light">Lojas abertas e o tempo corre normalmente.</p>}
+      <FestivalPlan festival={festival} />
     </Card>
+  );
+}
+
+/** O que comprar e o que levar no festival (loja e regras da wiki). */
+function FestivalPlan({ festival }: { festival: Festival }) {
+  const { spoilers, bundleProgress } = useAppState();
+  const keep = useMemo(() => pendingBundleItems(bundlesData, bundleProgress), [bundleProgress]);
+  const [allBring, setAllBring] = useState(false);
+  const visible = (id: string) => {
+    const i = itemsById.get(id);
+    return i && isItemVisible(spoilers, i) ? i : null;
+  };
+  const shop = festival.shop.flatMap((s) => {
+    const item = visible(s.itemId);
+    return item ? [{ ...s, item }] : [];
+  });
+  const bring = festival.bring.flatMap((b) => {
+    const item = visible(b.itemId);
+    return item ? [{ ...b, item }] : [];
+  });
+  const shownBring = allBring ? bring : bring.slice(0, 8);
+  if (!shop.length && !bring.length && !festival.grange && !festival.giftMultiplier) return null;
+  return (
+    <div className="mt-3 space-y-2 border-t border-soil/10 pt-2" data-testid="festival-plan">
+      {shop.length > 0 && (
+        <div>
+          <p className="mb-1 text-sm font-semibold text-soil">Na loja do festival</p>
+          <ul className="flex flex-wrap gap-1.5">
+            {shop.map((s) => (
+              <li key={s.itemId} className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-soil/15 bg-cream px-3 py-1 text-soil">
+                <GameIcon src={s.item.image} size={20} className="-ml-1" />
+                {itemName(s.item)}
+                <span className="text-sm text-soil-light">
+                  {s.price.toLocaleString("pt-BR")}
+                  {s.currency === "token" ? " estrelas" : "g"}
+                  {s.limit ? ` · ${s.limit} por festival` : ""}
+                </span>
+                {keep.has(s.itemId) && <span className="rounded bg-wheat/50 px-1.5 text-xs font-bold text-bark">pacote</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {bring.length > 0 && (
+        <div>
+          <p className="mb-1 text-sm font-semibold text-soil">Para a sopa: a melhor reação do governador</p>
+          <ul className="flex flex-wrap gap-1.5">
+            {shownBring.map((b) => (
+              <li key={b.itemId} className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-soil/15 bg-cream px-3 py-1 text-soil">
+                <GameIcon src={b.item.image} size={20} className="-ml-1" />
+                {itemName(b.item)}
+                <span className="text-xs text-soil-light">{b.minQuality === "silver" ? "prata+" : "ouro+"}</span>
+              </li>
+            ))}
+          </ul>
+          {bring.length > 8 && (
+            <button type="button" onClick={() => setAllBring(!allBring)} className="min-h-10 text-sm font-semibold text-leaf underline">
+              {allBring ? "Mostrar menos" : `Ver todos (${bring.length})`}
+            </button>
+          )}
+          <p className="text-xs text-soil-light">Só vale item cru (não cozido). Qualidade, preço e o quanto o item cura contam.</p>
+        </div>
+      )}
+      {festival.grange && (
+        <p className="text-sm text-soil">
+          Display da fazenda: leve até <strong>{festival.grange.items} itens</strong>, de qualidade e de tipos variados.
+          {festival.grange.shared && " No co-op o display é um só; cada jogador fala com o Lewis para receber as estrelas."}
+        </p>
+      )}
+      {festival.giftMultiplier && (
+        <p className="text-sm text-soil">
+          O presente para o amigo secreto vale <strong>{festival.giftMultiplier}×</strong> a amizade: escolha um que ele ame.
+        </p>
+      )}
+    </div>
   );
 }
 
