@@ -5,6 +5,7 @@
  * O esquema é versionado. Para mudar uma tabela, adicione db.version(n + 1)
  * com .upgrade() que migra os dados; nunca apague o progresso do usuário.
  */
+import type { LuckMark } from "../lib/luck.ts";
 import Dexie, { type EntityTable, type Table } from "dexie";
 import type { Forecasts, GameDate } from "../lib/calendar.ts";
 import type { GiftEntry } from "../lib/gifts.ts";
@@ -32,6 +33,8 @@ export interface Player {
   order: number;
   /** Aldeão casado com o jogador (id), se houver. Campo opcional: não muda o esquema. */
   spouseId?: string | null;
+  /** Sorte do dia marcada (Vidente da TV). Campo opcional: não muda o esquema. */
+  luck?: LuckMark | null;
 }
 
 export interface Settings {

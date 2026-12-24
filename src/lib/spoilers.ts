@@ -82,6 +82,11 @@ export interface SpoilerContext {
   date: GameDate;
 }
 
+/** A área já pode aparecer (para dicas e textos que citam a área). */
+export function isAreaVisible(ctx: SpoilerContext, area: Area): boolean {
+  return !ctx.enabled || ctx.unlockedAreas.includes(area);
+}
+
 function allowed(ctx: SpoilerContext, req: { area?: Area; year?: number } | undefined): boolean {
   if (!ctx.enabled || !req) return true;
   if (req.area && !ctx.unlockedAreas.includes(req.area)) return false;

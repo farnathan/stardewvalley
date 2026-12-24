@@ -8,7 +8,7 @@
  * - o cônjuge aceita um presente por dia, todos os dias (sem o limite da semana).
  * Corações (Friendship): o cônjuge vai até 14; os outros aldeões, até 10.
  */
-import { fromIndex, isBirthday, toIndex, type GameDate } from "./calendar.ts";
+import { fromIndex, isBirthday, toIndex, weekday, type GameDate } from "./calendar.ts";
 import type { Villager } from "../data/schema.ts";
 
 export const GIFTS_PER_WEEK = 2;
@@ -128,4 +128,46 @@ export function clampHearts(hearts: number, opts: GiftOptions = {}): number {
  */
 export function heartsAfterTap(current: number, tapped: number): number {
   return tapped === current ? tapped - 1 : tapped;
+}
+
+// ---------------------------------------------------------------- presentes da semana
+
+/** Dias até a semana dos presentes recomeçar (no domingo). Domingo: 7 (a semana acabou de começar). */
+export function daysUntilGiftReset(d: GameDate): number {
+  const toSunday = (6 - weekday(d) + 7) % 7;
+  return toSunday === 0 ? 7 : toSunday;
+}
+
+export interface GiftPending<V> {
+  villager: V;
+  hearts: number;
+  /** Presentes já dados nesta semana. */
+  given: number;
+  /** Já ganhou presente hoje (fica na lista, no fim, para dar para desfazer). */
+  today: boolean;
+}
+
+/**
+ * Quem ainda pode ganhar presente nesta semana: aldeões com amizade marcada (corações ou
+ * presentes), abaixo do máximo de corações e com vaga na semana. Quem ganhou presente hoje
+ * fica no fim (o toque não some com a linha). Antes, quem ganhou menos presentes na semana;
+ * empatados, quem tem mais corações.
+ */
+export function giftsPending<V extends Pick<Villager, "id" | "birthday">>(
+  villagers: readonly V[],
+  friendships: ReadonlyMap<string, { hearts: number; gifts: GiftEntry[] }>,
+  d: GameDate,
+  spouseId: string | null = null,
+): GiftPending<V>[] {
+  const out: GiftPending<V>[] = [];
+  for (const v of villagers) {
+    const f = friendships.get(v.id);
+    if (!f || (f.hearts === 0 && f.gifts.length === 0)) continue;
+    const isSpouse = v.id === spouseId;
+    if (f.hearts >= maxHearts({ isSpouse })) continue;
+    const today = giftToday(f.gifts, d) !== null;
+    if (!today && !canGive(f.gifts, d, v, { isSpouse }).ok) continue;
+    out.push({ villager: v, hearts: f.hearts, given: giftsThisWeek(f.gifts, d).length, today });
+  }
+  return out.sort((a, b) => Number(a.today) - Number(b.today) || a.given - b.given || b.hearts - a.hearts);
 }

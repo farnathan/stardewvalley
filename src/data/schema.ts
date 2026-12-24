@@ -263,6 +263,16 @@ export const Layouts = z.object({
     reference: z.array(
       z.object({ sprinklerId: z.enum(["sprinkler", "quality", "iridium"]), nozzle: z.boolean(), sprinklers: z.number().int(), plants: z.number().int() }),
     ),
+    /** Árvores frutíferas na faixa entre a borda de madeira e as paredes. */
+    trees: z.object({
+      region: z.number().int().positive(),
+      gap: z.number().int().positive(),
+      clearance: z.number().int().positive(),
+      growDays: z.number().int().positive(),
+      reference: z.number().int().positive().nullable(),
+      /** Imagem da wiki com essa disposição (carregada direto da wiki). */
+      referenceImage: WikiImage,
+    }),
   }),
   scarecrows: z
     .array(
@@ -303,6 +313,70 @@ export const Tools = z.object({
 /** Título de página da wiki em inglês -> título em português (locais, lojas, fontes). */
 export const PageNames = z.record(z.string(), z.string());
 
+export const LuckId = z.enum(["veryGood", "good", "neutral", "absoluteNeutral", "bad", "veryBad"]);
+export const Luck = z.object({
+  /** Mensagens do Vidente, da melhor para a pior sorte. */
+  levels: z
+    .array(z.object({ id: LuckId, messagePt: z.string().nullable(), messageEn: z.string().min(1), images: z.array(WikiImage.unwrap()) }))
+    .length(6),
+  /** O que a sorte diária afeta (wiki em português). */
+  effectsPt: z.array(z.string().min(1)).min(5),
+  /** Comidas e bebidas que dão bônus de sorte. */
+  foods: z.array(ItemId).min(3),
+});
+
+const AreaKey = z.enum(["mines", "skullCavern", "desert", "oasis", "sewers", "island", "volcano"]);
+export const BuffStat = z.enum(["Farming", "Fishing", "Mining", "Luck", "Foraging", "Max Energy", "Magnetism", "Speed", "Defense", "Attack"]);
+export const Areas = z.object({
+  areas: z
+    .array(
+      z.object({
+        id: AreaKey,
+        /** Área do modo sem spoilers (spoilers.ts). */
+        area: z.enum(["mines", "skullCavern", "desert", "sewers", "island"]),
+        page: z.string(),
+        namePt: z.string().nullable(),
+        introPt: z.string().nullable(),
+        introEn: z.string().min(1),
+      }),
+    )
+    .length(7),
+  oasis: z.array(z.object({ itemId: ItemId, price: z.number().int().positive() })).min(3),
+  /** Nome da Guilda dos Aventureiros em português (onde se compram armas). */
+  guildNamePt: z.string().nullable(),
+  weapons: z
+    .array(
+      z.object({
+        id: z.string(),
+        nameEn: z.string(),
+        namePt: z.string().nullable(),
+        image: WikiImage,
+        type: z.enum(["sword", "dagger", "club"]),
+        level: z.number().int().positive(),
+        damage: z.tuple([z.number().int(), z.number().int()]),
+        guild: z.object({ price: z.number().int().positive(), afterFloor: z.number().int().nullable() }).nullable(),
+        minesChest: z.number().int().nullable(),
+        minesFloors: z.tuple([z.number().int(), z.number().int().nullable()]).nullable(),
+        skullCavern: z.boolean(),
+        volcano: z.boolean(),
+        desert: z.boolean(),
+        afterGalaxy: z.boolean(),
+      }),
+    )
+    .min(20),
+  foods: z
+    .array(
+      z.object({
+        itemId: ItemId,
+        energy: z.number().int().positive(),
+        health: z.number().int().nonnegative(),
+        buffs: z.array(z.object({ stat: BuffStat, value: z.number().int() })),
+        duration: z.number().int().positive().nullable(),
+      }),
+    )
+    .min(40),
+});
+
 export const Meta = z.object({
   gameVersion: z.string(),
   language: z.literal("pt-BR"),
@@ -326,6 +400,8 @@ export const GameData = {
   collections: Collections,
   layouts: Layouts,
   tools: Tools,
+  luck: Luck,
+  areas: Areas,
   perfection: z.array(PerfectionCategory).length(11).refine((l) => l.reduce((a, c) => a + c.weight, 0) === 100, "pesos não somam 100%"),
   meta: Meta,
 };
@@ -352,6 +428,10 @@ export type CraftingRecipe = z.infer<typeof CraftingRecipe>;
 export type Shape = z.infer<typeof Shape>;
 export type Layouts = z.infer<typeof Layouts>;
 export type Tools = z.infer<typeof Tools>;
+export type LuckId = z.infer<typeof LuckId>;
+export type Luck = z.infer<typeof Luck>;
+export type Areas = z.infer<typeof Areas>;
+export type BuffStat = z.infer<typeof BuffStat>;
 export type ItemCategory = Item["category"];
 export type CollectionEntry = z.infer<typeof CollectionEntry>;
 export type Collections = z.infer<typeof Collections>;

@@ -15,7 +15,10 @@ import { greenhouseProfit, NO_BOOST } from "../../lib/crops.ts";
 import { isCropVisible, isNozzleVisible } from "../../lib/spoilers.ts";
 import type { SprinklerWorkerRequest, SprinklerWorkerResponse } from "../../lib/sprinklerWorker.ts";
 import {
+  buildGreenhouseGrid,
   buildGrid,
+  greenhouseTrees,
+  sprinklersBlockingTrees,
   covers,
   optimize,
   placeScarecrows,
@@ -299,8 +302,10 @@ function CoverageMini({ shape }: { shape: Shape }) {
 // ---- aba Estufa
 
 function GreenhouseTab({ sprinkler, nozzle }: { sprinkler: Sprinkler; nozzle: boolean }) {
-  const { spoilers } = useAppState();
+  const { spoilers, settings } = useAppState();
   const gh = layouts.greenhouse;
+  const [withTrees, setWithTrees] = useState(true);
+  const trees = useMemo(() => greenhouseTrees(gh, gh.trees), [gh]);
   const area: Area = { width: gh.width, height: gh.height, border: true };
   const shape = shapeOf(sprinkler, nozzle);
   const layout = useLayout(shape, area);
@@ -331,8 +336,17 @@ function GreenhouseTab({ sprinkler, nozzle }: { sprinkler: Sprinkler; nozzle: bo
               <strong className="text-leaf-dark">{layout.plants} plantas</strong> com {sprinklersLabel(layout.sprinklers.length)}
               {onBorder > 0 && <span className="text-sm"> ({onBorder} na borda de madeira)</span>}
             </p>
-            <LayoutGrid cells={buildGrid(shape, area, layout)} />
-            <Legend border />
+            <SwitchRow
+              on={withTrees}
+              onClick={() => setWithTrees(!withTrees)}
+              label="Árvores frutíferas na volta"
+              hint={`Na faixa entre a borda e as paredes; cabem ${trees.length}`}
+            />
+            <LayoutGrid
+              cells={withTrees ? buildGreenhouseGrid(shape, area, layout, trees, gh.trees) : buildGrid(shape, area, layout)}
+              label={withTrees ? `, ${trees.length} árvores frutíferas` : ""}
+            />
+            <Legend border trees={withTrees} blocked={withTrees && sprinklersBlockingTrees(layout.sprinklers, trees, gh.trees.clearance).length > 0} />
             {ref && (
               <p className="text-xs text-soil-light">
                 Referência da wiki: {ref.plants} plantas com {ref.sprinklers} aspersores.
@@ -344,6 +358,14 @@ function GreenhouseTab({ sprinkler, nozzle }: { sprinkler: Sprinkler; nozzle: bo
           <p className="text-sm text-soil-light">Calculando…</p>
         )}
       </section>
+
+      {layout && withTrees && (
+        <TreesCard
+          trees={trees.length}
+          blocking={sprinklersBlockingTrees(layout.sprinklers, trees, gh.trees.clearance).length}
+          showImages={settings.showImages !== false}
+        />
+      )}
 
       <section className={card} aria-label="Melhores cultivos na estufa">
         <h2 className="font-bold text-bark">O que plantar na estufa</h2>
@@ -376,6 +398,45 @@ function GreenhouseTab({ sprinkler, nozzle }: { sprinkler: Sprinkler; nozzle: bo
         </ol>
       </section>
     </div>
+  );
+}
+
+/** Regras das árvores frutíferas na estufa (wiki, Greenhouse e Fruit Trees). */
+function TreesCard({ trees, blocking, showImages }: { trees: number; blocking: number; showImages: boolean }) {
+  const t = layouts.greenhouse.trees;
+  return (
+    <section className={card} aria-label="Árvores frutíferas na estufa">
+      <h2 className="font-bold text-bark">Árvores frutíferas na estufa</h2>
+      <p className="text-soil" data-testid="greenhouse-trees">
+        Cabem <strong className="text-leaf-dark">{trees} árvores</strong> na faixa de {t.region} tiles entre a borda de madeira e as paredes
+        {t.reference ? ` (a wiki mostra ${t.reference})` : ""}. Dão fruta o ano todo, como os cultivos.
+      </p>
+      <ul className="list-disc space-y-1 pl-5 text-sm text-soil">
+        <li>Deixe {t.gap} tiles livres entre uma árvore e outra; nos cantos não dá para plantar.</li>
+        <li>
+          Em cima, a fileira encostada na parede tem o cocho e as decorações: as árvores vão na fileira de dentro. Dos lados e embaixo,
+          encostadas na parede; embaixo, deixe livre a frente da porta.
+        </li>
+        <li>
+          A parede e a borda não atrapalham. Mas, enquanto a muda cresce ({t.growDays} dias), precisa de {t.clearance} tile livre em volta:
+          nada de aspersor na borda ao lado dela.
+        </li>
+      </ul>
+      {blocking > 0 ? (
+        <p className="rounded-lg bg-wheat/40 p-2 text-sm font-semibold text-bark" data-testid="trees-blocked">
+          {blocking === 1 ? "1 aspersor da borda fica" : `${blocking} aspersores da borda ficam`} ao lado das árvores de cima: plante as árvores
+          primeiro e ponha {blocking === 1 ? "esse aspersor" : "esses aspersores"} só depois que elas crescerem.
+        </p>
+      ) : (
+        <p className="text-sm text-leaf-dark">Nenhum aspersor deste layout atrapalha as árvores enquanto crescem.</p>
+      )}
+      {t.referenceImage && showImages && (
+        <details className="text-sm">
+          <summary className="min-h-10 cursor-pointer py-2 font-semibold text-leaf">Ver a estufa com {t.reference} árvores (imagem da wiki)</summary>
+          <img src={t.referenceImage} alt={`Estufa com ${t.reference} árvores frutíferas, da Stardew Valley Wiki`} loading="lazy" className="mx-auto w-full max-w-sm rounded-lg" />
+        </details>
+      )}
+    </section>
   );
 }
 
@@ -574,25 +635,28 @@ const CELL_CLASS: Record<Cell, string> = {
   dry: "bg-wheat/60",
   scarecrow: "bg-berry",
   border: "bg-soil/25",
+  floor: "bg-wheat/25",
+  tree: "bg-leaf-dark",
+  blockedSprinkler: "bg-berry",
 };
 
-function LayoutGrid({ cells }: { cells: Cell[][] }) {
+function LayoutGrid({ cells, label = "" }: { cells: Cell[][]; label?: string }) {
   const cols = cells[0]?.length ?? 0;
   return (
     <div
       className="mx-auto grid w-full max-w-md gap-px rounded-lg bg-soil/20 p-px"
       style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}
       role="img"
-      aria-label={`Mapa com ${cells.flat().filter((c) => c === "sprinkler" || c === "borderSprinkler").length} aspersores`}
+      aria-label={`Mapa com ${cells.flat().filter((c) => c === "sprinkler" || c === "borderSprinkler" || c === "blockedSprinkler").length} aspersores${label}`}
     >
       {cells.flat().map((c, k) => (
-        <span key={k} className={`aspect-square ${CELL_CLASS[c]} ${c === "borderSprinkler" ? "rounded-full" : ""}`} />
+        <span key={k} className={`aspect-square ${CELL_CLASS[c]} ${c === "borderSprinkler" || c === "blockedSprinkler" || c === "tree" ? "rounded-full" : ""}`} />
       ))}
     </div>
   );
 }
 
-function Legend({ border = false, scarecrow = false }: { border?: boolean; scarecrow?: boolean }) {
+function Legend({ border = false, scarecrow = false, trees = false, blocked = false }: { border?: boolean; scarecrow?: boolean; trees?: boolean; blocked?: boolean }) {
   const items: [string, string][] = [
     ["bg-winter", "aspersor"],
     ["bg-leaf-light", "planta"],
@@ -600,6 +664,8 @@ function Legend({ border = false, scarecrow = false }: { border?: boolean; scare
   ];
   if (scarecrow) items.push(["bg-berry", "espantalho"]);
   if (border) items.push(["bg-soil/25", "borda"]);
+  if (trees) items.push(["bg-leaf-dark", "árvore"], ["bg-wheat/25", "chão"]);
+  if (blocked) items.push(["bg-berry", "aspersor depois das árvores"]);
   return (
     <ul className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs text-soil">
       {items.map(([cls, label]) => (

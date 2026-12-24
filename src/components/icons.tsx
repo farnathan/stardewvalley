@@ -66,6 +66,12 @@ export const GridIcon = (p: IconProps) => (
     <path d="M3 9h18M3 15h18M9 3v18M15 3v18" />
   </svg>
 );
+export const MapIcon = (p: IconProps) => (
+  <svg {...base(p)}>
+    <path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z" />
+    <path d="M9 4v14M15 6v14" />
+  </svg>
+);
 export const HammerIcon = (p: IconProps) => (
   <svg {...base(p)}>
     <path d="M14 6l4 4M4 20l9-9M12 4l6 6-3 3-6-6z" />

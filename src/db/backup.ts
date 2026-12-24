@@ -33,6 +33,10 @@ const PlayerRow = z.object({
   isMe: z.boolean(),
   order: z.number(),
   spouseId: z.string().nullable().optional(),
+  luck: z
+    .object({ day: z.number().int().min(0), level: z.enum(["veryGood", "good", "neutral", "bad", "veryBad"]) })
+    .nullable()
+    .optional(),
 });
 const SettingsRow = z.object({
   key: z.literal("app"),

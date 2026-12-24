@@ -15,6 +15,7 @@ import { MAX_PLAYERS, PLAYER_COLORS, progressOwner, type Tracked } from "../lib/
 import { toggledDone, type Repeat } from "../lib/notes.ts";
 import { canLiveWith, clampHearts, giveGift, MAX_HEARTS, undoTodayGift } from "../lib/gifts.ts";
 import type { Area } from "../lib/spoilers.ts";
+import type { LuckChoice } from "../lib/luck.ts";
 import { db as defaultDb, FARM_OWNER, type CollectionEntry, type CompanionDB, type Friendship, type LayoutArea, type Planting, type Player, type Settings } from "./db.ts";
 
 const DEFAULT_SETTINGS: Settings = {
@@ -135,6 +136,21 @@ export async function setDate(farmId: number, change: Partial<GameDate>, db: Com
 export async function setGameTime(farmId: number, time: number | null, db: CompanionDB = defaultDb): Promise<void> {
   if (time !== null && (!Number.isInteger(time) || time < 600 || time > 2600)) throw new Error("Hora inválida");
   await db.farms.update(farmId, { time });
+}
+
+/** Sorte do dia vista na TV (do jogador ativo); tocar de novo na mesma apaga. */
+export async function setTodayLuck(
+  farmId: number,
+  activePlayerId: number | null,
+  level: LuckChoice | null,
+  db: CompanionDB = defaultDb,
+): Promise<void> {
+  const playerId = progressOwner("luck", activePlayerId)!;
+  await db.transaction("rw", db.farms, db.players, async () => {
+    const farm = await db.farms.get(farmId);
+    if (!farm) return;
+    await db.players.update(playerId, { luck: level ? { day: toIndex(farm.date), level } : null });
+  });
 }
 
 /** Toque no clima de amanhã; tocar de novo no mesmo clima apaga. */

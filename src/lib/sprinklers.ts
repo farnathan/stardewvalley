@@ -272,7 +272,7 @@ export function optimize(shape: Shape, area: Area, effort = 0.5): SprinklerLayou
   };
 }
 
-export type Cell = "plant" | "sprinkler" | "dry" | "scarecrow" | "border" | "borderSprinkler";
+export type Cell = "plant" | "sprinkler" | "dry" | "scarecrow" | "border" | "borderSprinkler" | "floor" | "tree" | "blockedSprinkler";
 
 /** Tiles de canteiro molhados pelo layout. */
 export function wateredSet(shape: Shape, layout: SprinklerLayout): Set<string> {
@@ -298,6 +298,70 @@ export function buildGrid(shape: Shape, area: Area, layout: SprinklerLayout, sca
       else if (!soil) row.push("border");
       else if (crow.has(k)) row.push("scarecrow");
       else row.push(watered.has(k) ? "plant" : "dry");
+    }
+    rows.push(row);
+  }
+  return rows;
+}
+
+// ---- árvores frutíferas na estufa
+
+export interface TreeRules {
+  /** Espessura da faixa entre a borda de madeira e as paredes. */
+  region: number;
+  /** Tiles livres entre duas árvores. */
+  gap: number;
+  /** Separação entre a árvore e itens na borda enquanto ela cresce. */
+  clearance: number;
+}
+
+/**
+ * Árvores frutíferas na faixa da estufa (fora da borda de madeira), seguindo a wiki
+ * (Greenhouse): "two tiles between fruit trees", nada nos cantos, e a disposição de 18
+ * árvores da galeria da wiki:
+ * - em cima, a fileira de fora tem o cocho e as decorações; as árvores vão na fileira de
+ *   dentro, encostada na borda;
+ * - dos lados e embaixo, na fileira de fora (encostada na parede), longe da borda;
+ * - embaixo, o meio da parede é a porta: nenhuma árvore com a porta no quadrado 3×3 dela.
+ * Coordenadas como no resto do arquivo: o canteiro vai de (0,0) a (width-1,height-1) e a
+ * borda de madeira fica em -1 e width/height.
+ */
+export function greenhouseTrees(area: Pick<Area, "width" | "height">, rules: TreeRules): Point[] {
+  const { width: w, height: h } = area;
+  const step = rules.gap + 1;
+  const inner = -2; // fileira de dentro (encostada na borda)
+  const outer = -1 - rules.region; // fileira de fora (encostada na parede)
+  const out: Point[] = [];
+  for (let x = inner; x <= w - 1 - inner; x += step) out.push({ x, y: inner });
+  for (let y = inner + step; y <= h; y += step) out.push({ x: outer, y }, { x: w - 1 - outer, y });
+  const door = Math.floor(w / 2);
+  const bottom = h - 1 - outer;
+  for (let x = 1; x + 1 < door; x += step) out.push({ x, y: bottom });
+  for (let x = door + 2; x <= w - 1; x += step) out.push({ x, y: bottom });
+  return out;
+}
+
+/** Aspersores que ficam perto demais de uma árvore enquanto ela cresce (a wiki pede um tile de folga). */
+export function sprinklersBlockingTrees(sprinklers: readonly Point[], trees: readonly Point[], clearance: number): Point[] {
+  return sprinklers.filter((s) => trees.some((t) => Math.max(Math.abs(s.x - t.x), Math.abs(s.y - t.y)) <= clearance));
+}
+
+/** Mapa da estufa inteira: o canteiro com a borda (buildGrid) e a faixa das árvores em volta. */
+export function buildGreenhouseGrid(shape: Shape, area: Area, layout: SprinklerLayout, trees: readonly Point[], rules: TreeRules): Cell[][] {
+  const inner = buildGrid(shape, { ...area, border: true }, layout);
+  const blocked = new Set(sprinklersBlockingTrees(layout.sprinklers, trees, rules.clearance).map((p) => `${p.x},${p.y}`));
+  const tree = new Set(trees.map((p) => `${p.x},${p.y}`));
+  const r = rules.region;
+  const rows: Cell[][] = [];
+  for (let y = -1 - r; y < area.height + 1 + r; y++) {
+    const row: Cell[] = [];
+    for (let x = -1 - r; x < area.width + 1 + r; x++) {
+      const k = `${x},${y}`;
+      const inside = x >= -1 && y >= -1 && x <= area.width && y <= area.height;
+      if (inside) {
+        const c = inner[y + 1][x + 1];
+        row.push(blocked.has(k) ? "blockedSprinkler" : c);
+      } else row.push(tree.has(k) ? "tree" : "floor");
     }
     rows.push(row);
   }

@@ -1,0 +1,83 @@
+{
+  "levels": [
+    {
+      "id": "veryGood",
+      "messagePt": "Os espíritos estão muito felizes hoje! Eles farão o possível para abençoar a todos com boa sorte.",
+      "messageEn": "The spirits are very happy today! They will do their best to shower everyone with good fortune.",
+      "images": [
+        "https://stardewvalleywiki.com/mediawiki/images/en/8/8a/LuckStarMax.gif",
+        "https://stardewvalleywiki.com/mediawiki/images/en/6/65/LuckStar.gif"
+      ]
+    },
+    {
+      "id": "good",
+      "messagePt": "Os espíritos estão com bom humor hoje. Acho que você terá um pouco de sorte extra.",
+      "messageEn": "The spirits are in good humor today. I think you'll have a little extra luck.",
+      "images": [
+        "https://stardewvalleywiki.com/mediawiki/images/en/a/a0/LuckPyramid.gif"
+      ]
+    },
+    {
+      "id": "neutral",
+      "messagePt": "Os espíritos se sentem neutros hoje. O dia está em suas mãos.",
+      "messageEn": "The spirits feel neutral today. The day is in your hands.",
+      "images": [
+        "https://stardewvalleywiki.com/mediawiki/images/en/9/9a/LuckSwirlingLights.gif"
+      ]
+    },
+    {
+      "id": "absoluteNeutral",
+      "messagePt": "Isso é raro. Os espíritos se sentem absolutamente neutros hoje.",
+      "messageEn": "This is rare. The spirits feel absolutely neutral today.",
+      "images": [
+        "https://stardewvalleywiki.com/mediawiki/images/en/9/9a/LuckSwirlingLights.gif"
+      ]
+    },
+    {
+      "id": "bad",
+      "messagePt": "Os espíritos estão um pouco irritados hoje. A sorte não vai estar do seu lado.",
+      "messageEn": "The spirits are somewhat annoyed today. Luck will not be on your side.",
+      "images": [
+        "https://stardewvalleywiki.com/mediawiki/images/en/b/be/LuckBat.gif"
+      ]
+    },
+    {
+      "id": "veryBad",
+      "messagePt": "Os espíritos estão muito irritados hoje. Eles farão o seu melhor para tornar sua vida difícil.",
+      "messageEn": "The spirits are very displeased today. They will do their best to make your life difficult.",
+      "images": [
+        "https://stardewvalleywiki.com/mediawiki/images/en/d/d8/LuckSkull.gif",
+        "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/LuckSkullMin.gif"
+      ]
+    }
+  ],
+  "effectsPt": [
+    "Quantidade de madeira caída das árvores",
+    "Chance de obter carvão das rochas",
+    "Chance de descobrir escadas quebrando pedras na Mineração.",
+    "Chance de que caixas sejam geradas nas Minas.",
+    "Quantidade de minérios obtidos peneirando.",
+    "Chance de obter um segundo item (além de minérios) peneirando.",
+    "Chance de cair geodos das rochas.",
+    "Chance de drop de Pena de Pato e Pé de Coelho.",
+    "Chance de obter itens de latas de lixo e a chance de o item não ser lixo.",
+    "Chance de que seu cônjuge fique com ciúmes depois de dar um presente a outro candidato a casamento com quem você também está namorando.",
+    "Chance de aparecer um Baú de Tesouro durante a pesca.",
+    "Resultados de jogadas no Cassino.",
+    "Quantidade de relâmpagos durante uma tempestade (maior sorte = mais relâmpagos).",
+    "Chance de dobrar o número de safras extras produzidas na colheita, para lavouras que permitem safras extras (ou seja, Grão de Café, Batata, Tomate, Mirtilo, Pimenta Picante, Berinjela, Oxicoco e Morango).",
+    "Chance de encontrar salas de tesouro na Caverna da Caveira",
+    "Quantidade de ouro e itens perdidos ao morrer nas Minas ou Caverna da Caveira.",
+    "Chance de encontrar nós de gemas e pedras místicas nas Minas e Caverna da Caveira."
+  ],
+  "foods": [
+    "(O)904",
+    "(O)225",
+    "(O)903",
+    "(O)204",
+    "(O)236",
+    "(O)733",
+    "(O)226",
+    "(O)279"
+  ]
+}

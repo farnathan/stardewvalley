@@ -29,6 +29,8 @@ export const SCOPES = {
   farmStats: "farm",
   /** Níveis de habilidade, Frutas-estrela e Herói Matador de Monstros. */
   playerStats: "player",
+  /** Sorte do dia (Vidente da TV): cada jogador tem a sua (wiki, Multiplayer, "Luck"). */
+  luck: "player",
 } as const satisfies Record<string, Scope>;
 
 export type Tracked = keyof typeof SCOPES;

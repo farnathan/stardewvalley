@@ -1,0 +1,1741 @@
+{
+  "areas": [
+    {
+      "id": "mines",
+      "area": "mines",
+      "page": "The Mines",
+      "namePt": "As Minas",
+      "introPt": "As minas estão localizadas na área norte da montanha (nordeste da carpintaria e oeste da Guilda dos Aventureiros). Elas estão bloqueadas por detritos de rocha até o 5º dia de primavera (ano 1), quando o jogador recebe uma carta.",
+      "introEn": "The Mines are located in the north area of the Mountains (northeast of the Carpenter's Shop and to the west of the Adventurer's Guild). They are blocked by rock debris until the 5th day of Spring (Year 1), when the Player receives a letter from Morris stating that the landslide blocking the entrance to the mine has been removed."
+    },
+    {
+      "id": "desert",
+      "area": "desert",
+      "page": "Calico Desert",
+      "namePt": "O Deserto",
+      "introPt": "O Deserto Calico está localizado muito ao noroeste da Vila Pelicanos. Não é acessível até que o ônibus no Ponto de Ônibus tenha sido reparado completando os Conjuntos do cofre no Centro Comunitário ou comprando o Reparo do Ônibus por 40000g do Formulário de Melhorias Comunitárias Joja.",
+      "introEn": "The Calico Desert is an exterior map region located far to the northwest of Pelican Town. The weather here is always sunny and the seasons are all the same. The desert is inaccessible until the Bus at the Bus Stop has been repaired by completing the Vault Bundles at the Community Center or by purchasing \"Bus Repair\" for 40000g from the Joja Community Development Form."
+    },
+    {
+      "id": "oasis",
+      "area": "desert",
+      "page": "Oasis",
+      "namePt": "Oásis",
+      "introPt": "O Oásis é uma loja localizada no Deserto e gerenciada Sandy. A loja vende sementes inatingíveis em qualquer outro lugar do jogo, além de vender alguns itens compráveis de outras lojas, às vezes a um preço reduzido.",
+      "introEn": "The Oasis is a store located in The Desert and run by Sandy, open from 9am to 11:50pm. It sells unique seeds as well as items purchasable from other shops, sometimes at a reduced price. The path in the back leads to the Casino, run by Mr. Qi, which is accessible after completion of \"The Mysterious Qi\" quest."
+    },
+    {
+      "id": "skullCavern",
+      "area": "skullCavern",
+      "page": "Skull Cavern",
+      "namePt": "Caverna da Caveira",
+      "introPt": "A Caverna da Caveira está localizada na região noroeste do deserto. Inicialmente está bloqueado e requer a Chave de Caveira para obter acesso. Há um número infinito de andares, ou níveis, na Caverna da Caveira. Semelhante às Minas, o jogador avança através dos andares na Caverna da Caveira, encontrando uma escada em cada andar, seja pela mineração de rochas ou pela derrota de inimigos.",
+      "introEn": "The Skull Cavern is located in the northwest area of the Desert. It is initially locked and requires the Skull Key to gain access. There is no practical limit to the number of floors (sometimes called levels) in the Skull Cavern. Similar to the Mines, the Player advances through floors in the Skull Cavern by finding a ladder on each floor, either by mining rocks or defeating enemies."
+    },
+    {
+      "id": "sewers",
+      "area": "sewers",
+      "page": "The Sewers",
+      "namePt": "Os Esgotos",
+      "introPt": "Os Esgotos são uma localização em Stardew Valley. A área pode ser desbloqueada obtendo a Chave Enferrujada depois de doar 60 itens (artefatos ou minerais) para o Museu. Eles podem ser acessados através da cobertura de esgoto no sul da Vila Pelicanos ou através das grades no sul da Floresta Cinzaseiva. Krobus também está localizado aqui e vende itens raros.",
+      "introEn": "The Sewers are a location unlocked by obtaining the Rusty Key after donating 60 items (artifacts or minerals) to the Museum. The Sewers can be entered either through the sewer cover in the south of Pelican Town or through the grates in the south of Cindersap Forest. Krobus is located here and sells rare items."
+    },
+    {
+      "id": "island",
+      "area": "island",
+      "page": "Ginger Island",
+      "namePt": "Ilha Gengibre",
+      "introPt": "Ilha Gengibre é uma ilha no arquipélago das Ilhas Samambaia que pode ser acessada após consertar o barco do Willy que tem nos fundos da Peixaria e comprar a passagem, que por sua vez é acessado após completar o Centro Comunitário ou o Formulário de Melhorias Comunitárias Joja.",
+      "introEn": "Ginger Island is located within the Fern Islands archipelago and is the only island in the archipelago that the player can visit. It can be accessed after repairing the boat in the back room of Willy's Fish Shop. Purchasing a ticket to ride the boat costs 1000g, including the return trip, and is the main way to access the island when the shop is open."
+    },
+    {
+      "id": "volcano",
+      "area": "island",
+      "page": "Volcano Dungeon",
+      "namePt": "Caverna do Vulcão",
+      "introPt": "A Caverna do Vulcão está localizada no extremo norte da Ilha Gengibre. Entrar na caverna coloca o jogador fora da Caverna do Vulcão. A caverna consiste em dez níveis pelos quais o jogador deve prosseguir em sequência para chegar à Forja, \"completando\" a masmorra.",
+      "introEn": "The Volcano Dungeon is located inside the volcano at the north end of Ginger Island, accessed through a large cave on the south side of the volcano. The dungeon consists of ten floors through which the player must proceed in sequence to reach the Forge, thereby \"completing\" the dungeon."
+    }
+  ],
+  "oasis": [
+    {
+      "itemId": "(O)802",
+      "price": 150
+    },
+    {
+      "itemId": "(O)478",
+      "price": 100
+    },
+    {
+      "itemId": "(O)486",
+      "price": 400
+    },
+    {
+      "itemId": "(O)494",
+      "price": 20
+    }
+  ],
+  "guildNamePt": "Guilda dos Aventureiros",
+  "weapons": [
+    {
+      "id": "steel-smallsword",
+      "nameEn": "Steel Smallsword",
+      "namePt": "Espada de aço",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/da/Steel_Smallsword.png",
+      "type": "sword",
+      "level": 1,
+      "damage": [
+        4,
+        8
+      ],
+      "guild": null,
+      "minesChest": 20,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "wooden-blade",
+      "nameEn": "Wooden Blade",
+      "namePt": "Espada de madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/06/Wooden_Blade.png",
+      "type": "sword",
+      "level": 1,
+      "damage": [
+        3,
+        7
+      ],
+      "guild": {
+        "price": 250,
+        "afterFloor": null
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "pirate-sword",
+      "nameEn": "Pirate's Sword",
+      "namePt": "Espada de pirata",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Pirate%27s_Sword.png",
+      "type": "sword",
+      "level": 2,
+      "damage": [
+        8,
+        14
+      ],
+      "guild": {
+        "price": 850,
+        "afterFloor": 30
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "silver-saber",
+      "nameEn": "Silver Saber",
+      "namePt": "Sabre de prata",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/b0/Silver_Saber.png",
+      "type": "sword",
+      "level": 2,
+      "damage": [
+        8,
+        15
+      ],
+      "guild": {
+        "price": 750,
+        "afterFloor": 20
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "cutlass",
+      "nameEn": "Cutlass",
+      "namePt": "Sabre",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/1e/Cutlass.png",
+      "type": "sword",
+      "level": 3,
+      "damage": [
+        9,
+        17
+      ],
+      "guild": {
+        "price": 1500,
+        "afterFloor": 25
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "forest-sword",
+      "nameEn": "Forest Sword",
+      "namePt": "Espada da Floresta",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/17/Forest_Sword.png",
+      "type": "sword",
+      "level": 3,
+      "damage": [
+        8,
+        18
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        20,
+        60
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "iron-edge",
+      "nameEn": "Iron Edge",
+      "namePt": "Lâmina de ferro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/3c/Iron_Edge.png",
+      "type": "sword",
+      "level": 3,
+      "damage": [
+        12,
+        25
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        41,
+        59
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "bone-sword",
+      "nameEn": "Bone Sword",
+      "namePt": "Espada de ossos",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/2/29/Bone_Sword.png",
+      "type": "sword",
+      "level": 5,
+      "damage": [
+        20,
+        30
+      ],
+      "guild": {
+        "price": 6000,
+        "afterFloor": 75
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "claymore",
+      "nameEn": "Claymore",
+      "namePt": "Espada Escocesa",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/0c/Claymore.png",
+      "type": "sword",
+      "level": 5,
+      "damage": [
+        20,
+        32
+      ],
+      "guild": {
+        "price": 2000,
+        "afterFloor": 45
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "templar-blade",
+      "nameEn": "Templar's Blade",
+      "namePt": "Espada do templário",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e4/Templar%27s_Blade.png",
+      "type": "sword",
+      "level": 5,
+      "damage": [
+        22,
+        29
+      ],
+      "guild": {
+        "price": 4000,
+        "afterFloor": 55
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "obsidian-edge",
+      "nameEn": "Obsidian Edge",
+      "namePt": "Espada de Obsidiana",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Obsidian_Edge.png",
+      "type": "sword",
+      "level": 6,
+      "damage": [
+        30,
+        45
+      ],
+      "guild": null,
+      "minesChest": 90,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "holy-blade",
+      "nameEn": "Holy Blade",
+      "namePt": "Espada sagrada",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ab/Holy_Blade.png",
+      "type": "sword",
+      "level": 7,
+      "damage": [
+        20,
+        27
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        80,
+        null
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "tempered-broadsword",
+      "nameEn": "Tempered Broadsword",
+      "namePt": "Espada temperada",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Tempered_Broadsword.png",
+      "type": "sword",
+      "level": 7,
+      "damage": [
+        29,
+        44
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": true,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "yeti-tooth",
+      "nameEn": "Yeti Tooth",
+      "namePt": "Dentes de iete",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/4d/Yeti_Tooth.png",
+      "type": "sword",
+      "level": 7,
+      "damage": [
+        26,
+        42
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        81,
+        99
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "steel-falchion",
+      "nameEn": "Steel Falchion",
+      "namePt": "Cimitarra de metal",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/ee/Steel_Falchion.png",
+      "type": "sword",
+      "level": 8,
+      "damage": [
+        28,
+        46
+      ],
+      "guild": {
+        "price": 9000,
+        "afterFloor": 90
+      },
+      "minesChest": null,
+      "minesFloors": [
+        101,
+        null
+      ],
+      "skullCavern": true,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "lava-katana",
+      "nameEn": "Lava Katana",
+      "namePt": "Katana de lava",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/a0/Lava_Katana.png",
+      "type": "sword",
+      "level": 10,
+      "damage": [
+        55,
+        64
+      ],
+      "guild": {
+        "price": 25000,
+        "afterFloor": 120
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "dragontooth-cutlass",
+      "nameEn": "Dragontooth Cutlass",
+      "namePt": "Espada de Dente de Dragão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e8/Dragontooth_Cutlass.png",
+      "type": "sword",
+      "level": 13,
+      "damage": [
+        75,
+        90
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": true,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "dwarf-sword",
+      "nameEn": "Dwarf Sword",
+      "namePt": "Espada Anã",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/38/Dwarf_Sword.png",
+      "type": "sword",
+      "level": 13,
+      "damage": [
+        65,
+        75
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": true,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "galaxy-sword",
+      "nameEn": "Galaxy Sword",
+      "namePt": "Espada da galáxia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/44/Galaxy_Sword.png",
+      "type": "sword",
+      "level": 13,
+      "damage": [
+        60,
+        80
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": true,
+      "afterGalaxy": false
+    },
+    {
+      "id": "carving-knife",
+      "nameEn": "Carving Knife",
+      "namePt": "Faca de entalhe",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/6d/Carving_Knife.png",
+      "type": "dagger",
+      "level": 1,
+      "damage": [
+        1,
+        3
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        1,
+        19
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "iron-dirk",
+      "nameEn": "Iron Dirk",
+      "namePt": "Punhal de ferro",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/b/bb/Iron_Dirk.png",
+      "type": "dagger",
+      "level": 1,
+      "damage": [
+        2,
+        4
+      ],
+      "guild": {
+        "price": 500,
+        "afterFloor": 15
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "wind-spire",
+      "nameEn": "Wind Spire",
+      "namePt": "Espada de vento",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/0/00/Wind_Spire.png",
+      "type": "dagger",
+      "level": 1,
+      "damage": [
+        1,
+        5
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        21,
+        39
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "elf-blade",
+      "nameEn": "Elf Blade",
+      "namePt": "Espada élfica",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Elf_Blade.png",
+      "type": "dagger",
+      "level": 2,
+      "damage": [
+        3,
+        5
+      ],
+      "guild": {
+        "price": 750,
+        "afterFloor": 20
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "burglar-shank",
+      "nameEn": "Burglar's Shank",
+      "namePt": "Espada do ladrão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/7/7c/Burglar%27s_Shank.png",
+      "type": "dagger",
+      "level": 4,
+      "damage": [
+        7,
+        12
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        81,
+        null
+      ],
+      "skullCavern": true,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "crystal-dagger",
+      "nameEn": "Crystal Dagger",
+      "namePt": "Adaga de cristal",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8a/Crystal_Dagger.png",
+      "type": "dagger",
+      "level": 4,
+      "damage": [
+        4,
+        10
+      ],
+      "guild": null,
+      "minesChest": 60,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "shadow-dagger",
+      "nameEn": "Shadow Dagger",
+      "namePt": "Adaga das sombras",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/4/47/Shadow_Dagger.png",
+      "type": "dagger",
+      "level": 4,
+      "damage": [
+        10,
+        20
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        61,
+        79
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "wicked-kris",
+      "nameEn": "Wicked Kris",
+      "namePt": "Espada maligna",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/94/Wicked_Kris.png",
+      "type": "dagger",
+      "level": 8,
+      "damage": [
+        24,
+        30
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": true,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "galaxy-dagger",
+      "nameEn": "Galaxy Dagger",
+      "namePt": "Adaga da galáxia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/6/68/Galaxy_Dagger.png",
+      "type": "dagger",
+      "level": 8,
+      "damage": [
+        30,
+        40
+      ],
+      "guild": {
+        "price": 35000,
+        "afterFloor": null
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": true
+    },
+    {
+      "id": "dwarf-dagger",
+      "nameEn": "Dwarf Dagger",
+      "namePt": "Adaga Anã",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/99/Dwarf_Dagger.png",
+      "type": "dagger",
+      "level": 11,
+      "damage": [
+        32,
+        38
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": true,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "dragontooth-shiv",
+      "nameEn": "Dragontooth Shiv",
+      "namePt": "Adaga de Dente de Dragão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/9/95/Dragontooth_Shiv.png",
+      "type": "dagger",
+      "level": 12,
+      "damage": [
+        40,
+        50
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": true,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "femur",
+      "nameEn": "Femur",
+      "namePt": "Fêmur",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e4/Femur.png",
+      "type": "club",
+      "level": 2,
+      "damage": [
+        6,
+        11
+      ],
+      "guild": {
+        "price": 350,
+        "afterFloor": 10
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "wood-club",
+      "nameEn": "Wood Club",
+      "namePt": "Taco de madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Wood_Club.png",
+      "type": "club",
+      "level": 2,
+      "damage": [
+        9,
+        16
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        1,
+        39
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "wood-mallet",
+      "nameEn": "Wood Mallet",
+      "namePt": "Malho de Madeira",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/a/ac/Wood_Mallet.png",
+      "type": "club",
+      "level": 3,
+      "damage": [
+        15,
+        24
+      ],
+      "guild": {
+        "price": 2000,
+        "afterFloor": 40
+      },
+      "minesChest": null,
+      "minesFloors": [
+        41,
+        79
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "lead-rod",
+      "nameEn": "Lead Rod",
+      "namePt": "Taco de chumbo",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/3/36/Lead_Rod.png",
+      "type": "club",
+      "level": 4,
+      "damage": [
+        18,
+        27
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        41,
+        79
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "kudgel",
+      "nameEn": "Kudgel",
+      "namePt": "Clava",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/e/e0/Kudgel.png",
+      "type": "club",
+      "level": 5,
+      "damage": [
+        27,
+        40
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        101,
+        null
+      ],
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "the-slammer",
+      "nameEn": "The Slammer",
+      "namePt": "O Arremessador",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/c/c7/The_Slammer.png",
+      "type": "club",
+      "level": 7,
+      "damage": [
+        40,
+        55
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": [
+        81,
+        99
+      ],
+      "skullCavern": true,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "galaxy-hammer",
+      "nameEn": "Galaxy Hammer",
+      "namePt": "Martelo da Galáxia",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/8/8a/Galaxy_Hammer.png",
+      "type": "club",
+      "level": 12,
+      "damage": [
+        70,
+        90
+      ],
+      "guild": {
+        "price": 75000,
+        "afterFloor": null
+      },
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": false,
+      "desert": false,
+      "afterGalaxy": true
+    },
+    {
+      "id": "dwarf-hammer",
+      "nameEn": "Dwarf Hammer",
+      "namePt": "Martelo Anão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/d/d5/Dwarf_Hammer.png",
+      "type": "club",
+      "level": 13,
+      "damage": [
+        75,
+        85
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": true,
+      "desert": false,
+      "afterGalaxy": false
+    },
+    {
+      "id": "dragontooth-club",
+      "nameEn": "Dragontooth Club",
+      "namePt": "Clava de Dente de Dragão",
+      "image": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Dragontooth_Club.png",
+      "type": "club",
+      "level": 14,
+      "damage": [
+        80,
+        100
+      ],
+      "guild": null,
+      "minesChest": null,
+      "minesFloors": null,
+      "skullCavern": false,
+      "volcano": true,
+      "desert": false,
+      "afterGalaxy": false
+    }
+  ],
+  "foods": [
+    {
+      "itemId": "(O)194",
+      "energy": 50,
+      "health": 22,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)195",
+      "energy": 100,
+      "health": 45,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)196",
+      "energy": 113,
+      "health": 50,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)197",
+      "energy": 138,
+      "health": 62,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)198",
+      "energy": 75,
+      "health": 33,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)199",
+      "energy": 85,
+      "health": 38,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)200",
+      "energy": 165,
+      "health": 74,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)201",
+      "energy": 200,
+      "health": 90,
+      "buffs": [
+        {
+          "stat": "Farming",
+          "value": 2
+        },
+        {
+          "stat": "Max Energy",
+          "value": 50
+        }
+      ],
+      "duration": 420
+    },
+    {
+      "itemId": "(O)202",
+      "energy": 80,
+      "health": 36,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)203",
+      "energy": 100,
+      "health": 45,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)204",
+      "energy": 100,
+      "health": 45,
+      "buffs": [
+        {
+          "stat": "Luck",
+          "value": 3
+        }
+      ],
+      "duration": 671
+    },
+    {
+      "itemId": "(O)205",
+      "energy": 135,
+      "health": 60,
+      "buffs": [
+        {
+          "stat": "Attack",
+          "value": 2
+        }
+      ],
+      "duration": 420
+    },
+    {
+      "itemId": "(O)206",
+      "energy": 150,
+      "health": 67,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)207",
+      "energy": 125,
+      "health": 56,
+      "buffs": [
+        {
+          "stat": "Max Energy",
+          "value": 30
+        },
+        {
+          "stat": "Magnetism",
+          "value": 32
+        }
+      ],
+      "duration": 420
+    },
+    {
+      "itemId": "(O)208",
+      "energy": 200,
+      "health": 90,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)209",
+      "energy": 90,
+      "health": 40,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)210",
+      "energy": 90,
+      "health": 40,
+      "buffs": [
+        {
+          "stat": "Farming",
+          "value": 1
+        }
+      ],
+      "duration": 335
+    },
+    {
+      "itemId": "(O)211",
+      "energy": 90,
+      "health": 40,
+      "buffs": [
+        {
+          "stat": "Foraging",
+          "value": 2
+        }
+      ],
+      "duration": 671
+    },
+    {
+      "itemId": "(O)212",
+      "energy": 125,
+      "health": 56,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)213",
+      "energy": 165,
+      "health": 74,
+      "buffs": [
+        {
+          "stat": "Fishing",
+          "value": 2
+        }
+      ],
+      "duration": 420
+    },
+    {
+      "itemId": "(O)214",
+      "energy": 90,
+      "health": 40,
+      "buffs": [
+        {
+          "stat": "Magnetism",
+          "value": 64
+        }
+      ],
+      "duration": 420
+    },
+    {
+      "itemId": "(O)215",
+      "energy": 130,
+      "health": 58,
+      "buffs": [
+        {
+          "stat": "Farming",
+          "value": 2
+        },
+        {
+          "stat": "Speed",
+          "value": 1
+        }
+      ],
+      "duration": 420
+    },
+    {
+      "itemId": "(O)216",
+      "energy": 50,
+      "health": 22,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)218",
+      "energy": 175,
+      "health": 78,
+      "buffs": [
+        {
+          "stat": "Farming",
+          "value": 2
+        },
+        {
+          "stat": "Max Energy",
+          "value": 30
+        }
+      ],
+      "duration": 420
+    },
+    {
+      "itemId": "(O)219",
+      "energy": 100,
+      "health": 45,
+      "buffs": [
+        {
+          "stat": "Fishing",
+          "value": 1
+        }
+      ],
+      "duration": 279
+    },
+    {
+      "itemId": "(O)220",
+      "energy": 150,
+      "health": 67,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)221",
+      "energy": 250,
+      "health": 112,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)222",
+      "energy": 215,
+      "health": 96,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)223",
+      "energy": 90,
+      "health": 40,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)224",
+      "energy": 75,
+      "health": 33,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)225",
+      "energy": 75,
+      "health": 33,
+      "buffs": [
+        {
+          "stat": "Luck",
+          "value": 1
+        }
+      ],
+      "duration": 420
+    },
+    {
+      "itemId": "(O)226",
+      "energy": 115,
+      "health": 51,
+      "buffs": [
+        {
+          "stat": "Luck",
+          "value": 1
+        },
+        {
+          "stat": "Speed",
+          "value": 1
+        }
+      ],
+      "duration": 420
+    },
+    {
+      "itemId": "(O)227",
+      "energy": 75,
+      "health": 33,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)228",
+      "energy": 100,
+      "health": 45,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)229",
+      "energy": 50,
+      "health": 22,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)230",
+      "energy": 240,
+      "health": 108,
+      "buffs": [
+        {
+          "stat": "Max Energy",
+          "value": 50
+        }
+      ],
+      "duration": 210
+    },
+    {
+      "itemId": "(O)231",
+      "energy": 175,
+      "health": 78,
+      "buffs": [
+        {
+          "stat": "Mining",
+          "value": 1
+        },
+        {
+          "stat": "Defense",
+          "value": 3
+        }
+      ],
+      "duration": 279
+    },
+    {
+      "itemId": "(O)232",
+      "energy": 115,
+      "health": 51,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)233",
+      "energy": 100,
+      "health": 45,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)234",
+      "energy": 125,
+      "health": 56,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)235",
+      "energy": 220,
+      "health": 99,
+      "buffs": [
+        {
+          "stat": "Foraging",
+          "value": 2
+        },
+        {
+          "stat": "Defense",
+          "value": 2
+        }
+      ],
+      "duration": 461
+    },
+    {
+      "itemId": "(O)236",
+      "energy": 200,
+      "health": 90,
+      "buffs": [
+        {
+          "stat": "Defense",
+          "value": 2
+        },
+        {
+          "stat": "Luck",
+          "value": 2
+        }
+      ],
+      "duration": 461
+    },
+    {
+      "itemId": "(O)237",
+      "energy": 160,
+      "health": 72,
+      "buffs": [
+        {
+          "stat": "Max Energy",
+          "value": 40
+        },
+        {
+          "stat": "Speed",
+          "value": 1
+        }
+      ],
+      "duration": 210
+    },
+    {
+      "itemId": "(O)238",
+      "energy": 125,
+      "health": 56,
+      "buffs": [
+        {
+          "stat": "Mining",
+          "value": 2
+        }
+      ],
+      "duration": 210
+    },
+    {
+      "itemId": "(O)239",
+      "energy": 170,
+      "health": 76,
+      "buffs": [
+        {
+          "stat": "Defense",
+          "value": 2
+        }
+      ],
+      "duration": 335
+    },
+    {
+      "itemId": "(O)240",
+      "energy": 200,
+      "health": 90,
+      "buffs": [
+        {
+          "stat": "Farming",
+          "value": 3
+        }
+      ],
+      "duration": 335
+    },
+    {
+      "itemId": "(O)241",
+      "energy": 125,
+      "health": 56,
+      "buffs": [
+        {
+          "stat": "Foraging",
+          "value": 3
+        }
+      ],
+      "duration": 335
+    },
+    {
+      "itemId": "(O)242",
+      "energy": 150,
+      "health": 67,
+      "buffs": [
+        {
+          "stat": "Fishing",
+          "value": 3
+        }
+      ],
+      "duration": 335
+    },
+    {
+      "itemId": "(O)243",
+      "energy": 125,
+      "health": 56,
+      "buffs": [
+        {
+          "stat": "Mining",
+          "value": 3
+        },
+        {
+          "stat": "Magnetism",
+          "value": 32
+        }
+      ],
+      "duration": 335
+    },
+    {
+      "itemId": "(O)244",
+      "energy": 125,
+      "health": 56,
+      "buffs": [
+        {
+          "stat": "Attack",
+          "value": 3
+        }
+      ],
+      "duration": 335
+    },
+    {
+      "itemId": "(O)253",
+      "energy": 8,
+      "health": 3,
+      "buffs": [
+        {
+          "stat": "Speed",
+          "value": 1
+        }
+      ],
+      "duration": 252
+    },
+    {
+      "itemId": "(O)265",
+      "energy": 175,
+      "health": 78,
+      "buffs": [
+        {
+          "stat": "Fishing",
+          "value": 4
+        }
+      ],
+      "duration": 210
+    },
+    {
+      "itemId": "(O)456",
+      "energy": 75,
+      "health": 33,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)457",
+      "energy": 125,
+      "health": 56,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)604",
+      "energy": 175,
+      "health": 78,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)605",
+      "energy": 100,
+      "health": 45,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)606",
+      "energy": 200,
+      "health": 90,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)607",
+      "energy": 175,
+      "health": 78,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)608",
+      "energy": 225,
+      "health": 101,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)609",
+      "energy": 200,
+      "health": 90,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)610",
+      "energy": 263,
+      "health": 118,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)611",
+      "energy": 175,
+      "health": 78,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)612",
+      "energy": 125,
+      "health": 56,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)618",
+      "energy": 113,
+      "health": 50,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)648",
+      "energy": 213,
+      "health": 95,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)649",
+      "energy": 225,
+      "health": 101,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)651",
+      "energy": 150,
+      "health": 67,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)727",
+      "energy": 225,
+      "health": 101,
+      "buffs": [
+        {
+          "stat": "Fishing",
+          "value": 1
+        }
+      ],
+      "duration": 1007
+    },
+    {
+      "itemId": "(O)728",
+      "energy": 225,
+      "health": 101,
+      "buffs": [
+        {
+          "stat": "Fishing",
+          "value": 3
+        }
+      ],
+      "duration": 1007
+    },
+    {
+      "itemId": "(O)729",
+      "energy": 225,
+      "health": 101,
+      "buffs": [
+        {
+          "stat": "Fishing",
+          "value": 2
+        }
+      ],
+      "duration": 1007
+    },
+    {
+      "itemId": "(O)730",
+      "energy": 225,
+      "health": 101,
+      "buffs": [
+        {
+          "stat": "Fishing",
+          "value": 3
+        },
+        {
+          "stat": "Max Energy",
+          "value": 50
+        }
+      ],
+      "duration": 1007
+    },
+    {
+      "itemId": "(O)731",
+      "energy": 225,
+      "health": 101,
+      "buffs": [
+        {
+          "stat": "Farming",
+          "value": 1
+        },
+        {
+          "stat": "Fishing",
+          "value": 1
+        },
+        {
+          "stat": "Mining",
+          "value": 1
+        }
+      ],
+      "duration": 1007
+    },
+    {
+      "itemId": "(O)732",
+      "energy": 225,
+      "health": 101,
+      "buffs": [
+        {
+          "stat": "Speed",
+          "value": 1
+        },
+        {
+          "stat": "Defense",
+          "value": 1
+        }
+      ],
+      "duration": 1007
+    },
+    {
+      "itemId": "(O)733",
+      "energy": 225,
+      "health": 101,
+      "buffs": [
+        {
+          "stat": "Fishing",
+          "value": 1
+        },
+        {
+          "stat": "Luck",
+          "value": 1
+        }
+      ],
+      "duration": 602
+    },
+    {
+      "itemId": "(O)903",
+      "energy": 63,
+      "health": 28,
+      "buffs": [
+        {
+          "stat": "Luck",
+          "value": 1
+        }
+      ],
+      "duration": 300
+    },
+    {
+      "itemId": "(O)904",
+      "energy": 125,
+      "health": 56,
+      "buffs": [
+        {
+          "stat": "Mining",
+          "value": 1
+        },
+        {
+          "stat": "Luck",
+          "value": 1
+        },
+        {
+          "stat": "Defense",
+          "value": 1
+        }
+      ],
+      "duration": 301
+    },
+    {
+      "itemId": "(O)905",
+      "energy": 113,
+      "health": 50,
+      "buffs": [
+        {
+          "stat": "Defense",
+          "value": 3
+        }
+      ],
+      "duration": 301
+    },
+    {
+      "itemId": "(O)906",
+      "energy": 75,
+      "health": 33,
+      "buffs": [],
+      "duration": null
+    },
+    {
+      "itemId": "(O)907",
+      "energy": 150,
+      "health": 67,
+      "buffs": [
+        {
+          "stat": "Foraging",
+          "value": 4
+        }
+      ],
+      "duration": 301
+    },
+    {
+      "itemId": "(O)921",
+      "energy": 125,
+      "health": 56,
+      "buffs": [
+        {
+          "stat": "Mining",
+          "value": 1
+        }
+      ],
+      "duration": 279
+    },
+    {
+      "itemId": "(O)MossSoup",
+      "energy": 70,
+      "health": 31,
+      "buffs": [],
+      "duration": null
+    }
+  ]
+}

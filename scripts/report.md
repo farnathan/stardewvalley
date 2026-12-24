@@ -1,6 +1,6 @@
 # Relatório dos dados do jogo (1.6)
 
-Gerado por `npm run data` em 2026-12-17T19:22:16.522Z.
+Gerado por `npm run data` em 2026-12-24T16:33:07.850Z.
 
 ## Contagens
 
@@ -41,12 +41,13 @@ Adicione em `overrides.json` → `itemIds` (nome em inglês → ID qualificado).
 - Green Slime Egg — usado em: universais (hate)
 - Tent Kit — usado em: universais (hate), coleção crafting
 - Treasure Totem — usado em: universais (hate), coleção crafting
+- Cave Jelly — usado em: comida com sorte, coleção fish, ingrediente de Fish Smoker
+- Seasonal Plant — usado em: loja do Oásis
 - Smoked Fish — usado em: coleção shipped
 - Dried Fruit — usado em: coleção shipped
 - Dried Mushrooms — usado em: coleção shipped
 - Sea Jelly — usado em: coleção fish, ingrediente de Fish Smoker
 - River Jelly — usado em: coleção fish, ingrediente de Fish Smoker
-- Cave Jelly — usado em: coleção fish, ingrediente de Fish Smoker
 - Mayonnaise Machine — usado em: coleção crafting
 - Loom — usado em: coleção crafting
 - Oil Maker — usado em: coleção crafting

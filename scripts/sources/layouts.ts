@@ -27,6 +27,21 @@ export interface RawLayouts {
     height: number;
     /** Melhores disposições conhecidas citadas pela wiki. */
     reference: { sprinklerEn: string; nozzle: boolean; sprinklers: number; plants: number }[];
+    /** Faixa entre a borda de madeira e as paredes onde cabem árvores frutíferas. */
+    trees: {
+      /** Espessura da faixa ("a region two tiles thick"). */
+      region: number;
+      /** Tiles livres entre duas árvores ("two tiles between fruit trees"). */
+      gap: number;
+      /** Separação de itens na borda enquanto a árvore cresce ("a one-space separation"). */
+      clearance: number;
+      /** Dias até a árvore crescer (Fruit Trees: "require 28 days to mature"). */
+      growDays: number;
+      /** Quantas árvores a wiki mostra na galeria ("18 Fruit Trees"). */
+      reference: number | null;
+      /** Arquivo da imagem dessa galeria na wiki. */
+      referenceFile: string | null;
+    };
   };
   scarecrows: { nameEn: string; radius: number }[];
 }
@@ -80,5 +95,23 @@ export async function buildLayouts(): Promise<RawLayouts> {
   const r2 = dsc.match(/radius \((\d+)\)/);
   if (r2) scarecrows.push({ nameEn: "Deluxe Scarecrow", radius: Number(r2[1]) });
 
-  return { sprinklers, greenhouse: { width: Number(size[1]), height: Number(size[2]), reference }, scarecrows };
+  const words: Record<string, number> = { one: 1, two: 2, three: 3, four: 4 };
+  const num = (re: RegExp, what: string) => {
+    const m = gh.match(re);
+    if (!m) throw new Error(`Estufa: ${what} não encontrado`);
+    return words[m[1].toLowerCase()] ?? Number(m[1]);
+  };
+  const fruit = plain(await wikitext("Fruit Trees"));
+  const grow = fruit.match(/require (\d+) days to mature/);
+  if (!grow) throw new Error("Fruit Trees: dias para crescer não encontrados");
+  const trees = {
+    region: num(/region (\w+) tiles? thick/, "faixa das árvores"),
+    gap: num(/so long as there are (\w+) tiles between fruit trees/, "espaço entre árvores"),
+    clearance: num(/a (\w+)-space separation must be maintained/, "separação dos aspersores"),
+    growDays: Number(grow[1]),
+    reference: Number(gh.match(/\|(\d+) Fruit Trees/)?.[1]) || null,
+    referenceFile: gh.match(/^([^\n|]+\.png)\|\d+ Fruit Trees/m)?.[1].trim() ?? null,
+  };
+
+  return { sprinklers, greenhouse: { width: Number(size[1]), height: Number(size[2]), reference, trees }, scarecrows };
 }
